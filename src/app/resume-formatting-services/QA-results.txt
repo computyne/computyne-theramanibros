@@ -1,0 +1,40 @@
+PASS: document content, 24 bullets, 10 benefits, eight segments, six security cards, 11 FAQs + schema, two cases, five illustrated links; no duplicate IDs or private research in public content
+320 PASS: commercial columns 1 related columns 1
+360 PASS: commercial columns 1 related columns 1
+390 PASS: commercial columns 1 related columns 1
+414 PASS: commercial columns 1 related columns 1
+480 PASS: commercial columns 1 related columns 1
+600 PASS: commercial columns 1 related columns 1
+768 PASS: commercial columns 2 related columns 3
+820 PASS: commercial columns 2 related columns 3
+1024 PASS: commercial columns 2 related columns 3
+1280 PASS: commercial columns 4 related columns 5
+1440 PASS: commercial columns 4 related columns 5
+1920 PASS: commercial columns 4 related columns 5
+2560 PASS: commercial columns 4 related columns 5
+PASS: all six solution tabs, desktop/mobile keyboard navigation, four FAQ categories, seven preview CTA actions; no page JavaScript errors
+PASS: 1200 x 630 WebP social image
+
+PASS: all six active solution graphics tested at nine widths (320, 390, 768, 820, 1024, 1280, 1440, 1920, 2560px); no illustration or page overflow.
+PASS: all source JSX syntax parsed by TypeScript and all three CSS files parsed by PostCSS.
+Measured at 1440px: Resume Parsing illustration 302 -> 196px; service panel 725 -> 543px.
+Production Next.js build, full application theme fonts and form submission not tested (complete application not supplied).
+
+React key hotfix: 6/6 panel roots have unique static keys. Route JSX parsed and transpiled without errors. Service titles, individual flow labels and FAQ titles checked for uniqueness. No other page source changes. Full Next.js runtime not tested.
+
+
+FINAL BRAND ALIGNMENT CHECKS
+320px: page, overview ordering, header alignment and 6 service tabs checked
+360px: page, overview ordering, header alignment and 6 service tabs checked
+390px: page, overview ordering, header alignment and 6 service tabs checked
+414px: page, overview ordering, header alignment and 6 service tabs checked
+480px: page, overview ordering, header alignment and 6 service tabs checked
+600px: page, overview ordering, header alignment and 6 service tabs checked
+768px: page, overview ordering, header alignment and 6 service tabs checked
+820px: page, overview ordering, header alignment and 6 service tabs checked
+1024px: page, overview ordering, header alignment and 6 service tabs checked
+1280px: page, overview ordering, header alignment and 6 service tabs checked
+1440px: page, overview ordering, header alignment and 6 service tabs checked
+1920px: page, overview ordering, header alignment and 6 service tabs checked
+2560px: page, overview ordering, header alignment and 6 service tabs checked
+No horizontal overflow or preview page errors. Header/section alignment and desktop/mobile overview ordering verified. 4 FAQ category tabs and 2 contextual CTA actions tested in preview. All route JSX parsed/transpiled, CSS parsed, and 6 service panel keys verified. Production Next.js runtime and real form submission not tested.

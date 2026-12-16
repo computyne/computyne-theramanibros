@@ -1,0 +1,581 @@
+{
+  "hero": {
+    "title": "Real Estate Data Management & Property Outsourcing Services",
+    "tagline": "Reliable property information. More time for your business.",
+    "description": "Maintain dependable property information across listings, leases, portfolio records and transaction files. Computyne supports real estate businesses with managed data collection, document processing, appraisal data entry and listing maintenance, helping your teams spend less time on repetitive administration and more time serving clients and growing portfolios.",
+    "actions": [
+      "Get a Custom Quote",
+      "Discuss Your Requirements"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "Managed delivery",
+      "Defined scope and accountability"
+    ],
+    [
+      "Quality review",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled access",
+      "Approved systems and permissions"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing support"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "A dependable operational foundation for property businesses"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Connected real estate data and property operations"
+    ],
+    "industries": [
+      "Industry coverage",
+      "Who we support across real estate"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-controlled delivery with clear approval ownership"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right support model for real estate operations"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Managed outsourcing, internal operations or specialist tools?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Relevant projects and published results"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for real estate operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about real estate operations"
+    ]
+  },
+  "overview": [
+    "Real estate outsourcing services give property businesses additional capacity to collect, organize, maintain and review the information behind listings, transactions and portfolio operations. Computyne brings property research, data entry, document digitization and data management into a coordinated delivery model. For an agency, this may mean updating listings across approved channels; for an investment business, it may mean building a property dataset from permitted sources with clear observation dates and matching rules.",
+    "Property information often arrives in inconsistent formats: listing feeds, appraisal reports, lease schedules, floor plans, public records and internal spreadsheets. Our teams can map these inputs to your property database or management system, standardize addresses and identifiers, capture agreed attributes, and separate unresolved discrepancies from verified values. When source records differ in square footage, ownership or status, we preserve the evidence and escalate the issue rather than guessing. We support your authorized operational processes, not legal title determinations or independent professional valuations.",
+    "Since 2009, Computyne has supported data-intensive outsourcing operations. For property businesses, an engagement can focus on a one-time migration, a listing backlog, a recurring research feed or a managed team. We agree the property types, markets, source permissions, field definitions, acceptance rules and update schedule before production work begins. The output is designed to fit your existing workflows, with progress visibility and documented review requirements so your team retains control over publishing, transactions and financial decisions."
+  ],
+  "challenges": [
+    [
+      "Fragmented property information",
+      "Address variations, incomplete unit numbers and different parcel references make it difficult to identify the same property across public records, internal databases and listing portals. Staff spend time comparing records before they can prepare reports or serve clients.",
+      "house"
+    ],
+    [
+      "Listing and document backlogs",
+      "When new inventory arrives or rents and availability change, a small operations team may struggle to keep every channel current. Lease documents, photographs and floor plans can also accumulate without a clear indexing or versioning process.",
+      "clock"
+    ],
+    [
+      "Uncertain provenance and approval status",
+      "Property records can contain conflicting area measurements, occupancy details or sale dates. A record that looks complete may still lack authoritative support or approval to publish. Teams need a way to distinguish confirmed information from a pending update.",
+      "review"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Real Estate Data Management",
+      "short": "Real Estate Data Management",
+      "key": "management",
+      "url": "/data-management-services",
+      "link": "Explore related service",
+      "description": "Bring property, asset and portfolio data together under agreed identifiers and consistent field definitions. Maintain reusable records with clear ownership, approved update rules and access permissions so your leasing, investment and operations teams work from compatible information.",
+      "example": "Portfolio spreadsheets, property IDs and source references",
+      "output": "Coordinated property master records",
+      "review": "Identity, source and change review",
+      "bullets": [
+        "Normalize property and portfolio attributes across markets",
+        "Organize and retrieve property documentation in approved storage",
+        "Maintain scheduled or event-based record updates",
+        "Document governance, access and review requirements"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Property Data Entry & Processing",
+      "short": "Property Data Entry & Processing",
+      "key": "entry",
+      "url": "/data-entry-services",
+      "link": "Explore related service",
+      "description": "Capture property attributes from listing forms, inspection documents, floor plans and existing reports. Map values to the required system fields and flag unreadable, ambiguous or unsupported information instead of introducing assumptions.",
+      "example": "Property forms, images and target templates",
+      "output": "Structured property records",
+      "review": "Field completeness and source accuracy",
+      "bullets": [
+        "Process high-volume property records and listing submissions",
+        "Capture and validate required property fields",
+        "Transcribe approved floor-plan and valuation inputs",
+        "Review samples and resolve entry discrepancies"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Digital Document & Lease Management",
+      "short": "Digital Document & Lease Management",
+      "key": "document",
+      "url": "/document-digitization-services",
+      "link": "Explore related service",
+      "description": "Convert lease packages and property files into searchable, consistently indexed records. Preserve original documents, document versions and key dates so authorized users can retrieve the right information without replacing their legal or approval processes.",
+      "example": "Lease files, contracts and document index",
+      "output": "Searchable lease and document register",
+      "review": "Document identity and version checks",
+      "bullets": [
+        "Index lease and contract information under approved reference keys",
+        "Maintain document version history and audit references",
+        "Limit retrieval to authorized stakeholders",
+        "Prepare organized digital files for faster search"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Property Data Collection",
+      "short": "Property Data Collection",
+      "key": "house",
+      "url": "/property-data-collection-services",
+      "link": "Explore related service",
+      "description": "Build research datasets from agreed public, licensed or supplied sources. Define property coverage, observation dates and the distinction between listing information and completed transactions; report gaps when a source does not support a requested field.",
+      "example": "Market, property types and permitted sources",
+      "output": "Source-referenced property dataset",
+      "review": "Property matching and freshness",
+      "bullets": [
+        "Aggregate field observations and approved source data",
+        "Cover agreed residential and commercial property categories",
+        "Standardize schemas for downstream systems",
+        "Validate supported values and flag uncertain matches"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Appraisal & Valuation Data Entry",
+      "short": "Appraisal & Valuation Data Entry",
+      "key": "science",
+      "url": "/appraisal-data-entry-services",
+      "link": "Explore related service",
+      "description": "Support qualified valuation professionals by organizing comparable-sale records, appraisal templates and supporting documentation. Capture supplied valuation inputs without making independent valuation conclusions or changing the appraiser’s judgments.",
+      "example": "Appraisal reports and comparable evidence",
+      "output": "Review-ready valuation records",
+      "review": "Reference and numerical field checks",
+      "bullets": [
+        "Digitize and index appraisal reports",
+        "Capture and validate supplied property valuation inputs",
+        "Apply required report structures and formatting",
+        "Prepare records for authorized lenders and assessors"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Real Estate Property Listing Management",
+      "short": "Real Estate Property Listing Management",
+      "key": "house",
+      "url": "/real-estate-property-listing-services",
+      "link": "Explore related service",
+      "description": "Prepare and maintain property listings using your approved descriptions, media and platform rules. Track channel-specific requirements, review availability and metadata, and return exceptions for the broker or listing owner to approve.",
+      "example": "Listing briefs, approved media and portal rules",
+      "output": "Publishing-ready listing records",
+      "review": "Availability, media and field checks",
+      "bullets": [
+        "Prepare and optimize property listing data",
+        "Coordinate authorized updates across listing channels",
+        "Organize images, descriptions and metadata",
+        "Maintain listing changes and accuracy logs"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    }
+  ],
+  "support": [
+    "Need support for your specific real estate workflow?",
+    "Share the property markets, sample records, licensed sources, mandatory fields and target application before requesting a quote.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Lower property administration overhead",
+      [
+        [
+          "More time for client relationships",
+          ""
+        ],
+        [
+          "Less duplicated administration",
+          ""
+        ],
+        [
+          "Capacity aligned with workload",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Consistent records across properties and channels",
+      [
+        [
+          "Fewer avoidable mismatches",
+          ""
+        ],
+        [
+          "More dependable property reports",
+          ""
+        ],
+        [
+          "Clearer evidence for reviews",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Faster readiness for new listings and portfolios",
+      [
+        [
+          "More predictable listing preparation",
+          ""
+        ],
+        [
+          "Flexible expansion capacity",
+          ""
+        ],
+        [
+          "Better transaction preparation",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed property back-office capacity",
+      "We define a repeatable processing queue, allocate specialist resources and review outputs against agreed listing or portfolio requirements."
+    ],
+    [
+      "Property identity and field-led quality checks",
+      "We map source attributes to property identifiers, review differences and record unresolved discrepancies before authorized updates."
+    ],
+    [
+      "Scalable delivery and exception ownership",
+      "We agree priorities and batch sizes, use reusable templates and report pending approvals so your internal specialists can focus on decisions."
+    ]
+  ],
+  "industries": [
+    [
+      "Residential real estate agencies",
+      "Support listing setup, agent records, enquiries and property information updates so agents spend less time reconciling portal and CRM data.",
+      "",
+      "house"
+    ],
+    [
+      "Commercial real estate brokers",
+      "Organize lease and sale comparables, commercial listing attributes and property research for brokerage teams preparing proposals and market reports.",
+      "",
+      "brief"
+    ],
+    [
+      "Property developers & builders",
+      "Maintain project inventory, unit specifications, availability and supporting documents as developments progress through launches and handovers.",
+      "",
+      "construction"
+    ],
+    [
+      "Property management companies",
+      "Keep unit, lease, tenant and maintenance-related records organized in approved systems, with clear update permissions and escalation rules.",
+      "",
+      "entry"
+    ],
+    [
+      "Real estate investors & funds",
+      "Compile property observations, comparable evidence and portfolio records for screening and reporting; investment judgments stay with your team.",
+      "",
+      "science"
+    ],
+    [
+      "Appraisal & valuation firms",
+      "Capture supplied comparable sales, building characteristics and appraisal report fields for review by authorized valuation professionals.",
+      "",
+      "review"
+    ],
+    [
+      "Mortgage lenders & servicers",
+      "Index property and loan-related documents and reconcile collateral identifiers to support file preparation and review, not credit decisions.",
+      "",
+      "invoice"
+    ],
+    [
+      "PropTech & property data platforms",
+      "Build consistent property datasets, map identifiers and maintain refresh schedules for products, analytics and licensed information services.",
+      "",
+      "prompt"
+    ]
+  ],
+  "process": [
+    [
+      "Define property scope and source rights",
+      "Confirm markets, asset types, property identifiers, permitted sources and target field definitions."
+    ],
+    [
+      "Map records and access",
+      "Review example files, target systems, document permissions and matching logic."
+    ],
+    [
+      "Validate a representative sample",
+      "Process varied property types and compare output against approved reference information."
+    ],
+    [
+      "Process and reconcile",
+      "Capture records, standardize attributes and review identity or value conflicts under the agreed rules."
+    ],
+    [
+      "Deliver and maintain",
+      "Return accepted files, change logs and quality reports; confirm refresh schedule and handover."
+    ]
+  ],
+  "quality": [
+    [
+      "Identify the property correctly",
+      "Review address, unit, parcel and reference identifiers together. Flag possible matches where the source does not establish a unique property."
+    ],
+    [
+      "Check values against evidence",
+      "Compare required fields and dates against approved references. Distinguish listing claims from recorded facts and preserve original documents."
+    ],
+    [
+      "Review updates before release",
+      "Route conflicting values, stale observations and uncertain availability to the named owner; document approvals and corrections."
+    ]
+  ],
+  "security": [
+    [
+      "Permitted property sources",
+      "Confirm portal licences, public record terms and redistribution permissions before collecting or sharing information."
+    ],
+    [
+      "Protect lease and client records",
+      "Limit access to tenant, owner and transaction information. Agree secure transfer, retention and access removal before sharing live files."
+    ],
+    [
+      "Client decision boundaries",
+      "Keep publication, contract, legal, valuation and investment decisions with the authorized professionals and property owners."
+    ]
+  ],
+  "pricingIntro": "Choose a defined project, recurring processing arrangement or dedicated managed team. Pricing depends on property count, market coverage, source licensing, mandatory fields, document quality, target systems and refresh frequency. The commercial scope and review responsibilities are agreed before production.",
+  "prices": [
+    [
+      "Defined project",
+      "Custom quote",
+      "Per agreed scope",
+      "Address a backlog or defined real estate project with agreed deliverables and acceptance criteria.",
+      [
+        "Defined scope and workload",
+        "Agreed deliverable format",
+        "Review and exception handling"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain recurring work queues for real estate operations, with defined priorities, reporting and review procedures.",
+      [
+        "Recurring volume and cadence",
+        "Defined processing cutoffs",
+        "Quality and progress reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Dedicated managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Add managed specialist capacity for ongoing real estate requirements across agreed workflows.",
+      [
+        "Matched resources",
+        "Defined access and responsibilities",
+        "Agreed quality and escalation rules"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Scoped sample / pilot",
+      "Terms agreed",
+      "Representative sample",
+      "Evaluate a representative real estate workload, including difficult examples, before expanding the engagement.",
+      [
+        "Sample acceptance criteria",
+        "Effort and feasibility review",
+        "Agreed scope and commercial terms"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Your quotation is based on property count, market coverage, source licensing, mandatory fields, document quality, target systems and refresh frequency. Share the property markets, sample records, licensed sources, mandatory fields and target application before requesting a quote. We confirm the review effort and deliverables before proposing commercial terms.",
+  "comparisonIntro": "The best approach to real estate operations depends on the workload, internal expertise and decision boundaries. Compare the ongoing ownership of tools, processing, quality and review rather than price alone.",
+  "comparison": [
+    [
+      "Computyne managed delivery",
+      "Computyne coordinates the agreed processing queue, assigned resources, quality review and reporting. Your authorized team approves scope, rules and sensitive decisions.",
+      "Recurring work or defined projects requiring capacity and documented review."
+    ],
+    [
+      "In-house operations",
+      "Your organization recruits, trains, allocates work and supervises all processing and quality controls.",
+      "Permanent functions requiring close internal coordination or direct decision authority."
+    ],
+    [
+      "Independent contractors",
+      "Your team normally defines assignments and agrees review, access and coverage terms with each contractor.",
+      "Discrete assignments where internal management capacity is available."
+    ],
+    [
+      "Software-only automation",
+      "Your team owns configuration, input quality, output validation and exception handling unless separately contracted.",
+      "Stable repeatable workflows with established internal support and review."
+    ]
+  ],
+  "caseIntro": "See how US real estate teams used verified foreclosure records and property research in their day-to-day work.",
+  "cases": [
+    [
+      "Real estate · Property data",
+      "Foreclosure data collection and entry for a US real estate company",
+      "A property investment business needed dependable foreclosure information. Computyne combined automated collection, record standardisation and specialist verification to update the client’s CRM.",
+      [
+        [
+          "99%",
+          "data accuracy"
+        ],
+        [
+          "70%",
+          "faster turnaround"
+        ]
+      ],
+      "/case-studies/foreclosure-data-entry-collection-services-usa-real-estate",
+      "house"
+    ],
+    [
+      "REAL ESTATE · DATA COLLECTION",
+      "Property data collection and market research for a US real estate firm",
+      "Combined property observations into a consistent dataset for market research and operational use.",
+      [
+        [
+          "80%",
+          "Faster data aggregation"
+        ],
+        [
+          "60%",
+          "Less manual effort"
+        ]
+      ],
+      "/case-studies/real-estate-property-data-collection-and-market-research",
+      "house"
+    ]
+  ],
+  "related": [
+    [
+      "Mortgage Data Entry Support",
+      "Organize loan-file and collateral data for lender review without taking underwriting decisions.",
+      "/mortgage-data-entry-support",
+      "mortgage"
+    ],
+    [
+      "Data Validation Services",
+      "Check mandatory property fields and record identity before information is used in research or operations.",
+      "/data-validation-services",
+      "validate"
+    ],
+    [
+      "Web Research Services",
+      "Collect documented market and company information from sources approved for the assignment.",
+      "/web-research-services",
+      "research"
+    ],
+    [
+      "Data Cleansing Services",
+      "Correct inconsistent attributes and reconcile duplicate property or contact records.",
+      "/data-cleansing-services",
+      "cleanse"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is real estate back-office outsourcing?",
+      "Real estate back-office outsourcing covers agreed administrative and data tasks such as property research, listing updates, document digitization and database maintenance. It gives agents, property managers and investment teams additional operating capacity without shifting their professional, financial or legal decisions to the outsourcing provider."
+    ],
+    [
+      "Service scope",
+      "Can you check property listings collected by an automated feed?",
+      "Yes. Specify the approved sources and fields, such as address, listing status and price. Reviewers compare the feed against those sources and flag conflicting or unavailable information for your property team."
+    ],
+    [
+      "Service scope",
+      "Can Computyne support commercial and residential properties?",
+      "Yes, projects can be scoped for residential listings, commercial spaces, developments and mixed portfolios. The required fields vary by property type. For example, commercial records may need floor area, lease terms and occupancy information, while residential listings may emphasize unit attributes, media and availability."
+    ],
+    [
+      "Methods & systems",
+      "Can you update multiple listing platforms?",
+      "We can prepare and maintain listing data in approved portals or deliver files for your team to upload. We agree channel-specific requirements, permissions and the authoritative source for each attribute. Publication and listing changes requiring broker approval remain with your authorized users."
+    ],
+    [
+      "Methods & systems",
+      "How do you match property records across databases?",
+      "We use the agreed identifiers, such as full addresses, unit details, parcel references and source record IDs. The combination depends on the market and available evidence. Potential matches that cannot be resolved reliably are flagged, rather than merged automatically."
+    ],
+    [
+      "Quality & controls",
+      "Can you assist with appraisal reports and lease records?",
+      "Yes, our scope can include report transcription, document indexing, comparable record preparation and approved lease-field extraction. Qualified professionals retain responsibility for appraisals, legal interpretation, contract approval and other regulated judgments."
+    ],
+    [
+      "Quality & controls",
+      "How do you protect tenant and property documents?",
+      "Before work starts, we agree authorized access, confidentiality, transfer and retention requirements. Only information necessary for the assignment should be shared. Where sensitive personal or financial information is involved, we review additional contractual and legal requirements with your team."
+    ],
+    [
+      "Delivery & maintenance",
+      "How do you maintain current property information?",
+      "We agree the refresh frequency and the relevant change events, then record when information was observed or updated. Changes in price, status or availability are captured according to source permissions. Missing or conflicting values are returned for review."
+    ],
+    [
+      "Delivery & maintenance",
+      "What deliverables will we receive?",
+      "Typical outputs include structured property tables, approved system updates, indexed documents, source references, exception registers and agreed progress or quality reports. We define the fields, file format and review process in advance so the data can be used in your existing workflow."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does property outsourcing cost?",
+      "Pricing depends on volume, property types, source access, the amount of research and verification, processing complexity and how frequently records must be updated. Share a representative sample and your expected outputs for a scoped quotation."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a small property data project?",
+      "Yes, a scoped sample or defined batch can help evaluate matching rules, source availability, output formats and review effort before committing to recurring work. Agree the sample size, commercial terms and acceptance criteria before sharing production information."
+    ]
+  ],
+  "seo": {
+    "title": "Real Estate Data Management & Outsourcing | Computyne",
+    "description": "Outsource real estate data management, property research and listing updates. Get checked property records and document support for your portfolio.",
+    "canonical": "https://www.computyne.com/real-estate",
+    "alt": "Computyne Real Estate managed outsourcing services"
+  },
+  "benefitChallenges": [
+    "Brokers and property teams lose productive time to repeated document searches, portal updates and manual field entry.",
+    "Inconsistent addresses, lease dates and listing attributes cause mismatches between systems and make market analysis unreliable.",
+    "New developments, acquisitions and seasonal listing surges create documentation and research backlogs."
+  ]
+}

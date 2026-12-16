@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/staffing-and-recruitment#webpage",
+      "url": "https://www.computyne.com/staffing-and-recruitment",
+      "name": "Staffing & Recruitment Outsourcing Services | Computyne",
+      "description": "Managed recruitment back-office support for resume formatting, candidate data collection, ATS record maintenance and recruitment administration.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/staffing-and-recruitment#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/staffing-and-recruitment#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is recruitment back-office outsourcing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recruitment back-office outsourcing covers agreed administrative tasks behind staffing and hiring workflows, such as formatting resumes, organizing candidate records, permitted research and database maintenance. It gives recruiters additional operational capacity without outsourcing their candidate assessment, client relationships or final hiring and placement decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Computyne format resumes using our agency template?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Computyne publishes resume formatting services for staffing and recruitment businesses. We can work with approved client layouts and document requirements, preserving supplied candidate information and checking the formatted output. Agree branding, required sections, file formats and approval rules before processing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can your team update our applicant tracking system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ATS record maintenance can be scoped using approved access and defined fields. We review the target application, candidate identifiers, source documents, required attributes and update rules. Duplicate candidates or conflicting information are flagged rather than merged automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you collect candidate data from professional websites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Research may be scoped where the sources, access and processing purpose are permitted. We record the approved fields and source references, do not bypass access restrictions and avoid treating missing information as confirmed. Your organization determines applicable privacy and outreach obligations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you change a candidate's qualifications or experience?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Formatting and data preparation should preserve supplied facts and distinguish unsupported information from confirmed records. Any material wording changes or unresolved inconsistencies need the responsible recruiter's approval. The processing team does not invent experience, certifications or employment history."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential candidate and client information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before processing, we agree permitted information, access roles, approved transfer and storage, retention and deletion requirements. Additional contractual and privacy obligations are reviewed with your team. Initial scoping should use anonymized examples rather than live candidate documents."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support high-volume resume formatting campaigns?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A managed engagement can be designed for bulk formatting or recurring recruitment administration. We assess source file formats, template variations, expected volume and review requirements, then agree resources and turnaround targets for the actual workload."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you replace our recruiters or make hiring decisions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This page focuses on back-office support and related data-processing tasks. Your recruiters retain responsibility for sourcing strategy, candidate assessment, interviews, client relationships, submission approval and hiring decisions. Any additional recruitment service would require a separately confirmed scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does recruitment back-office outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on resume or record volumes, formatting complexity, ATS and research requirements, quality review and delivery expectations. We can assess a representative sample and propose a project or recurring engagement. Commercial terms are confirmed before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample of resumes or candidate records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a scoped anonymized sample can help confirm template requirements, source fidelity, field mapping and processing effort. Agree the evaluation criteria, access rules and commercial terms before sharing live candidate information or scaling to a larger queue."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/staffing-and-recruitment#service",
+      "name": "Staffing & Recruitment Back-Office Outsourcing Services",
+      "serviceType": "Staffing & Recruitment Back-Office Outsourcing Services",
+      "url": "https://www.computyne.com/staffing-and-recruitment",
+      "description": "Managed recruitment back-office support for resume formatting, candidate data collection, ATS record maintenance and recruitment administration.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/staffing-and-recruitment#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Staffing & Recruitment solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Resume & CV Formatting Services",
+              "description": "Prepare consistent, recruiter-ready resumes using your approved layout and document rules. Preserve the candidate's supplied qualifications, dates and employment information; format and organize the content without fabricating experience or altering meaning.",
+              "url": "https://www.computyne.com/resume-formatting-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Candidate Data Collection & Research",
+              "description": "Collect specified candidate or professional information from sources your organization is permitted to use. Follow research criteria, preserve source references and mark unsupported attributes as unresolved so recruiters can make their own assessments.",
+              "url": "https://www.computyne.com/web-research-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Candidate Database & ATS Data Entry",
+              "description": "Maintain structured candidate records in an approved applicant tracking system (ATS) or delivery file. Map supplied information to required fields, check duplicate candidates and preserve original resume references for subsequent recruiter review.",
+              "url": "https://www.computyne.com/data-entry-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Recruitment Data Quality & Enrichment",
+              "description": "Review candidate and client records for completeness, format consistency and supported values. Maintain a distinct status for missing or conflicting information and follow approved matching rules before updating a record.",
+              "url": "https://www.computyne.com/data-validation-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Recruitment Administration & Dedicated Support",
+              "description": "Scope recurring administrative tasks around your recruiters' approved workflows. Organize submission files, coordinate non-decision-related records and track pending actions. Hiring decisions, sensitive communications and placement commitments remain with authorized personnel.",
+              "url": "https://www.computyne.com/hire-virtual-assistants"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/staffing-and-recruitment#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.computyne.com/#industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Staffing & Recruitment",
+          "item": "https://www.computyne.com/staffing-and-recruitment"
+        }
+      ]
+    }
+  ]
+}

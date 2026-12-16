@@ -1,0 +1,724 @@
+{
+  "meta": {
+    "title": "Freight Audit & Payment Services | Computyne",
+    "description": "Outsource freight audit to Computyne. Verify carrier invoices, identify overcharges, manage exceptions and improve transportation spend visibility.",
+    "canonical": "https://www.computyne.com/freight-audit-services",
+    "serviceName": "Outsourced Freight Audit and Payment Services",
+    "sourceDocument": "Computyne_Freight_Audit_Services_SEO_Overhaul.docx",
+    "version": "Freight Audit Services V1 Final"
+  },
+  "hero": {
+    "eyebrow": "FREIGHT AUDIT & PAYMENT",
+    "title": "Outsourced Freight Audit and Payment Services",
+    "strapline": "Accurate Billing. Controlled Spend.",
+    "description": "Verify carrier invoices, identify overcharges and gain a clearer view of transportation costs. Computyne combines automated rate checks with specialist review to help logistics and finance teams reduce billing errors, resolve exceptions and prepare approved invoices for payment.",
+    "primary": {
+      "label": "Request a Freight Audit Quote",
+      "href": "/contact-us"
+    },
+    "secondary": {
+      "label": "Start a Free Pilot Project",
+      "href": "/contact-us"
+    },
+    "highlights": [
+      {
+        "label": "30% Fewer Billing Errors*",
+        "description": "European logistics project result"
+      },
+      {
+        "label": "Contract-Based",
+        "description": "Carrier rate and tariff verification"
+      },
+      {
+        "label": "Multi-Modal",
+        "description": "Freight invoice coverage"
+      },
+      {
+        "label": "TMS & ERP",
+        "description": "Integration-ready audit workflows"
+      },
+      {
+        "label": "Traceable",
+        "description": "Exceptions and payment approvals"
+      }
+    ],
+    "note": "*Published Computyne freight audit case study. Outcomes depend on the project scope and baseline.",
+    "noteHref": "https://www.computyne.com/case-studies/freight-audit-invoice-validation-global-logistics-company"
+  },
+  "overview": {
+    "eyebrow": "OVERVIEW",
+    "title": "What Are Outsourced Freight Audit Services?",
+    "paragraphs": [
+      "Freight audit outsourcing is the process of engaging a specialist provider to check carrier bills against agreed rates, shipment records and contract terms. It identifies billing discrepancies before payment or during historical reconciliation, supports dispute resolution, and provides structured freight spend reporting.",
+      "Computyne supports shippers, freight forwarders, third-party logistics (3PL) providers and finance teams from its India-based operations. Our audit workflows bring invoice processing, rate validation, discrepancy investigation and cost allocation together, helping your team concentrate on transportation strategy rather than repetitive invoice checks.",
+      "Define your carriers, audit rules, approval thresholds and reporting requirements. We align the audit process with your existing systems and agreed responsibilities, including escalation of unresolved discrepancies."
+    ],
+    "cta": {
+      "label": "Talk to a Freight Audit Expert",
+      "href": "/contact-us"
+    }
+  },
+  "solutions": {
+    "eyebrow": "OUR SOLUTIONS",
+    "title": "End-to-End Freight Audit Services",
+    "intro": "Choose the audit support you need, from individual carrier bill reviews to recurring audit-to-payment operations.",
+    "items": [
+      {
+        "id": "invoice-auditing",
+        "title": "Freight Invoice Auditing",
+        "description": "Check billed amounts against shipment evidence and agreed carrier terms.",
+        "bullets": [
+          "Flag duplicate bills and inconsistent charges",
+          "Compare invoice rates with applicable contracts",
+          "Review fuel and accessorial charge exceptions",
+          "Check billed services against shipment and billing rules"
+        ],
+        "href": null,
+        "icon": "document"
+      },
+      {
+        "id": "rate-verification",
+        "title": "Freight Cost Validation & Rate Verification",
+        "description": "Compare transportation charges with the commercial terms that apply to each shipment.",
+        "bullets": [
+          "Match bills to negotiated rate cards",
+          "Validate fuel tables and ancillary fees",
+          "Compare like-for-like carrier pricing for benchmarking",
+          "Flag charges outside approved rate rules"
+        ],
+        "href": null,
+        "icon": "calculator"
+      },
+      {
+        "id": "payment-management",
+        "title": "Carrier Payment Management",
+        "description": "Prepare validated invoices for settlement under your finance approval process.",
+        "bullets": [
+          "Prepare approved freight bills for payment processing",
+          "Track payment due dates and settlement status",
+          "Coordinate payment queries and unresolved holds",
+          "Maintain records of approvals and remittance status"
+        ],
+        "href": null,
+        "icon": "bank"
+      },
+      {
+        "id": "discrepancy-resolution",
+        "title": "Audit Discrepancy Resolution",
+        "description": "Investigate exceptions and document the evidence required to pursue adjustments.",
+        "bullets": [
+          "Review mismatches and classify billing exceptions",
+          "Coordinate disputes with relevant carrier contacts",
+          "Track credit requests and overcharge recovery",
+          "Document decisions and supporting evidence"
+        ],
+        "href": null,
+        "icon": "search"
+      },
+      {
+        "id": "allocation-reporting",
+        "title": "Freight Cost Allocation & Reporting",
+        "description": "Turn validated billing data into actionable transportation cost information.",
+        "bullets": [
+          "Assign costs to agreed cost centers and accounts",
+          "Report freight spend by carrier, lane and mode",
+          "Provide a consistent view of transportation expenses",
+          "Support budgeting and supply chain performance reviews"
+        ],
+        "href": null,
+        "icon": "chart"
+      }
+    ],
+    "support": {
+      "title": "Dedicated Freight Audit Support",
+      "text": "Work with a dedicated point of contact to align audit rules, resolve operational queries and review service performance. Support coverage and escalation times are agreed during onboarding.",
+      "cta": {
+        "label": "Contact Us",
+        "href": "/contact-us"
+      }
+    }
+  },
+  "related": {
+    "eyebrow": "RELATED SERVICES",
+    "title": "Connect your freight audit workflow",
+    "items": [
+      {
+        "title": "Document processing services",
+        "href": "/document-processing-services"
+      },
+      {
+        "title": "Invoice processing services",
+        "href": "/invoice-processing-services"
+      },
+      {
+        "title": "Logistics data entry services",
+        "href": "/logistics-data-entry-services"
+      },
+      {
+        "title": "Bill of lading data entry",
+        "href": "/bill-of-lading-data-entry-services"
+      },
+      {
+        "title": "Data validation services",
+        "href": "/data-validation-services"
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "Document processing services",
+      "href": "/document-processing-services"
+    },
+    {
+      "title": "Invoice processing services",
+      "href": "/invoice-processing-services"
+    },
+    {
+      "title": "Logistics data entry services",
+      "href": "/logistics-data-entry-services"
+    },
+    {
+      "title": "Bill of lading data entry",
+      "href": "/bill-of-lading-data-entry-services"
+    },
+    {
+      "title": "Data validation services",
+      "href": "/data-validation-services"
+    },
+    {
+      "title": "Freight audit case study",
+      "href": "/case-studies/freight-audit-invoice-validation-global-logistics-company"
+    }
+  ],
+  "banners": [
+    {
+      "id": "cost-control",
+      "eyebrow": "FREIGHT BILLING AND COST CONTROL",
+      "title": "Identify incorrect charges before they become unnecessary freight costs.",
+      "primary": {
+        "label": "Discuss Your Freight Audit Requirements",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    },
+    {
+      "id": "systems",
+      "eyebrow": "SYSTEM-READY FREIGHT OPERATIONS",
+      "title": "Connect validated freight invoices to the systems your teams already use.",
+      "primary": {
+        "label": "Discuss Your TMS and ERP Setup",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    },
+    {
+      "id": "pilot",
+      "eyebrow": "VALIDATE BEFORE YOU COMMIT",
+      "title": "Test the audit process on your actual carrier invoices.",
+      "primary": {
+        "label": "Start a Free Pilot Project",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    },
+    {
+      "id": "specialist",
+      "eyebrow": "SPECIALIST FREIGHT AUDIT OUTSOURCING",
+      "title": "Take control of transportation spend without expanding your internal audit team.",
+      "primary": {
+        "label": "Request a Custom Quote",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    }
+  ],
+  "modes": {
+    "title": "Freight Modes and Invoice Types We Audit",
+    "intro": "Each freight mode has a different rate structure. Audit rules are configured around your contracts and available supporting records.",
+    "headers": [
+      "Freight mode",
+      "Typical audit checks"
+    ],
+    "rows": [
+      {
+        "mode": "Parcel and express",
+        "checks": "Service level, billed weight, zone, surcharges and credits"
+      },
+      {
+        "mode": "LTL (less-than-truckload)",
+        "checks": "Freight class, weight breaks, minimum charges and accessorials"
+      },
+      {
+        "mode": "FTL (full truckload)",
+        "checks": "Lane rates, mileage, fuel, detention and agreed extras"
+      },
+      {
+        "mode": "Ocean freight",
+        "checks": "Container rates, terminal charges, detention and demurrage"
+      },
+      {
+        "mode": "Air freight",
+        "checks": "Chargeable weight, rate basis and applicable fees"
+      },
+      {
+        "mode": "Intermodal",
+        "checks": "Rail and truck legs, combined rates and ancillary charges"
+      }
+    ]
+  },
+  "auditTypes": {
+    "title": "Pre-Payment vs. Post-Payment Freight Audits",
+    "headers": [
+      "Audit type",
+      "When and why"
+    ],
+    "rows": [
+      {
+        "type": "Pre-payment",
+        "description": "Review an invoice before funds are released. Flag discrepancies and route exceptions for correction or approval."
+      },
+      {
+        "type": "Post-payment",
+        "description": "Review settled or historical invoices to identify potential credits, duplicate payments or previously missed charges."
+      }
+    ],
+    "note": "Use ongoing pre-payment checks to limit new billing errors and consider historical reviews to assess recovery opportunities. Historical recovery depends on available records, carrier terms and claim windows."
+  },
+  "validation": {
+    "title": "What Do We Validate on a Freight Invoice?",
+    "intro": "A reliable audit checks the billed transaction against the right contract version, shipment details and supporting evidence. The checks below are examples; your scope and tolerances determine the final rule set.",
+    "headers": [
+      "Data / charge",
+      "Audit focus"
+    ],
+    "rows": [
+      {
+        "field": "Invoice identifiers",
+        "focus": "Carrier, invoice number and date, shipment reference, currency and totals"
+      },
+      {
+        "field": "Shipment details",
+        "focus": "Origin, destination, service level, delivery date, weight and dimensions"
+      },
+      {
+        "field": "Base freight rate",
+        "focus": "Applicable lane, tariff, contract rate, minimum charge and effective date"
+      },
+      {
+        "field": "Fuel surcharge",
+        "focus": "Contracted index or table, calculation basis and applicable period"
+      },
+      {
+        "field": "Accessorials",
+        "focus": "Detention, liftgate, residential delivery, handling, storage or other agreed fees"
+      },
+      {
+        "field": "Credits and duplicates",
+        "focus": "Repeated invoice references, duplicate shipments, unapplied adjustments and credits"
+      },
+      {
+        "field": "Allocation and taxes",
+        "focus": "Client-defined GL codes, cost centers, currency and tax fields"
+      }
+    ]
+  },
+  "inputs": {
+    "title": "Documents and Data Required to Start",
+    "text": "Provide a representative set of carrier invoices, rate cards and contracts, shipment records, proof of delivery (POD) and any existing exception or payment history. Bills of lading (BOL), transport management system exports and accessorial evidence help support more detailed checks.",
+    "formats": "Typical formats: PDF, EDI and Excel, with other structured formats agreed during discovery."
+  },
+  "example": {
+    "title": "An Illustrative Audit Example",
+    "text": "A carrier invoice lists a $900 base charge, a $150 fuel surcharge and a $75 detention fee. The agreed terms support the first two charges, but the detention fee lacks the required evidence. The audit flags $75 for investigation and routes the invoice according to the client’s approval policy. No recovery is recorded until the adjustment is confirmed.",
+    "note": "Illustrative example only; not a client result or a standard charge schedule.",
+    "charges": [
+      {
+        "label": "Base charge",
+        "amount": 900,
+        "status": "Supported by agreed terms"
+      },
+      {
+        "label": "Fuel surcharge",
+        "amount": 150,
+        "status": "Supported by agreed terms"
+      },
+      {
+        "label": "Detention fee",
+        "amount": 75,
+        "status": "Evidence required"
+      }
+    ],
+    "flaggedAmount": 75
+  },
+  "process": {
+    "title": "How Our Freight Audit Process Works",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Intake and standardization",
+        "description": "Receive invoices and shipment records, extract key fields and convert disparate formats into a consistent structure."
+      },
+      {
+        "number": "02",
+        "title": "Contract and shipment matching",
+        "description": "Apply effective rate cards, tariff rules and tolerances; compare line items with shipment and delivery evidence."
+      },
+      {
+        "number": "03",
+        "title": "Exception identification and review",
+        "description": "Flag potential duplicates, rate differences, missing credits and unsupported charges. Audit specialists investigate and route exceptions."
+      },
+      {
+        "number": "04",
+        "title": "Approval and reconciliation",
+        "description": "Document adjustments, allocate validated costs and prepare invoices for your designated approver or payment process."
+      },
+      {
+        "number": "05",
+        "title": "Reporting and continuous improvement",
+        "description": "Deliver exception logs, cost breakdowns and recovery status; review recurring errors and refine agreed rules."
+      }
+    ]
+  },
+  "integration": {
+    "title": "TMS, ERP and Accounting Integration",
+    "paragraphs": [
+      "Keep freight audit data connected to existing transportation management systems (TMS), enterprise resource planning (ERP) platforms, accounting tools and carrier portals. Integration can use agreed file exchanges, APIs or connectors where supported. We map invoice references, charge codes, cost centers and exception statuses to your target structure before production.",
+      "Your existing approval and financial controls remain in place. Integration feasibility, access permissions, data mappings and posting responsibilities are confirmed during discovery and tested with sample transactions."
+    ]
+  },
+  "quality": {
+    "title": "Quality Assurance, Security and Payment Controls",
+    "intro": "Audit accuracy depends on the quality of source documents, contract maintenance and how exceptions are handled. Agree the following controls with our team before production:",
+    "controls": [
+      "Version-controlled rate cards, charge codes and effective dates",
+      "Defined tolerance thresholds and second-level checks for exceptions",
+      "Role-based access and approved data transfer and retention arrangements",
+      "Traceable invoice status, change history and supporting evidence",
+      "Clear separation between audit preparation, approval and release of funds",
+      "Escalation rules for suspected duplicate payments, disputed charges and missing documents"
+    ],
+    "scopeNote": "Carrier payment support is scoped separately from authorization or execution of payments. Your designated finance approvers retain control of release decisions unless a different arrangement has been explicitly approved. Compliance requirements and security controls are agreed for each engagement."
+  },
+  "caseStudy": {
+    "eyebrow": "CLIENT OUTCOMES",
+    "sourceEyebrow": "CASE STUDY",
+    "title": "30% Fewer Billing Errors for a European Logistics Firm",
+    "description": "A global freight forwarder needed to reconcile inconsistent carrier invoice formats and reduce billing leakage. Computyne standardized invoice inputs, matched them to shipment and rate data, flagged exceptions automatically and provided consolidated reporting.",
+    "headers": [
+      "Reported result",
+      "Project outcome"
+    ],
+    "results": [
+      {
+        "value": "30% reduction",
+        "label": "Billing errors"
+      },
+      {
+        "value": "Thousands recovered",
+        "label": "Overcharges identified and recovered; exact value not disclosed"
+      },
+      {
+        "value": "Lower manual workload",
+        "label": "Less repetitive reconciliation for the AP team"
+      },
+      {
+        "value": "Clearer spend visibility",
+        "label": "Consolidated shipping and carrier reporting"
+      }
+    ],
+    "cta": {
+      "label": "Read the Full Case Study",
+      "href": "https://www.computyne.com/case-studies/freight-audit-invoice-validation-global-logistics-company"
+    },
+    "publishedNote": "Published project: https://www.computyne.com/case-studies/freight-audit-invoice-validation-global-logistics-company. Individual outcomes vary.",
+    "href": "https://www.computyne.com/case-studies/freight-audit-invoice-validation-global-logistics-company",
+    "context": "European logistics firm"
+  },
+  "testimonial": {
+    "quote": "We now have full visibility into our shipping costs and have saved thousands by identifying billing errors early.",
+    "attribution": "Logistics Operations Director, Global Logistics Firm",
+    "href": "https://www.computyne.com/case-studies/freight-audit-invoice-validation-global-logistics-company",
+    "source": "Published freight audit case study",
+    "isExcerpt": true
+  },
+  "benefits": {
+    "eyebrow": "WHY COMPUTYNE",
+    "title": "Why Outsource Freight Auditing to Computyne?",
+    "items": [
+      {
+        "title": "Specialist freight knowledge",
+        "description": "Apply carrier rate structures, charge categories and shipment matching rules to reduce preventable rework."
+      },
+      {
+        "title": "Consistent invoice quality",
+        "description": "Use automated checks and specialist review to detect discrepancies before they enter downstream workflows."
+      },
+      {
+        "title": "Cost recovery visibility",
+        "description": "Track potential overcharges separately from confirmed credits so recovery reporting remains defensible."
+      },
+      {
+        "title": "Audit-to-payment coordination",
+        "description": "Reduce repetitive handoffs while maintaining the client’s approval responsibilities."
+      },
+      {
+        "title": "Technology-enabled scale",
+        "description": "Standardize mixed invoice formats and support recurring multi-carrier operations."
+      },
+      {
+        "title": "Financial governance",
+        "description": "Keep supporting evidence, exception histories and access arrangements aligned with agreed controls."
+      },
+      {
+        "title": "Transportation spend intelligence",
+        "description": "Compare validated costs across carriers, routes and charge types to inform procurement decisions."
+      },
+      {
+        "title": "Dedicated audit specialists",
+        "description": "Access a managed team with project-specific rules, reporting and escalation arrangements."
+      }
+    ],
+    "audience": {
+      "title": "Who Benefits Most from Freight Audit Outsourcing?",
+      "text": "Finance directors, accounts payable managers, logistics leaders and transportation procurement teams benefit when carrier volume, contract complexity or disputed invoices exceed internal review capacity. Outsourcing can also help teams dealing with acquisitions, changing carrier networks or periodic invoice backlogs."
+    }
+  },
+  "pricing": {
+    "title": "Freight Audit Pricing and Engagement Options",
+    "intro": "Pricing depends on monthly invoice volume, freight modes, carrier contracts, invoice formats, audit depth, dispute workload, integrations and reporting requirements. Request a scoped quote rather than relying on a universal cost-per-invoice estimate.",
+    "headers": [
+      "Engagement option",
+      "Best fit"
+    ],
+    "items": [
+      {
+        "title": "Per-invoice / volume-based",
+        "description": "Predictable recurring volumes with defined checks and exception scope"
+      },
+      {
+        "title": "Dedicated audit team",
+        "description": "Complex or changing carrier networks requiring ongoing operational support"
+      },
+      {
+        "title": "Historical audit project",
+        "description": "A defined backlog or retrospective review with agreed claim periods"
+      },
+      {
+        "title": "Customized hybrid scope",
+        "description": "Mixed audit, exception management and reporting needs"
+      }
+    ],
+    "note": "The commercial model, minimum volumes, recovery-related fees (if applicable) and out-of-scope work are agreed in the proposal."
+  },
+  "pilot": {
+    "title": "Start with a Free Freight Audit Pilot",
+    "text": "Share representative invoices and relevant carrier rate cards through an approved channel. Agree the audit sample, checks, acceptance criteria and output before work begins. Evaluate flagged exceptions, audit accuracy, reporting quality and potential integration needs. Pilot availability and scope are confirmed during consultation."
+  },
+  "kpis": {
+    "title": "Freight Audit KPIs and SLA Measurement",
+    "headers": [
+      "Metric",
+      "How it is measured"
+    ],
+    "items": [
+      {
+        "title": "Audit accuracy",
+        "measurement": "Correct reviewed decisions / sampled decisions"
+      },
+      {
+        "title": "Invoice turnaround",
+        "measurement": "Elapsed time from complete intake to audit-ready status"
+      },
+      {
+        "title": "Exception rate",
+        "measurement": "Invoices flagged / invoices reviewed"
+      },
+      {
+        "title": "Resolution time",
+        "measurement": "Elapsed time from exception creation to agreed closure"
+      },
+      {
+        "title": "Confirmed recovery",
+        "measurement": "Actual credits or refunds confirmed against identified claims"
+      },
+      {
+        "title": "Cost per invoice",
+        "measurement": "Agreed processing cost / invoices completed"
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "INDUSTRIES",
+    "title": "Freight Audit Services for Complex Supply Chains",
+    "items": [
+      {
+        "title": "Logistics & Transportation",
+        "description": "Review carrier bills, reconcile shipment references and support invoice settlement across multi-carrier freight networks."
+      },
+      {
+        "title": "Manufacturing",
+        "description": "Check inbound and outbound freight rates against contracts and allocate expenses to plants, products or cost centers."
+      },
+      {
+        "title": "Food & Beverage",
+        "description": "Review temperature-controlled transport charges, detention and handling fees against agreed service terms."
+      },
+      {
+        "title": "Pharmaceuticals & Healthcare",
+        "description": "Validate domestic and international shipping charges and support documented audit controls for regulated supply chains."
+      },
+      {
+        "title": "Retail & eCommerce",
+        "description": "Review parcel and distribution invoices for recurring surcharges, duplicate charges and cost allocation needs."
+      },
+      {
+        "title": "Wholesale & Distribution",
+        "description": "Compare carrier rates and invoice details across distribution centers, regions and recurring shipping lanes."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "title": "Discuss Your Freight Audit Requirements",
+    "intro": "Tell us about your carriers, monthly invoice volumes, freight modes and current audit challenges. Our team can assess your workflow and recommend a suitable engagement.",
+    "fields": [
+      {
+        "name": "name",
+        "label": "Full name",
+        "required": true
+      },
+      {
+        "name": "email",
+        "label": "Work email",
+        "required": true
+      },
+      {
+        "name": "company",
+        "label": "Company",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "label": "Phone",
+        "required": false
+      },
+      {
+        "name": "volume",
+        "label": "Monthly invoice volume",
+        "required": false
+      },
+      {
+        "name": "modes",
+        "label": "Freight modes",
+        "required": false
+      },
+      {
+        "name": "platform",
+        "label": "TMS/ERP platform",
+        "required": false
+      },
+      {
+        "name": "message",
+        "label": "Project requirements",
+        "required": true
+      }
+    ],
+    "submit": "Request My Freight Audit Quote",
+    "privacy": "Please do not submit confidential invoices, payment credentials or personal data through the public enquiry form. We will arrange an approved transfer method."
+  },
+  "faq": {
+    "eyebrow": "FAQS",
+    "title": "Frequently Asked Questions",
+    "items": [
+      {
+        "question": "What are freight audit services?",
+        "answer": "Freight audit services review carrier invoices against shipment records, agreed rates, tariffs and supporting documents. They help identify billing errors, support cost allocation and prepare validated invoices for approval."
+      },
+      {
+        "question": "Why should businesses outsource freight audits?",
+        "answer": "Outsourcing provides specialist rate and billing expertise without building a larger internal team. It can reduce manual reviews, improve exception tracking and provide a clearer picture of freight costs."
+      },
+      {
+        "question": "What types of freight invoices can Computyne audit?",
+        "answer": "We support parcel, LTL, FTL, ocean, air and intermodal freight invoices for domestic and international operations, subject to available contracts, data and agreed scope."
+      },
+      {
+        "question": "How are freight billing discrepancies identified?",
+        "answer": "Invoices are matched to shipment data and applicable rate cards. Rules flag duplicate bills, rate differences, incorrect surcharges, missing credits and unsupported fees for specialist review."
+      },
+      {
+        "question": "How much freight cost can an audit recover?",
+        "answer": "Recovery depends on billing quality, contract terms, historical data and carrier claim windows. Our European logistics case study reports a 30% reduction in billing errors and recovery of thousands in overcharges; results vary."
+      },
+      {
+        "question": "Does freight auditing include carrier payment services?",
+        "answer": "It can include approval preparation, cost allocation, reconciliation and settlement tracking. Payment execution and authorization are separately agreed with the client’s finance team."
+      },
+      {
+        "question": "Can Computyne work with our existing TMS or ERP?",
+        "answer": "Yes, subject to integration feasibility. We assess the target systems and agree file exchanges, API connections or other approved workflows before implementation."
+      },
+      {
+        "question": "How do you protect confidential freight and financial data?",
+        "answer": "Security arrangements are defined for each engagement, including access permissions, transfer methods, retention and audit evidence. Specific regulatory and contractual obligations are reviewed during onboarding."
+      },
+      {
+        "question": "How long does freight audit implementation take?",
+        "answer": "Implementation depends on invoice formats, carrier count, data availability, rate complexity and integrations. We establish a timeline after discovery and a representative sample review."
+      },
+      {
+        "question": "Who should use freight audit services?",
+        "answer": "Shippers, manufacturers, retailers, freight forwarders, 3PLs and distributors with high invoice volumes or complex carrier contracts can benefit from specialist audit support."
+      },
+      {
+        "question": "What is the difference between pre-payment and post-payment freight auditing?",
+        "answer": "Pre-payment auditing checks invoices before funds are released. Post-payment auditing reviews settled invoices for potential credits or previously missed errors."
+      },
+      {
+        "question": "Can you validate fuel surcharges and accessorial charges?",
+        "answer": "Yes. The audit can compare fuel charges and ancillary fees such as detention or handling against applicable contract terms and supporting evidence."
+      },
+      {
+        "question": "What documents do you need to audit freight invoices?",
+        "answer": "Typically carrier invoices, current rate cards or contracts, shipment records, proof of delivery and relevant bills of lading. Historical reviews may also require payment and credit records."
+      },
+      {
+        "question": "Can you audit historical freight bills?",
+        "answer": "Historical audits can be scoped for an agreed period to identify potential overcharges and missed credits. Eligibility for recovery depends on records, carrier contracts and applicable claim deadlines."
+      },
+      {
+        "question": "How are freight audit disputes and credits managed?",
+        "answer": "Exceptions are investigated, documented and routed to authorized contacts. We can track disputes, requested adjustments and confirmed credits as agreed in the engagement."
+      },
+      {
+        "question": "How much does outsourced freight auditing cost?",
+        "answer": "Fees depend on volume, freight modes, data quality, rate complexity, exception handling and integration needs. Computyne provides a quote based on the agreed scope."
+      },
+      {
+        "question": "What reports are provided after a freight audit?",
+        "answer": "Typical outputs include validated invoice data, exception summaries, spend by carrier or lane, cost allocation and credit or recovery status. Report frequency and format are agreed with your team."
+      },
+      {
+        "question": "Can we test the service before committing?",
+        "answer": "A free pilot can be requested to evaluate representative invoices, audit checks and output quality. Sample size, eligibility and deliverables are confirmed before the pilot begins."
+      }
+    ],
+    "cta": {
+      "label": "Request a Free Consultation",
+      "href": "/contact-us"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+.calc {
+  border: 1px solid #c5dcdf;
+  box-shadow: 0 12px 30px #1232470d;
+  border-radius: 18px;
+  overflow: hidden;
+  background: white;
+  margin: 26px 0;
+  font-size: 15px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  --pad: clamp(14px,3.6cqi,36px);
+}
+.toolbar, .controls, .model > div, .delta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.toolbar { background: #eef7f7; padding: 22px var(--pad); border-bottom: 1px solid #d5e4e7; }
+.kicker { display: block; font-size: 12px; color: #056766; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.toolbar strong { display: block; font-size: clamp(19px,2.6cqi,24px); letter-spacing: -.03em; margin-top: 4px; }
+.controls select, .controls button {
+  margin: 0;
+  width: auto;
+  min-height: 40px;
+  border: 1px solid #abc7ce;
+  border-radius: 8px;
+  background: white;
+  padding: 8px 11px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #174057;
+}
+.controls select { appearance: auto; cursor: pointer; }
+.controls button { background: none; border-color: transparent; color: #006561; text-decoration: underline; text-underline-offset: 3px; }
+.controls button:hover { background: #dbedeb; }
+.edit { padding: 4px var(--pad) 18px; }
+.calc .edit table { width: 100%; table-layout: fixed; min-width: 0; border-collapse: collapse; color: var(--ink); overflow-wrap: anywhere; }
+.calc .edit thead { background: none; }
+.calc .edit :is(th,td) {
+  padding: 10px 0 10px clamp(10px,2cqi,20px);
+  border: none;
+  border-bottom: 1px solid #e3eded;
+  text-align: right;
+  color: var(--ink);
+  font-size: 15px;
+  min-width: 0;
+  font-weight: 600;
+}
+.calc .edit thead th { color: #3d5a69; font-size: 14px; padding-block: 15px; }
+.calc .edit th:first-child { text-align: left; width: 42%; padding-left: 0; }
+.calc .edit th span { display: flex; gap: 10px; align-items: center; }
+.calc .edit th svg { flex: none; color: #067974; }
+.calc .edit tbody tr { background: none; }
+.calc .edit tbody tr:last-child > * { border: none; padding-top: 17px; font-weight: 700; }
+.calc .edit input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  background: #f7fafb;
+  color: #143449;
+  border: 1px solid #bed2da;
+  border-radius: 7px;
+  padding: 9px 12px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.calc .edit input:focus { background: white; border-color: #03746c; }
+.calc :is(select,button,input):focus-visible { outline: 3px solid #127673; outline-offset: 2px; }
+.calc .edit input[aria-invalid="true"] { border-color: #ac4116; background: #fff3e9; }
+.hint { color: #496574; font-size: 13px; line-height: 1.5; margin-top: 6px; }
+.results {
+  background: linear-gradient(113deg,#102e47,#0b4950);
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  overflow-wrap: anywhere;
+  gap: 22px 6%;
+  padding: 24px var(--pad);
+}
+.results > :last-child { grid-column: 1/-1; }
+.model > div { align-items: baseline; gap: 4px 12px; }
+.calc .model strong { color: white; font-size: clamp(24px,3.5cqi,34px); letter-spacing: -.03em; }
+.model > span:last-child { color: #d2e7ec; font-size: 14px; }
+.track { height: 8px; display: block; border-radius: 12px; background: #ffffff24; margin: 8px 0 11px; }
+.track i { display: block; height: 100%; border-radius: inherit; background: #ffac78; }
+.model:nth-child(2) .track i { background: #77e2ce; }
+.delta { border-top: 1px solid #ffffff3d; padding-top: 18px; gap: 6px 20px; }
+.calc .delta strong { color: #a6f2e2; font-size: clamp(19px,2.8cqi,25px); letter-spacing: -.025em; }
+@container (max-width: 600px) {
+  .results { grid-template-columns: minmax(0,1fr); }
+  .calc .edit th svg { display: none; }
+  .calc .edit :is(th,td) { padding-left: 7px; font-size: 14px; }
+  .calc .edit th:first-child { width: 36%; }
+  .calc .edit input { padding-inline: 6px; }
+  .controls { gap: 6px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .track i { transition: width .2s ease-out; }
+}
+@media print {
+  .controls, .hint { display: none; }
+  .calc .results, .calc .results strong, .calc .model > span:last-child { color: #153449; }
+}

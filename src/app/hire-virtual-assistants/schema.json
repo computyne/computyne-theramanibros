@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/hire-virtual-assistants#webpage",
+      "name": "Hire Virtual Assistants from India | Computyne",
+      "url": "https://www.computyne.com/hire-virtual-assistants",
+      "description": "Hire dedicated virtual assistants from India for admin, e-commerce, research and customer support. Flexible hours, managed delivery and a free pilot.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/hire-virtual-assistants#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/hire-virtual-assistants#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a virtual assistant do for a business?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A virtual assistant handles delegated administrative or operational tasks remotely. Typical work includes inbox and calendar management, document preparation, customer support, research and CRM updates. At Computyne, the agreed responsibilities depend on the assistant’s skill set and your business processes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hire a virtual assistant from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hiring a virtual assistant from India gives businesses access to remote administrative and specialist capacity without setting up a separate local team. Computyne provides managed support with an agreed working schedule, task scope and review process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hire a virtual assistant for a specialist business function?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Computyne offers administrative, e-commerce, research, lead generation, social media, customer support, finance administration and real estate assistance. We assess the tasks and systems you need covered to match the appropriate skill set."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a virtual assistant cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Indicative rates are $5–$8 per hour, $320–$480 per month for part-time support and $600–$900 per month for full-time support, in US dollars. Team pricing is quoted individually. Your confirmed rate depends on the role, scope and coverage requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hire a part-time or full-time virtual assistant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Published part-time and full-time models are based on 20 and 40 hours per week respectively, with a minimum one-month commitment. Hourly and team-based engagements are also available. Confirm the working schedule and terms during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try a virtual assistant before committing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We offer a free five-hour pilot. Agree on a representative task, permitted access, expected output and review criteria before starting. Pilot availability and scope are confirmed during your consultation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage the quality of virtual assistant work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree task instructions, acceptance criteria and approval boundaries during onboarding. Work can be reviewed against the brief, task records and relevant templates. Unclear requests or sensitive decisions are escalated rather than completed without authorisation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my business information protected when working with a remote VA?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne is ISO 27001 certified and uses confidentiality requirements and role-based access controls. Before sharing information, agree the required permissions, transfer channels, retention rules and escalation responsibilities. Specific regulatory and contractual requirements are assessed for your engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can my virtual assistant start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our indicative onboarding period is three to five business days. The actual start date depends on resource availability, workflow complexity, training and authorised system access. We confirm a schedule after reviewing your requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can my virtual assistant work in my time zone and existing tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to resource availability and the agreed coverage schedule. Computyne can match assistants to relevant tools such as Microsoft Teams, Asana, HubSpot, Shopify and QuickBooks. We confirm application experience, working hours and access requirements during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is a managed virtual assistant different from a freelancer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A managed virtual assistant comes with an agreed delivery framework and provider coordination. Freelance arrangements vary and may require more direct task supervision. Compare responsibility for training, quality reviews, coverage and escalations before choosing the right model."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-virtual-assistants#service",
+      "name": "Dedicated virtual assistants from India",
+      "serviceType": "Managed virtual assistant services",
+      "url": "https://www.computyne.com/hire-virtual-assistants",
+      "description": "Delegate everyday business operations to a dedicated virtual assistant from Computyne. From executive administration and customer support to e-commerce, research and finance tasks, our India-based assistants work in your approved tools, follow your processes and keep agreed work moving while your team focuses on decisions and growth.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/hire-virtual-assistants#webpage"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses requiring remote administrative and specialist operational support"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/hire-virtual-assistants#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hire Resources",
+          "item": "https://www.computyne.com/hire-resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hire Virtual Assistants",
+          "item": "https://www.computyne.com/hire-virtual-assistants"
+        }
+      ]
+    }
+  ]
+}

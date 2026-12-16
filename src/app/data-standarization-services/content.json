@@ -1,0 +1,576 @@
+{
+  "hero": {
+    "title": "Enterprise Data Standardization Services",
+    "tagline": "Consistent formats. Compatible systems. Clearer reporting.",
+    "description": "Bring inconsistent records into one agreed structure. Computyne normalizes names, dates, units, classifications and master data attributes across CRM, ERP and analytics workflows, with documented mapping rules, controlled conversions and exception review before delivery.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Turn inconsistent data into a common business language"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Data normalization, formatting and master-data standardization"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data standardization adds business value"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks with controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data standardization engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Related services for consistent, system-ready data"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data standardization"
+    ]
+  },
+  "overview": [
+    "Data standardization converts information from different sources into consistent formats, definitions and structures. Computyne helps organizations normalize field values so records can be compared, integrated and reported on without repeated manual conversions. The work starts with the target system and its required data dictionary. Standardization is especially useful when customer, supplier or product information must move between CRM, ERP, PIM and reporting systems. It is not limited to changing capitalization or file format; it also establishes shared meanings for the values in a field.",
+    "Typical projects cover date and currency formats, units of measure, postal structures, company names, job titles, product attributes and classification codes. We also support master record reconciliation and duplicate review where inconsistent formats prevent reliable matching. Source values and transformation rules are retained where necessary for audit and rollback. For example, one supplier may report dimensions in inches and another in millimetres, while different country codes or date conventions prevent straightforward merging. We document the original values, permitted conversion rules and target representations, escalating cases where the necessary context is absent.",
+    "By outsourcing this work, teams can prepare migration files, consolidated reporting datasets or recurring integration feeds without building every transformation internally. We confirm conversion rules and edge cases on representative samples before applying them to the broader dataset. Uncertain conversions remain visible for review. A reusable mapping dictionary and approved sample reduce the effort of preparing subsequent data feeds. The client determines which master attributes and business definitions are authoritative before changes are applied."
+  ],
+  "challenges": [
+    [
+      "Incompatible formats and business definitions",
+      "A date such as 04/05, a country abbreviation or a weight recorded without its unit can be interpreted differently across databases. Teams cannot combine records reliably unless they agree what each field means and how it should be represented.",
+      "entry"
+    ],
+    [
+      "Changing CRM and ERP requirements",
+      "New systems impose field lengths, required attributes, category codes and accepted values that may not match older spreadsheets or databases. Manual mapping becomes difficult when several business units use different templates.",
+      "review"
+    ],
+    [
+      "Ambiguous conversions and duplicate entities",
+      "Automatic conversion is risky when source units, currencies or original identifiers are missing. Different spellings and formats can also conceal duplicate entities, while overly aggressive matching can combine separate records.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Data Format Standardization",
+      "short": "Data Format Standardization",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Data Format Standardization",
+      "description": "Normalize field formats so data can move between systems.",
+      "example": "Mixed-format fields",
+      "output": "Consistent fields and mapping log",
+      "review": "Verify date and unit conversions",
+      "bullets": [
+        "Normalize dates, currencies, units and other formats",
+        "Align source fields with enterprise system requirements",
+        "Apply consistent field naming conventions",
+        "Prepare comparable records for analytics and reporting"
+      ],
+      "detail": "Align text, date, address, phone and numeric formats to a documented specification. A target schema and sample file help confirm how each field should be represented before conversion."
+    },
+    {
+      "title": "Data Normalization & Structuring",
+      "short": "Data Normalization & Structuring",
+      "key": "document",
+      "url": "",
+      "link": "Explore Data Normalization & Structuring",
+      "description": "Transform dissimilar source structures into a usable schema.",
+      "example": "Unstructured and tabular inputs",
+      "output": "Normalized structured records",
+      "review": "Check schema and data types",
+      "bullets": [
+        "Convert approved unstructured information to structured records",
+        "Normalize values using agreed business rules",
+        "Map structures for interoperability across applications",
+        "Establish repeatable transformation workflows for larger batches"
+      ],
+      "detail": "Organize irregular source structures into consistent columns, data types and category values. Preserve null and unknown states, and document any transformation that changes a source representation."
+    },
+    {
+      "title": "Master Data Standardization",
+      "short": "Master Data Standardization",
+      "key": "brief",
+      "url": "",
+      "link": "Explore Master Data Standardization",
+      "description": "Define consistent master attributes across important entities.",
+      "example": "Customer, vendor, product and location masters",
+      "output": "Harmonized master records",
+      "review": "Check identifiers and conflicting values",
+      "bullets": [
+        "Create a reconciled master record using approved survivor rules",
+        "Standardize core attributes across business functions",
+        "Identify conflicting values across source systems",
+        "Document governance requirements and approved mappings"
+      ],
+      "detail": "Unify approved customer, supplier, material or product attributes across business units. Work with data owners to define authoritative values, identifiers and reference codes for reconciliation."
+    },
+    {
+      "title": "Data Cleansing & Standardization",
+      "short": "Data Cleansing & Standardization",
+      "key": "review",
+      "url": "/data-cleansing-services",
+      "link": "Explore Data Cleansing & Standardization",
+      "description": "Remove errors while applying consistent value conventions.",
+      "example": "Dirty and inconsistent records",
+      "output": "Clean normalized records",
+      "review": "Check valid values and change log",
+      "bullets": [
+        "Identify invalid entries and correct approved errors",
+        "Resolve outdated or inconsistent values against suitable references",
+        "Apply consistent validation rules to standardized fields",
+        "Track quality improvements against agreed measures"
+      ],
+      "detail": "Correct detectable defects and bring valid records into the same format before import. Keep substantive corrections separate from representation changes to make quality review easier."
+    },
+    {
+      "title": "Data Matching & Deduplication",
+      "short": "Data Matching & Deduplication",
+      "key": "research",
+      "url": "",
+      "link": "Explore Data Matching & Deduplication",
+      "description": "Identify corresponding records and resolve duplicate groups safely.",
+      "example": "Multi-source entity records",
+      "output": "Matched records and merge log",
+      "review": "Inspect false matches and preserved IDs",
+      "bullets": [
+        "Detect possible duplicates across datasets",
+        "Use agreed deterministic and assisted matching rules",
+        "Merge approved groups while preserving required original identifiers",
+        "Review unresolved matches to improve database reliability"
+      ],
+      "detail": "Resolve duplicate candidates using standardized comparison fields and agreed entity-matching criteria. Retain protected identifiers and route uncertain merges to the appropriate owner."
+    },
+    {
+      "title": "Industry & Compliance-Based Standardization",
+      "short": "Industry & Compliance-Based Standardization",
+      "key": "lock",
+      "url": "",
+      "link": "Explore Industry & Compliance-Based Standardization",
+      "description": "Map records to required industry conventions and agreed governance policies.",
+      "example": "Sector-specific field requirements",
+      "output": "Conforming dataset and exceptions",
+      "review": "Check rule coverage and approvals",
+      "bullets": [
+        "Map fields to applicable industry standards",
+        "Support documented compliance-related data requirements",
+        "Enforce approved business rules consistently",
+        "Flag deviations for review to reduce operational and compliance risk"
+      ],
+      "detail": "Map required industry classifications, units and controlled vocabularies to the agreed reference versions. Any regulatory or contractual interpretation remains subject to the client’s approval."
+    }
+  ],
+  "support": [
+    "Have a specific data standardization requirement?",
+    "Share source files, target schema, data dictionary and required classification conventions. We can define a practical scope and delivery model.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Fewer integration and import failures",
+      [
+        [
+          "Fewer format-related exceptions",
+          "Reduce errors caused by rejected dates, codes or field types."
+        ],
+        [
+          "Less migration rework",
+          "Avoid repeated manual formatting during migration and integration."
+        ],
+        [
+          "More compatible outputs",
+          "Prepare data in structures the target application can consume."
+        ]
+      ]
+    ],
+    [
+      "Comparable reporting data",
+      [
+        [
+          "Consistent comparisons",
+          "Compare figures on an agreed unit and classification basis."
+        ],
+        [
+          "More reliable aggregation",
+          "Reduce interpretation differences between departmental reports."
+        ],
+        [
+          "Less manual reconciliation",
+          "Retain the original value when a conversion requires review."
+        ]
+      ]
+    ],
+    [
+      "Stronger master data consistency",
+      [
+        [
+          "Clearer entity relationships",
+          "Keep shared entity attributes aligned across systems."
+        ],
+        [
+          "Fewer redundant records",
+          "Make new source feeds easier to map using approved rules."
+        ],
+        [
+          "Repeatable standards",
+          "Provide a more stable data foundation for future automation."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Documented schema mapping",
+      "We agree target formats, normalize values and test representative imports. Define the target system requirements before converting fields. A mapping dictionary and test import allow the system owner to identify incompatible formats before a larger migration."
+    ],
+    [
+      "Controlled value normalization",
+      "We apply approved unit, date and classification conversions and retain traceability. Preserve original values and explain conversions in a change file. This avoids quietly changing the meaning of a figure, unit or classification during normalization."
+    ],
+    [
+      "Master attribute alignment",
+      "We define identifiers, survivor rules and approved field definitions before reconciliation. Maintain consistent field definitions and approved reference values across the records that represent the same business entity. A reusable rulebook makes future updates easier to review."
+    ]
+  ],
+  "industries": [
+    [
+      "E-commerce & Retail",
+      "Align product attributes, sizes and category codes across commerce channels and PIM records.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance & Accounting",
+      "Normalize supplier identifiers, currency representations and accounting reference fields.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Logistics & Transportation",
+      "Standardize carrier, location and shipment references for compatible operational reports.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Real Estate",
+      "Align property addresses, dimensions and classification fields for portfolio analysis.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Technology & ITES",
+      "Normalize CRM account attributes and reference codes across business applications.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Energy & Utilities",
+      "Standardize equipment identifiers, units of measure and service-location records.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Healthcare",
+      "Apply approved administrative data formats and controlled vocabulary for authorized healthcare datasets.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Manufacturing & Industrial",
+      "Align material codes, technical specifications and units across supplier and product master records.",
+      "",
+      "factory"
+    ]
+  ],
+  "process": [
+    [
+      "Profile source formats",
+      "Inspect data types, naming and regional conventions.Inspect data types, naming and regional conventions."
+    ],
+    [
+      "Define standards",
+      "Agree target schema, units, controlled values and transformations.Agree target schema, units, controlled values and transformations."
+    ],
+    [
+      "Test conversions",
+      "Review edge cases and reconcile source-to-target sample values.Review edge cases and reconcile source-to-target sample values."
+    ],
+    [
+      "Normalize records",
+      "Apply documented mappings and flag unresolved values.Apply documented mappings and flag unresolved values."
+    ],
+    [
+      "Validate imports",
+      "Check field types, totals, IDs and exceptions before handover.Check field types, totals, IDs and exceptions before handover."
+    ]
+  ],
+  "quality": [
+    [
+      "Approve conversion rules",
+      "Define target formats and expected transformations before processing. Use representative source formats, leading zeros, null values, units and target field constraints to test mappings."
+    ],
+    [
+      "Reconcile source values",
+      "Check representative conversions, totals and identifiers against originals. Keep original values available for reconciliation and confirm record counts and protected keys after transformation."
+    ],
+    [
+      "Flag ambiguous mappings",
+      "Retain values that cannot be converted confidently for review. Do not assume a missing unit, currency or category code. Escalate ambiguous mappings before release."
+    ]
+  ],
+  "security": [
+    [
+      "Authorized access",
+      "Agree permitted sources, role-based access and the minimum information required for the assignment. Limit access to the source data and field definitions needed for the conversion project."
+    ],
+    [
+      "Controlled handling",
+      "Define approved storage, transfer, retention and deletion arrangements before sharing production records. Retain mapping specifications and original-value references according to the agreed reconciliation and retention rules."
+    ],
+    [
+      "Client approval and escalation",
+      "Agree approval authority, handling of uncertain records and escalation of security or policy concerns. Client data owners approve the target schema, unit conversions, master definitions and final imports."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model based on source formats, number of fields, mapping complexity, entity types, conversion rules and record count. Confirm commercial terms and acceptance criteria before work starts.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Convert a defined spreadsheet, source export or migration dataset to an approved target format.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Normalize recurring supplier or departmental feeds using a reusable mapping specification.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Provide dedicated support for cross-system master-data and schema changes.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Compare a representative input file and its expected target structure before scaling.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on source formats, number of fields, mapping complexity, entity types, conversion rules and record count. Provide a sample and the required output format to receive a tailored quotation.",
+  "comparisonIntro": "Compare who owns the data standardization workflow, tools and review. The best model depends on your data and business requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, quality review and reporting; your team approves scope and acceptance.",
+      "Complex source formats, migrations and repeated mapping across business systems."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Long-term ownership of enterprise schema and reference definitions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable conversion rules with technical staff to maintain transformations."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded formatting or mapping task with internal acceptance review."
+    ]
+  ],
+  "caseIntro": "See how consistent field definitions helped a telecoms team reconcile records and a retailer organise product listings.",
+  "cases": [
+    [
+      "TELECOMMUNICATIONS · DATA QUALITY",
+      "Telecom data cleansing and record reconciliation",
+      "A telecommunications enterprise consolidated fragmented information through an AI-assisted cleansing framework.",
+      [
+        [
+          "7.5M+",
+          "Customer and account records validated"
+        ],
+        [
+          "850k+",
+          "Duplicate or obsolete entries removed"
+        ]
+      ],
+      "/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise",
+      "review"
+    ],
+    [
+      "RETAIL · PRODUCT DATA",
+      "Catalog management and SEO-integrated product listing",
+      "A GCC retailer established reusable product records and a coordinated catalog workflow across markets.",
+      [
+        [
+          "55%",
+          "Reduction in time to market"
+        ],
+        [
+          "40%",
+          "Increase in organic visibility"
+        ]
+      ],
+      "/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing",
+      "cart"
+    ]
+  ],
+  "related": [
+    [
+      "Data Management Services",
+      "Coordinate cleansing, enrichment, validation, standardization and ongoing database maintenance around shared business rules and data ownership.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check required fields, source evidence and accepted formats; separate supported data from records that need correction or review.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "Data Hygiene Services",
+      "Maintain database quality after cleanup through new-record checks, refresh cycles, duplicate monitoring and exception review.",
+      "/data-hygiene-services",
+      "entry"
+    ],
+    [
+      "Data Enrichment Services",
+      "Add relevant firmographic and account attributes to existing records for stronger segmentation, qualification and CRM reporting.",
+      "/data-enrichment-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is data standardization?",
+      "Data standardization converts inconsistent field formats and definitions into an agreed common structure. It helps business systems compare, import and report on records consistently. The output is a consistent representation of a field according to a documented specification, not necessarily evidence that its underlying value is correct."
+    ],
+    [
+      "Service scope",
+      "How is standardization different from cleansing?",
+      "Standardization focuses on format and definition consistency. Cleansing focuses on correcting errors, outdated values and duplicates. A project may combine both when inconsistent values interfere with matching. Cleansing resolves defects; standardization makes the remaining values comparable and compatible across systems. Both can be scoped together."
+    ],
+    [
+      "Methods & systems",
+      "Can you normalize different units of measure?",
+      "Yes, when source units and conversion rules are known. We document the target unit and review representative conversions. Missing or ambiguous source units are flagged rather than inferred. Conversions require known source units and approved conversion rules. Ambiguous values should be preserved and flagged."
+    ],
+    [
+      "Methods & systems",
+      "What is master data standardization?",
+      "It aligns attributes and definitions for key entities such as products, vendors and customers. The scope includes approved identifiers, naming conventions, controlled values and rules for resolving conflicts. Agree the entity identifier, reference values and data owner before reconciling different source records."
+    ],
+    [
+      "Quality & controls",
+      "Can you prepare data for ERP or CRM migration?",
+      "We can map source records to an agreed target schema and deliver an import-ready file. Your system owner confirms required fields, valid values and final import acceptance. Test a representative import against mandatory fields, types, allowed values and record relationships."
+    ],
+    [
+      "Quality & controls",
+      "Will original values be preserved?",
+      "Source values and identifiers can be retained in a separate mapping or change log. The retention and rollback approach is agreed before transformations are applied. A change register or separate original-value column can support reconciliation and rollback."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you align data to industry classifications?",
+      "Yes, subject to the required taxonomy and reference rights. We document classification versions and flag records that do not fit a clear category. Specify the relevant taxonomy, classification edition and mapping rules. Unclear categories require review."
+    ],
+    [
+      "Pricing & engagement",
+      "What determines standardization project cost?",
+      "Pricing depends on source diversity, number of fields, transformation complexity, data volume and target system requirements. A representative sample establishes mapping effort. Source formats, number of fields, target schemas, ambiguous mappings and validation effort affect scope."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample before outsourcing data standardization?",
+      "Yes. Share source files, target schema, data dictionary and required classification conventions. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Include representative unusual formats and boundary cases rather than only clean examples."
+    ],
+    [
+      "Quality & controls",
+      "How is our information protected during data standardization?",
+      "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Control access to the source files, mapping specifications and transformed exports throughout the engagement."
+    ]
+  ],
+  "seo": {
+    "title": "Data Standardization Services | Computyne",
+    "description": "Standardize enterprise data with Computyne. Normalize formats, fields, units, taxonomies and master records for consistent CRM, ERP and analytics imports.",
+    "canonical": "https://www.computyne.com/data-standarization-services",
+    "alt": "Data Standardization Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Different field types, units and naming rules cause rejected records and broken joins.",
+    "Identical metrics are recorded differently across systems and regions.",
+    "Conflicting customer, product and supplier records make consolidation difficult."
+  ]
+}

@@ -1,0 +1,558 @@
+{
+  "hero": {
+    "title": "Text Annotation & NLP Labeling Services for AI Training",
+    "tagline": "Meaningful labels. Consistent language data. Managed delivery.",
+    "description": "Outsource the detailed linguistic work behind NLP, search and conversational AI. Computyne’s managed text annotation services cover entity recognition, classification, sentiment, intent and semantic linking. Get reviewed language datasets built around your domain glossary, annotation rules and output format, with a dedicated delivery workflow that keeps ambiguous examples visible.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Human-in-the-loop",
+      "Managed annotation and review"
+    ],
+    [
+      "Defined acceptance criteria",
+      "Task-specific quality measures"
+    ],
+    [
+      "Flexible capacity",
+      "Pilot and recurring delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Prepare language datasets that capture meaning, not just keywords"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized text annotation capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where text annotation supports AI development"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-reviewed training data and controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right text annotation engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed annotation with other delivery options"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary expertise for your AI data workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about text annotation"
+    ]
+  },
+  "overview": [
+    "Text annotation is the process of adding structured labels to documents, messages and other language data so natural language processing models can learn specific tasks. Computyne provides managed text annotation services for teams developing document classifiers, conversational assistants, information extraction systems and semantic search. The work starts with a definition of what the model needs to recognize, such as an entity span, a customer intent, a document topic or a relationship between concepts.",
+    "Language is rarely unambiguous. A customer message can contain two requests, a product review can express mixed sentiment, and a medical or financial abbreviation can have different meanings in different contexts. Our teams work with your approved taxonomy, examples and domain glossary to resolve common distinctions. Where a label depends on a judgment that the instructions do not cover, we record the issue for review rather than inventing a rule. Text labels can be delivered as document classes, character offsets, token tags or linked entity records, depending on the agreed specification.",
+    "We help AI teams establish a repeatable human-in-the-loop workflow from pilot to recurring production. Calibration batches, reviewer feedback and guideline versions give you a clearer view of language-data quality across annotators and languages. Computational linguistics or regulated-domain judgments may require client-approved specialists; availability is confirmed before the engagement. Your team retains control over corpus rights, terminology, model design and final acceptance while we manage the agreed annotation workload and reporting."
+  ],
+  "challenges": [
+    [
+      "Ambiguous entities and boundaries",
+      "Names, dates and technical phrases can contain modifiers or overlapping entities. If annotators choose different span boundaries, the same phrase receives incompatible labels.",
+      "research"
+    ],
+    [
+      "Intent and sentiment depend on context",
+      "A short reply may refer to an earlier conversation, while irony or mixed opinions may not match individual words. Classification without context can misrepresent what the example means.",
+      "message"
+    ],
+    [
+      "Guidelines diverge across languages and domains",
+      "Translating a label name is not enough to preserve its meaning. Specialized vocabulary and culturally specific expressions need examples and consistent reviewer decisions.",
+      "review"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Text Categorization and Classification",
+      "short": "Text Categorization and Classification",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Text Categorization and Classification",
+      "description": "Train classifiers that route messages, organize documents or improve search relevance. We distinguish broad topics from nested categories and allow multi-label decisions only where your specification permits them. This avoids mixing mutually exclusive labels with independent attributes.",
+      "example": "Documents, tickets and messages",
+      "output": "Single-label or multi-label class records",
+      "review": "Taxonomy membership and boundary examples",
+      "bullets": [
+        "Assign document and message topics using the approved category hierarchy.",
+        "Apply single-label or multi-label rules to overlapping topics and edge cases.",
+        "Identify spam and language categories where the task includes them.",
+        "Preserve source IDs and review rare or ambiguous classes before export."
+      ]
+    },
+    {
+      "title": "Named Entity Recognition (NER)",
+      "short": "Named Entity Recognition (NER)",
+      "key": "research",
+      "url": "",
+      "link": "Explore Named Entity Recognition (NER)",
+      "description": "Turn unstructured wording into entities a model can learn to recognize. A clinical term, company name or date may include modifiers that change the expected span; the guidelines must specify precisely what counts as part of the entity.",
+      "example": "Raw sentences and domain glossary",
+      "output": "Entity spans with type labels",
+      "review": "Exact boundaries, offset validity and missed mentions",
+      "bullets": [
+        "Identify people, organizations, locations, dates and agreed domain-specific entities.",
+        "Mark character or token boundaries without altering the source text.",
+        "Follow rules for nested, repeated and overlapping mentions.",
+        "Export entity types and offsets with examples of ambiguous boundaries for review."
+      ]
+    },
+    {
+      "title": "Sentiment Analysis Annotation",
+      "short": "Sentiment Analysis Annotation",
+      "key": "science",
+      "url": "",
+      "link": "Explore Sentiment Analysis Annotation",
+      "description": "Useful sentiment data captures more than positive and negative words. A review can praise delivery but criticize product quality; sarcasm or quoted opinions may reverse apparent polarity. We apply a consistent rubric to the requested unit of analysis.",
+      "example": "Customer comments, reviews and transcripts",
+      "output": "Polarity, emotion and aspect labels",
+      "review": "Context, mixed sentiment and agreement",
+      "bullets": [
+        "Assign positive, negative, neutral or other approved polarity classes.",
+        "Label emotional tone and aspect-specific opinions where required.",
+        "Review sarcasm, mixed sentiment, negation and context-dependent statements.",
+        "Apply language-calibrated rules and flag uncertain interpretations."
+      ]
+    },
+    {
+      "title": "Intent Classification Annotation",
+      "short": "Intent Classification Annotation",
+      "key": "prompt",
+      "url": "",
+      "link": "Explore Intent Classification Annotation",
+      "description": "Prepare examples for conversational AI that distinguish what a user asks for from the words they use. Cancellation, refund and order-status requests may share vocabulary, but they require different routing and business responses.",
+      "example": "Chat messages and support conversations",
+      "output": "Intent and sub-intent examples",
+      "review": "Intent boundaries, context and escalation classes",
+      "bullets": [
+        "Label user queries by approved intent, sub-intent and request type.",
+        "Use relevant conversation context when a short reply is otherwise ambiguous.",
+        "Distinguish overlapping, unsupported and out-of-scope requests.",
+        "Review class balance and difficult examples for consistent routing labels."
+      ]
+    },
+    {
+      "title": "Semantic Annotation and Entity Linking",
+      "short": "Semantic Annotation and Entity Linking",
+      "key": "handover",
+      "url": "",
+      "link": "Explore Semantic Annotation and Entity Linking",
+      "description": "Enrich text with explicit links between mentions and concepts, supporting semantic retrieval and knowledge-graph tasks. The same name may refer to different organizations or products; entity links must resolve to the intended reference rather than a superficially similar string.",
+      "example": "Documents and approved reference entities",
+      "output": "Linked mentions, concepts and relationship records",
+      "review": "Referent identity and relationship validity",
+      "bullets": [
+        "Link entity mentions to approved concept or knowledge-base identifiers.",
+        "Annotate specified relationships between entities and concepts.",
+        "Resolve contextual ambiguity and mark entities with no supported match.",
+        "Deliver relation records with source spans and documented resolution status."
+      ]
+    }
+  ],
+  "support": [
+    "Plan your text annotation project",
+    "Share anonymized text, label definitions, examples of boundary cases, target languages, and the desired offsets or output schema. We can help assess the pilot, reviewer coverage and delivery options.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Spend less engineering time on routine language work",
+      [
+        [
+          "Reduced annotation administration",
+          "Delegate routine assignment and review coordination."
+        ],
+        [
+          "More time for model experiments",
+          "Keep technical staff focused on NLP architecture and evaluation."
+        ],
+        [
+          "Transparent workload estimates",
+          "Assess cost using documents, tokens or accepted examples as appropriate."
+        ]
+      ]
+    ],
+    [
+      "Improve linguistic consistency",
+      [
+        [
+          "More consistent entity spans",
+          "Reduce boundary disagreements that affect extraction tasks."
+        ],
+        [
+          "Less relabeling",
+          "Apply documented decisions to later batches."
+        ],
+        [
+          "Clearer evaluation labels",
+          "Distinguish uncertain language from confirmed training examples."
+        ]
+      ]
+    ],
+    [
+      "Extend NLP coverage across domains",
+      [
+        [
+          "Flexible corpus coverage",
+          "Support agreed additional languages and document types."
+        ],
+        [
+          "More reliable handover",
+          "Preserve source text IDs and label versions."
+        ],
+        [
+          "Better update planning",
+          "Prepare recurring relabeling batches when language requirements change."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Dedicated text-labeling operations",
+      "We coordinate scoped labeling work using agreed class definitions, text offsets and review procedures. A calibration batch tests the instructions before higher-volume delivery."
+    ],
+    [
+      "Context-aware calibration",
+      "We develop a shared interpretation of difficult examples with your team, check span and class rules, and route unresolved linguistic judgments to an approved owner."
+    ],
+    [
+      "Versioned language workflows",
+      "We scope language and domain expertise before assigning resources and track changes to the taxonomy or labeling rubric as datasets expand."
+    ]
+  ],
+  "industries": [
+    [
+      "Technology & SaaS",
+      "Classify support tickets, user requests and knowledge-base content for search and conversational AI.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Finance & FinTech",
+      "Mark transaction narratives, approved report entities and market-text sentiment for language models.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Healthcare & Life Sciences",
+      "Label authorized clinical or research text under a client-approved glossary and specialist review.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Legal & Compliance",
+      "Identify contract clauses, document categories and approved legal entities for retrieval and review tools.",
+      "",
+      "brief"
+    ],
+    [
+      "Retail & E-commerce",
+      "Tag product reviews, search queries and catalog wording for relevance and customer insights.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Telecommunications",
+      "Classify support messages, service issues and customer intents for routing models.",
+      "",
+      "telecom"
+    ],
+    [
+      "Media & Publishing",
+      "Identify topics, named entities and editorial metadata for archive and discovery systems.",
+      "",
+      "document"
+    ],
+    [
+      "Recruitment & HR Technology",
+      "Label skills and job-related terms in approved documents; hiring decisions remain with the client.",
+      "",
+      "team"
+    ]
+  ],
+  "process": [
+    [
+      "Scope the annotation task",
+      "Review the model objective, representative inputs and the expected annotation unit. Agree entity types and offsets, intent and sentiment classes, glossary and overlapping-span conventions, including examples that should be rejected or escalated. Define source access, reviewer responsibilities and the final output structure."
+    ],
+    [
+      "Calibrate guidelines and tools",
+      "Prepare instructions and reference examples for language and domain-specific text tasks. Confirm the task configuration and whether approved pre-labeling is suitable. Review the treatment of nested spans, mixed sentiment, unresolved intent and ambiguous entity links with the client before wider assignment."
+    ],
+    [
+      "Run a representative pilot",
+      "Use representative sentences, documents, multilingual text and ambiguous language examples to assess annotation effort and compare reviewer decisions. Agree the acceptance method and resolve rule gaps, then test a sample export before setting a realistic production schedule."
+    ],
+    [
+      "Annotate, review and adjudicate",
+      "Assign batches according to the approved specification. Apply span-level precision/recall against agreed references, class agreement and reviewer acceptance. Record uncertain cases, correction decisions and changes in instructions rather than silently modifying the taxonomy."
+    ],
+    [
+      "Deliver and support ongoing updates",
+      "Provide document classes, entity offsets, linked concepts and review logs in the agreed format. Reconcile assigned, accepted and pending items. Review recurring defects and plan future batches around new intents, vocabulary changes and corrections to ambiguous text labels without changing approved labels without authorization."
+    ]
+  ],
+  "quality": [
+    [
+      "Calibrate the expected labels",
+      "Agree entity types and offsets, intent and sentiment classes, glossary and overlapping-span conventions. A reference set or independently reviewed examples can establish how to judge difficult cases. Changes to the labeling specification need a named decision-maker and an effective version."
+    ],
+    [
+      "Measure the right type of quality",
+      "For NER, distinguish exact-span matches from partial matches and validate offsets against the unchanged source text. For classification, agree how overlapping topics or subjective sentiment are adjudicated. Inter-annotator agreement measures consistency rather than accuracy against a reference."
+    ],
+    [
+      "Review disagreements and release exceptions",
+      "Use peer or senior review according to the agreed risk and sampling plan. Escalate nested spans, mixed sentiment, unresolved intent and ambiguous entity links to the responsible owner. Deliver unresolved items separately from accepted records and document any approved changes to the dataset."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and authorized access",
+      "Confirm data ownership, processing permissions, confidentiality requirements and role-based access before assigning text annotation tasks. Limit access to the information necessary for the agreed work and review any special handling requirements for sensitive media or text."
+    ],
+    [
+      "Approved tooling and retention",
+      "Agree the transfer channel, annotation platform, storage location, permitted pre-labeling tools and retention arrangements. Personal or proprietary training data must not be shared with unapproved third-party models. Specialized isolation or residency controls require feasibility and contract confirmation."
+    ],
+    [
+      "Escalation and responsible use",
+      "Keep identifiable or sensitive information within approved processing boundaries. Agree how to report suspected incidents and remove access at project completion. The client retains responsibility for lawful data sourcing, downstream AI use, regulatory obligations and any specialist approvals."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery arrangement based on document length, label types, annotation unit, language and domain expertise, overlap rules and review depth. The commercial basis should reflect the effort required to deliver accepted annotations, not just the number of raw files.",
+  "prices": [
+    [
+      "Scoped project",
+      "Custom quote",
+      "Per agreed batch or task",
+      "Complete a defined text annotation dataset or a relabeling assignment against agreed milestones.",
+      [
+        "Defined labeling specification",
+        "Accepted batch deliverables",
+        "Agreed reviewer coverage"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring annotation",
+      "Custom quote",
+      "Per agreed production cycle",
+      "Schedule ongoing batches for new intents, vocabulary changes and corrections to ambiguous text labels, with consistent reporting and version control.",
+      [
+        "Agreed delivery cadence",
+        "Quality and exception reports",
+        "Versioned instructions"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed annotation team",
+      "Custom quote",
+      "Dedicated capacity",
+      "Allocate managed production and review capacity for ongoing language and domain-specific text tasks.",
+      [
+        "Defined team responsibilities",
+        "Capacity matched to task complexity",
+        "Ongoing calibration"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Pilot and calibration",
+      "Scoped pilot",
+      "Terms agreed upfront",
+      "Test representative sentences, documents, multilingual text and ambiguous language examples before committing to production.",
+      [
+        "Representative sample",
+        "Acceptance and throughput review",
+        "Test export"
+      ],
+      "Discuss a Pilot"
+    ]
+  ],
+  "budgetExample": "For text annotation, we estimate the cost of an accepted document, text span or classification task using representative samples. Review coverage, tool access and revisions to the labeling specification affect the quotation. Request a scoped proposal after confirming the expected deliverable and acceptance method.",
+  "comparisonIntro": "Compare who manages text annotation production, resolves ambiguous examples and validates the final dataset. Keep model ownership and deployment decisions with your engineering team.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate scoped annotation production, review and reporting under approved guidelines.",
+      "Recurring or complex datasets requiring managed capacity and consistent review."
+    ],
+    [
+      "In-house team",
+      "Your team recruits, trains and supervises annotators and owns tool configuration and acceptance.",
+      "Stable workloads with available internal labeling operations and specialist oversight."
+    ],
+    [
+      "Self-service annotation platform",
+      "Your team configures tasks and automation, then reviews and resolves the output.",
+      "Teams with internal annotation resources and a well-defined task specification."
+    ],
+    [
+      "Independent contractors",
+      "Task assignment, review coverage and escalation depend on the individual agreement.",
+      "Bounded batches with clear guidelines and available internal reviewers."
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "cases": [
+    [
+      "Recruitment · Related data preparation",
+      "Structured candidate data for a recruitment business",
+      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ],
+    [
+      "Logistics · Related document automation",
+      "Automated invoice processing for a global logistics business",
+      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Annotation Services",
+      "Manage multiple annotation types through a coordinated training-data workflow.",
+      "/data-annotation-services",
+      "entry"
+    ],
+    [
+      "Data Labeling Services",
+      "Produce consistent supervised labels and compatible dataset exports.",
+      "/data-labeling-services",
+      "entry"
+    ],
+    [
+      "Multimodal Annotation Services",
+      "Link image, language, audio and sensor observations into aligned examples.",
+      "/multimodal-annotation-services",
+      "entry"
+    ],
+    [
+      "Hire Prompt Engineers",
+      "Engage prompt engineers for instructions, evaluation and workflow support.",
+      "/hire-prompt-engineers",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is text annotation in NLP?",
+      "Text annotation assigns structured information to language, such as class labels, entity spans, intent categories or semantic relationships. These labels become supervision or evaluation examples for a specified model task. Computyne manages the agreed labeling and review workflow while your team defines the expected interpretation, corpus permissions and final acceptance rules."
+    ],
+    [
+      "Service scope",
+      "How is named entity recognition different from text classification?",
+      "NER identifies specific spans within text, such as a company name or date, and assigns entity types. Text classification assigns categories to an entire document, sentence or other defined unit. A project may require both, but each needs different output fields and quality checks. The annotation specification defines how they are combined."
+    ],
+    [
+      "Methods & systems",
+      "How do you handle sarcasm, overlapping entities and ambiguous intent?",
+      "We agree examples that distinguish the approved classes and span boundaries, including ambiguous or overlapping cases. Annotators apply the same interpretation rules and escalate examples that are not resolved by the instructions. For subjective tasks, agreement measures and reviewer adjudication are more informative than treating all disagreements as simple mistakes."
+    ],
+    [
+      "Methods & systems",
+      "Do you support multilingual and specialized text annotation?",
+      "Computyne publishes multilingual and domain-specific text annotation capabilities. We confirm language coverage, available expertise, glossary requirements and reviewer suitability before accepting the workload. For medical, legal or financial content, the client must define the labeling scope and the professional decisions that remain outside routine annotation."
+    ],
+    [
+      "Methods & systems",
+      "Can you prepare text labels for search, chatbots and LLM workflows?",
+      "Yes. Intent classes and entities can support routing and retrieval, while semantic links or categorized documents can support search-related training data. The precise annotation schema must reflect the downstream task. Prompt design and model training can be separately scoped; labeled text by itself is not a guarantee of response accuracy."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure text annotation quality?",
+      "For NER, distinguish exact-span matches from partial matches and validate offsets against the unchanged source text. For classification, agree how overlapping topics or subjective sentiment are adjudicated. Inter-annotator agreement measures consistency rather than accuracy against a reference. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+    ],
+    [
+      "Quality & controls",
+      "What happens when annotators disagree?",
+      "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For nested spans, mixed sentiment, unresolved intent and ambiguous entity links, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+    ],
+    [
+      "Delivery & security",
+      "How do you protect confidential training data?",
+      "Computyne publishes ISO/IEC 27001-aligned information security practices. For text annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+    ],
+    [
+      "Delivery & security",
+      "What will we receive after a text annotation project?",
+      "Deliverables can include document classes, entity offsets, linked concepts and review logs. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in JSONL, CSV, token tags or structured span records helps your team validate compatibility with its own ingestion and training workflows."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does text annotation outsourcing cost?",
+      "Pricing depends on document length, label types, annotation unit, language and domain expertise, overlap rules and review depth. We first agree the annotation unit (document, text span or accepted classification task) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+    ],
+    [
+      "Pricing & engagement",
+      "How do we start a pilot and scale text annotation?",
+      "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate entity types and offsets, intent and sentiment classes, glossary and overlapping-span conventions and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+    ]
+  ],
+  "seo": {
+    "title": "Text Annotation & NLP Labeling Services | Computyne",
+    "description": "Managed text annotation services for NLP and LLM data: NER, sentiment, intent classification and semantic linking. Calibrated guidelines and human review.",
+    "canonical": "https://www.computyne.com/text-annotation-services",
+    "alt": "Text Annotation Services — training data workflow"
+  },
+  "benefitChallenges": [
+    "Engineers and analysts repeatedly read and categorize large document or conversation collections.",
+    "Different reviewers interpret entities, intent classes and mixed sentiment differently.",
+    "New customer intents and multilingual corpora require revised label definitions and additional review capacity."
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/competitor-analysis-services#webpage",
+      "url": "https://www.computyne.com/competitor-analysis-services",
+      "name": "Competitor Analysis Services | Computyne",
+      "description": "Outsource competitor analysis and price monitoring to Computyne. Compare matched products, promotions and stock across channels with actionable reporting.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/competitor-analysis-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/competitor-analysis-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are competitor analysis services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They gather and organize relevant competitive information, including prices, promotions, assortments and availability. Computyne's offering focuses on documented price intelligence and comparable product observations for commercial decisions. It is most useful when equivalent offers and their observation context are recorded consistently."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you match products across competing websites?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use agreed identifiers such as SKU, GTIN, model, pack size and variant attributes. When identifiers differ, representative matches are reviewed, and unresolved candidates are not treated as confirmed equivalents. An unmatched SKU is retained for review rather than silently compared to a similar product."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often can competitor prices be monitored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cadence is agreed per source and market, ranging from a one-time benchmark to scheduled observations. Website access, source changes and scope affect feasible frequency; continuous real-time visibility is not guaranteed. Agree a useful cadence for category volatility; capture timestamps and report unsuccessful observations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you monitor stock and promotions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where the relevant information is available and collection is permitted. Reports can distinguish displayed availability, promotional conditions and observation times from inferred inventory or sales estimates. Displayed stock status is not a guarantee of available physical inventory or actual sales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support dynamic pricing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can scope independent scenario analysis, internal pricing rules and authorized integration support. Your team approves pricing decisions and guardrails. Market observations should not be used to coordinate pricing with competitors. Your business decides its own prices independently using approved rules and internal economics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when a competitor listing changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can review affected mappings, identify missing or changed listings and document the result in an exception register. A recurring engagement defines rechecking and escalation procedures. An unavailable source should be distinguished from a confirmed delisting or stockout."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What formats can we receive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "An engagement can deliver structured CSV or spreadsheet observations, dashboard-ready tables or an agreed API integration. Define price fields, currencies, timestamps and match identifiers during scoping. A consistent comparison key makes it possible to join price history to your product master."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does competitor monitoring cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on SKU count, competitor sources, countries, matching effort and update cadence. Share your product universe and required reports to receive a scoped quotation. Market coverage, variants, matching and data freshness requirements affect effort, not SKU count alone."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample before outsourcing competitor analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share your product universe, approved competitor sources, comparable attributes and reporting cadence. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Include ambiguous variants, promotions and different sellers in the sample to test comparability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is our information protected during competitor analysis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Scope access to proprietary product masters, internal costs and proposed price strategies separately from public-source observations."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/competitor-analysis-services#service",
+      "name": "Competitor Analysis Services",
+      "url": "https://www.computyne.com/competitor-analysis-services",
+      "serviceType": "Competitor Analysis Services",
+      "description": "Outsource competitor analysis and price monitoring to Computyne. Compare matched products, promotions and stock across channels with actionable reporting.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/competitor-analysis-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Competitor Analysis Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Competitor Price Tracking & Monitoring",
+              "description": "Observe comparable offers and market movements across agreed sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Price Benchmarking & Competitive Positioning",
+              "description": "Compare like-for-like offers so price decisions reflect real market context."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Dynamic Pricing Strategy & Analytics",
+              "description": "Support independent pricing decisions using documented rules and safeguards."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Assortment & Stock Availability Analysis",
+              "description": "Monitor product ranges and availability signals to inform merchandising."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Promotional Effectiveness & Win-Loss Analysis",
+              "description": "Connect promotional observations with your own commercial performance data."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/competitor-analysis-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Competitor Analysis Services",
+          "item": "https://www.computyne.com/competitor-analysis-services"
+        }
+      ]
+    }
+  ]
+}

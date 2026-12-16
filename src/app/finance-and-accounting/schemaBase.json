@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/finance-and-accounting#service",
+      "name": "Finance and Accounting Outsourcing Services",
+      "serviceType": "Managed finance and accounting business process outsourcing",
+      "url": "https://www.computyne.com/finance-and-accounting",
+      "description": "Computyne provides finance and accounting outsourcing services for businesses seeking reliable accounts payable, accounts receivable, bookkeeping support, financial reporting and invoice processing across their existing finance systems. Our managed workflows combine automation and human validation to reduce administrative effort, improve financial data quality and support timely reporting.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Integrated finance and accounting outsourcing solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Accounts Payable & Invoice Processing",
+              "description": "Manage agreed invoice-to-pay preparation, from receipt to validated records and approved posting."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Accounts Receivable Support",
+              "description": "Maintain reliable receivables records and support the order-to-cash administration process."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Bookkeeping & General Ledger Support",
+              "description": "Support routine ledger administration and reconciliations within client accounting policies."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Financial Reporting & Compliance Support",
+              "description": "Prepare structured finance data and supporting schedules for management and audit review."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Payroll & Tax Administration Support",
+              "description": "Support data preparation and document administration under qualified finance or payroll supervision."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Expense, Receipt & Purchase Order Processing",
+              "description": "Connect spend documentation and purchasing records to the wider finance workflow."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

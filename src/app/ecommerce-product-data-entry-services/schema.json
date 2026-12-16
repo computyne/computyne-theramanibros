@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#webpage",
+      "url": "https://www.computyne.com/ecommerce-product-data-entry-services",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#service",
+      "name": "Ecommerce Product Data Entry Services",
+      "url": "https://www.computyne.com/ecommerce-product-data-entry-services",
+      "serviceType": [
+        "Product data entry",
+        "Human verification of AI product data",
+        "Bulk product uploads"
+      ],
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#webpage"
+      },
+      "alternateName": "E-commerce product listing and upload services"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions",
+          "item": "https://www.computyne.com/data-solutions-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Data Entry",
+          "item": "https://www.computyne.com/ecommerce-product-data-entry-services"
+        }
+      ]
+    }
+  ]
+}

@@ -105,7 +105,7 @@ const MobileNavbar = () => {
 
                             <MobileMenuItem
                                 text={hireResourcesNav?.name}
-                                url={hireResourcesNav?.path ? hireResourcesNav?.path : "#"}
+                                url={hireResourcesNav?.path ? hireResourcesNav?.path : "/"}
                             >
                                 {hireResourcesNav?.submenu?.length
                                     ? hireResourcesNav?.submenu?.map((item, idx) => (
@@ -113,7 +113,7 @@ const MobileNavbar = () => {
                                             key={idx}
                                             className={item?.isActive ? "current-menu-item" : ""}
                                         >
-                                            <Link href={item?.path ? item?.path : "#"}>
+                                            <Link href={item?.path ? item?.path : "/"}>
                                                 {item?.name ? item?.name : "Hire Resources"}
                                             </Link>
                                         </li>
@@ -123,7 +123,7 @@ const MobileNavbar = () => {
 
                             <MobileMenuItem
                                 text={industriesNav?.name}
-                                url={industriesNav?.path ? industriesNav?.path : "#"}
+                                url={industriesNav?.path ? industriesNav?.path : "/"}
                                 submenuClass={"mega-menu-service"}
                             >
                                 {industriesNav?.submenu?.length
@@ -158,7 +158,7 @@ const MobileNavbar = () => {
 
                             <MobileMenuItem
                                 text={insightNav?.name}
-                                url={insightNav?.path ? insightNav?.path : "#"}
+                                url={insightNav?.path ? insightNav?.path : "/"}
                             >
                                 {insightNav?.submenu?.length
                                     ? insightNav?.submenu?.map((item, idx) => (
@@ -174,14 +174,14 @@ const MobileNavbar = () => {
                                     : ""}
                             </MobileMenuItem>
                             <li className="mean-last">
-                                <Link href={aboutNav?.path ? aboutNav?.path : "#"}>
+                                <Link href={aboutNav?.path ? aboutNav?.path : "/"}>
                                     {" "}
                                     {aboutNav?.name ? aboutNav?.name : "About Us"}
                                 </Link>
                             </li>
 
                             <li className="mean-last">
-                                <Link href={contactNav?.path ? contactNav?.path : "#"}>
+                                <Link href={contactNav?.path ? contactNav?.path : "/"}>
                                     {" "}
                                     {contactNav?.name ? contactNav?.name : "Contact"}
                                 </Link>

@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-extraction-services#service",
+      "name": "Data Extraction Services",
+      "serviceType": "Data extraction services",
+      "url": "https://www.computyne.com/data-extraction-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides data extraction services for organisations that need to retrieve defined fields from websites, PDFs, databases and authorised business systems for reporting, research and operational workflows. We combine suitable automation and human validation to deliver structured datasets with agreed field mappings, source references and exception handling."
+    }
+  ]
+}

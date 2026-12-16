@@ -7,7 +7,7 @@
 	{
 		"id": 1,
 		"name": "Services",
-		"path": "#",
+		"path": "",
 		"submenu": [
 			{
 				"id": 1,
@@ -171,37 +171,37 @@
 				"items": [
 					{
 						"id": 1,
-						"name": "Data Entry",
-						"desc": "Accurate secure data entry services for scalable business operations.",
-						"path": "/data-entry-services",
+						"name": "AI Data Validation",
+						"desc": "Human reviewers verify AI output against approved sources.",
+						"path": "/data-validation-services",
 						"badge": null
 					},
 					{
 						"id": 2,
-						"name": "Image Data Entry",
-						"desc": "Accurate data entry services from scanned and digital images.",
+						"name": "Image Data Review",
+						"desc": "Check fields extracted from scans and product images.",
 						"path": "/image-data-entry-services",
 						"badge": null
 					},
 
 					{
 						"id": 3,
-						"name": "Logistics Data Entry",
-						"desc": "Reliable logistics data entry to streamline supply chain operations.",
+						"name": "Logistics Data Verification",
+						"desc": "Match shipment records to freight documents.",
 						"path": "/logistics-data-entry-services",
 						"badge": null
 					},
 					{
 						"id": 4,
-						"name": "Bill of Lading Data Entry",
-						"desc": "Precise bill of lading data entry for shipping accuracy.",
+						"name": "Bill of Lading Review",
+						"desc": "Verify shipment details, weights and references.",
 						"path": "/bill-of-lading-data-entry-services",
 						"badge": null
 					},
 					{
 						"id": 5,
-						"name": "Appraisal & Valuation Data Entry",
-						"desc": "Structured appraisal data entry for valuation and reporting needs.",
+						"name": "Appraisal Data Review",
+						"desc": "Check property details against appraisal records.",
 						"path": "/appraisal-data-entry-services",
 						"badge": null
 					},
@@ -210,8 +210,8 @@
 
 					{
 						"id": 6,
-						"name": "Mortgage Data Entry Support",
-						"desc": "Secure mortgage data entry support for error-free lending operations",
+						"name": "Mortgage File Review",
+						"desc": "Flag missing or conflicting fields in loan documents.",
 						"path": "/mortgage-data-entry-support",
 						"badge": null
 					},
@@ -224,8 +224,8 @@
 					},
 					{
 						"id": 8,
-						"name": "eCommerce Product Data Entry",
-						"desc": "Clean, standardized product entries improving search visibility and buyer trust",
+						"name": "Product Data Validation",
+						"desc": "Check catalogue attributes and product variants.",
 						"path": "/ecommerce-product-data-entry-services",
 						"badge": null
 					}
@@ -288,7 +288,8 @@
 			},
 			{
 				"id": 2,
-				"name": "Hire Data Entry Specialists",
+				"name": "Hire Data Specialists",
+				"desc": "Dedicated reviewers for business records.",
 				"path": "/hire-data-entry-specialists",
 				"badge": null
 			},
@@ -328,7 +329,7 @@
 	{
 		"id":3,
 		"name": "Industries",
-		"path": "#",
+		"path": "",
 		"submenu": [
 			{
 				"id": 1,
@@ -371,6 +372,13 @@
 				"name": "Healthcare",
 				"icon": "tji-service-1",
 				"path": "/healthcare"
+			},
+			{
+				"id": 8,
+				"name": "Staffing & Recruitment",
+				"path": "/staffing-and-recruitment",
+				"desc": "Candidate records, timesheets and payroll support.",
+				"icon": "fa-solid fa-user-group"
 			}
 		]
 	},
@@ -382,7 +390,7 @@
 	{
 		"id": 5,
 		"name": "Insight",
-		"path": "#",
+		"path": "",
 		"submenu": [
 			{
 				"id": 1,

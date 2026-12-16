@@ -1,0 +1,36 @@
+[
+  {
+    "title": "US real estate firm — automated data collection and market research",
+    "text": "Challenge: fragmented online sources, inconsistent property attributes and manual collection limited timely analysis. Computyne combined automated collection, manual verification, trend monitoring and CRM-ready formatting.",
+    "url": "/case-studies/real-estate-property-data-collection-and-market-research",
+    "metrics": [
+      [
+        "80% faster data aggregation",
+        "Collection and aggregation improved against the prior workflow."
+      ],
+      [
+        "60% less manual effort",
+        "Reduced manual work for the client’s data operation."
+      ],
+      [
+        "Continuous market visibility",
+        "Client reported better access to current pricing and inventory observations."
+      ]
+    ]
+  },
+  {
+    "title": "Business listing extraction for a UK consulting firm",
+    "text": "Challenge: The consulting team needed current business listings from fragmented directories for market research. Computyne reports implementing an automated capture workflow, cleaning and standardising records, validating outputs and delivering structured datasets for internal research systems.",
+    "url": "/case-studies/business-listing-data-extraction-services-for-consulting-firm",
+    "metrics": [
+      [
+        "100% verified, accurate listing data",
+        "Company-reported result for this specific engagement; methodology and sample denominator are not published."
+      ],
+      [
+        "50% less manual research time",
+        "Reported reduction for the consulting workflow, not a general turnaround or accuracy commitment."
+      ]
+    ]
+  }
+]

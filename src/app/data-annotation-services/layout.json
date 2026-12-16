@@ -1,0 +1,185 @@
+{
+  "slug": "data-annotation-services",
+  "label": "Data Annotation Services capabilities",
+  "breadcrumb": "Data Annotation Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Text offsets",
+      "NER",
+      "JSONL"
+    ],
+    [
+      "Bounding boxes",
+      "masks",
+      "polygons",
+      "keypoints"
+    ],
+    [
+      "CVAT",
+      "Labelbox",
+      "JSON",
+      "COCO"
+    ],
+    [
+      "Track IDs",
+      "timestamps",
+      "frame indices"
+    ],
+    [
+      "Image-text pairs",
+      "timecodes",
+      "sensor IDs"
+    ],
+    [
+      "Prompt versions",
+      "evaluation rubrics",
+      "JSON schema"
+    ]
+  ],
+  "outputs": [
+    "Annotation scope and task definition",
+    "Calibrated guidelines and class map",
+    "Pilot dataset and QA findings",
+    "Reviewed production batches",
+    "Dataset handover and quality report"
+  ],
+  "outputDetails": [
+    "Approved task boundaries, sample requirements, annotation units and modality-specific classes, geometry, spans, relationships and uncertainty rules.",
+    "Versioned labeling instructions, example library, assigned access permissions and treatment of conflicting class definitions, ambiguous examples and missing source relationships.",
+    "Reviewed sample records, acceptance results, documented rule decisions and test export in JSON, CSV, COCO or another agreed task-specific structure.",
+    "Versioned annotated records, class maps and delivery manifests, with pending items and review decisions.",
+    "Batch totals, accepted and pending counts, agreed quality measures, class versions and export manifest; future scope for model failure analysis and retraining requests."
+  ],
+  "processCta": [
+    "Plan your data annotation project",
+    "Share a redacted sample, model task, ontology, desired annotation format and estimated volume. Include difficult examples and current quality criteria. We can help assess the pilot, reviewer coverage and delivery options.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Annotation quality and review",
+    "Data security and governance"
+  ],
+  "qualityOutcomes": [
+    "Accepted labels, review decisions and unresolved exceptions.",
+    "Approved access, tool permissions and escalation."
+  ],
+  "ownership": [
+    "Agreed data annotation production, calibration, review and reporting.",
+    "Data rights, ontology approval, model evaluation and deployment decisions."
+  ],
+  "qualityIntro": "Quality is defined by the intended task and acceptance rules. Agree class-level acceptance, geometry or span checks and inter-annotator agreement where relevant and information-handling requirements before production; model performance remains a separate engineering responsibility.",
+  "faqTitle": "Data Annotation Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "science",
+      "Annotation methods"
+    ],
+    [
+      "review",
+      "Quality and review"
+    ],
+    [
+      "lock",
+      "Data security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_annotation_services_solution_view",
+    "data_annotation_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data annotation",
+  "processTitle": "How we deliver data annotation",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "annotation",
+    "title": "AI training data studio",
+    "sources": [
+      [
+        "document",
+        "Text & entities"
+      ],
+      [
+        "entry",
+        "Images & masks"
+      ],
+      [
+        "science",
+        "Video & sensors"
+      ]
+    ],
+    "stages": [
+      "Define ontology",
+      "Annotate",
+      "Review & export"
+    ],
+    "output": "Versioned training dataset",
+    "metrics": [
+      "Class map",
+      "QA checks",
+      "Batch lineage"
+    ],
+    "overview": "Dataset acceptance register",
+    "columns": [
+      "Annotation",
+      "Check",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Image A-014",
+        "Box fit",
+        "Checked"
+      ],
+      [
+        "Text T-006",
+        "Entity span",
+        "Checked"
+      ],
+      [
+        "Clip V-009",
+        "Occlusion rule",
+        "Review"
+      ]
+    ],
+    "note": "A batch is released only against its agreed specification."
+  },
+  "whyIntro": "Outsourcing data annotation is about more than increasing label volume. Computyne combines managed production, task-specific review and controlled handover so your team can focus on building and evaluating models.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Training data is an operational dependency, not just a collection of files. When label definitions, coverage and delivery schedules are inconsistent, engineering teams spend more time correcting datasets and less time investigating model behavior.",
+  "challengeImpact": [
+    "Slower experiments and unpredictable data availability.",
+    "Rework, inconsistent supervision and harder-to-interpret evaluation results.",
+    "Dataset integration failures and repeated review before training."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data annotation",
+    "items": [
+      "Your AI roadmap depends on a repeatable supply of reviewed examples.",
+      "Engineers are spending significant time on annotation operations.",
+      "Your labeling guidelines need to scale across batches or modalities."
+    ],
+    "brief": "Share a redacted sample, model task, ontology, desired annotation format and estimated volume. Include difficult examples and current quality criteria."
+  },
+  "challengeTitle": "Where annotation bottlenecks affect your AI development roadmap"
+}

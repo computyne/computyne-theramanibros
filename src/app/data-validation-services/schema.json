@@ -1,0 +1,82 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-validation-services#webpage",
+      "url": "https://www.computyne.com/data-validation-services",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-validation-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-validation-services#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-validation-services#service",
+      "name": "Data Validation Services",
+      "url": "https://www.computyne.com/data-validation-services",
+      "serviceType": [
+        "AI data validation",
+        "Human-in-the-loop verification",
+        "Website data verification"
+      ],
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-validation-services#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-validation-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Validation Services",
+          "item": "https://www.computyne.com/data-validation-services"
+        }
+      ]
+    }
+  ]
+}

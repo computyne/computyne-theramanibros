@@ -1,0 +1,219 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/list-building-services#webpage",
+      "url": "https://www.computyne.com/list-building-services",
+      "name": "B2B List Building Services | Computyne",
+      "description": "Custom B2B list building services for targeted business prospects, contact verification and CRM-ready databases. Request a tailored list building quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/list-building-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/list-building-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are B2B list building services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "B2B list building services research and organise business accounts and permitted professional contact details around defined targeting criteria. Computyne prepares lists for sales, marketing or research teams and agrees the required fields and verification checks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build a list for our ideal customer profile?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Specify the target sectors, company sizes, regions, job functions and exclusions. We review a representative sample so your team can confirm the criteria before wider research."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What fields can a custom prospect list include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on source rights and availability, records may include business name, website, industry, location, relevant professional role, permitted business contact fields and verification status. Agree the specific attributes during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you research LinkedIn professional profiles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can use permitted professional research methods and approved platform access. We do not assume unrestricted access to private profiles, personal contact information or prohibited automated collection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you verify prospect records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We match accounts and roles against appropriate evidence, validate available contact fields, remove duplicates and flag uncertainty. Validation is a point-in-time check, not a guarantee of future email delivery or permission to contact."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use purchased or researched contact data for outreach?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "That depends on the applicable jurisdiction, source terms, data type and your intended use. Your organisation must establish its lawful basis, consent or other relevant requirements and honour opt-outs. We review collection boundaries during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does B2B list building cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quotes depend on the number of records, target specificity, source availability, required attributes and verification effort. Share your ideal customer profile and sample requirements for an estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you deliver lists ready for Salesforce or HubSpot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when the target field requirements are agreed. We can prepare mapped Excel or CSV imports or scope an authorised CRM workflow. Your team confirms field ownership and import rules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you clean and enrich our existing contact database?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can review existing records for duplicates, outdated fields and missing approved attributes. Agree the matching rules, source policy and whether new values should replace or supplement existing ones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we order an ongoing prospect list refresh?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to scope. Specify the accounts to monitor, required updates, verification frequency and exclusions or suppression rules. We can agree a recurring delivery plan."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/list-building-services#service",
+      "name": "B2B List Building Services",
+      "url": "https://www.computyne.com/list-building-services",
+      "serviceType": "B2B List Building Services",
+      "description": "Custom B2B list building services for targeted business prospects, contact verification and CRM-ready databases. Request a tailored list building quote.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/list-building-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "B2B List Building Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "B2B Contacts Mining",
+              "description": "Research professional contacts and business accounts that match your ideal customer profile."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "B2B Database Creation",
+              "description": "Create a structured business database designed around the way your CRM and sales teams use information."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "LinkedIn Contact Discovery",
+              "description": "Research relevant publicly visible or licensed professional information under platform permissions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Email Address Discovery",
+              "description": "Research business email fields and report verification results without claiming guaranteed delivery."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Cleansing of Records",
+              "description": "Improve the quality of existing prospect records before they are reused or migrated.",
+              "url": "https://www.computyne.com/data-cleansing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRM and Excel/CSV Data Entry",
+              "description": "Map and organise approved contact records for operational use in your sales systems.",
+              "url": "https://www.computyne.com/data-entry-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/list-building-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Collection Services",
+          "item": "https://www.computyne.com/data-collection-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "B2B List Building Services",
+          "item": "https://www.computyne.com/list-building-services"
+        }
+      ]
+    }
+  ]
+}

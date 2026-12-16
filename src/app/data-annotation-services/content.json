@@ -1,0 +1,580 @@
+{
+  "hero": {
+    "title": "Managed Data Annotation Services for AI & Machine Learning",
+    "tagline": "Consistent labels. Reviewed datasets. Scalable AI operations.",
+    "description": "Build the training data your AI team needs without running a separate annotation operation. Computyne provides managed data annotation for text, images, video and multimodal datasets, supported by human review, calibrated guidelines and flexible delivery. From initial pilots to recurring model-improvement cycles, we organize production around your labeling specification and acceptance criteria.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Human-in-the-loop",
+      "Managed annotation and review"
+    ],
+    [
+      "Defined acceptance criteria",
+      "Task-specific quality measures"
+    ],
+    [
+      "Flexible capacity",
+      "Pilot and recurring delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Build dependable AI training data without expanding your internal team"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized data annotation capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data annotation supports AI development"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-reviewed training data and controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data annotation engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed annotation with other delivery options"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary expertise for your AI data workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data annotation"
+    ]
+  },
+  "overview": [
+    "Data annotation services convert raw information into structured examples that AI and machine learning models can use for training, validation and evaluation. Computyne manages the operational work of applying labels, marking objects, identifying entities and reviewing annotations according to your project specification. Our service is designed for AI product teams, research groups and enterprises that need recurring training data capacity but want their engineers to concentrate on model design, evaluation and deployment decisions.",
+    "Different model tasks need different forms of supervision. A computer vision model may require bounding boxes or segmentation masks; a language model may need entities, intent classes or human feedback; a multimodal model may need captions linked to image regions or synchronized sensor records. We establish the ontology, output format and handling of difficult examples with your technical team. A representative pilot exposes ambiguity and format issues before the same rules are applied to a large dataset.",
+    "Our managed delivery combines specialist allocation, calibrated instructions, structured review and reporting. As classes evolve or new model failures are identified, agreed guideline versions and exception decisions help maintain consistency between batches. Deliverables can include annotated records, a class map, agreed export files and quality summaries. Computyne has supported outsourced data operations since 2009; the annotation engagement is scoped independently around your current AI requirements, information-handling rules and delivery schedule."
+  ],
+  "challenges": [
+    [
+      "Engineering time diverted to routine labeling",
+      "Model developers often end up assigning tasks, explaining ambiguous examples and checking batches. As the dataset grows, this work competes directly with experimentation and model evaluation.",
+      "clock"
+    ],
+    [
+      "Label definitions drift across batches",
+      "Annotators may apply the same class differently when instructions change or edge cases are left unresolved. A label can be syntactically valid while carrying the wrong meaning for the model.",
+      "review"
+    ],
+    [
+      "New modalities complicate the workflow",
+      "Text spans, image geometry, video tracks and aligned media use different annotation units. Applying the same review method to all of them can overlook missing objects, offsets or mismatched references.",
+      "science"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Text Annotation & NLP Services",
+      "short": "Text Annotation & NLP Services",
+      "key": "entry",
+      "url": "/text-annotation-services",
+      "link": "Explore Text Annotation & NLP Services",
+      "description": "Prepare language data for classifiers, retrieval systems and language-model workflows. We convert your linguistic rules into reproducible labels and keep ambiguous wording visible to reviewers instead of forcing a confident answer.",
+      "example": "Documents, reviews and conversations",
+      "output": "Entity spans, intents and text labels",
+      "review": "Span boundaries, class consistency and context",
+      "bullets": [
+        "Label entity mentions, attributes and relevant relationships according to the approved schema.",
+        "Classify topics, sentiment and intent with context-specific decision rules.",
+        "Apply language-specific guidelines to multilingual content and ambiguous expressions.",
+        "Deliver text labels with source identifiers, offsets and review status."
+      ]
+    },
+    {
+      "title": "Image Annotation for Computer Vision",
+      "short": "Image Annotation for Computer Vision",
+      "key": "research",
+      "url": "/image-annotation-services",
+      "link": "Explore Image Annotation for Computer Vision",
+      "description": "Define what the model should learn from each image. Different tasks require different geometry: detection needs locations, segmentation needs detailed boundaries, and pose models need named landmarks.",
+      "example": "Images and object taxonomy",
+      "output": "Geometry and class annotations",
+      "review": "Object coverage, boundary fidelity and category checks",
+      "bullets": [
+        "Locate objects using bounding boxes and agreed occlusion rules.",
+        "Trace irregular contours and assign pixel-level segmentation classes.",
+        "Mark landmarks and attributes using a versioned visual ontology.",
+        "Check object coverage and geometry before exporting the dataset."
+      ]
+    },
+    {
+      "title": "Data Labeling Services",
+      "short": "Data Labeling Services",
+      "key": "review",
+      "url": "/data-labeling-services",
+      "link": "Explore Data Labeling Services",
+      "description": "Build repeatable label production around an approved taxonomy, whether data arrives as media, records or pre-labeled examples. The managed service supports supervised learning and human review without tying engineering staff to daily task assignment.",
+      "example": "Structured or unstructured examples",
+      "output": "Consistent labeled records",
+      "review": "Class mapping and export validation",
+      "bullets": [
+        "Apply category, attribute and geometry labels to approved inputs.",
+        "Review machine-generated labels and correct deviations from the specification.",
+        "Maintain class definitions, review decisions and versioned batch identifiers.",
+        "Prepare labeled records in the export format agreed for the target model."
+      ]
+    },
+    {
+      "title": "Video Annotation and Tracking",
+      "short": "Video Annotation and Tracking",
+      "key": "clock",
+      "url": "/video-annotation-services",
+      "link": "Explore Video Annotation and Tracking",
+      "description": "Video introduces movement, occlusion and repeated objects. Our workflow treats clips as sequences rather than unrelated images, helping your team build datasets that preserve object identity and event timing.",
+      "example": "Clips and sequence rules",
+      "output": "Frame annotations and event tracks",
+      "review": "Temporal continuity, missing frames and ID switches",
+      "bullets": [
+        "Annotate moving objects using frame-level geometry and stable track identifiers.",
+        "Review occlusion, reappearance and camera changes using defined sequence rules.",
+        "Mark event intervals and relevant actions at approved timestamps.",
+        "Validate continuity and export frame or track data with clip references."
+      ]
+    },
+    {
+      "title": "Multimodal Data Annotation",
+      "short": "Multimodal Data Annotation",
+      "key": "science",
+      "url": "/multimodal-annotation-services",
+      "link": "Explore Multimodal Data Annotation",
+      "description": "Prepare datasets where meaning depends on more than one modality. Image descriptions, spoken instructions, video events and sensor observations need the correct links, not merely accurate independent labels.",
+      "example": "Synchronized media and sensor data",
+      "output": "Aligned cross-modal examples",
+      "review": "Pairing, timestamps and cross-modal consistency",
+      "bullets": [
+        "Align visual regions with textual descriptions or instruction-response examples.",
+        "Synchronize audio, transcripts, video events and approved sensor observations.",
+        "Resolve entity references across media and flag unmatched timestamps.",
+        "Deliver paired or grouped records with traceable source and alignment identifiers."
+      ]
+    },
+    {
+      "title": "Prompt Engineering Services",
+      "short": "Prompt Engineering Services",
+      "key": "prompt",
+      "url": "/hire-prompt-engineers",
+      "link": "Explore Prompt Engineering Services",
+      "description": "Complement dataset preparation with dedicated prompt engineering support. This is a distinct engagement for teams that need reproducible instructions and evaluations alongside labeled examples; prompt changes are not a substitute for model validation.",
+      "example": "Task instructions and representative examples",
+      "output": "Tested prompt templates and evaluation notes",
+      "review": "Output format, rubric adherence and regression review",
+      "bullets": [
+        "Design and refine system instructions, few-shot examples and output formats.",
+        "Create versioned prompt libraries with documented task requirements.",
+        "Evaluate representative outputs against client-approved criteria.",
+        "Review failures and support controlled iteration before approved deployment."
+      ]
+    }
+  ],
+  "support": [
+    "Plan your data annotation project",
+    "Share a redacted sample, model task, ontology, desired annotation format and estimated volume. Include difficult examples and current quality criteria. We can help assess the pilot, reviewer coverage and delivery options.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce the burden of managing labeling operations",
+      [
+        [
+          "More engineering time",
+          "Keep model developers focused on experiments and technical decisions."
+        ],
+        [
+          "Less administrative overhead",
+          "Reduce repeated task assignment and workforce training."
+        ],
+        [
+          "More predictable cost planning",
+          "Compare the scoped cost per accepted example with internal production effort."
+        ]
+      ]
+    ],
+    [
+      "Improve consistency of training supervision",
+      [
+        [
+          "Fewer avoidable label corrections",
+          "Catch rule deviations before a batch is accepted."
+        ],
+        [
+          "Traceable dataset revisions",
+          "Associate batches with guideline versions and review decisions."
+        ],
+        [
+          "Clearer model evaluation",
+          "Reduce the contribution of avoidable annotation errors to observed results."
+        ]
+      ]
+    ],
+    [
+      "Scale data preparation across the AI lifecycle",
+      [
+        [
+          "More dependable data supply",
+          "Plan batches around training and evaluation milestones."
+        ],
+        [
+          "Flexible capacity",
+          "Adjust scoped volumes as experiments and production needs change."
+        ],
+        [
+          "Better continuity",
+          "Reuse approved decisions and dataset conventions across iterations."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed annotation capacity",
+      "We coordinate a team around the approved specification, calibrate the workflow on representative examples and agree reporting and review responsibilities before production."
+    ],
+    [
+      "Versioned guidelines and review",
+      "We use explicit class definitions, documented edge-case decisions and suitable reviewer checks for each annotation type. Unresolved examples remain identifiable rather than silently entering the accepted dataset."
+    ],
+    [
+      "Flexible batch and team delivery",
+      "We estimate throughput using representative complexity, agree prioritization and allocate managed capacity for initial training data or recurring correction and relabeling work."
+    ]
+  ],
+  "industries": [
+    [
+      "AI & Technology",
+      "Prepare supervised examples and evaluation labels for enterprise AI products, search and language-model workflows.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Automotive & Mobility",
+      "Label vehicles, road features and spatial observations for perception model development.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Healthcare & Life Sciences",
+      "Support authorized medical image and clinical text datasets under agreed specialist review and privacy requirements.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Retail & E-commerce",
+      "Annotate products, shelf imagery, search queries and feedback for discovery and retail analytics.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance & Insurance",
+      "Classify approved transaction narratives, forms and document entities for research and workflow automation.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Manufacturing & Robotics",
+      "Prepare object and defect labels for visual inspection and robot perception experiments.",
+      "",
+      "factory"
+    ],
+    [
+      "Geospatial & Property",
+      "Label aerial imagery, land features and property-related observations for spatial analysis.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Support approved warehouse object recognition, shipment-document labels and movement analytics.",
+      "/logistics-and-transportation",
+      "truck"
+    ]
+  ],
+  "process": [
+    [
+      "Scope the annotation task",
+      "Review the model objective, representative inputs and the expected annotation unit. Agree modality-specific classes, geometry, spans, relationships and uncertainty rules, including examples that should be rejected or escalated. Define source access, reviewer responsibilities and the final output structure."
+    ],
+    [
+      "Calibrate guidelines and tools",
+      "Prepare instructions and reference examples for text, computer vision and linked-media tasks. Confirm the task configuration and whether approved pre-labeling is suitable. Review the treatment of conflicting class definitions, ambiguous examples and missing source relationships with the client before wider assignment."
+    ],
+    [
+      "Run a representative pilot",
+      "Use representative text, image, video and linked-media examples, including difficult cases to assess annotation effort and compare reviewer decisions. Agree the acceptance method and resolve rule gaps, then test a sample export before setting a realistic production schedule."
+    ],
+    [
+      "Annotate, review and adjudicate",
+      "Assign batches according to the approved specification. Apply class-level acceptance, geometry or span checks and inter-annotator agreement where relevant. Record uncertain cases, correction decisions and changes in instructions rather than silently modifying the taxonomy."
+    ],
+    [
+      "Deliver and support ongoing updates",
+      "Provide versioned annotated records, class maps and delivery manifests in the agreed format. Reconcile assigned, accepted and pending items. Review recurring defects and plan future batches around model failure analysis and retraining requests without changing approved labels without authorization."
+    ]
+  ],
+  "quality": [
+    [
+      "Calibrate the expected labels",
+      "Agree modality-specific classes, geometry, spans, relationships and uncertainty rules. A reference set or independently reviewed examples can establish how to judge difficult cases. Changes to the labeling specification need a named decision-maker and an effective version."
+    ],
+    [
+      "Measure the right type of quality",
+      "Agree separate metrics for each annotation modality rather than reporting one aggregate accuracy score. For example, entity-span correctness and bounding-box overlap measure different things."
+    ],
+    [
+      "Review disagreements and release exceptions",
+      "Use peer or senior review according to the agreed risk and sampling plan. Escalate conflicting class definitions, ambiguous examples and missing source relationships to the responsible owner. Deliver unresolved items separately from accepted records and document any approved changes to the dataset."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and authorized access",
+      "Confirm data ownership, processing permissions, confidentiality requirements and role-based access before assigning data annotation tasks. Limit access to the information necessary for the agreed work and review any special handling requirements for sensitive media or text."
+    ],
+    [
+      "Approved tooling and retention",
+      "Agree the transfer channel, annotation platform, storage location, permitted pre-labeling tools and retention arrangements. Personal or proprietary training data must not be shared with unapproved third-party models. Specialized isolation or residency controls require feasibility and contract confirmation."
+    ],
+    [
+      "Escalation and responsible use",
+      "Keep identifiable or sensitive information within approved processing boundaries. Agree how to report suspected incidents and remove access at project completion. The client retains responsibility for lawful data sourcing, downstream AI use, regulatory obligations and any specialist approvals."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery arrangement based on modality, annotation unit, ontology complexity, reviewer coverage, dataset volume and export requirements. The commercial basis should reflect the effort required to deliver accepted annotations, not just the number of raw files.",
+  "prices": [
+    [
+      "Scoped project",
+      "Custom quote",
+      "Per agreed batch or task",
+      "Complete a defined data annotation dataset or a relabeling assignment against agreed milestones.",
+      [
+        "Defined labeling specification",
+        "Accepted batch deliverables",
+        "Agreed reviewer coverage"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring annotation",
+      "Custom quote",
+      "Per agreed production cycle",
+      "Schedule ongoing batches for model failure analysis and retraining requests, with consistent reporting and version control.",
+      [
+        "Agreed delivery cadence",
+        "Quality and exception reports",
+        "Versioned instructions"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed annotation team",
+      "Custom quote",
+      "Dedicated capacity",
+      "Allocate managed production and review capacity for ongoing text, computer vision and linked-media tasks.",
+      [
+        "Defined team responsibilities",
+        "Capacity matched to task complexity",
+        "Ongoing calibration"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Pilot and calibration",
+      "Scoped pilot",
+      "Terms agreed upfront",
+      "Test representative text, image, video and linked-media examples, including difficult cases before committing to production.",
+      [
+        "Representative sample",
+        "Acceptance and throughput review",
+        "Test export"
+      ],
+      "Discuss a Pilot"
+    ]
+  ],
+  "budgetExample": "For data annotation, we estimate the cost of an accepted annotation example or task using representative samples. Review coverage, tool access and revisions to the labeling specification affect the quotation. Request a scoped proposal after confirming the expected deliverable and acceptance method.",
+  "comparisonIntro": "Compare who manages data annotation production, resolves ambiguous examples and validates the final dataset. Keep model ownership and deployment decisions with your engineering team.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate scoped annotation production, review and reporting under approved guidelines.",
+      "Recurring or complex datasets requiring managed capacity and consistent review."
+    ],
+    [
+      "In-house team",
+      "Your team recruits, trains and supervises annotators and owns tool configuration and acceptance.",
+      "Stable workloads with available internal labeling operations and specialist oversight."
+    ],
+    [
+      "Self-service annotation platform",
+      "Your team configures tasks and automation, then reviews and resolves the output.",
+      "Teams with internal annotation resources and a well-defined task specification."
+    ],
+    [
+      "Independent contractors",
+      "Task assignment, review coverage and escalation depend on the individual agreement.",
+      "Bounded batches with clear guidelines and available internal reviewers."
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "cases": [
+    [
+      "Recruitment · Related data preparation",
+      "Structured candidate data for a recruitment business",
+      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ],
+    [
+      "Logistics · Related document automation",
+      "Automated invoice processing for a global logistics business",
+      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Collection Services",
+      "Collect approved source information for downstream data preparation.",
+      "/data-collection-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check data against defined rules and suitable evidence before use.",
+      "/data-validation-services",
+      "entry"
+    ],
+    [
+      "Data Management Services",
+      "Coordinate data quality, structure and ongoing maintenance.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Hire Data Science Specialists",
+      "Add dedicated data science capacity for modeling and evaluation.",
+      "/hire-data-science-specialist",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are managed data annotation services?",
+      "Managed data annotation services apply structured labels to raw data so AI systems can learn or be evaluated against defined examples. Computyne handles scoped annotation operations, guideline calibration, review and delivery. Your engineering team defines the model objective, approved ontology and acceptance criteria, and retains control of model training and release."
+    ],
+    [
+      "Service scope",
+      "Can reviewers correct labels predicted by our model?",
+      "Yes. Define the labels, acceptance rules and examples of ambiguous cases. Reviewers can accept or correct predicted labels and send uncertain examples for a second decision. Keep a sample of accepted predictions in the quality review."
+    ],
+    [
+      "Service scope",
+      "What types of data can Computyne annotate?",
+      "Computyne covers text, images, video and multimodal inputs including audio and sensor-linked examples. The exact geometry, text schema, synchronization requirements and specialist expertise are confirmed during scoping. We select the annotation unit and export format based on the actual model task rather than treating every modality as interchangeable."
+    ],
+    [
+      "Methods & systems",
+      "Can you work with our existing annotation platform?",
+      "Yes, subject to approved access, task configuration and technical compatibility. We can review client-owned annotation tools and workflows, including established platforms such as CVAT or Labelbox where appropriate. During the pilot we confirm class IDs, metadata, export requirements and the ability to review and correct submitted labels."
+    ],
+    [
+      "Methods & systems",
+      "Can annotation support retraining and active learning?",
+      "Yes. A recurring engagement can prioritize samples selected by your model-development team, including difficult examples, revised class definitions and previously rejected labels. We maintain the agreed batch and guideline references. Your engineering team remains responsible for sample selection, experimental design, model performance and the decision to deploy a new model."
+    ],
+    [
+      "Methods & systems",
+      "Can one project combine several annotation modalities?",
+      "Yes, when the modalities, source relationships and review requirements are defined in the project specification. Independent text or image batches can use separate quality criteria; linked examples require cross-modal checks. A shared delivery manifest can identify the approved files, class maps and guideline versions without combining unlike quality metrics."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure data annotation quality?",
+      "Agree separate metrics for each annotation modality rather than reporting one aggregate accuracy score. For example, entity-span correctness and bounding-box overlap measure different things. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+    ],
+    [
+      "Quality & controls",
+      "What happens when annotators disagree?",
+      "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For conflicting class definitions, ambiguous examples and missing source relationships, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+    ],
+    [
+      "Delivery & security",
+      "How do you protect confidential training data?",
+      "Computyne publishes ISO/IEC 27001-aligned information security practices. For data annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+    ],
+    [
+      "Delivery & security",
+      "What will we receive after a data annotation project?",
+      "Deliverables can include versioned annotated records, class maps and delivery manifests. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in JSON, CSV, COCO or another agreed task-specific structure helps your team validate compatibility with its own ingestion and training workflows."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does data annotation outsourcing cost?",
+      "Pricing depends on modality, annotation unit, ontology complexity, reviewer coverage, dataset volume and export requirements. We first agree the annotation unit (annotated example or task) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+    ],
+    [
+      "Pricing & engagement",
+      "How do we start a pilot and scale data annotation?",
+      "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate modality-specific classes, geometry, spans, relationships and uncertainty rules and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+    ]
+  ],
+  "seo": {
+    "title": "Managed Data Annotation Services for AI | Computyne",
+    "description": "Outsource data annotation to Computyne for NLP, computer vision and multimodal AI. Managed labeling teams, calibrated guidelines and quality-reviewed datasets.",
+    "canonical": "https://www.computyne.com/data-annotation-services",
+    "alt": "Data Annotation Services — training data workflow"
+  },
+  "benefitChallenges": [
+    "Recruitment, training, task assignment and ongoing review take time away from AI engineering.",
+    "Conflicting labels and undocumented changes create noisy training signals and make dataset revisions difficult to trace.",
+    "New classes, active-learning requests and retraining deadlines create uneven workloads."
+  ]
+}

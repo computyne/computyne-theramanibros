@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/energy-and-utilities#service",
+      "name": "Energy and Utilities BPO Services",
+      "serviceType": "Managed utility business process outsourcing",
+      "url": "https://www.computyne.com/energy-and-utilities",
+      "description": "Computyne provides energy and utilities BPO services for power producers, utility companies and renewable energy providers managing meter data, billing, customer operations, regulatory reporting and asset records. Our managed workflows combine automation and human validation to improve data reliability, reduce administrative workloads and support controlled operational growth.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Integrated BPO services for energy and utility enterprises",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Meter-to-Cash BPO Services",
+              "description": "Support the administrative revenue cycle from meter records to approved billing, collections tracking and reconciliation."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customer Operations & Utility Support Services",
+              "description": "Manage agreed customer and service administration tasks within approved service policies."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Regulatory Compliance & Reporting Services",
+              "description": "Organise source information and review-ready reporting inputs for authorised compliance teams, including sustainability and ESG data where agreed."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Asset & Field Data Management Services",
+              "description": "Maintain structured asset and field records to support authorised engineering, maintenance and planning teams."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

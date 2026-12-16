@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-annotation-services#webpage",
+      "url": "https://www.computyne.com/data-annotation-services",
+      "name": "Managed Data Annotation Services for AI | Computyne",
+      "description": "Outsource data annotation to Computyne for NLP, computer vision and multimodal AI. Managed labeling teams, calibrated guidelines and quality-reviewed datasets.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-annotation-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-annotation-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are managed data annotation services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Managed data annotation services apply structured labels to raw data so AI systems can learn or be evaluated against defined examples. Computyne handles scoped annotation operations, guideline calibration, review and delivery. Your engineering team defines the model objective, approved ontology and acceptance criteria, and retains control of model training and release."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What types of data can Computyne annotate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The published service covers text, images, video and multimodal inputs including audio and sensor-linked examples. The exact geometry, text schema, synchronization requirements and specialist expertise are confirmed during scoping. We select the annotation unit and export format based on the actual model task rather than treating every modality as interchangeable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with our existing annotation platform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to approved access, task configuration and technical compatibility. We can review client-owned annotation tools and workflows, including established platforms such as CVAT or Labelbox where appropriate. During the pilot we confirm class IDs, metadata, export requirements and the ability to review and correct submitted labels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can annotation support retraining and active learning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A recurring engagement can prioritize samples selected by your model-development team, including difficult examples, revised class definitions and previously rejected labels. We maintain the agreed batch and guideline references. Your engineering team remains responsible for sample selection, experimental design, model performance and the decision to deploy a new model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one project combine several annotation modalities?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when the modalities, source relationships and review requirements are defined in the project specification. Independent text or image batches can use separate quality criteria; linked examples require cross-modal checks. A shared delivery manifest can identify the approved files, class maps and guideline versions without combining unlike quality metrics."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure data annotation quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree separate metrics for each annotation modality rather than reporting one aggregate accuracy score. For example, entity-span correctness and bounding-box overlap measure different things. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when annotators disagree?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For conflicting class definitions, ambiguous examples and missing source relationships, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential training data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes ISO/IEC 27001-aligned information security practices. For data annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What will we receive after a data annotation project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deliverables can include versioned annotated records, class maps and delivery manifests. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in JSON, CSV, COCO or another agreed task-specific structure helps your team validate compatibility with its own ingestion and training workflows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does data annotation outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on modality, annotation unit, ontology complexity, reviewer coverage, dataset volume and export requirements. We first agree the annotation unit (annotated example or task) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we start a pilot and scale data annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate modality-specific classes, geometry, spans, relationships and uncertainty rules and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-annotation-services#service",
+      "name": "Data Annotation Services",
+      "url": "https://www.computyne.com/data-annotation-services",
+      "serviceType": "Data Annotation Services",
+      "description": "Build the training data your AI team needs without running a separate annotation operation. Computyne provides managed data annotation for text, images, video and multimodal datasets, supported by human review, calibrated guidelines and flexible delivery. From initial pilots to recurring model-improvement cycles, we organize production around your labeling specification and acceptance criteria.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-annotation-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "AI product, machine learning and enterprise data teams"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-annotation-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Annotation Services",
+          "item": "https://www.computyne.com/data-annotation-services"
+        }
+      ]
+    }
+  ]
+}

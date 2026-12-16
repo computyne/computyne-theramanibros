@@ -1,0 +1,468 @@
+{
+  "hero": {
+    "heading": "Computyne: A Global BPO and Data Outsourcing Company",
+    "tagline": "Expert People. Better Processes.",
+    "summary": "Our teams in India combine automation with human review to process documents, verify business records and prepare AI training data.",
+    "trust": [
+      [
+        "Since 2009",
+        "Experience in outsourced operations"
+      ],
+      [
+        "India-based delivery",
+        "Serving international business requirements"
+      ],
+      [
+        "Managed teams",
+        "Defined responsibilities and workflows"
+      ],
+      [
+        "Human-led validation",
+        "Technology supported by expert review"
+      ],
+      [
+        "Transparent reporting",
+        "Agreed measures and delivery visibility"
+      ]
+    ]
+  },
+  "company": {
+    "heading": "An outsourcing team that works with your systems",
+    "paragraphs": [
+      "Based in Gandhinagar, India, Computyne provides business process outsourcing (BPO), business process management (BPM) and knowledge process outsourcing (KPO) for international clients. Our specialists handle work ranging from invoice checks and market research to data management and AI annotation.",
+      "We start by following a sample through your workflow. Together, we decide which tasks to transfer, what access our team needs and how to check each result. You choose who reviews exceptions and how often you receive progress reports."
+    ]
+  },
+  "story": {
+    "heading": "Built on people, precision and purpose",
+    "journey": "Our journey since 2009",
+    "paragraphs": [
+      "Computyne began in 2009 with a small team helping businesses organise their records. As clients asked us to take on more of the work around those records, we expanded into research, document processing, data quality, annotation and automation.",
+      "An invoice with a missing order number can hold up a payment. A duplicate property listing can distort a market report. Our teams check for issues like these and refer uncertain cases to the people authorised to resolve them."
+    ],
+    "principles": [
+      [
+        "Our vision",
+        "To be a globally respected partner in intelligent data services and knowledge process outsourcing, advancing responsible innovation and creating lasting value for businesses, people and the communities we serve."
+      ],
+      [
+        "Our mission",
+        "To help clients handle changing workloads while protecting data quality. Our teams use technology, clear responsibilities and measurable checks to make daily operations more dependable."
+      ],
+      [
+        "Our quality policy",
+        "We agree quality checks with each client and protect the information they share. We train our teams, check results and improve procedures when issues arise."
+      ]
+    ],
+    "values": [
+      [
+        "Integrity",
+        "Represent information honestly, respect confidentiality and escalate uncertainty."
+      ],
+      [
+        "Accountability",
+        "Define ownership and follow through on agreed responsibilities."
+      ],
+      [
+        "Precision",
+        "Pay attention to source accuracy, process rules and acceptance checks."
+      ],
+      [
+        "Responsible innovation",
+        "Use technology where it adds value and keep human oversight where needed."
+      ],
+      [
+        "Client partnership",
+        "Understand business context, communicate openly and improve together."
+      ],
+      [
+        "Continuous improvement",
+        "Learn from feedback, exceptions and changing operational needs."
+      ]
+    ],
+    "qualityPolicy": "We are committed to understanding agreed customer requirements, protecting the information entrusted to us and delivering outputs that meet defined acceptance criteria. We support consistent performance through documented procedures, appropriate training, validation, reporting and continual improvement, with information security managed through our information security management system."
+  },
+  "capabilities": {
+    "heading": "Connected services across the data lifecycle",
+    "intro": "Explore what each service covers, how the work moves through our team and what you receive at handover.",
+    "services": [
+      {
+        "heading": "Data Collection",
+        "description": "Build structured datasets from permitted online, offline and supplied sources.",
+        "items": [
+          "Web research and authorised web scraping",
+          "Data extraction, mining and list building",
+          "Property and market information collection",
+          "Source verification and structured outputs"
+        ],
+        "link": {
+          "label": "Explore Data Collection",
+          "href": "/data-collection-services"
+        },
+        "outcome": "A dataset with verified sources and the fields your team needs for research."
+      },
+      {
+        "heading": "Data Management",
+        "description": "Keep business records consistent, complete and ready for their intended use.",
+        "items": [
+          "Data cleansing, validation and standardisation",
+          "Enrichment and appending of agreed fields",
+          "Duplicate identification and exception handling",
+          "Competitor data and catalogue management"
+        ],
+        "link": {
+          "label": "Explore Data Management",
+          "href": "/data-management-services"
+        },
+        "outcome": "Consistent records with duplicates flagged and missing fields identified for review."
+      },
+      {
+        "heading": "Document Processing",
+        "description": "Convert varied documents into usable records and organised digital information.",
+        "items": [
+          "OCR-assisted document capture and extraction",
+          "Invoice and freight document processing",
+          "Resume formatting and forms processing",
+          "Document digitisation, indexing and review"
+        ],
+        "link": {
+          "label": "Explore Document Processing",
+          "href": "/document-processing-services"
+        },
+        "outcome": "Indexed files and extracted fields your team can trace back to the original documents."
+      },
+      {
+        "heading": "Dedicated Specialists",
+        "description": "Add a specialist to your team for recurring work. Choose a role that fits your workload, then agree on responsibilities, working hours and how your team will review delivery.",
+        "items": [
+          "Web research and virtual assistance for day-to-day operations",
+          "Data science, prompt engineering and graphic design roles",
+          "Onboarding around your tools, priorities and access permissions",
+          "A named supervisor and an agreed schedule for reviewing work"
+        ],
+        "link": {
+          "label": "Explore dedicated roles",
+          "href": "/hire-resources"
+        },
+        "outcome": "A specialist with a defined workload, agreed hours and a named supervisor."
+      },
+      {
+        "heading": "Data Annotation",
+        "description": "Prepare labelled training and evaluation data using agreed guidelines and review methods.",
+        "items": [
+          "Text and image annotation",
+          "Video and multimodal annotation",
+          "Data labelling and classification",
+          "Guideline-led quality checks and exception review"
+        ],
+        "link": {
+          "label": "Explore Data Annotation",
+          "href": "/data-annotation-services"
+        },
+        "outcome": "Labelled examples for model training or evaluation, with ambiguous cases flagged for review."
+      },
+      {
+        "heading": "Data Solutions",
+        "description": "Connect capture, data preparation and delivery around the customer’s operating requirements.",
+        "items": [
+          "Multi-workflow data processing",
+          "Field mapping and output preparation",
+          "System-ready file and record delivery",
+          "Managed operational data support"
+        ],
+        "link": {
+          "label": "Explore Data Solutions",
+          "href": "/data-solutions-services"
+        },
+        "outcome": "Files mapped to the fields and formats your systems expect."
+      }
+    ]
+  },
+  "people": {
+    "heading": "People who take ownership of delivery",
+    "intro": "Behind every process are people who understand the customer’s requirements, manage exceptions and turn agreed procedures into everyday practice. Our leadership brings together commercial, operational and business perspectives to support client relationships and accountable delivery.",
+    "metrics": [
+      [
+        "17+",
+        "Years of experience"
+      ],
+      [
+        "1,200+",
+        "Client projects delivered"
+      ],
+      [
+        "250+",
+        "Employees"
+      ]
+    ],
+    "reach": [
+      "International outlook. India-based delivery.",
+      "Our delivery base in Gandhinagar connects specialist operational expertise with the requirements of international clients. Our company profile spans the USA, UK, Europe, Canada, Australia, Singapore and Gulf Cooperation Council (GCC) markets. We align working arrangements with each customer’s processes, time requirements, communication preferences and applicable data obligations."
+    ],
+    "industryIntro": "Explore how our teams handle the records, documents and daily workflows that keep each industry running.",
+    "industries": [
+      [
+        "Real Estate",
+        "Property records, listing administration and appraisal data",
+        "/real-estate"
+      ],
+      [
+        "Logistics & Transportation",
+        "Shipment information, freight documents and billing checks",
+        "/logistics-and-transportation"
+      ],
+      [
+        "eCommerce & Retail",
+        "Product information, catalogue operations and digital content",
+        "/ecommerce"
+      ],
+      [
+        "ITES",
+        "Recurring data, document, reporting and workflow support",
+        "/ites"
+      ],
+      [
+        "Finance & Accounting",
+        "Invoice preparation, reconciliation and financial data support",
+        "/finance-and-accounting"
+      ],
+      [
+        "Energy & Utilities",
+        "Asset, operational and utility data workflows",
+        "/energy-and-utilities"
+      ],
+      [
+        "Healthcare",
+        "Administrative healthcare data and document support",
+        "/healthcare"
+      ],
+      [
+        "Staffing & Recruitment",
+        "Candidate records, CV preparation and recruitment back-office support",
+        "/staffing-and-recruitment"
+      ]
+    ],
+    "footnote": "Figures provided by Computyne. Experience is measured from the company’s founding in 2009."
+  },
+  "transition": {
+    "heading": "A structured transition from discovery to delivery",
+    "intro": "A successful outsourcing relationship begins with clarity about the work, the operating environment and the expected results. Our five-stage transition framework creates a shared understanding of responsibilities, readiness and quality before production scales.",
+    "stages": [
+      {
+        "heading": "Identification",
+        "description": "Understand the current operation and agree the problem to solve.",
+        "items": [
+          "Assess the type, complexity and volume of work, including peaks and dependencies.",
+          "Review source information, existing systems, procedures and current performance.",
+          "Discuss the business context, expectations and constraints with your team."
+        ]
+      },
+      {
+        "heading": "Target operating model",
+        "description": "Turn the discovery findings into a defined delivery design.",
+        "items": [
+          "Set the boundaries between Computyne and retained client responsibilities.",
+          "Agree quality measures, reporting cadence and escalation ownership.",
+          "Design or refine procedures and automation opportunities where appropriate."
+        ]
+      },
+      {
+        "heading": "Strategic planning",
+        "description": "Build a practical migration and resource plan.",
+        "items": [
+          "Map required people, skills, access and technical infrastructure to the migration plan.",
+          "Set phased milestones and readiness checks to manage transition disruption.",
+          "Confirm the required hardware, software and deployment arrangements."
+        ]
+      },
+      {
+        "heading": "Implementation",
+        "description": "Move the approved process into a controlled operating environment.",
+        "items": [
+          "Agree a delivery schedule appropriate to scope and complexity.",
+          "Document operating procedures and record approved changes.",
+          "Train the team on client-specific instructions, data handling and quality rules.",
+          "Test representative work, resolve issues and refine the workflow before scaling."
+        ]
+      },
+      {
+        "heading": "Monitoring and review",
+        "description": "Keep delivery visible and improve it through evidence.",
+        "items": [
+          "Apply agreed validation, sampling and additional checks where needed.",
+          "Investigate exceptions, agree corrective actions and review changes.",
+          "Report progress, quality and delivery measures at the agreed intervals."
+        ]
+      }
+    ]
+  },
+  "security": {
+    "heading": "Choose the operating environment that fits your business",
+    "intro": "Your data, systems and operating requirements determine how an engagement should be structured. Computyne offers two processing environments, subject to the agreed access, infrastructure and information-handling arrangements.",
+    "models": [
+      {
+        "heading": "Client environment — remote access",
+        "description": "Our team works within your approved system environment through authorised remote access. This approach allows your organisation to retain control of system configuration and data location, with access limited to the files, folders and functions required for the agreed work.",
+        "items": [
+          "Customer-controlled system and storage environment",
+          "Defined user permissions and approved access method",
+          "Agreed restrictions on data export, local storage and onward transfer"
+        ]
+      },
+      {
+        "heading": "Computyne environment — managed processing",
+        "description": "Where a managed environment is appropriate, we agree the required infrastructure and data-handling arrangements with your team. Processing is performed using the authorised systems, server access and authentication requirements defined for the engagement.",
+        "items": [
+          "Scoped managed infrastructure and processing tools",
+          "Controlled server access and agreed authentication procedures",
+          "Defined arrangements for transfer, retention, return and deletion"
+        ]
+      }
+    ],
+    "governance": [
+      "Information security and delivery governance",
+      "Computyne’s information security management system is ISO/IEC 27001:2022 certified. During onboarding, we agree who can access your data, where it can be processed and how long it can be kept."
+    ],
+    "controls": [
+      [
+        "Access & confidentiality",
+        "Permitted users, role boundaries, confidentiality and revocation."
+      ],
+      [
+        "Data handling",
+        "Approved transfer routes, storage arrangements and retention."
+      ],
+      [
+        "Quality assurance",
+        "Source rules, acceptance checks and exception review."
+      ],
+      [
+        "Change control",
+        "Documented instructions, approvals and revision history."
+      ],
+      [
+        "Reporting & escalation",
+        "Named owners, reporting intervals, issue routes and response expectations."
+      ],
+      [
+        "Continuity & incident readiness",
+        "Recovery arrangements and incident contacts appropriate to the engagement."
+      ]
+    ]
+  },
+  "partnership": {
+    "heading": "Why choose Computyne as your outsourcing partner?",
+    "intro": "Choose an engagement model that fits your workload. You get a named contact, agreed quality checks and a clear process for resolving exceptions. Our specialists review records that automation cannot reliably process.",
+    "models": [
+      [
+        "Defined project",
+        "Clear a backlog, digitise a batch of files or migrate a dataset against agreed acceptance criteria."
+      ],
+      [
+        "Managed processing",
+        "Combine recurring tasks such as data capture and validation in one queue, with scheduled deliveries and quality reports."
+      ],
+      [
+        "Dedicated team",
+        "Add specialists who work in your systems. Agree their responsibilities, supervision and capacity as volumes change."
+      ],
+      [
+        "Phased rollout",
+        "Test a representative sample and review exceptions together before extending the process to larger volumes."
+      ]
+    ]
+  },
+  "outcomes": {
+    "heading": "Results from invoice processing and property research",
+    "intro": "These results come from two client projects. Each comparison reflects the client’s own process before and after working with Computyne.",
+    "cases": [
+      {
+        "category": "LOGISTICS · EUROPE",
+        "title": "Accounts payable automation for a global logistics company",
+        "description": "We matched supplier invoices to purchase orders and goods receipts, then sent verified records to the client’s ERP system.",
+        "metrics": [
+          [
+            "60%",
+            "Faster invoice processing"
+          ],
+          [
+            "95%",
+            "Fewer data entry errors"
+          ]
+        ],
+        "href": "/case-studies/invoice-processing-automation-for-global-logistics-company",
+        "type": "invoiceProcessing"
+      },
+      {
+        "category": "REAL ESTATE · USA",
+        "title": "Property data collection and market research for a US real estate firm",
+        "description": "We gathered property data from multiple sources and checked each record before delivery to the client’s CRM and analytics teams.",
+        "metrics": [
+          [
+            "80%",
+            "Faster data aggregation"
+          ],
+          [
+            "60%",
+            "Less manual effort"
+          ]
+        ],
+        "href": "/case-studies/real-estate-property-data-collection-and-market-research",
+        "type": "propertyResearch"
+      }
+    ],
+    "insightsIntro": "Explore practical perspectives on the data and document workflows that matter to operational teams.",
+    "insights": [
+      {
+        "label": "Managing large eCommerce catalogues without losing data quality",
+        "href": "/blog/manage-ecommerce-product-catalog"
+      },
+      {
+        "label": "Freight invoice audit: common billing discrepancies",
+        "href": "/blog/freight-invoice-audit-checklist"
+      },
+      {
+        "label": "Invoice processing and month-end close delays",
+        "href": "/blog/invoice-processing-outsourcing-month-end-close"
+      }
+    ]
+  },
+  "faq": [
+    [
+      "What does Computyne do?",
+      "Computyne is a business process and data outsourcing company that supports organisations with data collection, data management, document processing, data entry, annotation and managed operational workflows. It combines specialist teams, defined procedures and appropriate automation to help clients process information reliably and extend operational capacity."
+    ],
+    [
+      "When was Computyne established and where is it based?",
+      "Computyne was established in 2009 and operates from Gandhinagar, India. The company has developed its capabilities across business process outsourcing, business process management and knowledge process outsourcing. Its international client work includes published projects in logistics, real estate and other information-intensive business environments."
+    ],
+    [
+      "Which industries does Computyne support?",
+      "Computyne supports data and administrative workflows for real estate, logistics and transportation, eCommerce, IT-enabled services, finance and accounting, energy and utilities, healthcare, and staffing and recruitment. The applicable services depend on the industry’s source information, operational requirements, system access and agreed boundaries. Specialist industry pages explain the relevant workflows."
+    ],
+    [
+      "How does Computyne manage the transition of outsourced work?",
+      "Computyne uses a five-stage transition framework covering identification, the target operating model, strategic planning, implementation, and monitoring and review. The teams agree the work, responsibilities, access, quality measures and reporting requirements before production. Representative samples help establish readiness and identify changes needed for ongoing delivery."
+    ],
+    [
+      "How does Computyne approach data security?",
+      "Computyne’s information security management system is ISO/IEC 27001:2022 certified. You can review the scope of the certificate during due diligence. For each engagement, we agree access rights, confidentiality requirements, transfer methods, retention periods and who to contact if an incident occurs."
+    ],
+    [
+      "Can Computyne work in our existing systems?",
+      "Yes. Computyne offers a client-environment model using approved remote access, as well as a scoped managed processing environment. During onboarding, the teams confirm system permissions, required fields, transfer methods and testing needs. Integration, automated changes and data access are agreed according to the customer’s actual technology and requirements."
+    ],
+    [
+      "How do you measure quality and operational performance?",
+      "Computyne agrees suitable quality and delivery measures for each engagement, such as field accuracy, accepted records, turnaround, exception rates and reporting cadence. Documented procedures, source checks and human review support consistent execution. Results are assessed against the agreed baseline and acceptance rules rather than a universal performance guarantee."
+    ],
+    [
+      "Can we evaluate Computyne through a pilot project?",
+      "Computyne offers free pilots for eligible workflows, allowing prospective customers to assess a representative sample before a wider engagement. Agree the sample inputs, required outputs, permitted access, quality criteria and eligibility before work starts. Review the results and any exceptions together to determine the next step."
+    ]
+  ],
+  "conversation": [
+    "Tell us about your project",
+    "Describe your workflow, typical volumes and the output you need. We’ll help you choose a delivery model and agree the next step."
+  ]
+}

@@ -1,0 +1,217 @@
+.section.section{--ops-ink:#0f2a4a;--ops-deep:#071d2b;--ops-teal:#0a7d80;--ops-aqua:#0ea5a4;--ops-orange:#f36523;--ops-copy:#526677;--ops-rule:#d9e4e9;padding:88px 0;color:var(--ops-ink);font-family:inherit;background:#fff;isolation:isolate}
+.section.section *{box-sizing:border-box}
+.section .wrap{width:calc(100% - 96px);max-width:1620px;margin:0 auto;min-width:0}
+.section.section h2{margin:0;font-size:clamp(30px,3.1vw,44px);line-height:1.16;letter-spacing:-.035em;font-weight:650;color:inherit;text-wrap:balance}
+.section.section h3,.section.section h4{margin:0;font-size:22px;line-height:1.3;letter-spacing:-.025em;font-weight:650;color:inherit}
+.section.section p{margin:0;font-size:16px;line-height:1.7;color:var(--ops-copy)}
+.section.section .eyebrow{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-size:12px;line-height:1.5;font-weight:750;letter-spacing:.12em;color:var(--ops-teal)}
+.section .eyebrow::before{content:'';flex:none;width:24px;height:2px;background:var(--ops-orange)}
+.section.section svg{display:block;width:24px;height:24px}
+.section.section :global(.bl-libraryIcon){display:inline-flex;align-items:center;justify-content:center;flex:none;line-height:1}
+.section.types{background:#f6f9fb}
+.section .typesLead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center;gap:74px;margin-bottom:42px}
+.section .leadCopy h2{max-width:700px}
+.section .leadCopy>p{max-width:760px;margin-top:22px}
+.section .intakeGraphic{padding:24px 28px 26px;border:1px solid #ccdce4;border-radius:12px;background:#fff;box-shadow:0 16px 40px #0f2a4a07;position:relative}
+.section .intakeCaption{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:18px;color:#526b7b;font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.12em}
+.section .intakeCaption svg{color:#0a7d80;width:20px;height:20px}
+.section .intakeSources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.section .intakeSources>span{display:flex;align-items:center;gap:9px;padding:10px 8px;color:#27465b;font-size:14px;line-height:1.45;font-weight:550;border-bottom:1px solid #d9e5ea}
+.section .intakeSources svg{width:20px;height:20px;color:#0a7d80}
+.section .intakeConvergence{height:29px;position:relative;display:flex;justify-content:space-around;align-items:flex-start;margin:0 14%}
+.section .intakeConvergence::after{content:'';position:absolute;left:16%;right:16%;height:15px;border:solid #abcacb;border-width:0 1px 1px;border-radius:0 0 7px 7px}
+.section .intakeConvergence i{position:relative;height:28px;width:1px;background:#abcacb;z-index:1}
+.section .intakeConvergence i:first-child,.section .intakeConvergence i:last-child{height:15px}
+.section .intakeRecord{display:flex;gap:14px;align-items:center;margin-top:1px;padding:17px 20px;background:#0f2a4a;border-radius:8px;color:#fff}
+.section .intakeRecord svg{color:#7ae0d8;width:30px;height:30px}
+.section .intakeRecord>div{display:grid;gap:3px}
+.section .intakeRecord strong{font-size:16px;line-height:1.45;font-weight:650}
+.section .intakeRecord span{font-size:13px;line-height:1.5;color:#b8ced6}
+.section .coverageRegister{border-top:1px solid #bdd0dc;border-bottom:1px solid #bdd0dc}
+.section .registerHeader{display:grid;grid-template-columns:42% 58%;gap:0;padding:14px 0;background:transparent;border-bottom:1px solid #d5e1e8;font-size:12px;line-height:1.5;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#526b7b}
+.section .coverageRow{display:grid;grid-template-columns:42% 58%;align-items:center;gap:0;padding:23px 0;border-bottom:1px solid #dce6eb}
+.section .coverageRow:last-child{border-bottom:0}
+.section .coverageRow>div{display:flex;align-items:center;gap:18px;padding-right:38px}
+.section .coverageRow>div>:global(.bl-libraryIcon){color:#0a7d80}
+.section .coverageRow h3{font-size:20px;max-width:420px}
+.section .coverageRow>p{max-width:750px}
+.section .matching{margin-top:62px}
+.section .matchingIntro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:70px;margin-bottom:28px}
+.section .matchingIntro .eyebrow{margin-bottom:12px}
+.section .matchingIntro h3{font-size:clamp(26px,2.4vw,34px);max-width:620px}
+.section .matchingIntro>p{max-width:700px}
+.section .comparisonLabels{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #cddde4;padding:13px 0 0;color:#647b88;font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.section .matchingGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:14px}
+.section .matchingPath{min-width:0;padding:0 36px 0;border-right:1px solid #ccdae3}
+.section .matchingPath:first-child{padding-left:0}
+.section .matchingPath:last-child{padding-right:0;border-right:0}
+.section .matchingPath h4{margin:22px 0 12px}
+.section .matchingPath p{max-width:450px}
+.section .documentRelationship{display:flex;align-items:flex-start;justify-content:center;gap:22px;min-height:143px;padding:18px 0 4px;background:radial-gradient(ellipse at center,#e8f1f3,transparent 69%)}
+.section .relationshipItem{position:relative;min-width:0;flex:1;max-width:128px}
+.section .relationshipLine{position:absolute;right:calc(100% + 3px);top:48px;height:1px;width:17px;background:#86b5b8}
+.section .documentToken{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:0}
+.section .documentToken>span{color:#315465;font-size:12px;line-height:1.45;text-align:center;font-weight:650;max-width:120px}
+.section .miniDocument{display:grid;align-content:start;justify-items:start;gap:6px;position:relative;width:69px;height:87px;padding:12px 11px 10px;background:#fff;border:1px solid #adc9d4;border-radius:5px;box-shadow:3px 4px 0 #deeaef}
+.section .miniDocument svg{width:19px;height:19px;color:#0a7d80;margin-bottom:4px}
+.section .miniDocument i{width:100%;height:3px;background:#c9dce2;border-radius:1px}
+.section .miniDocument i:last-child{width:65%}
+.section .documentCorner{position:absolute;right:-1px;top:-1px;width:13px;height:13px;background:linear-gradient(45deg,#d8e8ed 49%,#f6f9fb 51%);border-radius:0 4px 0 2px}
+.section .approvalDocument{background:#e6f4f1;border-color:#71b5b4;box-shadow:3px 4px 0 #cce6e1}
+.section.capture{background:#fff;overflow:hidden}
+.section .captureHead{max-width:850px;margin-bottom:44px}
+.section .captureGrid{display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);gap:80px;align-items:center}
+.section .anatomyStage{position:relative;min-width:0;max-width:630px;width:100%;padding:16px 39px 32px;margin:auto}
+.section .anatomyStage::before{position:absolute;content:'';left:-35%;top:8%;right:-8%;bottom:5%;background:linear-gradient(140deg,#f0f7f8,#f5f8fa);clip-path:polygon(10% 10%,86% 0,100% 90%,0 100%);z-index:-2}
+.section .paperShadow{position:absolute;inset:29px 27px 52px 58px;border:1px solid #d5e4e9;background:#eef5f8;border-radius:9px;transform:rotate(3deg);z-index:-1}
+.section .invoicePaper{position:relative;padding:28px 30px;background:#fff;border:1px solid #c5d8e1;border-radius:9px;box-shadow:0 14px 35px #0f2a4a0d}
+.section .paperHeader{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-bottom:23px;border-bottom:2px solid #15354b;color:#16344d}
+.section .paperHeader>span:first-child{font-size:25px;font-weight:750;letter-spacing:.04em}
+.section .paperHeader>span:last-child{font-size:11px;line-height:1.4;font-weight:700;color:#0a7d80;letter-spacing:.12em}
+.section .paperSection{position:relative;margin-top:24px}
+.section .paperMarker{position:absolute;left:-47px;top:0;display:grid;place-items:center;width:32px;height:32px;border:4px solid #fff;border-radius:50%;background:#0a7d80;color:#fff;font-size:12px;line-height:1;font-weight:750;box-shadow:0 0 0 1px #b9d5d8}
+.section .paperIdentity{display:grid;grid-template-columns:1fr 1fr;gap:17px 22px}
+.section .paperIdentity>div{display:grid;gap:7px}
+.section .paperIdentity small{font-size:11px;color:#6c8290;line-height:1.5}
+.section .paperIdentity i{display:block;height:5px;width:73%;background:#ccdae2;border-radius:2px}
+.section .paperIdentity>div:nth-child(even) i{width:88%}
+.section .paperItems{padding-top:4px;border-top:1px solid #dce6eb}
+.section .paperItems .paperMarker{top:11px}
+.section .paperItemHead,.section .paperItemRow{display:grid;grid-template-columns:1fr 38px 72px;gap:14px;align-items:center;padding:11px 0;border-bottom:1px solid #e4edf1}
+.section .paperItemHead{color:#426373;font-size:10px;line-height:1.5;font-weight:600}
+.section .paperItemRow{min-height:30px}
+.section .paperItemRow i{height:4px;background:#d4e1e7;border-radius:2px}
+.section .paperItemRow i:first-child{width:82%}
+.section .paperItemRow:nth-child(3) i:first-child{width:63%}
+.section .paperAmounts{width:58%;margin-left:auto}
+.section .paperAmounts .paperMarker{left:calc(-72% - 47px)}
+.section .paperAmounts>div{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:7px 0;color:#67808e;font-size:11px;line-height:1.5}
+.section .paperAmounts>div>i{width:56px;height:4px;background:#bdcfd9;border-radius:2px}
+.section .paperAmounts>div:last-child{margin-top:4px;padding-top:12px;border-top:1px solid #adc6d2;color:#133b4d}
+.section .paperAmounts strong{font-size:13px;font-weight:700}
+.section .paperStatus{display:flex;gap:12px;align-items:center;margin-top:22px;padding:14px;background:#eaf4f3;border-radius:5px;color:#0a7d80}
+.section .paperStatus .paperMarker{top:14px}
+.section .paperStatus svg{width:21px;height:21px}
+.section .paperStatus>div{display:grid;gap:2px}
+.section .paperStatus>div>span{font-size:12px;line-height:1.5;font-weight:650;color:#164853}
+.section .paperStatus small{font-size:10px;line-height:1.5;color:#678389}
+.section .anatomyCaption{display:block;margin-top:20px;text-align:center;color:#526b7b;font-size:12px;line-height:1.5}
+.section .captureDirectory{min-width:0}
+.section .fieldDirectoryHeader{display:flex;justify-content:space-between;gap:20px;padding:0 0 13px;border-bottom:1px solid #c9dbe3;font-size:12px;line-height:1.5;letter-spacing:.1em;font-weight:700;text-transform:uppercase;color:#526b7b}
+.section .captureField{display:flex;position:relative;gap:22px;padding:25px 0;border-bottom:1px solid #dce6eb}
+.section .captureField:last-child{border-bottom:0}
+.section .captureField::before{content:'';position:absolute;left:-61px;top:39px;width:40px;height:1px;background:#a6c7cd}
+.section .fieldMarker{display:grid;place-items:center;flex:0 0 31px;width:31px;height:31px;border:1px solid #8dbec0;background:#e6f4f2;border-radius:50%;font-size:12px;font-weight:750;line-height:1;color:#0a7d80}
+.section .captureField h3{margin:0 0 10px}
+.section .captureField p{max-width:650px}
+.section.section .captureNote{display:flex;gap:15px;align-items:flex-start;margin:30px 0 0;padding:20px 25px;border-left:3px solid #0a7d80;background:#f1f7f8;color:#35546a;font-size:15px;line-height:1.7}
+.section .captureNote>:global(.bl-libraryIcon){margin-top:3px;color:#0a7d80}
+.section.platforms{background:#071d2b;color:#fff;position:relative}
+.section.platforms::before{position:absolute;z-index:-1;content:'';inset:0;background-image:linear-gradient(#3270870b 1px,transparent 1px),linear-gradient(90deg,#3270870b 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,#000,transparent 75%)}
+.section .platformGrid{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);gap:72px;align-items:start}
+.section .platformIntro{padding:10px 0;min-width:0}
+.section .platformIntro .eyebrow{color:#91d5d1}
+.section .platformIntro h2{max-width:580px}
+.section.section .platformIntro>p{margin-top:23px;color:#b9cdd8;max-width:610px}
+.section .integrationMap{max-width:510px;margin-top:35px;padding:25px 0 0;border-top:1px solid #2b485b}
+.section .integrationSource{display:flex;gap:12px;align-items:center;color:#d8eeef;font-size:15px;line-height:1.5;font-weight:600}
+.section .integrationSource svg{color:#76c9c4;width:26px;height:26px}
+.section .integrationTrunk{width:1px;height:21px;background:#45717b;margin-left:13px}
+.section .integrationControls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #45717b;margin-left:13px;gap:12px}
+.section .integrationControls>span{position:relative;padding:16px 0 0;color:#a7c7ce;font-size:12px;line-height:1.5}
+.section .integrationControls>span::before{position:absolute;content:'';top:0;left:0;width:1px;height:8px;background:#45717b}
+.section .integrationOutput{margin:25px 0 0 13px;display:flex;align-items:center;gap:12px;color:#83cfc9;font-size:14px;line-height:1.5}
+.section .integrationOutput svg{width:21px;height:21px}
+.section .systemDirectory{position:relative;padding:25px 31px 9px;border-radius:12px;background:#fff;border:1px solid #d5e3e8;color:#0f2a4a;box-shadow:0 14px 36px #00000014;min-width:0}
+.section .systemDirectory::before{content:'';position:absolute;right:100%;top:48px;width:44px;height:1px;background:#4a7c86}
+.section .directoryHeading{display:flex;justify-content:space-between;align-items:center;gap:20px;color:#0a7d80;font-size:12px;line-height:1.5;font-weight:750;letter-spacing:.13em;padding-bottom:21px}
+.section .directoryHeading svg{width:22px;height:22px;color:#668590}
+.section .directoryColumnLabels{display:flex;justify-content:space-between;gap:20px;border-top:1px solid #d2e1e7;border-bottom:1px solid #e0e8ed;padding:11px 0;color:#526b7b;font-size:12px;line-height:1.5;letter-spacing:.07em;text-transform:uppercase}
+.section .systemGroups{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.section .systemGroup{padding:24px 23px 23px 0;border-bottom:1px solid #e0e8ed;min-width:0}
+.section .systemGroup:nth-child(even){border-left:1px solid #e0e8ed;padding-left:23px;padding-right:0}
+.section .systemGroup:nth-last-child(-n+2){border-bottom:0}
+.section .systemTitle{display:flex;gap:11px;align-items:center;margin-bottom:12px}
+.section .systemTitle svg{width:21px;height:21px;color:#0a7d80}
+.section.section .systemTitle h3{font-size:19px;letter-spacing:-.02em;line-height:1.35}
+.section.section .systemGroup p{font-size:16px;line-height:1.7;color:#536a7b;margin-top:8px}
+.section .sectionFooter{margin-top:40px}
+.section.process{background:#fff}
+.section .processHead{max-width:920px;margin-bottom:43px}
+.section .deliveryTimeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:0;margin:0;list-style:none}
+.section .deliveryTimeline li{position:relative;min-width:0;padding-right:28px}
+.section .deliveryTimeline li:last-child{padding-right:0}
+.section .timelinePoint{display:flex;align-items:center;gap:14px;position:relative;margin-bottom:22px;min-height:46px}
+.section .timelinePoint::after{content:'';position:absolute;left:60px;right:-28px;top:23px;height:1px;background:#c4d7df;z-index:0}
+.section .deliveryTimeline li:last-child .timelinePoint::after{display:none}
+.section .timelinePoint>span:first-child{position:relative;z-index:1;display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:50%;border:1px solid #80b7ba;background:#fff;color:#0a7d80;font-size:16px;font-weight:700;line-height:1}
+.section .timelinePoint>:global(.bl-libraryIcon){position:relative;z-index:1;padding:5px;background:#fff;color:#648493;width:32px;height:32px}
+.section .timelinePoint svg{width:22px;height:22px}
+.section .deliveryTimeline li:last-child .timelinePoint>span:first-child{color:#fff;background:#0f2a4a;border-color:#0f2a4a}
+.section .timelineCopy h3{margin:0 0 13px;font-size:20px;max-width:230px}
+.section .timelineCopy p{max-width:300px}
+.section.section .processNote{display:flex;align-items:flex-start;gap:16px;margin-top:35px;border-top:1px solid #dbe5eb;padding-top:22px;color:#526b7b;font-size:14px;line-height:1.7;max-width:1170px}
+.section .noteRule{display:block;flex:0 0 24px;height:2px;margin-top:11px;background:#f36523}
+.section.quality{background:#edf4f6}
+.section .qualityHead{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:70px;align-items:center;margin-bottom:34px}
+.section .qualityHead h2{max-width:890px}
+.section .qualityHead p{max-width:1010px;margin-top:22px}
+.section .auditMark{position:relative;width:202px;justify-self:center;height:170px}
+.section .auditSheet{position:absolute;top:0;left:0;width:153px;padding:17px 17px 12px;border:1px solid #b4cdd7;border-radius:6px;background:#fff;box-shadow:7px 7px 0 #d7e6eb;transform:rotate(-5deg)}
+.section .auditSheet>span{display:block;margin-bottom:8px;font-size:9px;line-height:1.5;letter-spacing:.1em;font-weight:700;color:#597684}
+.section .auditSheet>div{display:flex;align-items:center;justify-content:space-between;gap:10px;height:30px;border-bottom:1px solid #e0eaef}
+.section .auditSheet>div:last-child{border-bottom:0}
+.section .auditSheet i{display:block;width:65px;height:4px;background:#d5e3e9;border-radius:2px}
+.section .auditSheet svg{width:17px;height:17px;color:#0a7d80}
+.section .auditSeal{position:absolute;bottom:9px;right:9px;display:grid;place-items:center;width:72px;height:78px;border:1px solid #0a7d80;background:#0f2a4a;color:#a1e2dc;clip-path:polygon(50% 0,95% 17%,93% 60%,77% 82%,50% 100%,23% 82%,7% 60%,5% 17%)}
+.section .auditSeal svg{width:39px;height:39px}
+.section .controlMatrix{overflow:hidden;background:#fff;border:1px solid #bcd1dc;border-radius:12px;box-shadow:0 12px 36px #0f2a4a05}
+.section .matrixToolbar{display:flex;gap:12px;align-items:center;padding:17px 26px;background:#0f2a4a;color:#e2f0f3}
+.section .matrixToolbar>:global(.bl-libraryIcon){color:#8ad4cc}
+.section .matrixToolbar>span:nth-child(2){font-size:12px;line-height:1.5;font-weight:750;letter-spacing:.12em}
+.section .matrixToolbar>span:last-child{margin-left:auto;font-size:12px;line-height:1.5;color:#a9c7d0}
+.section .controlMatrix table,.section .measurementLedger table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}
+.section .controlMatrix thead th{padding:15px 27px;border-bottom:1px solid #cbdce5;background:#f7fafb;color:#526b7b;text-align:left;font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.section .controlMatrix thead th:first-child{width:39%}
+.section .controlMatrix tbody th,.section .controlMatrix tbody td{text-align:left;padding:27px;vertical-align:middle;border-bottom:1px solid #dbe6eb}
+.section .controlMatrix tbody tr:last-child th,.section .controlMatrix tbody tr:last-child td{border-bottom:0}
+.section .controlMatrix tbody th{border-right:1px solid #e3ebef;font-weight:400}
+.section .controlMatrix h3{font-size:21px}
+.section .controlMatrix p{max-width:790px}
+.section .controlTrack{display:flex;align-items:center;gap:10px;margin-top:12px;color:#526b7b;font-size:12px;line-height:1.5;font-weight:500}
+.section .controlTrack i{width:20px;height:1px;flex:none;background:#9cbfc7}
+.section.performance{background:#071d2b;color:#fff}
+.section .performanceHead{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:50px;margin-bottom:37px}
+.section .performanceHead .eyebrow{color:#92d3cd}
+.section .performanceHead h2{max-width:780px}
+.section .measurementKey{display:grid;gap:8px;padding-left:18px;border-left:2px solid #0ea5a4}
+.section .measurementKey>span{font-size:12px;line-height:1.5;color:#a9c5cf;letter-spacing:.025em}
+.section .measurementLedger{border-top:1px solid #3c586a;border-bottom:1px solid #3c586a}
+.section .measurementLedger thead th{text-align:left;padding:17px 22px;border-bottom:1px solid #3c586a;color:#87a8ba;font-size:12px;line-height:1.5;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+.section .measurementLedger thead th:first-child{width:27%;padding-left:0}
+.section .measurementLedger thead th:nth-child(2){width:28%}
+.section .measurementLedger tbody th,.section .measurementLedger tbody td{padding:27px 22px;border-bottom:1px solid #294252;vertical-align:middle;text-align:left}
+.section .measurementLedger tbody tr:last-child th,.section .measurementLedger tbody tr:last-child td{border-bottom:0}
+.section .measurementLedger tbody th{padding-left:0;font-weight:400}
+.section .measurementLedger tbody td:last-child{padding-right:0}
+.section .measurementLedger h3{font-size:21px;margin-top:12px;max-width:270px}
+.section .metricIcon{display:inline-flex;color:#78c5c2}
+.section .metricIcon svg{width:23px;height:23px}
+.section.section .measurementLedger p{color:#bbd0db;max-width:700px}
+.section .fraction{display:grid;justify-items:center;max-width:250px;width:100%;font-size:14px;line-height:1.5;color:#d4ecec;text-align:center}
+.section .fraction>span{width:100%;padding:7px 5px}
+.section .fraction>span:first-child{border-bottom:1px solid #529e9f;color:#8bdbd3}
+.section .cycleFormula{max-width:270px;color:#a9d6d8;font-size:12px;line-height:1.5}
+.section .cycleFormula>div{display:flex;gap:9px;align-items:center}
+.section .cycleFormula>div>i{flex:1;min-width:20px;height:1px;background:#55aaa9;position:relative}
+.section .cycleFormula>div>i::after{position:absolute;right:0;top:-3px;content:'';width:7px;height:7px;border:solid #55aaa9;border-width:1px 1px 0 0;transform:rotate(45deg)}
+.section .cycleFormula>div>span{max-width:75px}
+.section .cycleFormula small{display:block;margin-top:11px;color:#7da1b2;font-size:11px;line-height:1.5}
+.section .exceptionFormula{display:flex;gap:9px;align-items:center;font-size:12px;line-height:1.5;color:#9ed4d4;max-width:270px}
+.section .exceptionFormula>span{padding:8px 0;border-bottom:1px solid #477984}
+.section .exceptionFormula>i{flex:1;height:1px;background:#315d6b}
+@media(min-width:1600px){.section.section{padding:96px 0}.section .typesLead{gap:90px}.section .captureGrid{gap:100px}.section .platformGrid{gap:88px}.section .systemDirectory{padding:28px 36px 12px}.section .systemGroup{padding-top:27px;padding-bottom:27px}}
+@media(max-width:1250px){.section .typesLead{gap:40px}.section .platformGrid{gap:42px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.section .systemDirectory{padding-left:23px;padding-right:23px}.section .systemDirectory::before{width:26px}.section .systemGroup{padding-right:17px}.section .systemGroup:nth-child(even){padding-left:17px}.section .captureGrid{gap:40px}.section .anatomyStage{padding-left:26px;padding-right:26px}.section .captureField::before{display:none}.section .matchingPath{padding-left:24px;padding-right:24px}.section .documentRelationship{gap:16px}.section .relationshipLine{width:11px}.section .intakeGraphic{padding-left:20px;padding-right:20px}.section .intakeSources>span{gap:6px;padding-left:3px;padding-right:3px}.section .intakeSources svg{width:18px;height:18px}.section .qualityHead{gap:35px}}
+@media(max-width:1080px){.section.section{padding:70px 0}.section .typesLead{grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:30px}.section .intakeSources{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.section .intakeGraphic{padding:20px}.section .matchingIntro{gap:35px}.section .matchingPath{padding-left:21px;padding-right:21px}.section .matchingPath h4{font-size:20px}.section .documentRelationship{gap:11px}.section .miniDocument{width:57px;height:77px;padding:10px 9px;gap:5px}.section .documentToken>span{font-size:12px}.section .relationshipLine{width:7px;right:calc(100% + 2px);top:39px}.section .documentRelationship{min-height:131px}.section .captureGrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:25px}.section .anatomyStage{padding-left:15px;padding-right:15px}.section .invoicePaper{padding:24px 21px}.section .paperMarker{left:-37px}.section .paperAmounts .paperMarker{left:calc(-72% - 37px)}.section .paperItemHead,.section .paperItemRow{grid-template-columns:1fr 24px 52px;gap:8px}.section .captureField{padding:20px 0;gap:15px}.section .captureField h3{font-size:20px}.section .platformGrid{grid-template-columns:minmax(0,1fr);gap:35px}.section .platformIntro{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.section .platformIntro>.eyebrow{grid-column:1/-1}.section .platformIntro h2{grid-column:1;grid-row:2}.section.section .platformIntro>p{grid-column:1;grid-row:3;margin-top:20px}.section .integrationMap{grid-column:2;grid-row:2/4;margin:0;padding-top:22px;align-self:center;width:100%}.section .systemDirectory::before{display:none}.section .systemGroup{padding:25px 30px 25px 0}.section .systemGroup:nth-child(even){padding-left:30px}.section .systemTitle h3{font-size:21px}.section .deliveryTimeline{grid-template-columns:minmax(0,1fr)}.section .deliveryTimeline li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:15px;padding:0 0 28px}.section .deliveryTimeline li:last-child{padding-bottom:0}.section .timelinePoint{display:flex;flex-direction:column;align-items:flex-start;gap:15px;margin:0;height:100%}.section .timelinePoint::after{left:23px;right:auto;top:56px;bottom:-24px;width:1px;height:auto}.section .timelinePoint>:global(.bl-libraryIcon){margin-left:6px}.section .timelineCopy{display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:30px;padding-bottom:25px;border-bottom:1px solid #dbe6eb}.section .deliveryTimeline li:last-child .timelineCopy{border-bottom:0;padding-bottom:0}.section .timelineCopy h3{max-width:270px;margin:8px 0 0}.section .timelineCopy p{max-width:760px}.section .qualityHead{grid-template-columns:minmax(0,1fr) 180px}.section .auditMark{transform:scale(.85);transform-origin:center}.section .controlMatrix tbody th,.section .controlMatrix tbody td{padding:23px}.section .controlTrack{flex-wrap:wrap;gap:7px}.section .measurementLedger thead th:first-child{width:25%}.section .measurementLedger thead th:nth-child(2){width:29%}.section .measurementLedger tbody th,.section .measurementLedger tbody td{padding:24px 16px}.section .measurementLedger tbody th{padding-left:0}.section .measurementLedger h3{font-size:20px}.section .performanceHead{gap:30px}.section .fraction{font-size:13px}.section .performanceHead h2{max-width:650px}}
+@media(max-width:760px){.section.section{padding:55px 0}.section .wrap{width:calc(100% - 36px)}.section.section h2{font-size:clamp(30px,6vw,38px);line-height:1.17}.section.section .eyebrow{font-size:12px;margin-bottom:15px}.section.section h3,.section.section h4{font-size:21px}.section .typesLead{grid-template-columns:minmax(0,1fr);gap:30px;margin-bottom:28px}.section .leadCopy>p{margin-top:19px}.section .intakeGraphic{max-width:580px;width:100%;padding:19px 22px}.section .intakeSources{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.section .intakeSources>span{font-size:12px;gap:7px}.section .intakeRecord{padding:15px}.section .intakeRecord strong{font-size:15px}.section .intakeRecord span{font-size:12px}.section .registerHeader{grid-template-columns:1fr 1fr;font-size:12px;gap:15px}.section .registerHeader>span:last-child{text-align:right}.section .coverageRow{grid-template-columns:minmax(0,1fr);gap:10px;padding:22px 0}.section .coverageRow>div{padding-right:0;gap:12px}.section .coverageRow h3{font-size:20px;max-width:none}.section .coverageRow>p{padding-left:36px}.section .matching{margin-top:38px}.section .matchingIntro{grid-template-columns:minmax(0,1fr);gap:17px;margin-bottom:22px}.section .matchingIntro h3{font-size:27px}.section .comparisonLabels{font-size:12px}.section .matchingGrid{grid-template-columns:minmax(0,1fr);margin-top:0}.section .matchingPath,.section .matchingPath:first-child,.section .matchingPath:last-child{border-right:0;border-bottom:1px solid #ccdae3;padding:26px 0}.section .matchingPath:last-child{padding-bottom:0;border-bottom:0}.section .documentRelationship{justify-content:flex-start;gap:23px;min-height:0;padding:0;max-width:390px;background:transparent}.section .relationshipItem{max-width:112px}.section .relationshipLine{width:18px;top:39px}.section .documentToken{align-items:flex-start;gap:9px}.section .documentToken>span{text-align:left;max-width:112px;font-size:12px}.section .miniDocument{width:62px;height:79px}.section .matchingPath h4{margin:20px 0 10px}.section .matchingPath p{max-width:none}.section .captureHead{margin-bottom:25px}.section .captureGrid{grid-template-columns:minmax(0,1fr);gap:25px}.section .anatomyStage{max-width:500px;padding:15px 25px 19px}.section .invoicePaper{padding:24px 27px}.section .paperMarker{left:-43px}.section .paperAmounts .paperMarker{left:calc(-72% - 43px)}.section .paperItemHead,.section .paperItemRow{grid-template-columns:1fr 35px 65px;gap:12px}.section .captureField{padding:21px 0;gap:16px}.section .captureField h3{font-size:21px}.section .fieldDirectoryHeader{font-size:12px}.section.section .captureNote{margin-top:24px;padding:17px 18px;font-size:14px;gap:12px}.section .captureNote svg{width:22px;height:22px}.section .platformIntro{display:block;padding:0}.section.section .platformIntro>p{margin-top:20px}.section .integrationMap{margin-top:25px;padding-top:22px;max-width:none}.section .platformGrid{gap:30px}.section .systemDirectory{padding:19px 22px 0}.section .directoryHeading{padding-bottom:16px;font-size:12px}.section .directoryColumnLabels{font-size:12px}.section .systemGroups{grid-template-columns:minmax(0,1fr)}.section .systemGroup,.section .systemGroup:nth-child(even){border-left:0;padding:22px 0}.section .systemGroup:nth-last-child(-n+2){border-bottom:1px solid #e0e8ed}.section .systemGroup:last-child{border-bottom:0}.section.section .systemTitle h3{font-size:20px}.section.section .systemGroup p{font-size:16px}.section .sectionFooter{margin-top:30px}.section .processHead{margin-bottom:30px}.section .deliveryTimeline li{grid-template-columns:48px minmax(0,1fr);gap:17px;padding-bottom:24px}.section .timelinePoint{gap:14px}.section .timelinePoint>span:first-child{width:38px;height:38px;font-size:13px}.section .timelinePoint::after{left:19px;top:49px;bottom:-16px}.section .timelinePoint>:global(.bl-libraryIcon){margin-left:3px;padding:5px}.section .timelinePoint svg{width:21px;height:21px}.section .timelineCopy{display:block;padding-bottom:23px}.section .timelineCopy h3{max-width:none;margin:5px 0 12px;font-size:21px}.section.section .processNote{margin-top:26px;font-size:14px}.section .qualityHead{grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:27px}.section .qualityHead p{margin-top:19px}.section .auditMark{display:none}.section .matrixToolbar{padding:15px 18px;gap:10px}.section .matrixToolbar>span:nth-child(2){font-size:12px}.section .matrixToolbar>span:last-child{display:none}.section .matrixToolbar svg{width:20px;height:20px}.section .controlMatrix thead{display:none}.section .controlMatrix table,.section .controlMatrix tbody,.section .controlMatrix tr,.section .controlMatrix th,.section .controlMatrix td{display:block;width:100%}.section .controlMatrix tbody tr{padding:22px 20px;border-bottom:1px solid #dbe6eb}.section .controlMatrix tbody tr:last-child{border-bottom:0}.section .controlMatrix tbody th,.section .controlMatrix tbody td{padding:0;border:0}.section .controlMatrix tbody td{padding-top:14px}.section .controlMatrix h3{font-size:21px}.section .controlTrack{font-size:12px;margin-top:10px;flex-wrap:nowrap}.section .controlTrack i{width:18px}.section .performanceHead{grid-template-columns:minmax(0,1fr);gap:23px;margin-bottom:25px}.section .measurementKey{display:flex;gap:14px;flex-wrap:wrap;padding-left:13px}.section .measurementKey>span{font-size:12px}.section .measurementLedger table,.section .measurementLedger tbody,.section .measurementLedger tr,.section .measurementLedger th,.section .measurementLedger td{display:block;width:100%}.section .measurementLedger thead{display:none}.section .measurementLedger tbody tr{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:19px;padding:25px 0;border-bottom:1px solid #294252}.section .measurementLedger tbody tr:last-child{border-bottom:0}.section .measurementLedger tbody th,.section .measurementLedger tbody td,.section .measurementLedger tbody td:last-child{border:0;padding:0}.section .measurementLedger tbody td:last-child{grid-column:1/-1}.section .measurementLedger h3{font-size:20px;margin-top:10px;max-width:none}.section .fraction{font-size:12px;max-width:250px;margin:3px 0 0 auto}.section .fraction>span{padding:7px 1px}.section .cycleFormula{margin-top:8px;font-size:11px}.section .cycleFormula small{font-size:10px}.section .exceptionFormula{font-size:11px;gap:7px;margin-top:16px}.section .metricIcon svg{width:22px;height:22px}}
+@media(max-width:420px){.section .intakeSources{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.section .intakeSources>span{font-size:13px}.section .intakeGraphic{padding:18px}.section .invoicePaper{padding:22px}.section .anatomyStage{padding-left:20px;padding-right:17px}.section .paperHeader>span:first-child{font-size:22px}.section .paperHeader>span:last-child{font-size:9px}.section .paperMarker{left:-38px}.section .paperAmounts .paperMarker{left:calc(-72% - 38px)}.section .paperItemHead,.section .paperItemRow{grid-template-columns:1fr 23px 52px;gap:10px}.section .paperAmounts{width:65%}.section .paperAmounts .paperMarker{left:calc(-54% - 38px)}.section .paperIdentity{gap:15px}.section .paperIdentity small{font-size:10px}.section .paperAmounts>div{gap:10px}.section .paperAmounts>div>i{width:43px}.section .paperStatus{padding:11px;gap:9px}.section .paperStatus small{font-size:9px}.section .systemDirectory{padding-left:18px;padding-right:18px}.section .measurementLedger tbody tr{grid-template-columns:minmax(0,1fr);gap:16px}.section .measurementLedger tbody td:last-child{grid-column:auto}.section .measurementLedger h3{display:inline;margin-left:12px;font-size:21px}.section .metricIcon{vertical-align:middle}.section .fraction{margin:0;max-width:260px;font-size:13px}.section .cycleFormula,.section .exceptionFormula{margin:0;max-width:275px;font-size:12px}.section .cycleFormula small{font-size:11px}.section .measurementKey{gap:9px}.section .documentRelationship{gap:20px}.section .relationshipLine{width:15px}}

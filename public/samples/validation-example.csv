@@ -1,0 +1,5 @@
+﻿Field,CRM value,Review result
+Company,Birch Lane Ltd,Confirmed
+Website,birch.example,Matches source
+Country,United States,US
+Job title,Director,Sources differ

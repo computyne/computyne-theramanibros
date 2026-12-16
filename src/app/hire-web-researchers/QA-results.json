@@ -1,0 +1,357 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        458,
+        479,
+        502
+      ],
+      "cards": [
+        293,
+        293,
+        293,
+        293,
+        293
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        14011,
+        14503,
+        15020
+      ]
+    },
+    {
+      "width": 360,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        458,
+        416,
+        479
+      ],
+      "cards": [
+        293,
+        293,
+        293,
+        293,
+        293
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        13078,
+        13508,
+        14000
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        437,
+        416,
+        416
+      ],
+      "cards": [
+        293,
+        293,
+        293,
+        293,
+        293
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        12732,
+        13162,
+        13592
+      ]
+    },
+    {
+      "width": 414,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        416,
+        416,
+        397
+      ],
+      "cards": [
+        293,
+        293,
+        293,
+        293,
+        293
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        11768,
+        12198,
+        12609
+      ]
+    },
+    {
+      "width": 520,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        397,
+        397,
+        397
+      ],
+      "cards": [
+        272,
+        272,
+        272,
+        272,
+        272
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        10719,
+        11129,
+        11540
+      ]
+    },
+    {
+      "width": 600,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        399,
+        399,
+        399
+      ],
+      "cards": [
+        284,
+        284,
+        284,
+        284,
+        263
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        8929,
+        9342,
+        9755
+      ]
+    },
+    {
+      "width": 760,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        399,
+        399,
+        399
+      ],
+      "cards": [
+        284,
+        284,
+        284,
+        284,
+        263
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        8367,
+        8780,
+        9193
+      ]
+    },
+    {
+      "width": 820,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        272,
+        253,
+        253
+      ],
+      "cards": [
+        286,
+        286,
+        286,
+        286,
+        286
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        7313,
+        7584,
+        7855
+      ]
+    },
+    {
+      "width": 1000,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        253,
+        253,
+        253
+      ],
+      "cards": [
+        286,
+        286,
+        286,
+        286,
+        286
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        6923,
+        7194,
+        7465
+      ]
+    },
+    {
+      "width": 1024,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        506,
+        506,
+        506
+      ],
+      "cards": [
+        286,
+        286,
+        286,
+        286,
+        286
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        5741,
+        5741,
+        5741
+      ]
+    },
+    {
+      "width": 1280,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        449,
+        449,
+        449
+      ],
+      "cards": [
+        308,
+        308,
+        308,
+        308,
+        308
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        5467,
+        5467,
+        5467
+      ]
+    },
+    {
+      "width": 1440,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        437,
+        437,
+        437
+      ],
+      "cards": [
+        308,
+        308,
+        308,
+        308,
+        308
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        5498,
+        5498,
+        5498
+      ]
+    },
+    {
+      "width": 2560,
+      "overflow": [],
+      "header_alignment": 0,
+      "plans": [
+        430,
+        430,
+        430
+      ],
+      "cards": [
+        286,
+        286,
+        286,
+        286,
+        286
+      ],
+      "buttonHeights": [
+        46,
+        46,
+        46
+      ],
+      "buttonBottoms": [
+        -316,
+        -316,
+        -316
+      ]
+    }
+  ],
+  "errors": [],
+  "checks": "User-supplied revised indicative USD rates, pricing cards, five illustrated comparison cards with seven native details factors; no table; original unaffected sections and schema preserved; all five solution tabs at 13 widths; no overflow; header alignment; simulated CTA actions; FAQ groups; JSX parsing and transpilation via preview renderer; CSS parse."
+}

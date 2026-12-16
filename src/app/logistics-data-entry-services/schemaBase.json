@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/logistics-data-entry-services#webpage",
+      "url": "https://www.computyne.com/logistics-data-entry-services",
+      "name": "Outsourced Logistics Data Entry Services for Supply Chain Control",
+      "description": "Computyne provides logistics data entry services for carriers, freight forwarders, third-party logistics providers and supply chain teams that need accurate order, inventory, shipment and freight billing records in their operating systems. We capture, standardise and validate records against agreed rules, helping reduce rework and maintain reliable information across logistics and finance.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/logistics-data-entry-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/logistics-data-entry-services#service",
+      "name": "Logistics Data Entry Services",
+      "url": "https://www.computyne.com/logistics-data-entry-services",
+      "serviceType": "Logistics data entry services",
+      "description": "Computyne provides logistics data entry services for carriers, freight forwarders, third-party logistics providers and supply chain teams that need accurate order, inventory, shipment and freight billing records in their operating systems. We capture, standardise and validate records against agreed rules, helping reduce rework and maintain reliable information across logistics and finance.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+Current refinement QA
+320px: 8 service panels switched and checked
+360px: 8 service panels switched and checked
+390px: 8 service panels switched and checked
+414px: 8 service panels switched and checked
+480px: 8 service panels switched and checked
+600px: 8 service panels switched and checked
+768px: 8 service panels switched and checked
+820px: 8 service panels switched and checked
+1024px: 8 service panels switched and checked
+1280px: 8 service panels switched and checked
+1440px: 8 service panels switched and checked
+1920px: 8 service panels switched and checked
+2560px: 8 service panels switched and checked
+All tested solution panels: zero page overflow or internal artwork overflow reported.
+No preview JS page errors.
+All route JS/JSX parsed with TypeScript; CSS parsed with PostCSS.
+Exact preview text, link targets and script bodies preserved; original JSON and public assets byte-identical.
+Artwork heights at 1440px: [300, 300, 300, 300, 300, 300, 300, 300] -> [213, 213, 213, 213, 213, 213, 213, 213]
+Production build and live form submissions not tested.
+
+React key hotfix: 8/8 panel roots have unique static keys. Route JSX parsed and transpiled without errors. Service titles, individual flow labels and FAQ titles checked for uniqueness. No other page source changes. Full Next.js runtime not tested.
+
+
+FINAL BRAND ALIGNMENT CHECKS
+320px: page, overview ordering, header alignment and 8 service tabs checked
+360px: page, overview ordering, header alignment and 8 service tabs checked
+390px: page, overview ordering, header alignment and 8 service tabs checked
+414px: page, overview ordering, header alignment and 8 service tabs checked
+480px: page, overview ordering, header alignment and 8 service tabs checked
+600px: page, overview ordering, header alignment and 8 service tabs checked
+768px: page, overview ordering, header alignment and 8 service tabs checked
+820px: page, overview ordering, header alignment and 8 service tabs checked
+1024px: page, overview ordering, header alignment and 8 service tabs checked
+1280px: page, overview ordering, header alignment and 8 service tabs checked
+1440px: page, overview ordering, header alignment and 8 service tabs checked
+1920px: page, overview ordering, header alignment and 8 service tabs checked
+2560px: page, overview ordering, header alignment and 8 service tabs checked
+No horizontal overflow or preview page errors. Header/section alignment and desktop/mobile overview ordering verified. 4 FAQ category tabs and 2 contextual CTA actions tested in preview. All route JSX parsed/transpiled, CSS parsed, and 8 service panel keys verified. Production Next.js runtime and real form submission not tested.

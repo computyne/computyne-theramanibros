@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-graphic-designers#service",
+      "name": "Hire Dedicated Graphic Designers and Image Editors",
+      "serviceType": "Managed graphic design and image editing staffing",
+      "url": "https://www.computyne.com/hire-graphic-designers",
+      "description": "Computyne helps businesses hire dedicated graphic designers and image editors from India to produce brand-consistent marketing materials, digital creatives, eCommerce product images, packaging and print-ready artwork. Our managed specialists work within your brand guidelines and creative workflows, helping reduce production bottlenecks and extend your design capacity.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.computyne.com/hire-graphic-designers#offer-catalog"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.computyne.com/hire-graphic-designers#offer-catalog",
+      "name": "Graphic design and image editing service categories",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Brand Identity and Logo Design",
+            "description": "Build a recognisable visual system and maintain it across customer-facing and internal materials."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Social Media and Digital Ad Creatives",
+            "description": "Keep campaign production aligned with your creative brief, channel specifications and brand guidelines."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "eCommerce Image Editing and Product Photography Editing",
+            "description": "Prepare consistent product visuals in batches, following the specifications for each marketplace and storefront."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Marketing Collateral and Print Design",
+            "description": "Extend creative capacity for sales materials, campaigns, events and publications across print and digital formats."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Infographic and Data Visualisation Design",
+            "description": "Translate approved figures, research and complex ideas into clear visual explanations."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Photo Editing and Image Retouching",
+            "description": "Handle commercial, editorial, property and event photography according to the agreed style and editing brief."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Packaging and Product Graphics",
+            "description": "Develop packaging artwork for retail and digital presentation, with client-approved content and technical specifications."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Preflight and Prepress Services",
+            "description": "Check print production files before release to help reduce preventable production errors and rework."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -24,6 +24,8 @@
     ],
     "baseUrl": ".",
     "paths": {
+      "@/libs/blogContent": ["./src/libs/articleContent.js"],
+      "@/libs/blogSeo": ["./src/libs/articleSeo.js"],
       "@/*": ["./src/*"]
     }
   },

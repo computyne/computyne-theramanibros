@@ -1,0 +1,179 @@
+{
+  "slug": "image-annotation-services",
+  "label": "Image Annotation Services capabilities",
+  "breadcrumb": "Image Annotation Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CVAT",
+      "Labelbox",
+      "COCO",
+      "YOLO"
+    ],
+    [
+      "Pixel masks",
+      "class palette",
+      "COCO"
+    ],
+    [
+      "Cuboid coordinates",
+      "camera views",
+      "spatial metadata"
+    ],
+    [
+      "Polygon vertices",
+      "polyline geometry",
+      "CVAT"
+    ],
+    [
+      "Skeleton definitions",
+      "visibility flags",
+      "keypoints"
+    ]
+  ],
+  "outputs": [
+    "Annotation scope and task definition",
+    "Calibrated guidelines and class map",
+    "Pilot dataset and QA findings",
+    "Reviewed production batches",
+    "Dataset handover and quality report"
+  ],
+  "outputDetails": [
+    "Approved task boundaries, sample requirements, annotation units and visual classes, shape types, visible extent, background classes, keypoint order and occlusion conventions.",
+    "Versioned labeling instructions, example library, assigned access permissions and treatment of unclear boundaries, missed objects, occluded landmarks and insufficient depth evidence.",
+    "Reviewed sample records, acceptance results, documented rule decisions and test export in COCO, YOLO, CVAT-native or other agreed geometry-compatible exports.",
+    "Reviewed boxes, masks, polygons, cuboids or landmark records with class maps, with pending items and review decisions.",
+    "Batch totals, accepted and pending counts, agreed quality measures, class versions and export manifest; future scope for new classes, camera changes and difficult visual examples."
+  ],
+  "processCta": [
+    "Plan your image annotation project",
+    "Share redacted images, object classes, required annotation shapes, occlusion rules, target format and approximate objects per image. We can help assess the pilot, reviewer coverage and delivery options.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Annotation quality and review",
+    "Data security and governance"
+  ],
+  "qualityOutcomes": [
+    "Accepted labels, review decisions and unresolved exceptions.",
+    "Approved access, tool permissions and escalation."
+  ],
+  "ownership": [
+    "Agreed image annotation production, calibration, review and reporting.",
+    "Data rights, ontology approval, model evaluation and deployment decisions."
+  ],
+  "qualityIntro": "Quality is defined by the intended task and acceptance rules. Agree geometry overlap or boundary review, missed-object checks, class consistency and reviewer acceptance and information-handling requirements before production; model performance remains a separate engineering responsibility.",
+  "faqTitle": "Image Annotation Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "science",
+      "Annotation methods"
+    ],
+    [
+      "review",
+      "Quality and review"
+    ],
+    [
+      "lock",
+      "Data security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "image_annotation_services_solution_view",
+    "image_annotation_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing image annotation",
+  "processTitle": "How we deliver image annotation",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "imageann",
+    "title": "Computer vision annotation studio",
+    "sources": [
+      [
+        "document",
+        "Raw images"
+      ],
+      [
+        "entry",
+        "Class map"
+      ],
+      [
+        "science",
+        "Geometry rules"
+      ]
+    ],
+    "stages": [
+      "Locate objects",
+      "Trace regions",
+      "Review"
+    ],
+    "output": "Boxes, masks and keypoints",
+    "metrics": [
+      "Class IDs",
+      "Boundary fit",
+      "Export check"
+    ],
+    "overview": "Image geometry acceptance",
+    "columns": [
+      "Object",
+      "Geometry",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Package 01",
+        "Bounding box",
+        "Checked"
+      ],
+      [
+        "Surface 03",
+        "Polygon mask",
+        "Checked"
+      ],
+      [
+        "Hidden edge",
+        "Occlusion",
+        "Review"
+      ]
+    ],
+    "note": "Geometry and visibility follow the approved annotation convention."
+  },
+  "whyIntro": "Outsourcing image annotation is about more than increasing label volume. Computyne combines managed production, task-specific review and controlled handover so your team can focus on building and evaluating models.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Computer vision labels encode both what an object is and where it is. Missing objects, incompatible boundaries and inconsistent image classes can make a dataset unsuitable even when every file has an annotation.",
+  "challengeImpact": [
+    "Repeated geometry corrections and inconsistent detection targets.",
+    "Missed instances and evaluation gaps in challenging scenes.",
+    "Additional engineering effort and delayed training-data readiness."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource image annotation",
+    "items": [
+      "Your computer vision model needs reviewed boxes, masks, polygons or landmarks.",
+      "Image volume or geometry complexity is creating a labeling backlog.",
+      "You need consistent class mapping and a compatible export format."
+    ],
+    "brief": "Share redacted images, object classes, required annotation shapes, occlusion rules, target format and approximate objects per image."
+  },
+  "challengeTitle": "Why inconsistent visual labels create expensive model rework"
+}

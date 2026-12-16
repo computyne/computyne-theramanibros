@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/real-estate#webpage",
+      "url": "https://www.computyne.com/real-estate",
+      "name": "Real Estate Data Management & Outsourcing | Computyne",
+      "description": "Outsource real estate data management, property research and listing updates. Get checked property records and document support for your portfolio.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/real-estate#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/real-estate#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is real estate back-office outsourcing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Real estate back-office outsourcing covers agreed administrative and data tasks such as property research, listing updates, document digitization and database maintenance. It gives agents, property managers and investment teams additional operating capacity without shifting their professional, financial or legal decisions to the outsourcing provider."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Computyne support commercial and residential properties?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, projects can be scoped for residential listings, commercial spaces, developments and mixed portfolios. The required fields vary by property type. For example, commercial records may need floor area, lease terms and occupancy information, while residential listings may emphasize unit attributes, media and availability."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you update multiple listing platforms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can prepare and maintain listing data in approved portals or deliver files for your team to upload. We agree channel-specific requirements, permissions and the authoritative source for each attribute. Publication and listing changes requiring broker approval remain with your authorized users."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you match property records across databases?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use the agreed identifiers, such as full addresses, unit details, parcel references and source record IDs. The combination depends on the market and available evidence. Potential matches that cannot be resolved reliably are flagged, rather than merged automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you assist with appraisal reports and lease records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, our scope can include report transcription, document indexing, comparable record preparation and approved lease-field extraction. Qualified professionals retain responsibility for appraisals, legal interpretation, contract approval and other regulated judgments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect tenant and property documents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before work starts, we agree authorized access, confidentiality, transfer and retention requirements. Only information necessary for the assignment should be shared. Where sensitive personal or financial information is involved, we review additional contractual and legal requirements with your team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you maintain current property information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree the refresh frequency and the relevant change events, then record when information was observed or updated. Changes in price, status or availability are captured according to source permissions. Missing or conflicting values are returned for review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What deliverables will we receive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typical outputs include structured property tables, approved system updates, indexed documents, source references, exception registers and agreed progress or quality reports. We define the fields, file format and review process in advance so the data can be used in your existing workflow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does property outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on volume, property types, source access, the amount of research and verification, processing complexity and how frequently records must be updated. Share a representative sample and your expected outputs for a scoped quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a small property data project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, a scoped sample or defined batch can help evaluate matching rules, source availability, output formats and review effort before committing to recurring work. Agree the sample size, commercial terms and acceptance criteria before sharing production information."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/real-estate#service",
+      "name": "Real Estate Data Management & Property Outsourcing Services",
+      "serviceType": "Real Estate Data Management & Property Outsourcing Services",
+      "url": "https://www.computyne.com/real-estate",
+      "description": "Outsource real estate data management, property research and listing updates. Get checked property records and document support for your portfolio.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/real-estate#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Real Estate solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Real Estate Data Management",
+              "description": "Bring property, asset and portfolio data together under agreed identifiers and consistent field definitions. Maintain reusable records with clear ownership, approved update rules and access permissions so your leasing, investment and operations teams work from compatible information.",
+              "url": "https://www.computyne.com/data-management-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Data Entry & Processing",
+              "description": "Capture property attributes from listing forms, inspection documents, floor plans and existing reports. Map values to the required system fields and flag unreadable, ambiguous or unsupported information instead of introducing assumptions.",
+              "url": "https://www.computyne.com/data-entry-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Digital Document & Lease Management",
+              "description": "Convert lease packages and property files into searchable, consistently indexed records. Preserve original documents, document versions and key dates so authorized users can retrieve the right information without replacing their legal or approval processes.",
+              "url": "https://www.computyne.com/document-digitization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Data Collection",
+              "description": "Build research datasets from agreed public, licensed or supplied sources. Define property coverage, observation dates and the distinction between listing information and completed transactions; report gaps when a source does not support a requested field.",
+              "url": "https://www.computyne.com/property-data-collection-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Appraisal & Valuation Data Entry",
+              "description": "Support qualified valuation professionals by organizing comparable-sale records, appraisal templates and supporting documentation. Capture supplied valuation inputs without making independent valuation conclusions or changing the appraiser’s judgments.",
+              "url": "https://www.computyne.com/appraisal-data-entry-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Real Estate Property Listing Management",
+              "description": "Prepare and maintain property listings using your approved descriptions, media and platform rules. Track channel-specific requirements, review availability and metadata, and return exceptions for the broker or listing owner to approve.",
+              "url": "https://www.computyne.com/real-estate-property-listing-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/real-estate#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.computyne.com/#industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Real Estate",
+          "item": "https://www.computyne.com/real-estate"
+        }
+      ]
+    }
+  ]
+}

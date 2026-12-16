@@ -1,0 +1,108 @@
+.stories {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: white;
+  background: #0a2538;
+  scroll-margin-top: 95px;
+  touch-action: pan-y pinch-zoom;
+}
+.scene { position: absolute; z-index: -1; inset: 0 0 0 48%; }
+.scene img { object-fit: cover; object-position: 73% center; opacity: 0; }
+.scene img[data-active=true] { opacity: 1; }
+.scene::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg,#0a2538 0%,#0a2538eb 13%,#0a253845 53%,transparent 85%),
+    linear-gradient(0deg,#09253966,transparent 50%);
+}
+.feature {
+  --site-h2-size: var(--site-label-size);
+  --offset: clamp(56px,4.5vw,76px);
+  width: min(59%,880px);
+  position: relative;
+  padding-left: var(--offset);
+}
+.feature h2 span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-transform: uppercase;
+  color: #a5e5dd;
+  letter-spacing: .12em;
+  line-height: 1.5;
+  margin-bottom: 21px;
+}
+.feature h2 span::before { content: ""; width: 24px; height: 2px; background: #ff9356; }
+.mark { color: #ff9962; position: absolute; left: 0; top: 40px; width: calc(var(--offset) * .68); }
+.quotes { display: grid; }
+.quotes figure { grid-area: 1/1; display: flex; flex-direction: column; gap: 28px; margin: 0; }
+.quotes figure[aria-hidden=true] { visibility: hidden; }
+.quotes figure blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 500 clamp(22px,1.72vw,30px)/1.49 var(--site-body-font);
+  color: white;
+  letter-spacing: -.018em;
+  text-wrap: pretty;
+}
+.quotes blockquote::before, .quotes blockquote::after { content: none; }
+.quotes figcaption { display: flex; align-items: center; gap: 14px; margin-top: auto; }
+.quotes figcaption strong { display: block; font-size: 17px; line-height: 1.4; color: white; }
+.quotes figcaption div span { display: block; font-size: 14px; line-height: 1.5; color: #c0d9df; margin-top: 3px; }
+.avatar {
+  flex: none;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  color: #113c44;
+  background: #bceae2;
+  border-radius: 50%;
+  font-weight: 700;
+}
+.controls, .progress { display: flex; align-items: center; }
+.controls { margin-top: 30px; gap: 11px; font-size: 14px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.controls button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  padding: 0;
+  background: none;
+  color: white;
+  cursor: pointer;
+}
+.controls > button { border: 1px solid #83a6b0; border-radius: 50%; }
+.controls > button:is(:hover,:focus-visible) { background: #bceae2; color: #113747; }
+.controls > button + span { margin-left: 16px; }
+.controls > span:last-child { color: #a1bfc9; }
+.progress button::before { content: ""; background: #698796; width: calc(100% - 4px); height: 3px; border-radius: 3px; }
+.progress button:hover::before { background: #bceae2; }
+.progress button[aria-pressed=true]::before { background: #ff9764; }
+@media (prefers-reduced-motion: no-preference) {
+  .quotes figure[aria-hidden=false] { animation: reveal .26s ease-out; }
+  .scene img { transition: opacity .42s; }
+  .controls button { transition: color .2s, background-color .2s; }
+}
+@keyframes reveal { from { opacity: 0; transform: translateY(5px); } }
+@media (max-width: 1100px) {
+  .feature { width: 64%; }
+  .scene::after { background: linear-gradient(90deg,#0a2538 3%,#0a2538ca 30%,transparent 95%); }
+}
+@media (max-width: 760px) {
+  .feature { width: 100%; padding: 0; }
+  .scene { inset: 0 0 auto 0; height: 270px; }
+  .scene::after { background: linear-gradient(0deg,#0a2538 4%,#0a25385c 77%),linear-gradient(90deg,#0a2538be,transparent); }
+  .mark { position: static; display: block; margin: 58px 0 13px; width: 36px; }
+  .quotes figure blockquote { font-size: clamp(19px,4.5vw,23px); }
+  .quotes figure { gap: 22px; }
+  .controls { gap: 9px; margin-top: 23px; }
+  .controls > button + span { margin-left: 4px; }
+  .progress { flex: 1; max-width: 138px; }
+  .progress button { flex: 1; min-width: 0; }
+}

@@ -1,0 +1,296 @@
+@import "./listing-design.css";
+
+/* Keep inline copy clear of pasted highlights. Icons, controls and diagrams
+   have their own surfaces and are outside this text reset. */
+:is(
+  :is(p, h1, h2, h3, h4, h5, h6, li, dt, dd, blockquote, figcaption, summary, td, th) :is(span, mark),
+  span:is([style*="background" i], .highlight, .text-highlight, [class*="textHighlight" i])
+):not(:where(
+  :empty, [aria-hidden="true"], [aria-hidden="true"] *, [role="img"] *,
+  button *, [role="button"] *, [class*="stepNum" i], :has(svg, img, i:empty)
+)) {
+  background: none !important;
+}
+
+/* The legacy line animation normally paints its glyphs with a gradient. */
+span.line:not(:empty) {
+  color: inherit;
+}
+
+/* The root layout loads Mona Sans once for all routes, including menus and forms. */
+:root {
+  --site-body-font: var(--tj-ff-body, "Mona Sans"), system-ui, sans-serif;
+  --site-heading-font: var(--site-body-font);
+  --tj-ff-heading: var(--site-heading-font);
+  --site-container: min(85%, 1440px);
+  --site-section-space: clamp(50px, 4.5vw, 72px);
+  --site-content-gap: 32px;
+  --site-title: clamp(34px, 3.65vw, 61px);
+  --site-section-title: clamp(28px, 2.65vw, 41px);
+  --site-subheading: 20px;
+  --site-body-size: 17px;
+  --site-compact-size: 15px;
+  --site-label-size: 12px;
+  --site-body-leading: 1.7;
+  --site-intro-size: clamp(16px, 1.25vw, 20px);
+}
+
+@media (max-width: 1000px) {
+  :root { --site-container: 90%; --site-section-space: 56px; --site-title: clamp(34px, 4.8vw, 48px); }
+}
+@media (max-width: 760px) {
+  :root {
+    --site-container: calc(100% - 36px);
+    --site-section-space: 46px;
+    --site-content-gap: 24px;
+    --site-body-size: 16px;
+    --site-title: clamp(31px, 7.2vw, 42px);
+    --site-section-title: clamp(27px, 4.5vw, 34px);
+  }
+}
+@media (max-width: 520px) {
+  :root { --site-container: calc(100% - 32px); --site-section-title: 28px; }
+}
+
+body, button, input, select, textarea, optgroup, option {
+  font-family: var(--site-body-font);
+}
+
+body :is(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--site-heading-font);
+}
+
+@media screen {
+  /* Legacy templates use !important at several breakpoints. A named layer
+     keeps the shared heading scale ahead of those unlayered rules. */
+  @layer site-headings {
+    :where(main, .automation-stack-page) :is(h1,h2,h3,h4,h5,h6) {
+      font-family: var(--site-heading-font) !important;
+    }
+    :where(main, .automation-stack-page) h1 {
+      font-size: var(--site-title) !important;
+      font-weight: 700 !important;
+      line-height: 1.09 !important;
+      letter-spacing: -.045em !important;
+    }
+
+    /* Keep type inside diagrams at its designed size. */
+    :is(main, .automation-stack-page) :is(h2,h3,h4):not(:where(figure *, [aria-hidden="true"] *)) {
+      font-weight: 700 !important;
+    }
+    :is(main, .automation-stack-page) h2:not(:where(figure *, [aria-hidden="true"] *)) {
+      font-size: var(--site-h2-size, var(--site-section-title)) !important;
+      line-height: 1.22 !important;
+      letter-spacing: -.035em !important;
+    }
+    :is(main, .automation-stack-page) h3:not(:where(figure *, [aria-hidden="true"] *)) {
+      font-size: var(--site-subheading) !important;
+      line-height: 1.35 !important;
+      letter-spacing: -.025em !important;
+    }
+    :is(main, .automation-stack-page) h4:not(:where(figure *, [aria-hidden="true"] *)) {
+      font-size: 16px !important;
+      line-height: 1.4 !important;
+    }
+  }
+  :where(main, .automation-stack-page) :is(aside, form, .bl-share, .bl-insightCard, .cs-card) {
+    --site-h2-size: var(--site-subheading);
+  }
+  :is(main, .automation-stack-page) :is(article,section,header) p:not(:where(figure *, [aria-hidden="true"] *, form *, [role="status"], [data-quote-target] *)) {
+    font-family: var(--site-body-font) !important;
+    font-size: var(--site-copy-size, var(--site-body-size)) !important;
+    line-height: var(--site-copy-leading, var(--site-body-leading)) !important;
+  }
+  main :is(.bl-rich,.cs-rich) li { font-size: var(--site-copy-size, var(--site-body-size)); line-height: var(--site-body-leading); }
+  main :is([data-cp-tagline], p[class*="tagline" i], .bl-articleTitle > p, .bl-libraryIntro > p, .cs-heroText > p, [data-home-intro]) {
+    --site-copy-size: var(--site-intro-size);
+  }
+
+  /* The transparent header reads its contrast and gutters from the hero. */
+  main.automation-stack-page .hero-section {
+    box-shadow: inset 0 145px 120px -85px #092637;
+  }
+  main.automation-stack-page .hero-section h1.page-title { color: #fff; }
+  main.automation-stack-page > section > .container { padding-inline: 0; }
+  main.automation-stack-page > section > .container,
+  main.cs-page > .cs-container,
+  main.cs-page :is(section > .cs-container, .cs-sectionNav, .bl-container),
+  main.cs-page.bl-shell .bl-article .bl-articleLayout,
+  main.cs-page :where([data-quote-target]) > div,
+  main > #home-quote[data-quote-target] > div,
+  main :is(#home-quote[data-quote-target]:has(h1), section[aria-labelledby="questions-heading"]) > div,
+  main > [data-quote-target]:has(> div > #contact-form-3) > div,
+  body .cs-footCta > .cs-footCtaBox {
+    box-sizing: border-box;
+    width: var(--site-container) !important;
+    max-width: none !important;
+    margin-inline: auto;
+  }
+  :is(#home-quote, #get-a-quote)[data-quote-target] :is(#quote-request, #contact-form-3) {
+    scroll-margin-top: 105px;
+  }
+
+  /* Blog and case study listings share a transparent final row in the hero.
+     Subgrid lets wrapped credentials set the height of that row. */
+  main.cs-page :is(.bl-page:has(> .bl-libraryHero), .cs-heroWrap:has(> .cs-trust)) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto;
+  }
+  main.cs-page :is(.bl-page > .bl-libraryHero, .cs-heroWrap > .cs-hero) {
+    display: grid;
+    grid-area: 1 / 1 / 3 / 2;
+    grid-template-rows: subgrid;
+    padding-bottom: 0;
+  }
+  main.cs-page :is(.bl-libraryHero > .bl-container, .cs-hero > .cs-container) {
+    grid-row: 1;
+    margin-bottom: clamp(30px, 3.6vw, 64px);
+  }
+  main.cs-page :is(.bl-page > .bl-trustStrip, .cs-heroWrap > .cs-trust) {
+    grid-area: 2 / 1;
+    z-index: 1;
+    background: transparent;
+    border: 0;
+    padding: 0;
+  }
+  main.cs-page :is(.bl-trustStrip, .cs-trust) > :is(.bl-trustItems, .cs-trustItems) {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 16px 12px;
+    align-items: stretch;
+    width: var(--site-container);
+    max-width: none;
+    margin-inline: auto;
+    padding: 22px 0;
+  }
+  main.cs-page :is(.bl-trustStrip, .cs-trust) :is(.bl-trustItems, .cs-trustItems) > span {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 7px;
+    padding: 5px 0 5px clamp(9px, .8vw, 14px);
+    border: 0;
+    border-left: 2px solid #558a86;
+    color: #fff;
+    text-align: left;
+    font-size: clamp(14px, 1.04vw, 18px);
+    line-height: 1.4;
+    font-weight: 650;
+    text-shadow: 0 1px 10px #061923b3;
+  }
+  main.cs-page .bl-trustItems span i {
+    display: inline;
+    background: none;
+    width: auto;
+    height: auto;
+    color: inherit;
+  }
+  @media (max-width: 1240px) {
+    main.cs-page :is(.bl-trustStrip, .cs-trust) > :is(.bl-trustItems, .cs-trustItems) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 760px) {
+    main.cs-page :is(.bl-trustStrip, .cs-trust) > :is(.bl-trustItems, .cs-trustItems) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 13px 8px;
+      padding-block: 18px;
+    }
+    main.cs-page :is(.bl-trustStrip, .cs-trust) :is(.bl-trustItems, .cs-trustItems) > span {
+      font-size: clamp(12px, 3.75vw, 14px);
+      padding-left: 6px;
+      gap: 5px;
+    }
+  }
+  @supports not (grid-template-rows: subgrid) {
+    main.cs-page :is(.bl-page > .bl-libraryHero, .cs-heroWrap > .cs-hero) { padding-bottom: 84px; }
+    @media (max-width: 1240px) {
+      main.cs-page :is(.bl-page > .bl-libraryHero, .cs-heroWrap > .cs-hero) { padding-bottom: 136px; }
+    }
+    @media (max-width: 760px) {
+      main.cs-page :is(.bl-page > .bl-libraryHero, .cs-heroWrap > .cs-hero) { padding-bottom: 214px; }
+    }
+  }
+}
+
+/* Align full-width content bands. Hero scenes, in-article blocks and
+   compact calls to action keep their own internal spacing. */
+@media screen {
+  body main[data-cp-route] section[data-cp-section],
+  body main :is(section[data-cp-section], section[data-hire-section]:not([data-hire-section="hero"], [data-hire-section="contact"]), [data-quote-target]:not(:has(h1))),
+  body main[data-home-page] > section:has(h2):not(:has(h1)),
+  body main.cs-listing :is(#cases, #faq),
+  body main.cs-page :is(.bl-library, .cs-related, .post-related),
+  body main section[aria-labelledby="questions-heading"],
+  body main.automation-stack-page > section.section-gap-y:not(.hero-section) {
+    padding-block: var(--site-section-space) !important;
+  }
+  body main :is(section[data-cp-section], section[data-hire-section]) > div > [data-cp-heading] {
+    margin-bottom: var(--site-content-gap) !important;
+  }
+}
+
+/* Shared page rhythm. */
+@media screen {
+  main:not(.cs-page) :is([data-quote-target] > div:first-child, [data-cp-wrap]) {
+    box-sizing: border-box;
+    width: var(--site-container) !important;
+    max-width: none !important;
+    margin-inline: auto !important;
+  }
+
+  /* The form already owns its padding and full-width background. */
+  main[data-cp-route] > section[data-hire-section="contact"] {
+    margin: 0;
+    padding: 0;
+  }
+
+  main:not(.cs-page) :is([data-cp-heading], [data-hire-section] header, [data-quote-target]) h2 {
+    text-wrap: balance;
+  }
+  main:not(.cs-page) :is(h1, h2, h3, p, dd, a, button, summary) {
+    overflow-wrap: break-word;
+  }
+  main:not(.cs-page) :is([data-cp-section], [data-hire-section], [data-quote-target]) {
+    scroll-margin-top: 104px;
+  }
+  main:not(.cs-page) :where(article, aside, [data-quote-target] form),
+  main.cs-page :where(.bl-insightCard, .cs-card) {
+    --site-copy-size: var(--site-compact-size);
+  }
+}
+
+@media screen and (max-width: 760px) {
+  main [data-quote-target] :is(input:not([type="radio"]), textarea, select) {
+    font-size: 16px;
+  }
+}
+
+@media screen {
+  main [data-cp-heading] span:has(+ h2),
+  main[data-cp-route] header span:has(+ h2),
+  main:not(.cs-page) [data-quote-target] span:has(+ :is(h2,h3)) {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: var(--site-label-size);
+    line-height: 1.5;
+    font-weight: 750;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+  }
+  main [data-cp-heading] span:has(+ h2)::before,
+  main[data-cp-route] header span:has(+ h2)::before,
+  main:not(.cs-page) [data-quote-target] span:has(+ :is(h2,h3))::before {
+    content: "";
+    flex: 0 0 24px;
+    height: 2px;
+    background: #ed8951;
+    margin: 0;
+  }
+  main:not(.cs-page) [data-quote-target] span:has(+ h2) > i {
+    display: none;
+  }
+}

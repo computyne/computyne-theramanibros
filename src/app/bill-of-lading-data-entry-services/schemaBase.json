@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#webpage",
+      "url": "https://www.computyne.com/bill-of-lading-data-entry-services",
+      "name": "Outsourced Bill of Lading Data Entry Services for Freight Teams",
+      "description": "Computyne provides bill of lading data entry services for freight forwarders, carriers and third-party logistics providers that need consistent shipment records for transport management, freight billing and documentation workflows. We capture and validate BOL information against agreed rules, helping your teams reduce rework and maintain reliable shipment data.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#service",
+      "url": "https://www.computyne.com/bill-of-lading-data-entry-services",
+      "name": "Bill of Lading Data Entry Services",
+      "serviceType": "Bill of Lading Data Entry Services",
+      "description": "Computyne provides bill of lading data entry services for freight forwarders, carriers and third-party logistics providers, capturing and validating shipment information against agreed requirements.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

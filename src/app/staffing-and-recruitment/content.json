@@ -1,0 +1,563 @@
+{
+  "hero": {
+    "title": "Staffing & Recruitment Back-Office Outsourcing Services",
+    "tagline": "More recruiter time. Better organized candidate records.",
+    "description": "Give recruiters more time to engage candidates and clients. Computyne supports staffing and recruitment businesses with resume formatting, candidate data preparation, research and ATS record maintenance. Work with managed resources that follow your templates, data permissions and review procedures without taking hiring decisions away from your team.",
+    "actions": [
+      "Get a Custom Quote",
+      "Discuss Your Requirements"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "Managed delivery",
+      "Defined scope and accountability"
+    ],
+    [
+      "Quality review",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled access",
+      "Approved systems and permissions"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing support"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Reliable operational support behind the recruitment lifecycle"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Practical recruitment back-office and candidate data support"
+    ],
+    "industries": [
+      "Industry coverage",
+      "Who we support across staffing and recruitment"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-controlled delivery with clear approval ownership"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right support model for recruitment back-office operations"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Managed outsourcing, internal operations or specialist tools?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Relevant projects and published results"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for recruitment back-office operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about recruitment back-office operations"
+    ]
+  },
+  "overview": [
+    "Recruitment back-office outsourcing gives staffing agencies and talent teams additional capacity for the administrative work behind candidate submissions, search projects and recruitment systems. Computyne formats CVs in your client templates, extracts candidate details, organises source records and checks the data. A managed engagement helps recruiters reduce repetitive document preparation and database updates while retaining ownership of candidate relationships and placements.",
+    "Recruitment information arrives in different file formats, layouts and sources. A candidate may have multiple versions of a resume, inconsistent contact details or incomplete employment information. Our approach is to define required fields, retain the original source, preserve supplied qualifications and distinguish unresolved information from confirmed records. An ATS-ready document should be both readable and faithful to the candidate's information. Research and contact-data collection must use permitted sources and purposes; no fabricated qualifications, unsupported screening claims or automated hiring judgments are introduced into the workflow.",
+    "Work can be scoped for bulk resume formatting, candidate database cleanup, a defined research assignment or ongoing administrative support. We agree the recruitment team's templates, target application, source permissions, required checks and delivery expectations before processing. We confirm any additional administrative tasks with you before work begins. Your recruiters retain candidate assessment, client submission approval, consent management and hiring decisions."
+  ],
+  "challenges": [
+    [
+      "Inconsistent resume formats and submission delays",
+      "Candidates submit PDFs, Word files, scans and documents with different structures. Recruiters may have to reformat each resume or copy information into a client template before it can be presented.",
+      "document"
+    ],
+    [
+      "Fragmented candidate data across sources",
+      "Different resume versions, applications and ATS records can contain conflicting names, dates or experience details. Duplicate or incomplete profiles make it harder to search the database and review previous interactions.",
+      "team"
+    ],
+    [
+      "Unclear source permissions and data quality",
+      "Recruitment research involves personal information that must be handled for an appropriate purpose and within permitted access. A missing detail should not be guessed or treated as verified; unsupported qualifications can undermine trust.",
+      "lock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Resume & CV Formatting Services",
+      "short": "Resume & CV Formatting Services",
+      "key": "document",
+      "url": "/resume-formatting-services",
+      "link": "Explore related service",
+      "description": "Prepare consistent, recruiter-ready resumes using your approved layout and document rules. Preserve the candidate's supplied qualifications, dates and employment information; format and organize the content without fabricating experience or altering meaning.",
+      "example": "Original resume files and approved templates",
+      "output": "Consistent formatted resumes",
+      "review": "Source fidelity, layout and completeness",
+      "bullets": [
+        "Convert supplied resumes into approved editable formats",
+        "Apply client branding and reusable templates",
+        "Organize headings, skills and experience without inventing content",
+        "Review formatting consistency and required document fields"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Candidate Data Collection & Research",
+      "short": "Candidate Data Collection & Research",
+      "key": "research",
+      "url": "/web-research-services",
+      "link": "Explore related service",
+      "description": "Collect specified candidate or professional information from sources your organization is permitted to use. Follow research criteria, preserve source references and mark unsupported attributes as unresolved so recruiters can make their own assessments.",
+      "example": "Research brief, permitted sources and field requirements",
+      "output": "Source-referenced candidate research records",
+      "review": "Source permission, identity and evidence review",
+      "bullets": [
+        "Identify records matching approved research criteria",
+        "Capture specified professional information and source references",
+        "Organize company and role-related research",
+        "Flag uncertain identities or unavailable details"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Candidate Database & ATS Data Entry",
+      "short": "Candidate Database & ATS Data Entry",
+      "key": "entry",
+      "url": "/data-entry-services",
+      "link": "Explore related service",
+      "description": "Maintain structured candidate records in an approved applicant tracking system (ATS) or delivery file. Map supplied information to required fields, check duplicate candidates and preserve original resume references for subsequent recruiter review.",
+      "example": "Resumes, applications and ATS schema",
+      "output": "Mapped candidate profiles and update log",
+      "review": "Identity, date and required-field checks",
+      "bullets": [
+        "Capture supplied candidate and employment information",
+        "Map skills and profile attributes to approved ATS fields",
+        "Review duplicate candidates and conflicting record versions",
+        "Maintain authorized database updates and source links"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Recruitment Data Quality & Enrichment",
+      "short": "Recruitment Data Quality & Enrichment",
+      "key": "review",
+      "url": "/data-validation-services",
+      "link": "Explore related service",
+      "description": "Review candidate and client records for completeness, format consistency and supported values. Maintain a distinct status for missing or conflicting information and follow approved matching rules before updating a record.",
+      "example": "Candidate and client data, approved references",
+      "output": "Reviewed data and exception register",
+      "review": "Identity, field validity and consent boundaries",
+      "bullets": [
+        "Check required candidate and client fields",
+        "Identify duplicate or inconsistent profiles for review",
+        "Add supported attributes within the permitted purpose",
+        "Record unresolved data and proposed corrections"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Recruitment Administration & Dedicated Support",
+      "short": "Recruitment Administration & Dedicated Support",
+      "key": "team",
+      "url": "/hire-virtual-assistants",
+      "link": "Explore related service",
+      "description": "Scope recurring administrative tasks around your recruiters' approved workflows. Organize submission files, coordinate non-decision-related records and track pending actions. Hiring decisions, sensitive communications and placement commitments remain with authorized personnel.",
+      "example": "Approved recruitment queues and submission instructions",
+      "output": "Organized administrative outputs and work log",
+      "review": "Template, policy and escalation checks",
+      "bullets": [
+        "Prepare candidate submission packages for recruiter review",
+        "Maintain approved recruitment administrative records",
+        "Organize status and pending-action reports",
+        "Coordinate assigned routine tasks under documented instructions"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    }
+  ],
+  "support": [
+    "Need support for your specific staffing & recruitment workflow?",
+    "Share anonymized candidate examples, the approved resume template, ATS fields, permitted sources, consent requirements and review rules.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "More recruiter time for candidate and client engagement",
+      [
+        [
+          "Less repetitive formatting work",
+          ""
+        ],
+        [
+          "More recruiter capacity",
+          ""
+        ],
+        [
+          "More predictable submission preparation",
+          ""
+        ]
+      ]
+    ],
+    [
+      "More dependable and searchable candidate records",
+      [
+        [
+          "Fewer avoidable data corrections",
+          ""
+        ],
+        [
+          "Clearer source history",
+          ""
+        ],
+        [
+          "Better profile search readiness",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Flexible support for fluctuating hiring workloads",
+      [
+        [
+          "Less internal administrative overhead",
+          ""
+        ],
+        [
+          "Capacity matched to campaigns",
+          ""
+        ],
+        [
+          "More transparent processing progress",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed resume and data preparation",
+      "We agree templates, required fields and work queues, then coordinate formatting and approved data capture with quality review."
+    ],
+    [
+      "Source-preserving candidate data workflows",
+      "We maintain original references, match candidate records and flag unsupported or conflicting information for the responsible recruiter."
+    ],
+    [
+      "Scoped recurring or project-based resources",
+      "We agree workloads, approved source access, output requirements and review responsibilities before assigning resources to the queue."
+    ]
+  ],
+  "industries": [
+    [
+      "Staffing & recruitment agencies",
+      "Support resume formatting, candidate profile organization and submission preparation so recruiters can focus on candidate and client relationships.",
+      "",
+      "team"
+    ],
+    [
+      "Executive search firms",
+      "Organize permitted professional research, company intelligence and source-referenced candidate information for consultant review.",
+      "",
+      "research"
+    ],
+    [
+      "Temporary & contract staffing providers",
+      "Maintain high-volume candidate files, approved administrative fields and assignment-related documentation under defined processes.",
+      "",
+      "clock"
+    ],
+    [
+      "Permanent placement agencies",
+      "Prepare consistent candidate profiles and client-specific presentation documents without changing candidate qualifications or recruiter assessments.",
+      "",
+      "brief"
+    ],
+    [
+      "Recruitment process outsourcing providers",
+      "Extend capacity for agreed research, data entry and administrative queues while the RPO partner retains ownership of its client delivery.",
+      "",
+      "handover"
+    ],
+    [
+      "Corporate talent acquisition teams",
+      "Support applicant record maintenance, document organization and approved recruitment administration in internal systems.",
+      "",
+      "entry"
+    ],
+    [
+      "Healthcare & specialist staffing firms",
+      "Prepare candidate files and organize supplied credential information for authorized recruiters; qualification and credentialing decisions remain with specialists.",
+      "",
+      "health"
+    ],
+    [
+      "Job boards & recruitment technology platforms",
+      "Support authorized structured profile preparation, data quality checks and migration-related processing for recruitment applications.",
+      "",
+      "prompt"
+    ]
+  ],
+  "process": [
+    [
+      "Define recruitment scope and permissions",
+      "Agree candidate types, templates, permitted sources, required fields and recruiter approval boundaries."
+    ],
+    [
+      "Map documents and target fields",
+      "Review source resumes, ATS schema, version rules, consent requirements and client presentation standards."
+    ],
+    [
+      "Review a representative sample",
+      "Format and process anonymized candidate examples and check source fidelity and required outputs."
+    ],
+    [
+      "Process the approved queue",
+      "Prepare resumes or candidate records, flag missing information and route unresolved items for recruiter review."
+    ],
+    [
+      "Report progress and refine",
+      "Track completed volume, review findings and pending items; document changes to instructions and handover."
+    ]
+  ],
+  "quality": [
+    [
+      "Preserve candidate information accurately",
+      "Compare names, dates, skills, employment history and qualifications with the original supplied documents. Formatting must not introduce unsupported claims."
+    ],
+    [
+      "Check the correct candidate and version",
+      "Use agreed identifiers and source references before updating records. Potential duplicates and conflicting resume versions require review."
+    ],
+    [
+      "Route decisions to authorized recruiters",
+      "Escalate incomplete information and unclear instructions. Recruiters approve submissions, candidate assessments and all hiring-related decisions."
+    ]
+  ],
+  "security": [
+    [
+      "Permitted sources and processing purpose",
+      "Confirm lawful access, permitted use and any applicable candidate consent or notice requirements before collecting or sharing information."
+    ],
+    [
+      "Protect candidate and client data",
+      "Use approved channels, restricted access and agreed retention and deletion rules. Use anonymized examples for initial scoping."
+    ],
+    [
+      "Keep hiring decisions with your team",
+      "Do not fabricate qualifications, perform unauthorized screening or make automated hiring decisions. Recruiters retain candidate assessment, client approvals and placement commitments."
+    ]
+  ],
+  "pricingIntro": "Choose a defined project, recurring processing arrangement or dedicated managed team. Pricing depends on resume or candidate-record volume, input quality, template complexity, ATS access, research depth, review criteria and delivery schedule. The commercial scope and review responsibilities are agreed before production.",
+  "prices": [
+    [
+      "Defined project",
+      "Custom quote",
+      "Per agreed scope",
+      "Address a backlog or defined staffing & recruitment project with agreed deliverables and acceptance criteria.",
+      [
+        "Defined scope and workload",
+        "Agreed deliverable format",
+        "Review and exception handling"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain recurring work queues for recruitment back-office operations, with defined priorities, reporting and review procedures.",
+      [
+        "Recurring volume and cadence",
+        "Defined processing cutoffs",
+        "Quality and progress reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Dedicated managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Add managed specialist capacity for ongoing staffing & recruitment requirements across agreed workflows.",
+      [
+        "Matched resources",
+        "Defined access and responsibilities",
+        "Agreed quality and escalation rules"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Scoped sample / pilot",
+      "Terms agreed",
+      "Representative sample",
+      "Evaluate a representative staffing & recruitment workload, including difficult examples, before expanding the engagement.",
+      [
+        "Sample acceptance criteria",
+        "Effort and feasibility review",
+        "Agreed scope and commercial terms"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Your quotation is based on resume or candidate-record volume, input quality, template complexity, ATS access, research depth, review criteria and delivery schedule. Share anonymized candidate examples, the approved resume template, ATS fields, permitted sources, consent requirements and review rules. We confirm the review effort and deliverables before proposing commercial terms.",
+  "comparisonIntro": "The best approach to recruitment back-office operations depends on the workload, internal expertise and decision boundaries. Compare the ongoing ownership of tools, processing, quality and review rather than price alone.",
+  "comparison": [
+    [
+      "Computyne managed delivery",
+      "Computyne coordinates the agreed processing queue, assigned resources, quality review and reporting. Your authorized team approves scope, rules and sensitive decisions.",
+      "Recurring work or defined projects requiring capacity and documented review."
+    ],
+    [
+      "In-house operations",
+      "Your organization recruits, trains, allocates work and supervises all processing and quality controls.",
+      "Permanent functions requiring close internal coordination or direct decision authority."
+    ],
+    [
+      "Independent contractors",
+      "Your team normally defines assignments and agrees review, access and coverage terms with each contractor.",
+      "Discrete assignments where internal management capacity is available."
+    ],
+    [
+      "Software-only automation",
+      "Your team owns configuration, input quality, output validation and exception handling unless separately contracted.",
+      "Stable repeatable workflows with established internal support and review."
+    ]
+  ],
+  "caseIntro": "Two recruitment teams needed to prepare candidate profiles faster. One standardised CV layouts and the other automated data collection.",
+  "cases": [
+    [
+      "RECRUITMENT · RESUME FORMATTING",
+      "Resume formatting for a staffing and recruitment company",
+      "Computyne standardized candidate documents and prepared consistent client-ready formats for a UK recruitment company.",
+      [
+        [
+          "60%",
+          "Faster turnaround"
+        ],
+        [
+          "99.5%",
+          "Reported accuracy"
+        ]
+      ],
+      "/case-studies/resume-formatting-services-staffing-recruitment",
+      "document"
+    ],
+    [
+      "Recruitment | Related workflow automation",
+      "Automated resume data collection for a recruitment firm",
+      "Computyne automated candidate-data capture and structured profiles for the client’s applicant tracking workflow.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ]
+  ],
+  "related": [
+    [
+      "List Building Services",
+      "Compile permitted business and professional research records using approved targeting criteria and documented source references.",
+      "/list-building-services",
+      "list"
+    ],
+    [
+      "Data Cleansing Services",
+      "Identify duplicates and correct inconsistent attributes in authorized recruitment and client databases.",
+      "/data-cleansing-services",
+      "cleanse"
+    ],
+    [
+      "Data Extraction Services",
+      "Capture required fields from supplied documents into structured, reviewable records.",
+      "/data-extraction-services",
+      "document"
+    ],
+    [
+      "Data Enrichment Services",
+      "Add supported business or professional attributes to existing records within the agreed purpose and source permissions.",
+      "/data-enrichment-services",
+      "enrichment"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is recruitment back-office outsourcing?",
+      "Recruitment back-office outsourcing covers agreed administrative tasks behind staffing and hiring workflows, such as formatting resumes, organizing candidate records, permitted research and database maintenance. It gives recruiters additional operational capacity without outsourcing their candidate assessment, client relationships or final hiring and placement decisions."
+    ],
+    [
+      "Service scope",
+      "Can you check parsed CVs against the original files?",
+      "Yes. Reviewers compare extracted job titles, dates, qualifications and contact fields with the CV. If the source is unclear, they flag the field for your recruiter. Your team retains hiring decisions."
+    ],
+    [
+      "Service scope",
+      "Can Computyne format resumes using our agency template?",
+      "Yes, Computyne publishes resume formatting services for staffing and recruitment businesses. We can work with approved client layouts and document requirements, preserving supplied candidate information and checking the formatted output. Agree branding, required sections, file formats and approval rules before processing."
+    ],
+    [
+      "Methods & systems",
+      "Can your team update our applicant tracking system?",
+      "ATS record maintenance can be scoped using approved access and defined fields. We review the target application, candidate identifiers, source documents, required attributes and update rules. Duplicate candidates or conflicting information are flagged rather than merged automatically."
+    ],
+    [
+      "Methods & systems",
+      "Can you collect candidate data from professional websites?",
+      "Research may be scoped where the sources, access and processing purpose are permitted. We record the approved fields and source references, do not bypass access restrictions and avoid treating missing information as confirmed. Your organization determines applicable privacy and outreach obligations."
+    ],
+    [
+      "Quality & controls",
+      "Will you change a candidate's qualifications or experience?",
+      "No. Formatting and data preparation should preserve supplied facts and distinguish unsupported information from confirmed records. Any material wording changes or unresolved inconsistencies need the responsible recruiter's approval. The processing team does not invent experience, certifications or employment history."
+    ],
+    [
+      "Quality & controls",
+      "How do you protect confidential candidate and client information?",
+      "Before processing, we agree permitted information, access roles, approved transfer and storage, retention and deletion requirements. Additional contractual and privacy obligations are reviewed with your team. Initial scoping should use anonymized examples rather than live candidate documents."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you support high-volume resume formatting campaigns?",
+      "A managed engagement can be designed for bulk formatting or recurring recruitment administration. We assess source file formats, template variations, expected volume and review requirements, then agree resources and turnaround targets for the actual workload."
+    ],
+    [
+      "Delivery & maintenance",
+      "Do you replace our recruiters or make hiring decisions?",
+      "No. This page focuses on back-office support and related data-processing tasks. Your recruiters retain responsibility for sourcing strategy, candidate assessment, interviews, client relationships, submission approval and hiring decisions. Any additional recruitment service would require a separately confirmed scope."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does recruitment back-office outsourcing cost?",
+      "Pricing depends on resume or record volumes, formatting complexity, ATS and research requirements, quality review and delivery expectations. We can assess a representative sample and propose a project or recurring engagement. Commercial terms are confirmed before production."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample of resumes or candidate records?",
+      "Yes, a scoped anonymized sample can help confirm template requirements, source fidelity, field mapping and processing effort. Agree the evaluation criteria, access rules and commercial terms before sharing live candidate information or scaling to a larger queue."
+    ]
+  ],
+  "seo": {
+    "title": "Staffing & Recruitment Outsourcing Services | Computyne",
+    "description": "Managed recruitment back-office support for resume formatting, candidate data collection, ATS record maintenance and recruitment administration.",
+    "canonical": "https://www.computyne.com/staffing-and-recruitment",
+    "alt": "Computyne Staffing & Recruitment managed outsourcing services"
+  },
+  "benefitChallenges": [
+    "Formatting and copying resume information into systems consumes time that could otherwise be spent on recruiting.",
+    "Duplicate profiles, inconsistent dates and unclear resume versions make candidate searches and client submissions less reliable.",
+    "Seasonal recruiting campaigns, new client contracts and bulk applications can overwhelm existing administration teams."
+  ]
+}

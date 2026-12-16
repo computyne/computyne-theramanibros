@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/appraisal-data-entry-services#webpage",
+      "url": "https://www.computyne.com/appraisal-data-entry-services",
+      "name": "Appraisal & Valuation Data Entry Services | Computyne",
+      "description": "Outsource appraisal and valuation data entry for property reports, comparable sales and lender records. Structured data, review controls and secure handling.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/appraisal-data-entry-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/appraisal-data-entry-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are appraisal and valuation data entry services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They organize approved appraisal reports, property characteristics, comparable sales and reported valuation figures into structured records. Computyne captures and validates the transcription against agreed sources and formats. The service supports appraisal firms and lenders with administrative work, not independent valuation or appraisal certification."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who can benefit from appraisal data entry outsourcing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Appraisal firms, AMCs, mortgage lenders, property intelligence businesses, commercial real estate consultants and asset managers can outsource defined capture and indexing work. It is especially useful when report volumes fluctuate or analysts spend significant time transferring approved property facts into systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support URAR forms and UAD 3.6 data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can assess legacy appraisal forms and newer data-driven report requirements. The exact form, UAD version, lender instructions and destination platform must be confirmed before production. Transitional lender arrangements may affect which format applies; the client determines the applicable requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you enter comparable sales and valuation adjustments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, from appraiser-selected comparables and authorized documents. We capture property identifiers, sale dates, reported attributes and adjustments supplied by the appraiser. We do not select comparable properties independently or change the appraiser's professional analysis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you check appraisal data entry accuracy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree required fields, units, version and source-to-record rules, then review critical information against the approved report. Discrepancies are flagged rather than silently corrected. Accuracy is measured against the agreed transcription criteria, not against an independent determination of property value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can outsourcing affect appraiser independence?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our proposed workflow separates administrative data entry from professional appraisal decisions. The qualified appraiser retains responsibility for methodology, analysis, comparable selection, adjustments and final opinion. Access, approval and review boundaries should be documented in the engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you digitize historical appraisal reports?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, within agreed source quality and field scope. We can organize scanned or digital archives into searchable indexes and structured files, retaining original dates and form versions. Unreadable or incomplete historical documents are reported separately rather than reconstructed without evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you enter information into our appraisal software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne's service offering includes appraisal and lender-system workflows. We confirm the specific software version, report schema, user permissions and authorized access before accepting direct entry. Alternatively, reviewed data can be delivered in agreed import-ready or spreadsheet formats."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What determines appraisal data entry pricing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on report complexity, property type, number of fields and comparable records, version mapping, source readability and required quality review. Share representative examples and expected monthly volumes to receive a scoped quotation rather than a generic per-report rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect sensitive appraisal records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We establish confidentiality requirements, role-based access, approved transfers, storage and retention before production. Use anonymized examples to define the initial workflow. Any lender-specific safeguards or regulatory requirements must be evaluated and agreed before sharing production information."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/appraisal-data-entry-services#service",
+      "name": "Appraisal & Valuation Data Entry Services",
+      "url": "https://www.computyne.com/appraisal-data-entry-services",
+      "serviceType": "Appraisal & Valuation Data Entry Services",
+      "description": "Give appraisers, appraisal management companies and lending teams dependable administrative support for valuation records. Computyne captures approved property characteristics, comparable sales, reported valuation figures and collateral documentation. Receive structured, quality-checked information with source references and exceptions, while qualified professionals retain responsibility for valuation conclusions and lending decisions.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/appraisal-data-entry-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/appraisal-data-entry-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions Services",
+          "item": "https://www.computyne.com/data-solutions-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Appraisal & Valuation Data Entry Services",
+          "item": "https://www.computyne.com/appraisal-data-entry-services"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "revision": 5,
+  "widths": [
+    {
+      "width": 320,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 360,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 390,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 480,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 520,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 768,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 820,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 1000,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 1024,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 1280,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 1440,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 1920,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    },
+    {
+      "width": 2560,
+      "pricing_role_plan_combinations": 18,
+      "horizontal_overflow": 0,
+      "header_gutter_delta": 0
+    }
+  ],
+  "pricing_roles": 6,
+  "plans_per_role": 3,
+  "standalone_role_plan_width_combinations": 234,
+  "source_render_role_plan_width_combinations": 54,
+  "errors": [],
+  "content_json_unchanged_from_revision4": true,
+  "numeric_rates_unchanged": true,
+  "schema_unchanged": true,
+  "keyboard_navigation": "passed",
+  "preview_quote_context_and_preserve_typed_message": "passed",
+  "actual_source_quote_context_with_stub": "passed",
+  "requested_pricing_blocks_removed": true,
+  "jsx_transpilation": "passed",
+  "css_parse": "passed",
+  "limitations": "Shared production components replaced by preview stubs. Production build and actual enquiry submission not tested."
+}

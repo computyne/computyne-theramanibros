@@ -1,0 +1,1138 @@
+{
+  "hero": {
+    "title": "Outsourced Invoice Processing",
+    "qualifier": "and Human Verification",
+    "tagline": "Send every invoice or just the fields your software flags.",
+    "description": "Computyne matches supplier invoices to orders and receipts and prepares approved data for your ERP. Already using AI or OCR? We check flagged values against the invoice and explain each correction.",
+    "eyebrow": "For AP teams and software providers",
+    "note": "For a sample, paste one redacted line and the value your software read.",
+    "metrics": {
+      "accuracy": "99.99%",
+      "hours": "1"
+    }
+  },
+  "overview": {
+    "title": "What do you need us to process?",
+    "intro": "Choose a service to see the result. We can work in your existing platform or return a CSV, Excel or JSON file for import.",
+    "options": [
+      {
+        "icon": "ai",
+        "title": "AI and OCR exception review",
+        "text": "Send the flagged fields and source invoice. We confirm or correct each value and return any unresolved questions to your team.",
+        "example": {
+          "sources": [
+            [
+              "ai",
+              "AI reading",
+              "£2,880.00"
+            ],
+            [
+              "invoice",
+              "Source invoice",
+              "£288.00"
+            ]
+          ],
+          "title": "Verified line",
+          "item": "Olive oil, 6 × 1 litre",
+          "detail": "12 cases × £24.00",
+          "amount": "£288.00",
+          "result": "Decimal point corrected",
+          "steps": [
+            "Review flag",
+            "Check source",
+            "Correct field"
+          ]
+        }
+      },
+      {
+        "icon": "layers",
+        "title": "End-to-end invoice processing",
+        "text": "Send PDFs, scans, EDI files or portal exports. We capture and code each line, match orders and receipts, and post only with your approval.",
+        "example": {
+          "sources": [
+            [
+              "po",
+              "Purchase order",
+              "12 cases"
+            ],
+            [
+              "box",
+              "Goods receipt",
+              "12 cases"
+            ]
+          ],
+          "title": "Supplier invoice",
+          "item": "Olive oil, 6 × 1 litre",
+          "detail": "12 cases × £24.00",
+          "amount": "£288.00",
+          "result": "Ready for approval",
+          "steps": [
+            "Capture data",
+            "Match & verify",
+            "Prepare for ERP"
+          ]
+        }
+      }
+    ],
+    "workflows": [
+      [
+        "platforms",
+        "card",
+        "Invoice & expense platforms",
+        "Verify OCR totals against the source."
+      ],
+      [
+        "food",
+        "food",
+        "Food & hospitality",
+        "Check pack sizes and cost per litre."
+      ],
+      [
+        "freight",
+        "truck",
+        "Freight & logistics",
+        "Trace a disputed charge to its shipment."
+      ]
+    ],
+    "fit": {
+      "title": "When to outsource invoice processing",
+      "items": [
+        "Your AI flags more invoices than your team can review.",
+        "A new supplier format keeps causing the same extraction error.",
+        "Missing receipts and disputed charges delay your month-end close."
+      ],
+      "brief": "Share a redacted invoice line and the value your system recorded."
+    }
+  },
+  "matching": {
+    "title": "Would you approve this £2,500 invoice?",
+    "intro": "You ordered 100 units at £25 each. The supplier billed you for all 100, but the warehouse recorded only 90. Did the other 10 arrive separately?",
+    "steps": [
+      [
+        "Match",
+        "We compare the invoice with the latest purchase order and goods receipts. Ten units worth £250 are unaccounted for."
+      ],
+      [
+        "Reconcile",
+        "If a second receipt confirms the remaining 10 units, we link both deliveries to the invoice line."
+      ],
+      [
+        "Escalate",
+        "If the gap remains, your buyer gets the order number, the missing quantity and the £250 in dispute."
+      ]
+    ],
+    "proof": "Exceptions returned to your buyer with full context, so they can resolve them the same day they receive them."
+  },
+  "solutions": [
+    {
+      "title": "AI and OCR Invoice Verification",
+      "description": "Computyne verifies invoice data from AI and optical character recognition (OCR) systems. For each flagged field, we confirm the reading, correct it from the source or record why it needs a decision from your team.",
+      "bullets": [
+        "Select fields by confidence score, failed rule or transaction value.",
+        "Compare the extracted value with the correct page and line.",
+        "Check decimal places, tax, currency, quantities and units of measure.",
+        "Preserve the original reading alongside each verified correction.",
+        "Escalate unreadable fields and conflicts with purchasing records.",
+        "Return labelled corrections for model testing when you request them."
+      ],
+      "tools": [
+        "OCR",
+        "AI review queues",
+        "JSON",
+        "Approved APIs"
+      ],
+      "setup": "We agree field IDs, confidence thresholds and return codes, then test how your platform handles a corrected or unresolved value.",
+      "example": [
+        "Flagged field and source image",
+        "Verified value and source reference",
+        "Reason for correction or escalation"
+      ],
+      "cta": "Send a sample invoice exception",
+      "intent": "sample",
+      "icon": "ai",
+      "tone": "violet"
+    },
+    {
+      "title": "Invoice Validation and PO Matching",
+      "description": "A price variance and a short delivery need different evidence. We check each billed line against the relevant order, receipt or contract and identify exactly why it falls outside your rules.",
+      "bullets": [
+        "Match invoices to purchase orders and, where required, goods receipts.",
+        "Compare unit prices, discounts and quantities with the approved terms.",
+        "Check VAT, GST and sales tax fields against your tax rules.",
+        "Flag possible duplicates using supplier, reference, amount and currency.",
+        "Verify ledger, project and cost centre codes against your reference data.",
+        "Send each unresolved variance to the buyer or finance owner with the evidence."
+      ],
+      "tools": [
+        "Coupa",
+        "SAP Ariba",
+        "Oracle Procurement",
+        "Ivalua",
+        "JAGGAER",
+        "GEP SMART"
+      ],
+      "setup": "We agree price and quantity tolerances, the order version to use and which documents each check requires.",
+      "example": [
+        "Invoice, PO and receipt",
+        "Line-by-line match report",
+        "Price and quantity variances"
+      ],
+      "cta": "Discuss Invoice Matching",
+      "intent": "consult",
+      "icon": "verify",
+      "tone": "green"
+    },
+    {
+      "title": "Invoice Exception Handling",
+      "description": "A price dispute belongs with the buyer. A missing delivery note belongs with the receiving team. Computyne routes each query with the supporting records and tracks it until the responsible person confirms the outcome.",
+      "bullets": [
+        "Identify missing references, price differences, tax conflicts and coding errors.",
+        "Assign a reason, owner and next action to each open item.",
+        "Prepare supplier queries or leave all contact with your team, as agreed.",
+        "Prioritise unresolved invoices by age, due date and value.",
+        "Record the evidence, decision and approval reference when an item closes.",
+        "Report recurring causes by supplier so your team can address them at source."
+      ],
+      "tools": [
+        "Basware",
+        "Tipalti",
+        "Stampli",
+        "Medius",
+        "Yooz"
+      ],
+      "setup": "We define queue permissions, supplier contact rules and the escalation path for overdue decisions.",
+      "example": [
+        "Blocked invoice",
+        "Exception record and evidence",
+        "Owner, action and due date"
+      ],
+      "cta": "Discuss Exception Handling",
+      "intent": "consult",
+      "icon": "clock",
+      "tone": "violet"
+    },
+    {
+      "title": "Invoice Processing and AP Outsourcing",
+      "description": "Computyne manages your supplier inbox, checks bills against purchasing records and routes each invoice to the right approver. Once your team signs off, we can post the entry to your accounting system under the permissions you assign.",
+      "bullets": [
+        "Collect invoices and credit notes from your inbox, portal or electronic feed.",
+        "Check the supplier, legal entity, invoice number and due date.",
+        "Match order lines and receipts, or route non-PO bills to the budget owner.",
+        "Apply your ledger codes, cost centres and approval limits.",
+        "Prepare payment schedules and remittance details for finance to review.",
+        "Reconcile outstanding items and identify costs that may need a month-end accrual."
+      ],
+      "tools": [
+        "SAP S/4HANA and ECC",
+        "Oracle Financials and EBS",
+        "NetSuite",
+        "Dynamics 365",
+        "Sage Intacct"
+      ],
+      "setup": "We map supplier and entity IDs to SAP, Oracle or NetSuite and test a sample import. You can import the file yourself or authorise our team to post approved entries. Your team releases payment.",
+      "example": [
+        "Supplier inbox and orders",
+        "Coded invoice batch",
+        "Approval status and exceptions"
+      ],
+      "cta": "Request a quote",
+      "intent": "quote",
+      "icon": "invoice",
+      "tone": "teal"
+    },
+    {
+      "title": "Invoice Data Entry Services",
+      "description": "One supplier bill can cover several sites and cost centres. We split the charges by line, assign each one to the right account and keep a reference to its place on the invoice.",
+      "bullets": [
+        "Capture invoice numbers, dates, currencies, payment terms and supplier IDs.",
+        "Enter product codes, units, quantities, prices, discounts and tax by line.",
+        "Record meter readings, tariffs and billing periods for utility accounts.",
+        "Transcribe authorised fee and procedure references for healthcare bills.",
+        "Check intercompany references against the entity list you supply.",
+        "Balance line totals against multi-page invoices before the import cut-off."
+      ],
+      "tools": [
+        "QuickBooks",
+        "Xero",
+        "Sage 50",
+        "FreeAgent",
+        "Excel",
+        "CSV"
+      ],
+      "setup": "We confirm the date format, currency precision and required fields against your import template.",
+      "example": [
+        "Multi-page supplier bill",
+        "One record per line",
+        "Line totals against invoice total"
+      ],
+      "cta": "Discuss Data Entry",
+      "intent": "consult",
+      "icon": "entry",
+      "tone": "blue"
+    },
+    {
+      "title": "Purchase Order Data Entry",
+      "description": "An invoice can appear overpriced when the system still holds an earlier order. We capture the latest approved revision and preserve the order history that explains a change in price, quantity or delivery date.",
+      "bullets": [
+        "Enter order numbers, suppliers, entities, dates and delivery sites.",
+        "Record item codes, pack sizes, quantities, currency, tax and unit prices.",
+        "Check amendments, quantities received and balances still on order.",
+        "Flag conflicting revisions before updating the purchasing record."
+      ],
+      "tools": [
+        "SAP Ariba",
+        "Coupa",
+        "GEP SMART",
+        "EDI"
+      ],
+      "setup": "We confirm which revision takes precedence and how your system identifies each order line.",
+      "example": [
+        "Order and amendment",
+        "Updated purchase order",
+        "Revision and remaining quantity"
+      ],
+      "cta": "Discuss Purchase Orders",
+      "intent": "consult",
+      "icon": "po",
+      "tone": "blue"
+    },
+    {
+      "title": "Receipt and Expense Data Entry",
+      "description": "A card transaction tells you how much someone spent. The receipt explains the tax, tip and items purchased. We link the two records and flag claims that need supporting evidence.",
+      "bullets": [
+        "Capture merchant, location, date, amount and transaction reference.",
+        "Separate tax, tips and discounts from the underlying expense.",
+        "Apply your expense categories and cost centre rules.",
+        "Flag missing, unreadable or duplicate receipts before export."
+      ],
+      "tools": [
+        "Expense platforms",
+        "Card transaction feeds",
+        "CSV",
+        "JSON"
+      ],
+      "setup": "We agree matching windows, currency rules and how to handle a single receipt split across several transactions.",
+      "example": [
+        "Receipt and card feed",
+        "Matched expense record",
+        "Tax, tip and transaction total"
+      ],
+      "cta": "Discuss Receipt Processing",
+      "intent": "consult",
+      "icon": "receipt",
+      "tone": "teal"
+    },
+    {
+      "title": "Goods Receipt and Delivery Note Processing",
+      "description": "A single order may arrive in several consignments. We link each delivery note to the relevant purchase order line so finance can distinguish an outstanding delivery from a missing receipt.",
+      "bullets": [
+        "Capture goods receipt numbers, dates, sites and proof of delivery.",
+        "Record accepted, rejected, damaged and short quantities separately.",
+        "Link each delivery to the correct order and supplier invoice.",
+        "Return unmatched lines with a reference to the original document."
+      ],
+      "tools": [
+        "Warehouse systems",
+        "SharePoint",
+        "DocuWare",
+        "OnBase",
+        "OpenText",
+        "M-Files"
+      ],
+      "setup": "We confirm how your warehouse records partial receipts and returns, then map site codes and document references to your ERP system.",
+      "example": [
+        "Signed delivery notes",
+        "Receipt history by PO line",
+        "Accepted versus billed units"
+      ],
+      "cta": "Discuss Delivery Records",
+      "intent": "consult",
+      "icon": "box",
+      "tone": "green"
+    },
+    {
+      "title": "Invoice Reporting and Reconciliation",
+      "description": "A duplicate bill can mask a missing credit note when you count records alone. We compare invoice references and amounts across source files, import results and supplier statements to find the difference.",
+      "bullets": [
+        "Compare invoice counts, amounts and credits by currency and entity.",
+        "Break down supplier spend by category, location and payment terms.",
+        "Highlight overdue items and early-payment discounts nearing expiry.",
+        "Track turnaround, first-pass matching and repeat errors by supplier.",
+        "Link adjustments to the source document and approval history.",
+        "List rejected imports and outstanding credits for follow-up."
+      ],
+      "tools": [
+        "ERP exports",
+        "Excel",
+        "CSV",
+        "XML",
+        "EDI",
+        "JSON"
+      ],
+      "setup": "We agree reporting periods, reconciliation keys, file controls and how to identify reprocessed records.",
+      "example": [
+        "Statement and AP ledger",
+        "Reconciliation report",
+        "Unmatched invoices and credits"
+      ],
+      "cta": "Discuss Reconciliation",
+      "intent": "consult",
+      "icon": "chart",
+      "tone": "blue"
+    }
+  ],
+  "industries": [
+    {
+      "title": "Manufacturing and distribution",
+      "text": "Match raw materials to the correct order revision and identify part deliveries across warehouse sites.",
+      "url": ""
+    },
+    {
+      "title": "Retail and eCommerce",
+      "text": "Link marketplace fees, returns and fulfilment charges to orders and settlement reports.",
+      "url": "/ecommerce"
+    },
+    {
+      "title": "Banking, financial services and insurance",
+      "text": "Allocate professional fees to the correct entity and check the contract period before routing the invoice.",
+      "url": "/finance-and-accounting"
+    },
+    {
+      "title": "Healthcare and life sciences",
+      "text": "Match medical supplies to delivery records and check authorised fee references within the agreed access limits.",
+      "url": "/healthcare"
+    },
+    {
+      "title": "Energy and utilities",
+      "text": "Compare meter references, billing periods and consumption to flag overlapping charges across sites.",
+      "url": "/energy-and-utilities"
+    },
+    {
+      "title": "Technology, SaaS and telecommunications",
+      "text": "Check renewal periods, seat counts and usage charges against the licence or service agreement.",
+      "url": "/ites"
+    }
+  ],
+  "related": [
+    {
+      "title": "Freight Audit Services",
+      "text": "Compare carrier invoices with contracted rates and investigate potential overcharges.",
+      "label": "Explore Freight Audit Services",
+      "url": "/freight-audit-services"
+    },
+    {
+      "title": "Document Processing Services",
+      "text": "Classify and extract data from contracts, statements and supporting documents.",
+      "label": "Explore Document Processing Services",
+      "url": "/document-processing-services"
+    },
+    {
+      "title": "Bill of Lading Data Entry Services",
+      "text": "Link cargo descriptions, shipment references and consignee details to the freight record.",
+      "label": "Explore Bill of Lading Data Entry Services",
+      "url": "/bill-of-lading-data-entry-services"
+    },
+    {
+      "title": "Document Digitisation Services",
+      "text": "Convert paper files into searchable, indexed documents for retrieval and review.",
+      "label": "Explore Document Digitisation Services",
+      "url": "/document-digitization-services"
+    },
+    {
+      "title": "AI Agents & Workflow Automation",
+      "text": "Route documents, trigger review tasks and return decisions to your business systems.",
+      "label": "Explore AI Agents & Workflow Automation",
+      "url": "/ai-agents-workflow-automation"
+    }
+  ],
+  "faqs": [
+    {
+      "group": "Human review",
+      "title": "Can you verify invoice data extracted by our AI or OCR software?",
+      "text": "Yes. Computyne checks the fields your AI or optical character recognition (OCR) system extracted against the original invoice. We return confirmed values, corrections and reasons for changes. If the source is unclear or conflicts with a purchase order, we flag the issue for your team."
+    },
+    {
+      "group": "Human review",
+      "title": "What’s the difference between invoice verification and invoice validation?",
+      "text": "At Computyne, verification checks whether the captured value matches the document. Validation checks whether that value meets your business rules. An invoice can correctly show 100 units and still fail validation if the warehouse has received only 90 and your rules require a full delivery."
+    },
+    {
+      "group": "Human review",
+      "title": "Can we outsource only low-confidence invoice fields without replacing our AP software?",
+      "text": "Yes. Send the flagged values and the source invoice, or give our reviewers access to the relevant queue. We return confirmed fields, corrections and unresolved questions. Your software can keep processing invoices that pass your rules."
+    },
+    {
+      "group": "Human review",
+      "title": "Can your reviewers work directly within our existing platform?",
+      "text": "Computyne can work in your invoice platform when you provide suitable access. We agree which queues reviewers can open, which fields they can change and how to record decisions. A sample run tests whether corrected values and unresolved exceptions return to the right customer account."
+    },
+    {
+      "group": "Human review",
+      "title": "Can we keep supplier communication in-house?",
+      "text": "Yes. You can request document-only invoice validation from Computyne. We check the invoices, purchase orders and receipts you supply and return questions to your nominated contact. If a supplier needs to confirm a price or send a missing credit note, your team handles the conversation."
+    },
+    {
+      "group": "Service and scope",
+      "title": "Can we outsource invoice processing and keep payment approval in-house?",
+      "text": "Yes. Computyne can receive invoices, enter and code line items, match purchase orders and receipts, and route discrepancies to your team. We can prepare an import file or post approved records where you grant access. Your finance team approves invoices and releases payment."
+    },
+    {
+      "group": "Service and scope",
+      "title": "Can you send verified invoices to SAP, Oracle or NetSuite?",
+      "text": "Yes. We map your invoice fields, supplier IDs and tax codes to your import template and test a sample batch. We can return a file for your team to import or post approved entries in your system with the permissions you assign. We return unmatched items separately for a decision."
+    },
+    {
+      "group": "Service and scope",
+      "title": "Can you process complex line items, receipts and purchase orders?",
+      "text": "Yes. Computyne captures each item, quantity, unit price, discount and tax amount, then links the line to the relevant purchase order or receipt. We keep the supplier’s original units alongside any approved conversion so your team can check how a unit cost was calculated."
+    },
+    {
+      "group": "Service and scope",
+      "title": "How do you handle invoices in different currencies and tax formats?",
+      "text": "Computyne checks the invoice currency, decimal separators and tax amounts against the rules you provide for each business entity. We can check VAT, GST or sales tax fields and preserve the original currency. Questions about tax treatment go back to your finance team."
+    },
+    {
+      "group": "Quality and security",
+      "title": "How do two-way and three-way invoice matching work?",
+      "text": "Two-way matching compares an invoice with its purchase order. Three-way matching also checks what the business received. Computyne applies your price and quantity tolerances and checks for partial deliveries. We send any remaining difference to the buyer responsible for the order."
+    },
+    {
+      "group": "Quality and security",
+      "title": "How accurate is outsourced invoice processing?",
+      "text": "Computyne measures field accuracy by dividing the number of correct fields by all fields checked in an audit sample. We report how many invoices pass without rework separately. A pilot lets you compare results by supplier, scan quality and the complexity of your line items."
+    },
+    {
+      "group": "Quality and security",
+      "title": "How do you protect invoice data and control access?",
+      "text": "Computyne agrees who can view invoice records, how to transfer them and when to delete them. Before work begins, we review any GDPR, UK GDPR, HIPAA or SOX requirements that apply to your assignment. Your team retains control of supplier bank changes and payment release."
+    },
+    {
+      "group": "Pricing and pilot",
+      "title": "Can you handle higher invoice volumes at month-end?",
+      "text": "Computyne can plan extra invoice processing capacity for predictable peaks such as month-end or a new customer launch. Share your daily intake, usual exception volumes and deadlines. We use those figures to agree staffing, queue priorities and cut-off times before the peak begins."
+    },
+    {
+      "group": "Pricing and pilot",
+      "title": "How much does outsourced invoice processing cost?",
+      "text": "For full processing, we quote by invoice, batch or dedicated team. The price depends on volume, line count, document quality, matching rules and delivery format. For exception review, tell us how many invoices your software flags, how many fields need checking and when you need the results. We confirm the billing unit and any minimum volume before you start."
+    },
+    {
+      "group": "Pricing and pilot",
+      "title": "Can we test invoice processing or human review with a free pilot?",
+      "text": "Yes. Computyne offers a free pilot for eligible invoice processing projects. Include a typical invoice, a difficult scan and a genuine order discrepancy. We agree what a correct result looks like, then compare the returned records, unresolved items and turnaround with your current process."
+    }
+  ],
+  "benefits": {
+    "title": "What changes when you outsource invoice verification?",
+    "intro": "Your accounts payable team can focus on disputed charges. Your software team gets examples of recurring extraction errors, with the original values and the verified corrections.",
+    "cards": [
+      {
+        "icon": "chart",
+        "title": "Less manual review for your team",
+        "challenge": "Your software reads most invoices correctly, yet a new supplier layout sends hundreds of lines back to finance.",
+        "method": "Give exceptions a dedicated review team",
+        "action": "Computyne checks flagged fields in your existing queue. We group repeated corrections by supplier and field so your automation team can see which rule or template needs attention.",
+        "effects": [
+          [
+            "More time for complex disputes",
+            "Reviewers handle routine corrections and refer commercial decisions to your team."
+          ],
+          [
+            "Better evidence for system changes",
+            "Your developers can test a revised rule against real examples of the original error."
+          ]
+        ]
+      },
+      {
+        "icon": "clock",
+        "title": "Fewer approval delays",
+        "challenge": "An invoice is due on Friday. Finance is still waiting for someone to explain a quantity difference.",
+        "method": "Trace the missing delivery",
+        "action": "We check split receipts and returns against the original order. If a gap remains, the buyer receives the disputed line, its value and the missing evidence in one place.",
+        "effects": [
+          [
+            "Less time chasing documents",
+            "Buyers can go straight to the delivery in question."
+          ],
+          [
+            "A clearer payment schedule",
+            "Finance can see which invoices are ready and which need a decision before the cut-off."
+          ]
+        ]
+      },
+      {
+        "icon": "verify",
+        "title": "Better control of spend",
+        "challenge": "A supplier resends a bill with a slightly different reference. A credit for returned goods is still outstanding.",
+        "method": "Reconcile bills and credits together",
+        "action": "We compare supplier IDs, dates, currencies and amounts across the batch and ledger. We link credits to the original charge and flag likely duplicates for your review.",
+        "effects": [
+          [
+            "Lower risk of duplicate payment",
+            "Approvers can compare both records before releasing funds."
+          ],
+          [
+            "Greater visibility of credits",
+            "Outstanding amounts stay on the reconciliation report until someone accounts for them."
+          ]
+        ]
+      }
+    ]
+  },
+  "sections": {
+    "food": {
+      "label": "PRIORITY APPLICATION",
+      "blocks": [
+        {
+          "type": "Heading 1",
+          "text": "Invoice processing for food and hospitality operations"
+        },
+        {
+          "type": "Normal",
+          "text": "A lower case price can hide a higher cost per litre. We keep the quantity as billed and use the pack size in your product catalogue to calculate a comparable unit cost."
+        },
+        {
+          "type": "Heading 2",
+          "text": "What we check on a food invoice"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Field",
+              "Check"
+            ],
+            [
+              "Supplier and site",
+              "Match the delivery location to the right kitchen or outlet."
+            ],
+            [
+              "Product",
+              "Link the supplier code to the ingredient in your catalogue."
+            ],
+            [
+              "Pack size",
+              "Convert cases into litres, kilograms or individual units."
+            ],
+            [
+              "Net cost",
+              "Apply discounts and credits against the relevant item."
+            ],
+            [
+              "Price changes",
+              "Flag unexpected unit costs and unfamiliar substitutions."
+            ]
+          ]
+        },
+        {
+          "type": "Heading 2",
+          "text": "When cases become individual units"
+        },
+        {
+          "type": "Normal",
+          "text": "Two cases of six one-litre bottles cost £48 before tax. The invoice stays at two cases. Your food-cost platform receives 12 litres at £4 per litre, with a link to the supplier line."
+        },
+        {
+          "type": "Heading 2",
+          "text": "When the pack size changes"
+        },
+        {
+          "type": "Normal",
+          "text": "If a bill says “case” and the catalogue lists two pack sizes, we flag the item for confirmation. Choosing the wrong size would distort ingredient costs across every site that uses it."
+        },
+        {
+          "type": "CTA line",
+          "text": "Discuss Food Invoices",
+          "href": "https://www.computyne.com/contact-us"
+        }
+      ]
+    },
+    "platforms": {
+      "label": "PRIORITY APPLICATION",
+      "blocks": [
+        {
+          "type": "Heading 1",
+          "text": "Human review for invoice and expense platforms"
+        },
+        {
+          "type": "Normal",
+          "text": "The receipt and card transaction both show £81.00, but the expense system reads £810.00. A reviewer can correct the misplaced decimal point. If the receipt and card charge differ, the expense owner needs to investigate."
+        },
+        {
+          "type": "Heading 3",
+          "text": "Receipt capture"
+        },
+        {
+          "type": "Normal",
+          "text": "Compare the merchant, date, total, tip and tax with the receipt image."
+        },
+        {
+          "type": "Heading 3",
+          "text": "AI and OCR review"
+        },
+        {
+          "type": "Normal",
+          "text": "Send the corrected value and its source reference back to the original field."
+        },
+        {
+          "type": "Heading 3",
+          "text": "Transaction matching"
+        },
+        {
+          "type": "Normal",
+          "text": "Link card charges, refunds and fees to the relevant receipt or bill."
+        },
+        {
+          "type": "Heading 3",
+          "text": "Multiple customers"
+        },
+        {
+          "type": "Normal",
+          "text": "Apply the right account permissions, cost categories and tolerance rules for each customer."
+        },
+        {
+          "type": "Heading 2",
+          "text": "What does your platform need?"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Service",
+              "What you provide",
+              "What you receive"
+            ],
+            [
+              "Data capture",
+              "Source documents",
+              "Structured fields"
+            ],
+            [
+              "HITL validation",
+              "Flagged data and source files",
+              "Corrections and reasons"
+            ],
+            [
+              "AP processing",
+              "Invoices, orders and receipts",
+              "Matched records and exceptions"
+            ]
+          ]
+        },
+        {
+          "type": "Normal",
+          "text": "You decide which fields a reviewer may change and which cases require approval from the account owner."
+        },
+        {
+          "type": "CTA line",
+          "text": "Discuss Human Review",
+          "href": "https://www.computyne.com/contact-us"
+        }
+      ]
+    },
+    "freight": {
+      "label": "PRIORITY APPLICATION",
+      "blocks": [
+        {
+          "type": "Heading 1",
+          "text": "Freight invoice processing and logistics billing"
+        },
+        {
+          "type": "Normal",
+          "text": "A carrier may bill several consignments together. We allocate the base rate, fuel surcharge and additional fees to each shipment so your transport team can isolate the charge in dispute."
+        },
+        {
+          "type": "Heading 2",
+          "text": "How we check a carrier bill"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Record",
+              "Check"
+            ],
+            [
+              "Carrier",
+              "Check the account, invoice number and billing period."
+            ],
+            [
+              "Consignment",
+              "Link the load ID to the bill of lading and proof of delivery."
+            ],
+            [
+              "Charges",
+              "Separate freight, fuel, storage, handling and tax."
+            ],
+            [
+              "Credits",
+              "Compare billed rates with your tariff and check for repeat charges or missing credits."
+            ],
+            [
+              "Allocation",
+              "Return charges by shipment for import into your transport management system."
+            ]
+          ]
+        },
+        {
+          "type": "Heading 2",
+          "text": "When a detention fee needs evidence"
+        },
+        {
+          "type": "Normal",
+          "text": "A carrier bills for two hours of waiting time. The delivery record shows an arrival time but no departure. We flag the charge and identify the missing timestamp so the transport team can verify the claim."
+        },
+        {
+          "type": "Normal",
+          "text": "A freight audit can also check the carrier’s hourly rate and the free waiting time in your contract. Your team decides whether to dispute the fee."
+        },
+        {
+          "type": "CTA line",
+          "text": "Discuss Freight Invoices"
+        }
+      ]
+    },
+    "deliverables": {
+      "label": "INPUTS AND DELIVERABLES",
+      "blocks": [
+        {
+          "type": "Heading 1",
+          "text": "What to send and what you get back"
+        },
+        {
+          "type": "Normal",
+          "text": "Each verified field links back to its source. Your team can trace a correction to the original document or see why an item still needs review."
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Document",
+              "You provide",
+              "We return"
+            ],
+            [
+              "AI and OCR results",
+              "Flagged fields, source files and any confidence scores",
+              "Verified values, corrections, reasons and open questions"
+            ],
+            [
+              "Supplier invoices",
+              "PDFs, scans or electronic invoices",
+              "Invoice headers, itemised charges and totals"
+            ],
+            [
+              "Purchase orders",
+              "Orders and approved amendments",
+              "Current order lines and outstanding quantities"
+            ],
+            [
+              "Goods receipts",
+              "Delivery notes and proof of delivery",
+              "Quantities received, returned or still outstanding"
+            ],
+            [
+              "Expense receipts",
+              "Receipt images and card transactions",
+              "Matched expenses and missing evidence"
+            ],
+            [
+              "Food supplier bills",
+              "Item catalogue, pack sizes and prices",
+              "Comparable unit costs and unmapped products"
+            ],
+            [
+              "Freight bills",
+              "Carrier charges and shipment records",
+              "Charges by shipment and disputed fees"
+            ],
+            [
+              "Credits and statements",
+              "Credit notes and original invoice references",
+              "Linked credits and outstanding balances"
+            ]
+          ]
+        },
+        {
+          "type": "Heading 2",
+          "text": "How we handle a credit note"
+        },
+        {
+          "type": "Normal",
+          "text": "A supplier issues a £150 credit against a £1,000 invoice. We keep both documents, link the credit to the original bill and show the £850 balance for finance to check."
+        },
+        {
+          "type": "Heading 2",
+          "text": "File formats"
+        },
+        {
+          "type": "Normal",
+          "text": "We test a sample file against your import rules, including date formats, currency codes and decimal places."
+        }
+      ]
+    },
+    "process": {
+      "label": "OUR PROCESS",
+      "blocks": [
+        {
+          "type": "Heading 1",
+          "text": "How invoice processing outsourcing works"
+        },
+        {
+          "type": "Normal",
+          "text": "Already have extracted data? We start with your flagged fields and the source documents. For full invoice processing, we also handle capture, coding and matching."
+        },
+        {
+          "type": "Heading 2",
+          "text": "01 Receive the files"
+        },
+        {
+          "type": "Normal",
+          "text": "We link each invoice, credit note or flagged record to a document ID and confirm the batch count."
+        },
+        {
+          "type": "Heading 2",
+          "text": "02 Verify captured data"
+        },
+        {
+          "type": "Normal",
+          "text": "We check extracted fields against the source. For full processing, we capture the invoice details first."
+        },
+        {
+          "type": "Heading 2",
+          "text": "03 Validate and match"
+        },
+        {
+          "type": "Normal",
+          "text": "We check the arithmetic and match each line to the order, contract or receipt your rules require."
+        },
+        {
+          "type": "Heading 2",
+          "text": "04 Resolve exceptions"
+        },
+        {
+          "type": "Normal",
+          "text": "We log corrections and send disputed charges or missing evidence to the buyer, warehouse or finance team."
+        },
+        {
+          "type": "Heading 2",
+          "text": "05 Deliver records"
+        },
+        {
+          "type": "Normal",
+          "text": "We return checked records, reconcile the batch and list anything still awaiting a decision."
+        }
+      ]
+    },
+    "evidence": {
+      "label": "PROJECT EVIDENCE",
+      "title": "Invoice verification and automation in practice",
+      "intro": "A food-cost platform measured data accuracy across its customers’ invoices. A logistics company tracked processing time and data entry errors. Each result below relates to that project.",
+      "cases": [
+        {
+          "title": "Faster invoice matching for a logistics company",
+          "description": "Supplier formats varied and manual matching delayed approvals. Computyne extracted invoice lines, matched them to purchasing records and routed exceptions to reviewers before sending the batch to the client’s ERP system.",
+          "results": [
+            [
+              "60%",
+              "Faster AP turnaround"
+            ],
+            [
+              "95%",
+              "Fewer data-entry errors"
+            ]
+          ],
+          "label": "Read AP automation case study",
+          "href": "https://www.computyne.com/case-studies/invoice-processing-automation-for-global-logistics-company"
+        },
+        {
+          "title": "Human verification for a food-cost platform",
+          "description": "Reviewers worked in the client’s platform. For difficult scans, they entered quantities, tax and totals twice. A senior reviewer checked conflicting entries against the original invoice.",
+          "results": [
+            [
+              "10,000+",
+              "Invoices per month"
+            ],
+            [
+              "99.95%+",
+              "Data accuracy"
+            ]
+          ],
+          "label": "Read the validation case study",
+          "href": "https://www.computyne.com/case-studies/invoice-processing-food-cost-management-software"
+        }
+      ]
+    },
+    "controls": {
+      "title": "How we check invoices and protect financial data",
+      "intro": "We agree the checks an invoice must pass before approval. You decide what reviewers can access and which exceptions come back to your team.",
+      "panels": [
+        {
+          "label": "Processing controls",
+          "title": "Quality and validation",
+          "icon": "verify",
+          "rows": [
+            [
+              "entry",
+              "Identify the invoice",
+              "We check the supplier and legal entity, then compare the invoice reference, amount and currency with existing records to flag possible duplicates."
+            ],
+            [
+              "po",
+              "Check the lines and totals",
+              "We recalculate line amounts and check prices, quantities and tax against your rules. Where a match fails, we record the difference and attach the evidence."
+            ],
+            [
+              "chart",
+              "Reconcile every batch",
+              "We account for accepted, rejected and pending records. We measure field accuracy on a sample and report how many invoices needed rework."
+            ]
+          ],
+          "outcome": "Each open exception has a reason, a source reference and an owner."
+        },
+        {
+          "label": "Information governance",
+          "title": "Data security and compliance",
+          "icon": "lock",
+          "rows": [
+            [
+              "lock",
+              "Restrict access by role",
+              "We agree named accounts, permitted actions and access removal. Reviewers use the records required for their assignment, with separate permissions for each client or entity."
+            ],
+            [
+              "settings",
+              "Control how documents move",
+              "We agree how to encrypt, transfer, store and delete files. The processing brief sets retention periods, permitted AI tools, incident contacts and the rules for handling regulated records."
+            ],
+            [
+              "verify",
+              "Protect payment authority",
+              "Your authorised staff approve payments and verify bank changes through a separate channel. We flag unfamiliar bank details and refer tax or policy decisions to your finance lead."
+            ]
+          ],
+          "outcome": "Your team controls supplier bank changes and payment release."
+        }
+      ],
+      "ownership": [
+        [
+          "Computyne",
+          "Capture, validation, exception records and reporting."
+        ],
+        [
+          "Your team",
+          "Access, matching rules, supplier changes and final approval."
+        ]
+      ],
+      "measuresTitle": "How we measure invoice processing performance",
+      "measuresIntro": "The 99.99% field accuracy and one-hour exception review targets depend on the agreed scope. During the pilot, we confirm the audit sample, reporting period, coverage hours and exclusions. We track time spent waiting for missing evidence separately.",
+      "measures": [
+        {
+          "icon": "verify",
+          "name": "Accuracy and rework",
+          "measures": [
+            [
+              "Field accuracy",
+              "Correct fields divided by all fields checked in the audit sample. We report both counts for the agreed period."
+            ],
+            [
+              "First-pass acceptance",
+              "The share of reviewed invoices accepted without rework."
+            ]
+          ]
+        },
+        {
+          "icon": "layers",
+          "name": "Matching and automation",
+          "measures": [
+            [
+              "First-pass match rate",
+              "Of the invoices that need matching, the share that match on the first attempt."
+            ],
+            [
+              "Straight-through processing",
+              "The share of eligible invoices processed without human intervention."
+            ]
+          ]
+        },
+        {
+          "icon": "clock",
+          "name": "Turnaround and exceptions",
+          "measures": [
+            [
+              "Turnaround and queue age",
+              "Time from receiving all required files to returning results. We also track how long pending items have been waiting."
+            ],
+            [
+              "Exception rate and ageing",
+              "The share of invoices flagged for review and how long each unresolved exception has been open."
+            ]
+          ]
+        },
+        {
+          "icon": "chart",
+          "name": "Cost and reconciliation",
+          "measures": [
+            [
+              "Cost per accepted invoice",
+              "Processing fees, internal review and integration costs divided by the number of accepted invoices."
+            ],
+            [
+              "Reconciliation rate",
+              "The share of source records accounted for in the final batch. We list duplicates and unresolved differences separately."
+            ]
+          ]
+        }
+      ]
+    },
+    "engagement": {
+      "title": "How is invoice processing priced?",
+      "intro": "For full processing, we quote by invoice, batch or team. For human review, we estimate the work from your flagged volumes, checks per field and turnaround.",
+      "cards": [
+        [
+          "One-off project",
+          "Clear a backlog or convert historical bills. We agree the dates, document count and file format, then reconcile the results against the original list."
+        ],
+        [
+          "Per invoice or batch",
+          "For recurring volumes, agree what counts as one bill and how to price multi-page documents, credit notes and repeat submissions."
+        ],
+        [
+          "Dedicated processing team",
+          "Reserve capacity for regular queues across suppliers, sites or entities. We agree coverage, supervision and additional support for month-end peaks."
+        ],
+        [
+          "Human-in-the-loop review",
+          "Keep your AI or OCR system. We plan reviewer capacity around flagged volumes, your validation rules and the deadline for your next import."
+        ],
+        [
+          "What should I include in a quote request?",
+          "Share monthly volume, typical line count, document quality, matching rules and output format. For human review, add the percentage flagged, fields per invoice and deadline."
+        ],
+        [
+          "What can a pilot test?",
+          "For an eligible free pilot, include a routine bill, a difficult scan and a genuine dispute. Check the returned file, correction history and turnaround against your acceptance criteria."
+        ]
+      ]
+    }
+  },
+  "review": {
+    "title": "How does human-in-the-loop invoice validation work?",
+    "intro": "In human-in-the-loop (HITL) invoice validation, a reviewer checks AI or OCR data against the original invoice. We correct misread values and send genuine billing discrepancies to your authorised buyer.",
+    "steps": [
+      [
+        "Choose what needs review",
+        "Choose which low-confidence fields, missing order numbers or mismatched totals enter the review queue. Your software can process the rest."
+      ],
+      [
+        "Verify the original document",
+        "If OCR reads PO-73B4 and the invoice shows PO-7384, we correct the reference. If the character is unclear, we flag it for a decision."
+      ],
+      [
+        "Get a record of every decision",
+        "You receive the document ID, original reading, verified value and reason for each change. With document-only review, your team handles all supplier contact."
+      ]
+    ]
+  },
+  "solutionsTitle": "Invoice validation and outsourced accounts payable services"
+}

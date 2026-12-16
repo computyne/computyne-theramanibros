@@ -1,0 +1,4 @@
+'use client';
+import s from './extraction.module.css';
+const entries=[['Solutions','dx-solutions'],['Fields','dx-coverage'],['Comparison','dx-comparison'],['Exceptions','dx-matching'],['Quality','dx-quality'],['Delivery','dx-delivery'],['Results','dx-outcomes'],['Engagement','dx-pricing'],['FAQs','dx-faq']];
+export default function DataJump(){function go(id){const target=document.getElementById(id);if(!target)return;target.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});target.focus({preventScroll:true});}return <nav className={s.jumpMenu} aria-label="On this page"><div data-cp-wrap className={s.wrap}><span>Explore this page</span>{entries.map(([label,id])=><button key={id} onClick={()=>go(id)} type="button">{label}</button>)}</div></nav>}

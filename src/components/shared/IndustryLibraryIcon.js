@@ -1,0 +1,28 @@
+const paths = {
+  "management": "M3 5h18v14H3z M3 9h18 M9 9v10",
+  "entry": "M5 3h14v18H5z M8 7h8 M8 11h8 M8 15h5",
+  "lease": "M6 3h8l4 4v14H6z M14 3v5h4 M9 12h6 M9 16h6",
+  "collection": "M12 22s7-7 7-13a7 7 0 0 0-14 0c0 6 7 13 7 13z M12 6a3 3 0 1 0 0 6 3 3 0 0 0 0-6z",
+  "valuation": "M3 21h18 M5 17v-5h3v5 M11 17V8h3v9 M17 17V4h3v13",
+  "listing": "M3 11l9-8 9 8 M5 10v11h14V10 M10 21v-7h4v7",
+  "cost": "M12 2v20 M17 6H9a4 4 0 0 0 0 8h6a3 3 0 0 1 0 6H6",
+  "accuracy": "M4 4h16v16H4z M7 12l3 3 7-7",
+  "speed": "M9 2h6 M12 5a8 8 0 1 0 0 16 8 8 0 0 0 0-16z M12 9v5l3 2 M18 5l2-2",
+  "scale": "M3 21V12h5v9 M10 21V8h5v13 M17 21V3h4v18",
+  "security": "M12 2l8 4v6c0 5-8 10-8 10S4 17 4 12V6z M8 12l3 3 5-6",
+  "focus": "M12 3a9 9 0 1 0 9 9 M12 7a5 5 0 1 0 5 5 M12 12l9-9 M17 3h4v4",
+  "define": "M4 4h16v16H4z M4 9h16 M9 9v11 M13 13h4 M13 17h4",
+  "capture": "M3 7V3h4 M17 3h4v4 M21 17v4h-4 M7 21H3v-4 M7 8h10v8H7z",
+  "validate": "M5 4h14v16H5z M8 12l3 3 5-6",
+  "deliver": "M3 7h12v11H3z M15 11h4l3 4v3h-7 M6 18a2 2 0 1 0 4 0 M17 18a2 2 0 1 0 4 0",
+  "forwarding": "M2 6h13v12H2z M15 10h4l3 4v4h-7 M5 18a2 2 0 1 0 4 0 M17 18a2 2 0 1 0 4 0",
+  "trade": "M3 7h18 M17 3l4 4-4 4 M21 17H3 M7 13l-4 4 4 4",
+  "customs": "M4 5h16v15H4z M8 3v4 M16 3v4 M8 13l3 3 5-5",
+  "analytics": "M3 3v18h18 M6 16l5-5 4 3 5-8",
+  "documents": "M5 3h10l4 4v14H5z M15 3v5h4 M8 12h8 M8 16h8",
+  "visibility": "M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z",
+  "experts": "M12 3a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M4 21v-3a8 8 0 0 1 16 0v3 M17 13h4v4",
+  "technology": "M3 4h18v12H3z M8 21h8 M12 16v5 M7 10h3l2-3 3 6 2-3",
+  "growth": "M3 20h18 M5 16l6-6 4 3 6-9 M16 4h5v5"
+};
+export default function IndustryLibraryIcon({name,className=""}) { return <span className={`bl-libraryIcon ${className}`} aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d={paths[name] || paths.management}/></svg></span>; }

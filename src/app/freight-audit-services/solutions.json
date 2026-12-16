@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Freight Invoice Capture & Processing",
+    "flow": [
+      "Receive",
+      "Capture",
+      "Match",
+      "Prepare"
+    ]
+  },
+  {
+    "title": "Freight Invoice Auditing",
+    "flow": [
+      "Review",
+      "Check",
+      "Investigate",
+      "Record"
+    ]
+  },
+  {
+    "title": "Freight Cost Validation & Rate Verification",
+    "flow": [
+      "Retrieve",
+      "Calculate",
+      "Compare",
+      "Flag"
+    ]
+  },
+  {
+    "title": "Carrier Payment Management",
+    "flow": [
+      "Validate",
+      "Code",
+      "Queue",
+      "Reconcile"
+    ]
+  },
+  {
+    "title": "Audit Discrepancy Resolution",
+    "flow": [
+      "Identify",
+      "Investigate",
+      "Escalate",
+      "Resolve"
+    ]
+  },
+  {
+    "title": "Freight Overcharge Recovery",
+    "flow": [
+      "Review",
+      "Verify",
+      "Request credit",
+      "Reconcile"
+    ]
+  },
+  {
+    "title": "Freight Cost Allocation & Reporting",
+    "flow": [
+      "Capture",
+      "Allocate",
+      "Analyse",
+      "Report"
+    ]
+  },
+  {
+    "title": "Dedicated Freight Audit Support",
+    "flow": [
+      "Assign",
+      "Process",
+      "Review",
+      "Report"
+    ]
+  }
+]

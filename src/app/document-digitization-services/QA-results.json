@@ -1,0 +1,92 @@
+{
+  "viewports": [
+    {
+      "width": 320,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 242
+    },
+    {
+      "width": 360,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 227
+    },
+    {
+      "width": 390,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 194
+    },
+    {
+      "width": 414,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 194
+    },
+    {
+      "width": 520,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 194
+    },
+    {
+      "width": 600,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 212
+    },
+    {
+      "width": 760,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 212
+    },
+    {
+      "width": 820,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 180
+    },
+    {
+      "width": 1000,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 180
+    },
+    {
+      "width": 1024,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 180
+    },
+    {
+      "width": 1280,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 180
+    },
+    {
+      "width": 1440,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 180
+    },
+    {
+      "width": 2560,
+      "panels": 6,
+      "overflow": false,
+      "graphic_height_last": 180
+    }
+  ],
+  "errors": [],
+  "faq_groups": 4,
+  "intents": 3,
+  "checks": "Content counts, FAQ/schema equality, 6 tabs at each width, keyboard navigation and preview CTA routing passed.",
+  "hero_metric_links": 0,
+  "removed_sentence_absent": true,
+  "industry_links": 8,
+  "additional_use_cases": 4,
+  "industry_keyboard_focus": "passed",
+  "staffing_public_url": "unverified; existing local route"
+}

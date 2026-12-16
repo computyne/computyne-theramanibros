@@ -1,0 +1,245 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/web-research-services#webpage",
+      "url": "https://www.computyne.com/web-research-services",
+      "name": "Web Research Services | Computyne",
+      "description": "Outsource web research for markets, competitors, companies and prospects. Computyne delivers source-checked findings, custom datasets and research reports.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/web-research-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/web-research-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are web research services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Web research services gather, assess and organise information from online sources to answer defined questions. Computyne supports company, market, competitor, prospect and sector research, with the evidence and deliverable format agreed for each assignment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is web research different from web scraping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Web research involves analyst judgement about relevance, credibility and interpretation. Web scraping automates the retrieval of fields from permitted sources. A project may use both, but research normally requires a clear evidence and review framework."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you research competitors in several markets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We agree the competitors, markets, products and comparison criteria first. Findings are documented with observation dates and source context so teams can distinguish comparable offers from different market conditions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you conduct academic and education research?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can support educational content and institutional teams with reference discovery, source organisation and structured datasets. Academic authorship, original scholarship and conclusions remain the responsibility of the relevant researcher or institution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you verify online research?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use an agreed source hierarchy and cross-check important findings where appropriate. Values are dated and uncertainties are recorded, including situations in which authoritative sources disagree or information is unavailable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you verify business email and address records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can review permitted business contact details using appropriate source and validation methods. Results include verification status where agreed; an email validation result does not guarantee future delivery or consent to outreach."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does web research cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on the depth of the research, source access, geography, number of entities, validation requirements and reporting format. A sample brief helps establish the effort and delivery schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What formats do you provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on scope, findings can be delivered as Excel, CSV, Google Sheets, CRM-compatible records, profiles or research reports. Required fields and source citations are specified in the brief."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we outsource ongoing research instead of a one-time study?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Agree the entities or topics to monitor, update frequency and how changes will be reported. For ongoing specialist capacity, a dedicated researcher engagement may also be appropriate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should a web research brief include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Describe the business decision, questions, coverage, inclusion and exclusion rules, preferred sources, deadlines and output format. Share an example record or report if available."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/web-research-services#service",
+      "name": "Web Research Services",
+      "url": "https://www.computyne.com/web-research-services",
+      "serviceType": "Web Research Services",
+      "description": "Outsource web research for markets, competitors, companies and prospects. Computyne delivers source-checked findings, custom datasets and research reports.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/web-research-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Web Research Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Market & Competitive Research",
+              "description": "Compare markets and competitors using a consistent research framework, with evidence behind important observations.",
+              "url": "https://www.computyne.com/competitor-analysis-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Business & Industry Research",
+              "description": "Research organisations and sectors against an agreed framework for commercial or investment teams."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Email & Address Verification Research",
+              "description": "Check permitted business contact fields against approved evidence and report uncertain results separately."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Lead & Prospect Research",
+              "description": "Research the companies and permitted professional contacts that match a defined target audience.",
+              "url": "https://www.computyne.com/list-building-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web & Database Research",
+              "description": "Find relevant information in approved online resources and maintain a structured reference set."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Academic & Educational Research Support",
+              "description": "Support institutional research and content teams by finding, organising and referencing suitable information."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "LinkedIn and Social Media Research",
+              "description": "Use permitted professional and social information for business research, without assuming private access or consent."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Mining & Web Data Collection",
+              "description": "Build a larger body of evidence for quantitative research from approved online and historical sources.",
+              "url": "https://www.computyne.com/data-mining-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Cleansing & Validation Services",
+              "description": "Make research records consistent, usable and easier to verify before they are imported or analysed.",
+              "url": "https://www.computyne.com/data-cleansing-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/web-research-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Collection Services",
+          "item": "https://www.computyne.com/data-collection-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Web Research Services",
+          "item": "https://www.computyne.com/web-research-services"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "slug": "data-standarization-services",
+  "label": "Data Standardization capabilities",
+  "breadcrumb": "Data Standardization Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "SQL",
+      "CSV",
+      "Excel"
+    ],
+    [
+      "JSON",
+      "SQL",
+      "ETL"
+    ],
+    [
+      "ERP",
+      "CRM",
+      "master data dictionaries"
+    ],
+    [
+      "SQL",
+      "validation rules",
+      "CSV"
+    ],
+    [
+      "Exact matching",
+      "fuzzy matching",
+      "SQL"
+    ],
+    [
+      "Industry taxonomies",
+      "data dictionaries",
+      "audit logs"
+    ]
+  ],
+  "outputs": [
+    "Format inventory",
+    "Mapping dictionary",
+    "Validated sample",
+    "Standardized dataset",
+    "Import file and conversion log"
+  ],
+  "outputDetails": [
+    "Inventory of source field formats, units, null conventions and target schema constraints.",
+    "Approved field-by-field mapping dictionary with transformation rules and ambiguity handling.",
+    "Representative standardized file, reconciliation checks and exceptions requiring clarification.",
+    "Normalized records with original keys, supported conversions and a transformation register.",
+    "Import-ready data, record-count reconciliation and reusable formatting rules."
+  ],
+  "processCta": [
+    "Discuss your data standardization requirements",
+    "Share source files, target schema, data dictionary and required classification conventions. We will help define scope and expected outputs.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Consistent import records with documented review status.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Permitted sources, business rules, access and final approval."
+  ],
+  "qualityIntro": "Agree acceptance criteria and information-handling rules before processing. We separate supported results from issues requiring review.",
+  "faqTitle": "Data Standardization questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Target schema"
+    ],
+    [
+      "research",
+      "Format conversion"
+    ],
+    [
+      "review",
+      "Master records"
+    ],
+    [
+      "lock",
+      "Original values"
+    ],
+    [
+      "clock",
+      "Migration scope"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_standarization_services_solution_view",
+    "data_standarization_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data standardization",
+  "processTitle": "How we deliver data standardization",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Normalization workspace",
+    "kind": "normalize",
+    "sources": [
+      [
+        "handover",
+        "Regional files"
+      ],
+      [
+        "document",
+        "ERP records"
+      ],
+      [
+        "review",
+        "Target schema"
+      ]
+    ],
+    "stages": [
+      "Map formats",
+      "Normalize",
+      "Validate"
+    ],
+    "output": "Consistent import records",
+    "metrics": [
+      "Defined rules",
+      "Exception reporting",
+      "Client approval"
+    ],
+    "overview": "Source-to-target normalization",
+    "columns": [
+      "Field",
+      "Target value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Date",
+        "2026-12-01",
+        "Mapped"
+      ],
+      [
+        "Length",
+        "120 cm",
+        "Mapped"
+      ],
+      [
+        "Currency",
+        "Code missing",
+        "Review"
+      ]
+    ],
+    "note": "A currency symbol alone is not enough to infer a conversion rate."
+  },
+  "whyIntro": "Outsourcing data standardization gives your organization dedicated operational capacity with clear review responsibilities. Here is how Computyne addresses your challenges and what your business gains.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Data can be accurate at its source and still be unusable in another system. Consistent field definitions, formats and classification rules are essential when businesses consolidate information, migrate applications or report across departments.",
+  "challengeImpact": [
+    "Import failures, incorrect comparisons and inconsistent reporting.",
+    "Migration delays and repeated manual data preparation.",
+    "Loss of meaningful data and avoidable correction work."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data standardization",
+    "items": [
+      "A migration requires consistent formats and field mappings.",
+      "Supplier or departmental feeds use incompatible units and codes.",
+      "Reporting depends on shared master-data definitions."
+    ],
+    "brief": "Share representative source files and the required target format."
+  },
+  "challengeTitle": "Why inconsistent formats complicate data integration"
+}

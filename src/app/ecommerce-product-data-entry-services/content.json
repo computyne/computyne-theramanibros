@@ -1,0 +1,599 @@
+{
+  "hero": {
+    "eyebrow": "Manual entry & AI data review",
+    "title": "Ecommerce Product",
+    "accent": "Data Entry Services",
+    "description": "Computyne specialists enter product data by hand or check AI drafts against supplier files. Get a CSV or let us upload to Shopify or Amazon.",
+    "actions": [
+      "Request a Sample File",
+      "Request a Quote"
+    ],
+    "note": "Start with a few SKUs. No store login needed."
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data outsourcing experience",
+      "clock"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification",
+      "lock"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Product data entry in practice",
+      "Four variants. One missing price."
+    ],
+    "solutions": [
+      "Our solutions",
+      "Which listing tasks can you outsource?"
+    ],
+    "industries": [
+      "Product categories",
+      "What we check for different product ranges"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Who signs off on prices and publication?"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "What affects the cost per SKU?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Product data projects and results"
+    ],
+    "related": [
+      "Related services",
+      "Support for your other data workflows"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Ecommerce product data entry FAQs"
+    ]
+  },
+  "overview": "A supplier lists a cotton throw in two colours and two sizes. Its spreadsheet leaves one price blank. AI fills the gap with the price from the row above.",
+  "challenges": [
+    [
+      "Manual product entry",
+      "Send PDFs, price lists or spreadsheets. We enter SKUs, titles and specifications directly into your store template.",
+      "entry"
+    ],
+    [
+      "AI output verification",
+      "Already extracting product data? Our human-in-the-loop (HITL) reviewers check a sample, a full batch or just the exceptions.",
+      "review"
+    ],
+    [
+      "Bulk uploads and fixes",
+      "Get a checked CSV or authorise us to upload the batch. We trace rejected rows back to their SKUs and report what needs fixing.",
+      "handover"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Manual product data entry from supplier files",
+      "short": "Supplier data entry",
+      "key": "entry",
+      "description": "Our specialists read supplier PDFs, spreadsheets and product sheets, then enter the details in the columns your store expects. We can handle the entire batch manually.",
+      "detail": "We keep your SKU and the supplier part number in separate fields so the next price update has a reliable match.",
+      "bullets": [
+        "Capture product names, model numbers, dimensions and materials.",
+        "Preserve leading zeros in supplied barcodes and product codes.",
+        "Flag duplicate IDs, missing units and incomplete specifications."
+      ],
+      "example": "PDF line sheet",
+      "output": "Product rows by SKU",
+      "review": "Match codes to source"
+    },
+    {
+      "title": "Human verification of AI and OCR output",
+      "short": "AI & OCR review",
+      "key": "review",
+      "description": "We compare fields from AI tools or optical character recognition (OCR) with the supplier document. Reviewers check that each value belongs to the right item, including when a PDF table runs across pages.",
+      "detail": "We return the original value, the proposed correction and the reason for each change. Unsupported values stay open for confirmation.",
+      "bullets": [
+        "Check decimal points, units and values copied across rows.",
+        "Compare features and claims with the source specification.",
+        "Group recurring errors to help your team refine extraction rules."
+      ],
+      "example": "Extracted item table",
+      "output": "Reviewed field values",
+      "review": "Trace discrepancies"
+    },
+    {
+      "title": "Variant setup and SKU matching",
+      "short": "Sizes, colours & SKUs",
+      "key": "list",
+      "description": "A supplier may put every size and colour on a single line. We turn the available combinations into separate sellable records and link them to the parent product.",
+      "detail": "If a size exists in navy but the supplier never lists it in clay, we leave that combination out.",
+      "bullets": [
+        "Match each variation to the correct SKU and supplied GTIN.",
+        "Link its price, stock reference and primary image.",
+        "Check for duplicate options and missing parent references."
+      ],
+      "example": "Style and size grid",
+      "output": "Linked variant rows",
+      "review": "Check combinations"
+    },
+    {
+      "title": "Product titles, descriptions and SEO fields",
+      "short": "Titles & descriptions",
+      "key": "design",
+      "description": "We enter your approved copy or draft titles and descriptions from product facts. Our editors use the words shoppers look for, including product type, material, size and model.",
+      "detail": "We can also transfer approved FAQs, specifications and genuine customer reviews where your channel permits them.",
+      "bullets": [
+        "Use your title format and channel length limits.",
+        "Clarify dimensions, pack contents and what the buyer receives.",
+        "Remove unsupported claims and flag unclear compatibility."
+      ],
+      "example": "Brand copy and specs",
+      "output": "Listing text and metadata",
+      "review": "Check product claims"
+    },
+    {
+      "title": "Product categorisation and attribute entry",
+      "short": "Categories & filters",
+      "key": "cart",
+      "description": "We assign each item to an approved store category and fill the attributes that support filters and comparison. Your existing category structure guides the work.",
+      "detail": "For a home textile range, we might separate the pattern, fabric, bed size and dimensions into four searchable fields.",
+      "bullets": [
+        "Map supplier labels to your channel’s accepted values.",
+        "Standardise units and option names across the batch.",
+        "Flag products that have no suitable category."
+      ],
+      "example": "Category mapping sheet",
+      "output": "Assigned product fields",
+      "review": "Check filter values"
+    },
+    {
+      "title": "Image matching and media uploads",
+      "short": "Images & media",
+      "key": "document",
+      "url": "/image-data-entry-services",
+      "link": "Image data entry",
+      "description": "We match approved photos to the right product, variant and view. Reviewers compare file references with the supplier’s image index before placing the links in the import file.",
+      "detail": "If a photo shows the wrong finish, we flag it for replacement and identify the affected SKU.",
+      "bullets": [
+        "Set primary and gallery image order.",
+        "Enter descriptive alt text, filenames and media links.",
+        "Check for missing views, duplicates and broken references."
+      ],
+      "example": "Image folder and index",
+      "output": "SKU-to-image file",
+      "review": "Verify colour and angle"
+    },
+    {
+      "title": "Price and stock updates by SKU",
+      "short": "Price & stock updates",
+      "key": "clock",
+      "description": "We match your approved selling prices, inventory and promotion dates to existing SKUs. Separate change files let you update the relevant fields without replacing the rest of a listing.",
+      "detail": "We check the market and currency before entering a price. An empty stock field stays distinct from a confirmed zero.",
+      "bullets": [
+        "Check price lists against their effective dates.",
+        "Keep case prices separate from single-unit prices.",
+        "List missing IDs and conflicting updates for approval."
+      ],
+      "example": "Regional price file",
+      "output": "SKU change sheet",
+      "review": "Confirm market and date"
+    },
+    {
+      "title": "Bulk product upload and rejected row fixes",
+      "short": "Uploads & rejections",
+      "key": "handover",
+      "description": "We prepare import files for Shopify, Amazon Seller Central, Magento, BigCommerce and other agreed channels. We can also upload products with the access you authorise.",
+      "detail": "After an import, we compare the results with the source list and explain which records still need action.",
+      "bullets": [
+        "Map the file to the destination template and run agreed checks.",
+        "Investigate rejected fields and prepare corrected rows.",
+        "Separate accepted, rejected and pending records by SKU."
+      ],
+      "example": "Store import template",
+      "output": "Batch file and error log",
+      "review": "Reconcile import results"
+    }
+  ],
+  "benefits": [
+    [
+      "A consistent upload file",
+      [
+        [
+          "One agreed column layout",
+          ""
+        ],
+        [
+          "Traceable supplier references",
+          ""
+        ],
+        [
+          "A reusable map for the next batch",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Evidence for corrections",
+      [
+        [
+          "Original and corrected values",
+          ""
+        ],
+        [
+          "Reasons for changes",
+          ""
+        ],
+        [
+          "Unconfirmed fields kept separate",
+          ""
+        ]
+      ]
+    ],
+    [
+      "A shorter follow-up list",
+      [
+        [
+          "Items grouped by issue",
+          ""
+        ],
+        [
+          "Questions ready for the supplier",
+          ""
+        ],
+        [
+          "Corrected rows for another import",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Map the supplier columns",
+      "We preserve source IDs and map each field to a destination column."
+    ],
+    [
+      "Compare the source labels",
+      "We check whether each value describes the product, a pack or the shipping carton."
+    ],
+    [
+      "Return the SKU and the cause",
+      "We connect each rejection to the product, field and source value that triggered it."
+    ]
+  ],
+  "industries": [
+    [
+      "Home textiles",
+      "Separate a duvet cover from a bedding set. Check fabric, dimensions, print, colour and the number of pieces.",
+      "",
+      "house"
+    ],
+    [
+      "Wholesale & distribution",
+      "Capture units per case, order quantities and pack codes so a carton price stays with the carton.",
+      "",
+      "truck"
+    ],
+    [
+      "Retail & marketplaces",
+      "Match seller SKUs to barcodes, category fields and image links for each destination.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Fashion & apparel",
+      "Create rows for the sizes and colours the supplier actually offers and link the correct swatch to each.",
+      "",
+      "design"
+    ],
+    [
+      "Manufacturers & brands",
+      "Preserve part numbers, specification units and revision codes from approved technical sheets.",
+      "",
+      "factory"
+    ],
+    [
+      "Consumer electronics",
+      "Keep regional model suffixes, connectors and included accessories with the correct device.",
+      "",
+      "prompt"
+    ],
+    [
+      "Furniture & interiors",
+      "Record assembled dimensions, carton measurements, finishes and fabric options in separate fields.",
+      "",
+      "list"
+    ],
+    [
+      "Automotive parts",
+      "Enter part identifiers, model years and fitment references from the manufacturer’s approved data.",
+      "",
+      "vehicle"
+    ]
+  ],
+  "process": [
+    [
+      "Choose the batch",
+      "Tell us which products to add or update, where they will be sold and which file supplies prices and stock."
+    ],
+    [
+      "Map the fields",
+      "We match supplier columns to the channel template and agree on how to handle missing or conflicting values."
+    ],
+    [
+      "Approve a sample",
+      "Review a simple product, a variant group and an incomplete record before we repeat the process across the batch."
+    ],
+    [
+      "Enter and verify the records",
+      "Our specialists enter or check each agreed field, link the media and separate rows that need a decision."
+    ],
+    [
+      "Deliver or upload",
+      "We send your files or run an authorised import. If import results are available, we reconcile them with the submitted rows."
+    ]
+  ],
+  "quality": [
+    [
+      "Confirm the identifier",
+      "Match the supplier part number, store SKU and barcode before joining product, price and image files."
+    ],
+    [
+      "Review sensitive fields",
+      "Compare prices, currencies, pack quantities and variants with the relevant source. Investigate unexpected changes."
+    ],
+    [
+      "Reconcile the batch",
+      "Account for rows we prepared, held back or returned for correction. We report import outcomes separately."
+    ]
+  ],
+  "security": [
+    [
+      "Agree on access",
+      "Choose a file-only handover or a store account with the permissions needed for the work."
+    ],
+    [
+      "Protect supplier terms",
+      "Agree on transfer, storage and deletion arrangements before sharing price files or unreleased ranges."
+    ],
+    [
+      "Set publishing limits",
+      "Decide who may edit drafts, approve claims and publish changes. We follow the permissions you grant."
+    ]
+  ],
+  "pricingIntro": "The quote depends on how much work each sellable item needs. A complete source row takes less time than a product split across a PDF, a size chart and a folder of unlabelled images.",
+  "prices": [
+    {
+      "title": "Sample file",
+      "intent": "pilot",
+      "action": "Request a Sample File",
+      "icon": "research",
+      "text": "Describe a few representative products, including one with variants or a missing value.",
+      "output": "Example rows and a list of fields that need a decision."
+    },
+    {
+      "title": "One-off upload",
+      "intent": "quote",
+      "action": "Request a Quote",
+      "icon": "entry",
+      "text": "Share your SKU count, source formats, sales channels and launch date for a project quote.",
+      "output": "An import file or authorised upload with an exception report."
+    },
+    {
+      "title": "Recurring updates",
+      "intent": "consult",
+      "action": "Discuss Ongoing Support",
+      "icon": "clock",
+      "text": "Tell us how often suppliers send new items, prices or stock changes and how much review you need.",
+      "output": "Scheduled updates, change logs and a queue of unresolved items."
+    }
+  ],
+  "caseIntro": "One retailer needed listings in two languages. A manufacturer needed comparable product prices across markets. These projects show how the teams used structured SKU data.",
+  "cases": [
+    [
+      "GULF RETAIL · PRODUCT LISTINGS",
+      "Bilingual listings across six Gulf countries",
+      "Computyne prepared English and Arabic listing content, matched product photos to SKUs and mapped pricing columns for six currencies.",
+      [
+        [
+          "55%",
+          "Less time to launch products"
+        ],
+        [
+          "40%",
+          "Increase in organic visibility"
+        ]
+      ],
+      "/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing",
+      "entry"
+    ],
+    [
+      "MANUFACTURING · RELATED PRICING PROJECT",
+      "SKU price comparisons in the US and Europe",
+      "A tyre manufacturer replaced manual competitor price checks with a dashboard that grouped comparable offers by product, region and channel.",
+      [
+        [
+          "80%",
+          "Less manual effort"
+        ],
+        [
+          "2.5%",
+          "Increase in gross margin"
+        ]
+      ],
+      "/case-studies/automated-competitor-price-benchmarking-web-research",
+      "cart"
+    ]
+  ],
+  "related": [
+    [
+      "Data Extraction Services",
+      "Extract structured rows from scanned price sheets, forms and technical PDFs.",
+      "/data-extraction-services",
+      "document"
+    ],
+    [
+      "Data Validation Services",
+      "Check AI-generated fields and other business records against approved sources.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "Data Entry Services",
+      "Outsource order entry, supplier records and other back-office data tasks.",
+      "/data-entry-services",
+      "entry"
+    ],
+    [
+      "Competitor Analysis Services",
+      "Compare prices, promotions and stock availability across competing stores.",
+      "/competitor-analysis-services",
+      "cart"
+    ]
+  ],
+  "faqs": [
+    [
+      "Getting started",
+      "What are ecommerce product data entry services?",
+      "Ecommerce product data entry services turn supplier files, product specifications and approved images into listings for online stores and marketplaces. Computyne enters and checks SKUs, titles, attributes, variants, prices and stock, then returns an import file or uploads the records with your permission."
+    ],
+    [
+      "Getting started",
+      "How is product data entry different from catalog management?",
+      "Product data entry creates or updates individual product records. Catalog management also covers category design, naming rules, ongoing enrichment and coordination across channels. Choose product entry for a defined batch or a regular stream of listing updates."
+    ],
+    [
+      "Getting started",
+      "What do you need to prepare a sample?",
+      "Describe a few SKUs, the source format and the platform you sell on. Include a variant or a field you find difficult to capture. We can scope a sample without a store login and confirm the cost and timing before starting."
+    ],
+    [
+      "Manual & AI review",
+      "Can you enter products manually without generative AI?",
+      "Yes. Specialists can read supplier sheets and PDFs, type the values into your template and check the output by hand. We agree with you on which tools may be used."
+    ],
+    [
+      "Manual & AI review",
+      "Can you check data our AI or OCR tool has already extracted?",
+      "Yes. In a human-in-the-loop workflow, a reviewer compares the extracted fields with the source, corrects supported errors and flags anything that needs a decision. You can send the full batch, a quality sample or only exceptions."
+    ],
+    [
+      "Manual & AI review",
+      "What happens when a supplier leaves a field blank?",
+      "We check the additional sources you approve. If a required value is still missing, we identify the SKU and field in the exception file. We hold the affected listing until you confirm how to proceed."
+    ],
+    [
+      "Platforms & uploads",
+      "Can you upload products directly to Shopify or Amazon?",
+      "Yes, with the permissions and templates you approve. We also prepare product files for Magento, BigCommerce and other agreed systems. If you prefer to publish internally, we deliver the file for your team to import."
+    ],
+    [
+      "Platforms & uploads",
+      "How do you handle bulk uploads with many variants?",
+      "We create a row for each sellable combination, preserve the parent reference and match each variant to its SKU, price, availability and images. We check a representative group with you before processing the rest."
+    ],
+    [
+      "Platforms & uploads",
+      "Can you correct rejected marketplace listings?",
+      "We can match an import error to the original SKU, check the required field and prepare a corrected row. If the fix needs information or approval from your team, we send the specific question with the record."
+    ],
+    [
+      "Platforms & uploads",
+      "Can you prepare listings for different countries?",
+      "Yes. We agree on language, currency, sizing and measurement conventions for each store. We can prepare listings for the UK, US, Europe, Australia, Singapore and Gulf markets, including English and Arabic content where agreed."
+    ],
+    [
+      "Listing quality",
+      "Which product attributes and media can you enter?",
+      "We can enter supplier codes, GTINs, materials, dimensions, pack contents, colours, compatibility and category attributes. We also match approved images and video links to variants and enter image order, filenames and alt text."
+    ],
+    [
+      "Listing quality",
+      "Can you write product titles and descriptions for SEO?",
+      "Yes. We write from approved product specifications, use relevant buyer search terms and adapt titles, descriptions and metadata to your channel brief. We flag product claims that the source cannot substantiate."
+    ],
+    [
+      "Listing quality",
+      "Who approves product prices, inventory and publication?",
+      "Your team chooses the authoritative price and stock files, confirms disputed values and controls publishing rights. We record the agreed effective dates and only update the channels you authorise."
+    ],
+    [
+      "Cost & delivery",
+      "How much does outsourced ecommerce product data entry cost?",
+      "We estimate the effort from SKU and variant counts, fields per item, source quality, image work, languages and upload requirements. A sample helps us quote for a defined project or recurring volume."
+    ],
+    [
+      "Cost & delivery",
+      "How quickly can you process a batch of SKUs?",
+      "The schedule depends on batch size, source quality, review depth and access to the target platform. We use a sample to estimate effort and agree on delivery dates, including any priority products for a launch."
+    ],
+    [
+      "Cost & delivery",
+      "Do you handle ongoing product updates?",
+      "Yes. We can process new supplier files on an agreed schedule and return a change file for each batch. We track completed updates, held SKUs and rejected imports separately."
+    ]
+  ],
+  "seo": {
+    "title": "Ecommerce Product Data Entry Services | Computyne",
+    "description": "Outsource product data entry for Shopify, Amazon and other stores. Get manual SKU entry, human checks on AI drafts and bulk uploads. Request a sample file.",
+    "canonical": "https://www.computyne.com/ecommerce-product-data-entry-services",
+    "alt": "Computyne ecommerce product data entry and listing services"
+  },
+  "benefitChallenges": [
+    "Each supplier uses a different layout. Your team keeps rebuilding the same spreadsheet.",
+    "A draft has every field filled in, but the dimensions belong to the shipping carton.",
+    "An import reports an error on a row number that means little to the buyer."
+  ],
+  "sample": {
+    "product": "Woven cotton throw",
+    "outcome": "Our reviewer checks the original sheet and holds the unpriced SKU for confirmation. The other three rows can go into the import file.",
+    "steps": [
+      {
+        "label": "Supplier sheet",
+        "note": "The supplier gives no price for the large clay throw."
+      },
+      {
+        "label": "AI extraction",
+        "note": "The AI copied £35 from the smaller clay throw. The supplier sheet does not support that price."
+      },
+      {
+        "label": "Human review",
+        "note": "Three SKUs are ready. We keep the fourth out of the import until your buyer confirms its price."
+      }
+    ],
+    "variants": [
+      {
+        "sku": "TH-NV-S",
+        "colour": "Navy",
+        "size": "130 × 170",
+        "price": 35,
+        "extracted": 35
+      },
+      {
+        "sku": "TH-NV-L",
+        "colour": "Navy",
+        "size": "150 × 200",
+        "price": 45,
+        "extracted": 45
+      },
+      {
+        "sku": "TH-CL-S",
+        "colour": "Clay",
+        "size": "130 × 170",
+        "price": 35,
+        "extracted": 35
+      },
+      {
+        "sku": "TH-CL-L",
+        "colour": "Clay",
+        "size": "150 × 200",
+        "price": null,
+        "extracted": 35
+      }
+    ]
+  }
+}

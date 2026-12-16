@@ -1,0 +1,225 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-appending-services#webpage",
+      "url": "https://www.computyne.com/data-appending-services",
+      "name": "Data Appending Services | Computyne",
+      "description": "Complete missing CRM and B2B fields with Computyne data appending services. Email, phone, address and company attributes with match checks.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-appending-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-appending-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are data appending services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data appending adds missing attributes to existing records by matching them to appropriate sources. Fields may include company size, industry, contact details and other approved attributes depending on the brief. The result is a proposed update to an existing record, not a newly purchased list."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does email appending work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We match records using agreed identifiers, check available email evidence and return the supported address and validation status. Source permission and applicable outreach restrictions must be confirmed separately. Domain and mailbox checks are separate from opt-in, and no validation method guarantees delivery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you append phone numbers internationally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can scope phone append by market and permitted source availability. Number formats and relevant suppression requirements are checked, with unconfirmed values marked for review. Coverage depends on market-specific sources, not simply on whether a number format exists."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a match rate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Match rate describes the share of input records linked to a supported source record under defined criteria. It differs from field fill rate and does not establish that outreach is lawful or that a contact will respond. Use the same input population and matching criteria when comparing vendors or sample outcomes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you append information to consumer records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only where a legitimate purpose, suitable sources, permitted data categories and privacy requirements have been established. Sensitive or unnecessary attributes should be excluded from the scope. Agree lawful processing requirements and exclude unnecessary sensitive information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you append data without overwriting existing records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Define the target fields and update policy before processing. We can return proposed additions and corrections in a separate file linked to the original record identifiers. A separate delta file makes it possible to approve changes or reject individual proposed additions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are opt-outs and suppression lists handled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the applicable restrictions and supply relevant suppression or consent evidence before processing. Appended contact details do not constitute permission to send marketing messages or make calls. Your organization remains responsible for outreach permissions and applicable suppression requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does data appending cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The quotation depends on the attributes, countries, number of records, source permissions and matching difficulty. A representative sample can establish realistic coverage before production. Include record count, target fields, markets, matching identifiers and expected refresh cycle in your brief."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample before outsourcing data appending?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share sample records, missing field list, permitted data sources and intended use. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Review both confirmed matches and unresolved cases before scaling."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is our information protected during data appending?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Document the permitted use, sources and retention period for appended attributes."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-appending-services#service",
+      "name": "Data Appending Services",
+      "url": "https://www.computyne.com/data-appending-services",
+      "serviceType": "Data Appending Services",
+      "description": "Complete missing CRM and B2B fields with Computyne data appending services. Email, phone, address and company attributes with match checks.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-appending-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Appending Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "B2B Contact Data Appending",
+              "description": "Complete missing contact fields for identified business records."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Email Data Appending",
+              "description": "Add email information to records with a permitted contact purpose."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Phone Number Data Appending",
+              "description": "Complete available phone fields for permitted business use."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Firmographic Data Appending",
+              "description": "Add company characteristics to support segmentation and research."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Demographic Data Appending",
+              "description": "Support lawful audience analysis with appropriate demographic attributes."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRM Data Appending",
+              "description": "Update missing CRM values without disrupting existing relationships."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Data Appending",
+              "description": "Build an append workflow around a specific record structure or purpose."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-appending-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Appending Services",
+          "item": "https://www.computyne.com/data-appending-services"
+        }
+      ]
+    }
+  ]
+}

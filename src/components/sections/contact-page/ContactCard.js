@@ -37,7 +37,7 @@ const ContactCard = () => {
                             <h3 className="title">
                                 Let’s Talk With Our Data Specialist
                             </h3>
-                            <form id="contact-form" action={handleSubmit}>
+                            <form id="contact-form" ref={formRef} action={handleSubmit}>
                                 <div className="row">
                                     <div className="col-sm-6">
                                         <div className="form-input">
@@ -73,6 +73,11 @@ const ContactCard = () => {
                                                 name="cfSubject"
                                                 placeholder="Subject*"
                                             />
+                                        </div>
+                                    </div>
+                                    <div className="col-sm-12">
+                                        <div className="form-input">
+                                            <input name="cfBusinessName" aria-label="Business Name" autoComplete="organization" placeholder="Business Name *" required maxLength={160}/>
                                         </div>
                                     </div>
                                     <div className="col-sm-12">

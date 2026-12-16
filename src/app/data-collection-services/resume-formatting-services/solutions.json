@@ -1,0 +1,62 @@
+[
+  {
+    "title": "ATS-Optimised Resume Formatting",
+    "flow": [
+      "Receive",
+      "Structure",
+      "Check",
+      "Deliver"
+    ],
+    "slug": "ats-formatting"
+  },
+  {
+    "title": "Professional & White-Label CV Formatting",
+    "flow": [
+      "Receive",
+      "Apply template",
+      "Review",
+      "Deliver"
+    ],
+    "slug": "white-label-cv"
+  },
+  {
+    "title": "Resume Data Capture",
+    "flow": [
+      "Capture",
+      "Map fields",
+      "Validate",
+      "Export"
+    ],
+    "slug": "resume-data-capture"
+  },
+  {
+    "title": "Industry-Specific Resume Formatting",
+    "flow": [
+      "Role brief",
+      "Format",
+      "Review",
+      "Deliver"
+    ],
+    "slug": "industry-cv"
+  },
+  {
+    "title": "Bulk Resume Formatting for Enterprises",
+    "flow": [
+      "Batch intake",
+      "Prioritise",
+      "Format",
+      "Release"
+    ],
+    "slug": "bulk-formatting"
+  },
+  {
+    "title": "Resume Parsing Services",
+    "flow": [
+      "Extract",
+      "Map",
+      "Review",
+      "Export"
+    ],
+    "slug": "resume-parsing"
+  }
+]

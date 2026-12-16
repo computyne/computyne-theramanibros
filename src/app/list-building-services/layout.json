@@ -1,0 +1,164 @@
+{
+  "slug": "list-building-services",
+  "label": "List building capabilities",
+  "breadcrumb": "B2B List Building Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Approved business databases",
+      "CRM"
+    ],
+    [
+      "CRM",
+      "Excel",
+      "CSV"
+    ],
+    [
+      "Approved LinkedIn tools",
+      "public company sources"
+    ],
+    [
+      "Email validation",
+      "company domains",
+      "CRM"
+    ],
+    [
+      "Matching rules",
+      "CRM",
+      "CSV"
+    ],
+    [
+      "CRM",
+      "Excel",
+      "CSV"
+    ]
+  ],
+  "outputs": [
+    "Targeting brief",
+    "Source plan",
+    "Sample prospect list",
+    "Reviewed prospect dataset",
+    "CRM-ready list"
+  ],
+  "outputDetails": [
+    "Account criteria, approved attributes and exclusions.",
+    "Source permissions and verification approach.",
+    "Records with fit criteria and check status.",
+    "Structured records with validation status.",
+    "Import file, field definitions and refresh scope."
+  ],
+  "processCta": [
+    "Review your b2b list building requirements",
+    "Share ideal customer profile, excluded accounts, target roles, countries and CRM fields. We will help scope the deliverables.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "CRM-ready prospect list with agreed review checks.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Source permissions, business rules and final acceptance."
+  ],
+  "qualityIntro": "Define acceptance, permitted access and responsibilities before processing. We flag uncertainty and review issues against agreed criteria rather than silently filling gaps.",
+  "faqTitle": "B2B List Building Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Scope & deliverables"
+    ],
+    [
+      "research",
+      "Sources & methods"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Access & permissions"
+    ],
+    [
+      "clock",
+      "Pricing & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "list_building_services_solution_view",
+    "list_building_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing B2B list building",
+  "processTitle": "From targeting criteria to a usable prospect list",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "B2B account research workspace",
+    "kind": "list",
+    "sources": [
+      [
+        "brief",
+        "Target accounts"
+      ],
+      [
+        "team",
+        "Role criteria"
+      ],
+      [
+        "entry",
+        "CRM records"
+      ]
+    ],
+    "stages": [
+      "Match ICP",
+      "Check details",
+      "Deduplicate"
+    ],
+    "output": "CRM-ready prospect list",
+    "metrics": [
+      "Account fit",
+      "Checked fields",
+      "Import schema"
+    ],
+    "overview": "Prospect list review",
+    "columns": [
+      "Account",
+      "Role fit",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Example Co A",
+        "Operations",
+        "Matched"
+      ],
+      [
+        "Example Co B",
+        "Procurement",
+        "Matched"
+      ],
+      [
+        "Example Co C",
+        "Unconfirmed",
+        "Review"
+      ]
+    ],
+    "note": "An unconfirmed role is flagged rather than invented."
+  },
+  "whyIntro": "Outsourcing B2B list building helps sales and marketing teams spend less time researching contacts and more time engaging relevant accounts. Computyne builds lists around your ideal customer profile, verifies permitted business attributes and prepares records for your CRM.",
+  "benefitIcons": [
+    "research",
+    "clock",
+    "entry"
+  ]
+}

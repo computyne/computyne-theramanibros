@@ -1,0 +1,201 @@
+{
+  "slug": "ecommerce",
+  "label": "eCommerce solutions",
+  "breadcrumb": "eCommerce",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "PIM",
+      "Shopify",
+      "marketplace templates"
+    ],
+    [
+      "OMS",
+      "ERP",
+      "WMS"
+    ],
+    [
+      "Inventory systems",
+      "marketplace reports",
+      "price trackers"
+    ],
+    [
+      "Helpdesk",
+      "CRM",
+      "order systems"
+    ],
+    [
+      "Seller Central",
+      "marketplace portals",
+      "spreadsheets"
+    ],
+    [
+      "Adobe tools where scoped",
+      "image templates",
+      "asset libraries"
+    ]
+  ],
+  "outputs": [
+    "Commerce workflow brief",
+    "Channel and field mapping",
+    "Sample catalog and order outputs",
+    "Reviewed updates and exception log",
+    "Operational performance summary"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your ecommerce requirements",
+    "Share channel names, SKU count, example product files, update frequency, order volumes and the approval rules for prices, refunds and publishing.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For eCommerce operations, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "eCommerce outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "ecommerce_solution_view",
+    "ecommerce_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing eCommerce operations",
+  "processTitle": "How we deliver managed support for eCommerce operations",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "Commerce operations workspace",
+    "kind": "catalog",
+    "sources": [
+      [
+        "cart",
+        "Product catalog"
+      ],
+      [
+        "truck",
+        "Orders & stock"
+      ],
+      [
+        "message",
+        "Service requests"
+      ]
+    ],
+    "stages": [
+      "Map channels",
+      "Review updates",
+      "Resolve exceptions"
+    ],
+    "output": "Marketplace-ready operational records",
+    "metrics": [
+      "SKU consistency",
+      "Approved updates",
+      "Order visibility"
+    ],
+    "overview": "Product and order review",
+    "columns": [
+      "Record",
+      "Check",
+      "Status"
+    ],
+    "rows": [
+      [
+        "SKU attributes",
+        "Channel schema",
+        "Checked"
+      ],
+      [
+        "Order reference",
+        "OMS match",
+        "Checked"
+      ],
+      [
+        "Promotion price",
+        "Approval pending",
+        "Review"
+      ]
+    ],
+    "note": "Price and refund approval stays with your team."
+  },
+  "whyIntro": "The value of outsourcing eCommerce operations is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Selling through multiple channels increases operational complexity well before a sale is completed. Catalog defects, inventory mismatches and unresolved order exceptions can affect product visibility, customer expectations and the cost of servicing orders.",
+  "challengeImpact": [
+    "Delayed product launches, incomplete product detail and additional content rework.",
+    "Overselling risk, avoidable cancellations and extra reconciliation work.",
+    "Slower responses, delayed resolution and additional pressure on internal teams."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "Your SKU catalog is expanding across channels",
+      "Order and return queues are straining the team",
+      "Product attributes or prices need recurring updates"
+    ],
+    "brief": "Share channel names, SKU count, example product files, update frequency, order volumes and the approval rules for prices, refunds and publishing."
+  },
+  "challengeTitle": "Operational challenges in eCommerce operations",
+  "coverageIntro": "Our commerce workflows adapt to the product mix, selling channels and operational requirements of online retailers, brands, marketplace operators and distributors.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/ecommerce-desktop.webp",
+      "width": 1600,
+      "height": 760
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/ecommerce-medium.webp",
+      "width": 1000,
+      "height": 475
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/ecommerce-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

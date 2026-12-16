@@ -1,0 +1,576 @@
+{
+  "hero": {
+    "title": "Healthcare BPO & Revenue Cycle Back-Office Outsourcing Services",
+    "tagline": "Dependable administrative support. More focus on care.",
+    "description": "Reduce the administrative pressure on your healthcare organization with managed support for billing, revenue cycle records, medical documentation, payer operations, credentialing and reporting. Computyne works within agreed privacy, quality and access requirements while your authorized professionals retain clinical, financial and compliance decisions.",
+    "actions": [
+      "Get a Custom Quote",
+      "Discuss Your Requirements"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "Managed delivery",
+      "Defined scope and accountability"
+    ],
+    [
+      "Quality review",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled access",
+      "Approved systems and permissions"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing support"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Support the workflows behind healthcare administration and revenue cycles"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Managed administrative support across healthcare workflows"
+    ],
+    "industries": [
+      "Industry coverage",
+      "Who we support across healthcare"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-controlled delivery with clear approval ownership"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right support model for healthcare administration"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Managed outsourcing, internal operations or specialist tools?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Relevant projects and published results"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for healthcare administration"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about healthcare administration"
+    ]
+  },
+  "overview": [
+    "Healthcare business process outsourcing provides additional capacity for non-clinical activities that connect patient administration, documentation, revenue cycles and payer-provider operations. Computyne supports scoped medical billing and revenue cycle management tasks, healthcare data processing, claims administration, provider credentialing and reporting. These workflows can complement hospitals, physician practices, payer teams and healthcare service providers, using approved applications and documented procedures rather than replacing clinical expertise.",
+    "Healthcare information must remain connected across patient identifiers, encounters, eligibility records, claims, provider details and payment references. An incorrect identifier or incomplete supporting document can lead to additional review and delay administrative processing. Our approach is to define the source and acceptance requirements for each task, prepare structured records, track unresolved issues and route decisions to the authorized owner. Coding support, eligibility verification, preauthorization and claims preparation must follow approved instructions and applicable professional requirements; the processing team does not determine medical necessity, provide clinical advice or adjudicate coverage.",
+    "A healthcare engagement may address a document backlog, recurring administrative workload or a defined revenue cycle support queue. Before production, we establish permitted tasks, system access, review responsibilities and data handling obligations. Where protected health information is involved, applicable privacy and contractual requirements, including any required business associate agreement under HIPAA, must be addressed before access. Computyne can align processing capacity to agreed workloads and reporting expectations, helping your team understand progress and exceptions while keeping patient care and regulated approvals with qualified personnel."
+  ],
+  "challenges": [
+    [
+      "Incomplete revenue cycle and claims records",
+      "Claim or encounter information may arrive with missing eligibility details, payer references, codes or supporting documents. Repeated checks can occupy staff who need to focus on reimbursement follow-up and patient service.",
+      "invoice"
+    ],
+    [
+      "Patient and provider records do not align",
+      "Different applications may use different identifiers, addresses or provider details. Incorrectly linking records or overlooking document changes can create confusion across scheduling, billing and credentialing workflows.",
+      "health"
+    ],
+    [
+      "Sensitive data and unclear decision ownership",
+      "Medical records, insurance information and credentialing files may be subject to privacy and contractual restrictions. Processing teams must understand exactly what information they can access and which decisions require a qualified reviewer.",
+      "lock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Medical Billing & Revenue Cycle Management Support",
+      "short": "Medical Billing & Revenue Cycle Management Support",
+      "key": "invoice",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Support the approved administrative steps that move encounter and billing records through a revenue cycle workflow. Organize charge and coding inputs, claim records, follow-up information and payment references; qualified personnel approve clinical coding and billing decisions.",
+      "example": "Encounter and billing records, payer instructions",
+      "output": "Review-ready revenue cycle records",
+      "review": "Patient, encounter, payer and claim-reference checks",
+      "bullets": [
+        "Prepare charge capture and coding inputs for authorized review",
+        "Support approved claim submission preparation and follow-up records",
+        "Organize denial reasons and supporting information",
+        "Prepare payment posting and reconciliation records"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Healthcare Data Management & Medical Records Processing",
+      "short": "Healthcare Data Management & Medical Records Processing",
+      "key": "health",
+      "url": "/document-digitization-services",
+      "link": "Explore related service",
+      "description": "Maintain organized healthcare information within approved systems and document-handling rules. Capture specified fields, index files and flag inconsistencies without altering clinical conclusions or introducing unsupported patient information.",
+      "example": "Authorized medical documents and record schema",
+      "output": "Indexed records and structured administrative data",
+      "review": "Patient identity, source and access checks",
+      "bullets": [
+        "Maintain authorized EHR and administrative data fields",
+        "Support approved transcription and document indexing",
+        "Review patient identifiers and specified data fields",
+        "Apply agreed privacy and healthcare-data processing controls"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Insurance Claims Processing & Payer Operations",
+      "short": "Insurance Claims Processing & Payer Operations",
+      "key": "review",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Assist authorized payer and provider teams with administrative claims intake, eligibility reference checks and supporting documentation. Maintain clear statuses for incomplete records or questions requiring adjudication, coverage or clinical review.",
+      "example": "Claim forms, coverage references and payer rules",
+      "output": "Reviewed claims intake and exception queue",
+      "review": "Member identity, claim and evidence checks",
+      "bullets": [
+        "Capture claim intake records and check required fields",
+        "Prepare eligibility verification information using authorized sources",
+        "Organize preauthorization requests and supporting files",
+        "Support claims review, audit and reconciliation preparation"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Provider Credentialing & Enrollment Services",
+      "short": "Provider Credentialing & Enrollment Services",
+      "key": "brief",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Organize provider information, application records and supporting documents for credentialing and enrollment teams. Track status and missing evidence under approved procedures; credential verification decisions and enrollment authorization remain with the responsible parties.",
+      "example": "Provider records, applications and credential references",
+      "output": "Credentialing and enrollment readiness register",
+      "review": "Provider identity, dates and document completeness",
+      "bullets": [
+        "Collect and check approved provider information",
+        "Maintain credentialing applications and status records",
+        "Assist with authorized CAQH profile information maintenance",
+        "Organize provider enrollment files for submission review"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Healthcare Administrative & Back-Office Support",
+      "short": "Healthcare Administrative & Back-Office Support",
+      "key": "team",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Support agreed scheduling, referral administration and patient-record maintenance tasks using authorized procedures. Connect each task to the correct patient or referral and route clinical questions or urgent concerns to the appropriate healthcare team.",
+      "example": "Approved administrative queues and referral records",
+      "output": "Updated administrative records and pending cases",
+      "review": "Identity, policy and escalation review",
+      "bullets": [
+        "Maintain authorized patient scheduling information",
+        "Organize referrals and supporting documentation",
+        "Review supplied demographic fields and contact references",
+        "Support defined healthcare administrative queues"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Healthcare Compliance & Quality Reporting Support",
+      "short": "Healthcare Compliance & Quality Reporting Support",
+      "key": "document",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Prepare supporting records, check required report fields and maintain documented evidence for healthcare quality and compliance teams. The responsible professionals determine applicable standards, approve conclusions and authorize submissions.",
+      "example": "Approved reporting definitions and evidence files",
+      "output": "Quality and audit-support records",
+      "review": "Source, period and completeness review",
+      "bullets": [
+        "Organize healthcare audit documentation",
+        "Prepare quality reporting inputs and review statuses",
+        "Maintain approved privacy and compliance documentation",
+        "Support risk-review registers and exception tracking"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    }
+  ],
+  "support": [
+    "Need support for your specific healthcare workflow?",
+    "Share anonymized example records, the intended administrative workflow, target systems, permitted fields, jurisdiction and required privacy agreements.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Less administrative pressure on healthcare teams",
+      [
+        [
+          "Less repeated administration",
+          ""
+        ],
+        [
+          "More time for patient-facing work",
+          ""
+        ],
+        [
+          "Capacity aligned with workload",
+          ""
+        ]
+      ]
+    ],
+    [
+      "More reliable revenue cycle and provider records",
+      [
+        [
+          "Fewer avoidable record defects",
+          ""
+        ],
+        [
+          "Clearer review readiness",
+          ""
+        ],
+        [
+          "Less repeated investigation",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Stronger privacy and operational accountability",
+      [
+        [
+          "More traceable administrative work",
+          ""
+        ],
+        [
+          "Clearer decision ownership",
+          ""
+        ],
+        [
+          "Better compliance preparation",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed non-clinical processing queues",
+      "We define permitted tasks, organize work by agreed priorities and prepare reviewed records with documented pending items."
+    ],
+    [
+      "Identity and evidence-based quality checks",
+      "We review required fields, match authorized identifiers and report exceptions rather than treating incomplete claims or credentials as ready."
+    ],
+    [
+      "Controlled access and documented escalation",
+      "We agree permitted information, handling requirements, review criteria and approval ownership before processing begins."
+    ]
+  ],
+  "industries": [
+    [
+      "Hospitals & health systems",
+      "Support approved patient administration, revenue cycle documentation, records indexing and quality-reporting preparation across departments.",
+      "",
+      "health"
+    ],
+    [
+      "Physician groups & clinics",
+      "Organize appointment, referral, demographic and billing-related records to reduce administrative pressure on practice teams.",
+      "",
+      "team"
+    ],
+    [
+      "Medical billing & RCM companies",
+      "Extend processing capacity for claim preparation, denial follow-up records, payment posting support and reconciliation queues.",
+      "",
+      "invoice"
+    ],
+    [
+      "Health insurers & payers",
+      "Support claim intake documentation, eligibility reference checks and approved case administration while adjudication remains with the payer.",
+      "",
+      "review"
+    ],
+    [
+      "Third-party administrators",
+      "Maintain authorized benefit, claim and customer records, documenting missing information and routing issues to responsible owners.",
+      "",
+      "brief"
+    ],
+    [
+      "Provider networks & credentialing firms",
+      "Organize provider profiles, credentialing applications, supporting records and enrollment statuses under approved procedures.",
+      "",
+      "list"
+    ],
+    [
+      "Diagnostic & allied health organizations",
+      "Support administrative documentation, referral records and approved reporting preparation without interpreting clinical results.",
+      "",
+      "science"
+    ],
+    [
+      "HealthTech & healthcare service platforms",
+      "Prepare authorized datasets, maintain administrative records and support controlled data migration or validation for healthcare applications.",
+      "",
+      "prompt"
+    ]
+  ],
+  "process": [
+    [
+      "Define permitted healthcare tasks",
+      "Confirm workflows, jurisdiction, data categories, privacy requirements and qualified approval owners."
+    ],
+    [
+      "Agree access and review rules",
+      "Establish authorized systems, required fields, identity checks, retention and escalation procedures."
+    ],
+    [
+      "Validate an anonymized sample",
+      "Review representative administrative or claim records and evaluate expected formats and acceptance criteria."
+    ],
+    [
+      "Process and escalate",
+      "Execute approved administrative tasks, validate required fields and route unresolved issues to authorized personnel."
+    ],
+    [
+      "Report and improve",
+      "Share agreed workload, error and review measures, assess recurring issues and document approved changes."
+    ]
+  ],
+  "quality": [
+    [
+      "Check record identity and required fields",
+      "Use approved patient, encounter, claim or provider identifiers. Flag ambiguous matches instead of merging records based on similar names."
+    ],
+    [
+      "Review against approved instructions",
+      "Check administrative fields, source documents and applicable workflow rules. Do not infer clinical findings, medical necessity or professional coding judgments."
+    ],
+    [
+      "Route unresolved cases to qualified owners",
+      "Record missing evidence, payer queries and uncertain information. Clinical, credentialing, coverage and billing decisions must be made by authorized personnel."
+    ]
+  ],
+  "security": [
+    [
+      "Privacy and contractual readiness",
+      "Confirm applicable privacy law, permitted processing, access and any required agreements, including a business associate agreement where applicable under HIPAA, before handling protected health information."
+    ],
+    [
+      "Minimize and protect sensitive data",
+      "Agree least-privilege access, approved transfer and storage channels, retention and access removal. Use anonymized samples when possible."
+    ],
+    [
+      "Clinical and regulated boundaries",
+      "Patient care, clinical triage, coding sign-off, claim adjudication, financial approval and regulatory submissions remain with qualified or authorized professionals."
+    ]
+  ],
+  "pricingIntro": "Choose a defined project, recurring processing arrangement or dedicated managed team. Pricing depends on record and claim volumes, workflow complexity, required review depth, target systems, coverage hours and applicable privacy and contractual obligations. The commercial scope and review responsibilities are agreed before production.",
+  "prices": [
+    [
+      "Defined project",
+      "Custom quote",
+      "Per agreed scope",
+      "Address a backlog or defined healthcare project with agreed deliverables and acceptance criteria.",
+      [
+        "Defined scope and workload",
+        "Agreed deliverable format",
+        "Review and exception handling"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain recurring work queues for healthcare administration, with defined priorities, reporting and review procedures.",
+      [
+        "Recurring volume and cadence",
+        "Defined processing cutoffs",
+        "Quality and progress reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Dedicated managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Add managed specialist capacity for ongoing healthcare requirements across agreed workflows.",
+      [
+        "Matched resources",
+        "Defined access and responsibilities",
+        "Agreed quality and escalation rules"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Scoped sample / pilot",
+      "Terms agreed",
+      "Representative sample",
+      "Evaluate a representative healthcare workload, including difficult examples, before expanding the engagement.",
+      [
+        "Sample acceptance criteria",
+        "Effort and feasibility review",
+        "Agreed scope and commercial terms"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Your quotation is based on record and claim volumes, workflow complexity, required review depth, target systems, coverage hours and applicable privacy and contractual obligations. Share anonymized example records, the intended administrative workflow, target systems, permitted fields, jurisdiction and required privacy agreements. We confirm the review effort and deliverables before proposing commercial terms.",
+  "comparisonIntro": "The best approach to healthcare administration depends on the workload, internal expertise and decision boundaries. Compare the ongoing ownership of tools, processing, quality and review rather than price alone.",
+  "comparison": [
+    [
+      "Computyne managed delivery",
+      "Computyne coordinates the agreed processing queue, assigned resources, quality review and reporting. Your authorized team approves scope, rules and sensitive decisions.",
+      "Recurring work or defined projects requiring capacity and documented review."
+    ],
+    [
+      "In-house operations",
+      "Your organization recruits, trains, allocates work and supervises all processing and quality controls.",
+      "Permanent functions requiring close internal coordination or direct decision authority."
+    ],
+    [
+      "Independent contractors",
+      "Your team normally defines assignments and agrees review, access and coverage terms with each contractor.",
+      "Discrete assignments where internal management capacity is available."
+    ],
+    [
+      "Software-only automation",
+      "Your team owns configuration, input quality, output validation and exception handling unless separately contracted.",
+      "Stable repeatable workflows with established internal support and review."
+    ]
+  ],
+  "caseIntro": "Explore the work behind a US physician directory and a separate invoice-processing project for a logistics provider.",
+  "cases": [
+    [
+      "HEALTHCARE · DATA MINING",
+      "Building a US physicians database through data mining",
+      "Computyne organised physician profiles into a database for the client’s approved research and professional outreach.",
+      [
+        [
+          "25k+",
+          "Physician records"
+        ],
+        [
+          "45%",
+          "Higher email deliverability"
+        ]
+      ],
+      "/case-studies/how-data-mining-helped-build-us-physicians-database",
+      "team"
+    ],
+    [
+      "RELATED PROJECT · Logistics",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Validation Services",
+      "Review approved patient-administration, provider or operational fields using defined acceptance and evidence rules.",
+      "/data-validation-services",
+      "validate"
+    ],
+    [
+      "Data Management Services",
+      "Organize and maintain consistent records across approved applications with documented access and ownership.",
+      "/data-management-services",
+      "management"
+    ],
+    [
+      "Forms Processing Services",
+      "Capture agreed fields from authorized administrative and intake forms, with missing information flagged for review.",
+      "/forms-processing-services",
+      "forms"
+    ],
+    [
+      "Data Entry Services",
+      "Provide managed record capture and quality-checked updates for approved non-clinical data workflows.",
+      "/data-entry-services",
+      "dataentry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are healthcare BPO services?",
+      "Healthcare BPO services cover agreed non-clinical and administrative operations such as billing support, records processing, claims preparation, provider enrollment support and quality reporting. Computyne supplies managed processing capacity for these tasks while qualified healthcare and payer professionals retain clinical, coverage and regulated decisions."
+    ],
+    [
+      "Service scope",
+      "Can Computyne support medical billing and revenue cycle management?",
+      "The published healthcare service includes revenue cycle support. A scoped engagement can cover charge and claim record preparation, denial follow-up documentation, payment posting support and reconciliation. The exact duties, coding review requirements, payer instructions and approval responsibilities must be agreed before work begins."
+    ],
+    [
+      "Methods & systems",
+      "Can your team work with our EHR or practice management platform?",
+      "Yes, subject to confirmed platform access, resource suitability and training. We define permitted records, administrative fields, system roles and approved update procedures. Any workflow involving protected health information must meet the applicable privacy, security and contractual requirements before production."
+    ],
+    [
+      "Methods & systems",
+      "Can you assist with provider credentialing and insurance eligibility?",
+      "We can prepare provider data, supporting documents, enrollment records and authorized eligibility reference checks. The responsible credentialing or payer professionals confirm final credentials, coverage, preauthorization and adjudication. Unavailable or conflicting information remains documented for their review."
+    ],
+    [
+      "Quality & controls",
+      "How do you handle HIPAA and protected health information?",
+      "For a US healthcare engagement involving protected health information, we review the parties' roles, permitted uses and applicable HIPAA requirements, including whether a business associate agreement is required. Production access begins only after appropriate contractual and technical controls are established. Other jurisdictions may require different safeguards."
+    ],
+    [
+      "Quality & controls",
+      "How do you prevent patient-record errors?",
+      "We agree identifiers, required fields and source rules before processing, then review representative records and track exceptions. Ambiguous matches, missing documentation and uncertain values are escalated rather than guessed. Clinical interpretations and decisions are not part of routine administrative data entry."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you support growing patient or claim volumes?",
+      "A managed engagement can be planned around recurring claim, administrative or record queues. We assess the expected mix of work, privacy obligations, platform training and review effort before proposing capacity and delivery targets. Changes are agreed with the responsible operations team."
+    ],
+    [
+      "Delivery & maintenance",
+      "What reporting will our healthcare team receive?",
+      "Reports can include processed work volumes, open administrative or claim-related exceptions, pending documents and agreed quality and turnaround measures. The reports are configured for the specific task and distinguish processing status from clinical or payer decisions requiring authorized review."
+    ],
+    [
+      "Pricing & engagement",
+      "What does healthcare outsourcing cost?",
+      "Pricing depends on task complexity, record volume, required system access, specialized resource needs, review depth, coverage hours and privacy or contractual requirements. We assess a representative anonymized sample before preparing a tailored commercial proposal."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a limited non-clinical workflow?",
+      "Yes. A scoped sample or administrative batch helps define acceptance criteria, security requirements and realistic effort before expanding. Use anonymized examples during initial evaluation and agree any required privacy contracts before sharing live patient or insurance information."
+    ]
+  ],
+  "seo": {
+    "title": "Healthcare BPO & Revenue Cycle Support | Computyne",
+    "description": "Outsource healthcare administration, billing support, medical records, payer operations and credentialing workflows with agreed privacy and review controls.",
+    "canonical": "https://www.computyne.com/healthcare",
+    "alt": "Computyne Healthcare managed outsourcing services"
+  },
+  "benefitChallenges": [
+    "Routine record preparation, scheduling updates and documentation searches compete with patient-facing and specialist responsibilities.",
+    "Missing claim references, inconsistent demographics and incomplete provider files lead to repeat review and administrative delays.",
+    "Sensitive information and regulated decisions require explicit access and authorization boundaries."
+  ]
+}

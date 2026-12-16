@@ -1,0 +1,962 @@
+{
+  "revision": 2,
+  "date": "2026-12-09",
+  "status": "PASS",
+  "route": "invoice-processing-services",
+  "combinedBrowserCheckCount": 96,
+  "combinedBrowserIssues": [],
+  "build": {
+    "framework": "Next.js",
+    "version": "16.5.1",
+    "command": "next build --webpack",
+    "status": "passed",
+    "routes": [
+      "invoice-processing-services",
+      "hire-data-entry-specialists"
+    ]
+  },
+  "preservationMethod": "Fresh route snapshots extracted from the actual delivered Redesigned ZIP files; before/after server rendering plus source and CSS AST comparison. Primary body text includes inactive panels and collapsed answers. Decorative aria-hidden artwork and script/style/noscript text are excluded.",
+  "preservation": {
+    "status": "PASS",
+    "baselineZip": "Computyne_Invoice_Processing_Services_Redesigned.zip",
+    "h1Exact": true,
+    "h1": "Invoice Processing Services for Scalable Finance Operations",
+    "h2WordingExact": true,
+    "activeJsonByteIdentical": true,
+    "contentSha256": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314",
+    "bodyCopyPreservedExceptAuthorisedRemovals": true,
+    "baselineUniquePrimaryStrings": 555,
+    "authorisedRemovedTextOccurrences": {
+      "OVERVIEW": 1,
+      "OUR SOLUTIONS": 1,
+      "INDUSTRY APPLICATIONS": 1,
+      "OUR PROCESS": 1,
+      "COMMERCIAL & ONBOARDING": 1,
+      "FREQUENTLY ASKED QUESTIONS": 1,
+      "Pricing and onboarding": 1
+    },
+    "unexpectedRemovedTextOccurrences": {},
+    "unexpectedAddedTextOccurrences": {},
+    "removedHeadingOccurrences": [
+      [
+        "h3",
+        "Pricing and onboarding"
+      ]
+    ],
+    "addedHeadingOccurrences": [],
+    "sharedQuoteConfigExact": true,
+    "metadataExact": true,
+    "schemaExact": true,
+    "jsonLdScripts": 1,
+    "faqSchemaPairs": 19,
+    "headerFooterImportsRenderCallsAndPropsExact": true,
+    "headerFooterCompatibilityStylesExactIgnoringWhitespace": true,
+    "removedLinkDestinations": [
+      "#engagement",
+      "#faq",
+      "#industries",
+      "#overview",
+      "#process",
+      "#solutions"
+    ],
+    "addedLinkDestinations": [],
+    "actualCounts": {
+      "h1": 1,
+      "h2": 18,
+      "localSections": 19,
+      "trustHighlights": 5,
+      "solutionPanels": 11,
+      "solutionBullets": 57,
+      "benefits": 12,
+      "industryCards": 12,
+      "linkedIndustries": 8,
+      "deliverableRecords": 8,
+      "processSteps": 5,
+      "qualityControls": 6,
+      "platformCategories": 8,
+      "engagementModels": 4,
+      "caseStudies": 2,
+      "relatedServices": 5,
+      "faqQuestions": 19,
+      "faqGroups": 4
+    },
+    "expectedStructuralCountChanges": {
+      "localSections": {
+        "before": 20,
+        "after": 19
+      }
+    },
+    "missingCssReferences": [],
+    "renderedClassesWithoutLocalCssRules": [],
+    "definedCssClasses": 148,
+    "renderedCssClasses": 142,
+    "duplicateIds": {},
+    "brokenAriaReferences": [],
+    "pageSha256": "52402da33f79dab8256a07b8308bf7fc6b121e659b2bd95549ec4d9d8eda6069"
+  },
+  "browserChecks": [
+    {
+      "name": "Active source JSON byte-identical to delivered ZIP",
+      "passed": true
+    },
+    {
+      "name": "PageNavigation component removed",
+      "passed": true
+    },
+    {
+      "name": "Production HTML loads in isolated harness",
+      "passed": true
+    },
+    {
+      "name": "Original H1 preserved exactly",
+      "passed": true
+    },
+    {
+      "name": "No section navigation remains in main",
+      "passed": true
+    },
+    {
+      "name": "All preserved baseline primary text values remain",
+      "passed": true
+    },
+    {
+      "name": "FAQ schema remains exactly aligned with all source answers",
+      "passed": true
+    },
+    {
+      "name": "Canonical URL preserved",
+      "passed": true
+    },
+    {
+      "name": "Title/description/social metadata present",
+      "passed": true
+    },
+    {
+      "name": "All services and FAQs remain in DOM",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 1920",
+      "passed": true
+    },
+    {
+      "name": "Trust items form one desktop row at 1920",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 1920",
+      "passed": true
+    },
+    {
+      "name": "Section intros sit right with vertical divider at 1920",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 1920",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 1440",
+      "passed": true
+    },
+    {
+      "name": "Trust items form one desktop row at 1440",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 1440",
+      "passed": true
+    },
+    {
+      "name": "Section intros sit right with vertical divider at 1440",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 1440",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 768",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 768",
+      "passed": true
+    },
+    {
+      "name": "Section intros stack below heading at 768",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 768",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 390",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 390",
+      "passed": true
+    },
+    {
+      "name": "Section intros stack below heading at 390",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 390",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 320",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 320",
+      "passed": true
+    },
+    {
+      "name": "Section intros stack below heading at 320",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 320",
+      "passed": true
+    },
+    {
+      "name": "Every service tab opens its corresponding panel",
+      "passed": true
+    },
+    {
+      "name": "Hero uses the shared dark-petrol gradient",
+      "passed": true
+    },
+    {
+      "name": "Contextual CTA bands use the same dark-petrol gradient",
+      "passed": true
+    },
+    {
+      "name": "Hero primary CTA uses aqua and readable dark text",
+      "passed": true
+    },
+    {
+      "name": "No route browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "Actual mobile viewport begins at top with unfocused skip link hidden",
+      "passed": true
+    },
+    {
+      "name": "Actual keyboard focus reveals skip link after transition settles",
+      "passed": true
+    },
+    {
+      "name": "Skip link returns offscreen after focus leaves",
+      "passed": true
+    },
+    {
+      "name": "Settled service and FAQ keyboard focus clear diagnostic sticky header",
+      "passed": true
+    },
+    {
+      "name": "All contextual CTA source text meets contrast thresholds against computed background",
+      "passed": true
+    },
+    {
+      "name": "Metadata/schema source unchanged from delivered baseline",
+      "passed": true
+    }
+  ],
+  "responsiveMeasurements": [
+    {
+      "viewportWidth": 1920,
+      "documentWidth": 1920,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "60px",
+        "fontWeight": "700",
+        "lineHeight": "65.4px",
+        "letterSpacing": "-2.7px",
+        "color": "rgb(255, 255, 255)",
+        "left": 240
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 1440,
+      "documentWidth": 1440,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "51.84px",
+        "fontWeight": "700",
+        "lineHeight": "56.5056px",
+        "letterSpacing": "-2.3328px",
+        "color": "rgb(255, 255, 255)",
+        "left": 108
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 768,
+      "documentWidth": 768,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "40.704px",
+        "fontWeight": "700",
+        "lineHeight": "44.3674px",
+        "letterSpacing": "-1.83168px",
+        "color": "rgb(255, 255, 255)",
+        "left": 38.40625
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 390,
+      "documentWidth": 390,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "32.955px",
+        "fontWeight": "700",
+        "lineHeight": "36.9096px",
+        "letterSpacing": "-1.48298px",
+        "color": "rgb(255, 255, 255)",
+        "left": 18
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 320,
+      "documentWidth": 320,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "lineHeight": "35.84px",
+        "letterSpacing": "-1.44px",
+        "color": "rgb(255, 255, 255)",
+        "left": 18
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    }
+  ],
+  "headingMeasurements": [
+    {
+      "viewportWidth": 1920,
+      "splitIntroSectionCount": 10,
+      "sections": [
+        {
+          "id": "solutions",
+          "title": "End-to-end invoice processing solutions",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "impact",
+          "title": "Business benefits of outsourcing invoice processing",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "industries",
+          "title": "Invoice processing services across key industries",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -26.69
+        },
+        {
+          "id": "deliverables",
+          "title": "Inputs and deliverables",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "process",
+          "title": "From invoice receipt to ERP-ready records in five steps",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "measures",
+          "title": "Measures to agree before production",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "technology",
+          "title": "Technology and platform compatibility",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "engagement",
+          "title": "Engagement models and pricing",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "evidence",
+          "title": "Published invoice processing results",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "related",
+          "title": "Extend your invoice and document operations",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        }
+      ]
+    },
+    {
+      "viewportWidth": 1440,
+      "splitIntroSectionCount": 10,
+      "sections": [
+        {
+          "id": "solutions",
+          "title": "End-to-end invoice processing solutions",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "impact",
+          "title": "Business benefits of outsourcing invoice processing",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "industries",
+          "title": "Invoice processing services across key industries",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "deliverables",
+          "title": "Inputs and deliverables",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "process",
+          "title": "From invoice receipt to ERP-ready records in five steps",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "measures",
+          "title": "Measures to agree before production",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "technology",
+          "title": "Technology and platform compatibility",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "engagement",
+          "title": "Engagement models and pricing",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "evidence",
+          "title": "Published invoice processing results",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "related",
+          "title": "Extend your invoice and document operations",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        }
+      ]
+    },
+    {
+      "viewportWidth": 768,
+      "splitIntroSectionCount": 10,
+      "sections": [
+        {
+          "id": "solutions",
+          "title": "End-to-end invoice processing solutions",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "impact",
+          "title": "Business benefits of outsourcing invoice processing",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "industries",
+          "title": "Invoice processing services across key industries",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "deliverables",
+          "title": "Inputs and deliverables",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "process",
+          "title": "From invoice receipt to ERP-ready records in five steps",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "measures",
+          "title": "Measures to agree before production",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "technology",
+          "title": "Technology and platform compatibility",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "engagement",
+          "title": "Engagement models and pricing",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "evidence",
+          "title": "Published invoice processing results",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "related",
+          "title": "Extend your invoice and document operations",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        }
+      ]
+    },
+    {
+      "viewportWidth": 390,
+      "splitIntroSectionCount": 10,
+      "sections": [
+        {
+          "id": "solutions",
+          "title": "End-to-end invoice processing solutions",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "impact",
+          "title": "Business benefits of outsourcing invoice processing",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "industries",
+          "title": "Invoice processing services across key industries",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17
+        },
+        {
+          "id": "deliverables",
+          "title": "Inputs and deliverables",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "process",
+          "title": "From invoice receipt to ERP-ready records in five steps",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "measures",
+          "title": "Measures to agree before production",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "technology",
+          "title": "Technology and platform compatibility",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "engagement",
+          "title": "Engagement models and pricing",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "evidence",
+          "title": "Published invoice processing results",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "related",
+          "title": "Extend your invoice and document operations",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        }
+      ]
+    },
+    {
+      "viewportWidth": 320,
+      "splitIntroSectionCount": 10,
+      "sections": [
+        {
+          "id": "solutions",
+          "title": "End-to-end invoice processing solutions",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "impact",
+          "title": "Business benefits of outsourcing invoice processing",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "industries",
+          "title": "Invoice processing services across key industries",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "deliverables",
+          "title": "Inputs and deliverables",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "process",
+          "title": "From invoice receipt to ERP-ready records in five steps",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "measures",
+          "title": "Measures to agree before production",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "technology",
+          "title": "Technology and platform compatibility",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "engagement",
+          "title": "Engagement models and pricing",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "evidence",
+          "title": "Published invoice processing results",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "related",
+          "title": "Extend your invoice and document operations",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        }
+      ]
+    }
+  ],
+  "ctaBands": [
+    {
+      "heading": "Dedicated processing support",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "heading": "Support the platform behind the operation",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "heading": "Authorised financial control",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "heading": "Onboarding and delivery windows",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "heading": "What counts as an accepted invoice?",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": null
+    },
+    {
+      "heading": "Financial data handover",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    }
+  ],
+  "contrastSummary": {
+    "bandCount": 6,
+    "textRunsChecked": 18,
+    "minimumMeasuredRatio": 10.13,
+    "allPassed": true,
+    "method": "Computed foreground against nearest solid surface or lighter endpoint of the shared petrol gradient; focused check covers text/links/actions in contextual CTA bands."
+  },
+  "keyboardFocus": {
+    "skipUnfocused": {
+      "top": -76.19999694824219,
+      "bottom": -27.199996948242188,
+      "activeElement": false,
+      "focus": false,
+      "focusVisible": false,
+      "documentHasFocus": true,
+      "scrollY": 0,
+      "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+      "transition": "0s"
+    },
+    "skipKeyboardFocused": {
+      "top": 12,
+      "bottom": 61,
+      "activeElement": true,
+      "focus": true,
+      "focusVisible": true,
+      "documentHasFocus": true,
+      "scrollY": 0,
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "0s"
+    },
+    "skipRestored": {
+      "top": -76.19999694824219,
+      "bottom": -27.199996948242188,
+      "activeElement": false,
+      "focus": false,
+      "focusVisible": false,
+      "documentHasFocus": true,
+      "scrollY": 0,
+      "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+      "transition": "0s"
+    },
+    "serviceFocus": {
+      "tabTop": 123.796875,
+      "tabBottom": 181.796875,
+      "headerBottom": 90,
+      "headers": [
+        {
+          "top": 0,
+          "bottom": 90,
+          "visibility": "visible"
+        }
+      ],
+      "focused": true,
+      "selected": "true",
+      "scrollMarginTop": "124px"
+    },
+    "faqFocus": {
+      "tabTop": 540.1875,
+      "tabBottom": 583.1875,
+      "headerBottom": 90,
+      "headers": [
+        {
+          "top": 0,
+          "bottom": 90,
+          "visibility": "visible"
+        }
+      ],
+      "focused": true,
+      "selected": "true",
+      "scrollMarginTop": "124px"
+    }
+  },
+  "runtimeErrors": [],
+  "visualReview": {
+    "status": "PASS",
+    "desktopHeroes": [
+      1920
+    ],
+    "solutionsAndSupportCTAs": [
+      1920,
+      1440,
+      390
+    ],
+    "sectionHeadings": [
+      1440,
+      390
+    ],
+    "mobileHeroAndTrust": [
+      390
+    ],
+    "scope": "Reviewed route presentation. Diagnostic shared header/footer appearance is excluded."
+  },
+  "sourceFileSHA256": {
+    "DesignArt.js": "cbeb52ca3f5cf504c40226c264b185077d9d6d00ce239d4f2a9cce12d078cca3",
+    "InvoiceFaq.js": "f089fcc69eded3fda6e1cc3eec03ca57a14a54ba7da1c287999732b8b519b46b",
+    "InvoiceIcon.js": "899c922445cdd8b225821d6950eb317d4d0aa988d9177e9a9926c368894a0f72",
+    "InvoiceSolutions.js": "4fe3ce9aad5650981c3ae4fa41f5e24d1ce6eb2fe5e4840fc28c195f17350912",
+    "flagshipContent.json": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314",
+    "invoice.module.css": "d6ffdee99543d6678c637ff817cd9b623424109ab92258161f4443e1da45902a",
+    "page.js": "52402da33f79dab8256a07b8308bf7fc6b121e659b2bd95549ec4d9d8eda6069",
+    "seo.js": "52dbda4331ea9ff974c0ce79e1fa67c71f4ca148b9624ee78ad525d47c2c38f6"
+  },
+  "limitations": [
+    "The complete application was not supplied. Shared header/footer/form fixtures are diagnostic only; existing shared imports, render calls and props were preserved.",
+    "The combined production build and browser checks use the real revised route code. Browser loading uses local production HTML/chunks, not live public URL responses.",
+    "Production header menus, backend enquiry submission, deployed indexing and real-world performance require the complete host application. No form was submitted during these checks."
+  ],
+  "crossPageConsistencyChecks": [
+    {
+      "name": "Shared H1 typography and alignment at 1920",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 1920",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 1440",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 1440",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 768",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 768",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 390",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 390",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 320",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 320",
+      "passed": true
+    }
+  ]
+}

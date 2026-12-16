@@ -1,0 +1,196 @@
+{
+  "slug": "finance-and-accounting",
+  "label": "Finance & Accounting solutions",
+  "breadcrumb": "Finance & Accounting",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "ERP",
+      "invoice capture",
+      "AP platforms"
+    ],
+    [
+      "Accounting platforms",
+      "CRM",
+      "AR reports"
+    ],
+    [
+      "General ledger",
+      "accounting software",
+      "Excel"
+    ],
+    [
+      "Payroll systems",
+      "time records",
+      "secure document transfer"
+    ],
+    [
+      "BI tools",
+      "accounting reports",
+      "document repositories"
+    ]
+  ],
+  "outputs": [
+    "Finance workflow and responsibility map",
+    "Transaction rulebook and mapping",
+    "Reviewed sample and exception findings",
+    "Updated records and review queue",
+    "Finance operations and quality summary"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your finance & accounting requirements",
+    "Share sample transaction types, accounting systems, monthly volumes, chart of accounts, approval matrix and reporting calendar.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For finance and accounting operations, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "Finance & Accounting outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "finance_and_accounting_solution_view",
+    "finance_and_accounting_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing finance and accounting operations",
+  "processTitle": "How we deliver managed support for finance and accounting operations",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "Finance transaction control centre",
+    "kind": "invoice",
+    "sources": [
+      [
+        "invoice",
+        "Supplier invoices"
+      ],
+      [
+        "entry",
+        "Ledger & receipts"
+      ],
+      [
+        "team",
+        "Payroll inputs"
+      ]
+    ],
+    "stages": [
+      "Match references",
+      "Review balances",
+      "Route approvals"
+    ],
+    "output": "Review-ready finance records",
+    "metrics": [
+      "Transaction checks",
+      "Segregated duties",
+      "Reporting"
+    ],
+    "overview": "Accounts payable sample",
+    "columns": [
+      "Transaction",
+      "Control",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Invoice ID",
+        "Vendor match",
+        "Checked"
+      ],
+      [
+        "Amount",
+        "PO and receipt",
+        "Checked"
+      ],
+      [
+        "Bank change",
+        "Approval pending",
+        "Review"
+      ]
+    ],
+    "note": "Payment release stays with authorized finance personnel."
+  },
+  "whyIntro": "The value of outsourcing finance and accounting operations is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Financial transactions are connected across source documents, accounts and approvals. An error in a vendor reference or payment allocation can create significant reconciliation work later, even if the original entry looked complete.",
+  "challengeImpact": [
+    "Backlogs, duplicated effort and slower review readiness.",
+    "Unreconciled balances, additional corrections and delayed close preparation.",
+    "Less transparent review trails and greater risk of unauthorized financial changes."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "Your invoice or reconciliation queues are growing",
+      "Close preparation is delayed by missing records",
+      "Your finance practice needs recurring transaction support"
+    ],
+    "brief": "Share sample transaction types, accounting systems, monthly volumes, chart of accounts, approval matrix and reporting calendar."
+  },
+  "challengeTitle": "Operational challenges in finance and accounting operations",
+  "coverageIntro": "We work around the transaction volumes, close cycles, accounting systems and review responsibilities of businesses that need dependable finance back-office capacity.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/finance-and-accounting-desktop.webp",
+      "width": 1600,
+      "height": 760
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/finance-and-accounting-medium.webp",
+      "width": 1000,
+      "height": 475
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/finance-and-accounting-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

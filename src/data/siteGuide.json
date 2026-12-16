@@ -1,0 +1,350 @@
+{
+  "sections": {
+    "Company and enquiries": {
+      "/": {
+        "title": "Data Solutions & Back-Office Outsourcing",
+        "description": "Computyne provides data verification, validation and human-in-the-loop (HITL) review for AI workflows, documents and business records."
+      },
+      "/about-us": {
+        "title": "About Computyne | BPO and Data Outsourcing Company",
+        "description": "Meet Computyne, a BPO and data outsourcing company established in 2009. Explore our people, expertise, security approach and delivery framework."
+      },
+      "/contact-us": {
+        "title": "Contact Us for Data, BPO & AI Solutions",
+        "description": "Contact Computyne to discuss data services, business process outsourcing, AI solutions and dedicated teams. Request a free project quote by sharing your requirements."
+      }
+    },
+    "Human review and data management": {
+      "/data-validation-services": {
+        "title": "Data Validation Services for CRM & B2B Records",
+        "description": "Verify B2B contacts and company data, check email addresses and flag duplicate CRM records. Get proposed corrections, source evidence and unresolved exceptions."
+      },
+      "/data-management-services": {
+        "title": "Data Management Services",
+        "description": "Outsource data management to Computyne for cleansing, enrichment, validation and database maintenance. Managed delivery for CRM, ERP and analytics systems."
+      },
+      "/data-cleansing-services": {
+        "title": "Data Cleansing Services",
+        "description": "Outsource data cleansing for B2B, CRM, customer and product databases. Computyne provides deduplication, field correction and documented quality checks."
+      },
+      "/data-enrichment-services": {
+        "title": "Data Enrichment Services",
+        "description": "Enrich B2B and CRM data with verified company and contact attributes. Computyne provides source checks, field mapping and managed data enrichment services."
+      },
+      "/data-appending-services": {
+        "title": "Data Appending Services",
+        "description": "Complete missing CRM and B2B fields with Computyne data appending services. Email, phone, address and company attributes with match checks."
+      },
+      "/data-hygiene-services": {
+        "title": "Data Hygiene Services",
+        "description": "Maintain CRM and enterprise data quality with Computyne data hygiene services. Scheduled monitoring, revalidation, deduplication and quality reporting."
+      },
+      "/data-standarization-services": {
+        "title": "Data Standardization Services",
+        "description": "Standardize enterprise data with Computyne. Normalize formats, fields, units, taxonomies and master records for consistent CRM, ERP and analytics imports."
+      }
+    },
+    "Research and collection": {
+      "/data-collection-services": {
+        "title": "Data Collection Services for Business & AI",
+        "description": "Outsource web, B2B and AI training data collection. Get source links, coverage checks and human review for missing or conflicting records. Request a pilot."
+      },
+      "/web-research-services": {
+        "title": "Web Research Services",
+        "description": "Outsource web research for markets, competitors, companies and prospects. Computyne delivers source-checked findings, custom datasets and research reports."
+      },
+      "/web-scraping-services": {
+        "title": "Web Scraping Services",
+        "description": "Managed web scraping services for product prices, property listings and business data. Custom extraction, scheduled feeds, validation and delivery."
+      },
+      "/data-extraction-services": {
+        "title": "Data Extraction Services for PDFs, Invoices & Web",
+        "description": "Convert PDFs, invoices, emails and web pages into structured data. Computyne combines manual extraction, OCR and human review for CSV, JSON and ERP imports."
+      },
+      "/data-mining-services": {
+        "title": "Data Mining Services",
+        "description": "Outsource data mining for customer, web, financial and text data. Computyne prepares datasets, identifies patterns and delivers documented business insights."
+      },
+      "/competitor-analysis-services": {
+        "title": "Competitor Analysis Services",
+        "description": "Outsource competitor analysis and price monitoring to Computyne. Compare matched products, promotions and stock across channels with actionable reporting."
+      },
+      "/list-building-services": {
+        "title": "B2B List Building Services",
+        "description": "Custom B2B list building services for targeted business prospects, contact verification and CRM-ready databases. Request a tailored list building quote."
+      },
+      "/property-data-collection-services": {
+        "title": "Property Data Collection Services",
+        "description": "Outsource property data collection for MLS listings, parcel records, sales, rents and GIS data. Human reviewers check uncertain matches before delivery."
+      }
+    },
+    "Documents and accounts payable": {
+      "/document-processing-services": {
+        "title": "Outsourced Document Processing Services",
+        "description": "Computyne combines OCR, intelligent document processing and specialist verification for structured business records. Request a quote."
+      },
+      "/invoice-processing-services": {
+        "title": "Outsource Invoice Processing Services",
+        "description": "Outsource invoice entry, matching and exception handling, or send only the fields your AI or OCR flags. Get verified data for SAP, Oracle or NetSuite."
+      },
+      "/freight-audit-services": {
+        "title": "Freight Audit Services | Freight Bill Auditing",
+        "description": "Outsource freight audit services to Computyne for carrier invoice validation, rate checks, dispute resolution, payment support and spend reporting."
+      },
+      "/document-digitization-services": {
+        "title": "Document Digitisation Services & OCR",
+        "description": "Convert paper records into searchable digital files with Computyne’s document digitisation services, OCR, indexing and quality checks. Request a quote."
+      },
+      "/forms-processing-services": {
+        "title": "Forms Processing Services | OCR & ICR",
+        "description": "Outsource forms processing to Computyne for OCR, ICR, field validation and structured data from paper, scanned and online forms. Request a quote."
+      },
+      "/resume-formatting-services": {
+        "title": "Resume Formatting Services for Recruiters",
+        "description": "Outsource resume and CV formatting to Computyne. Get branded, ATS-friendly candidate profiles, bulk processing and human quality review for recruiters."
+      }
+    },
+    "Data solutions and product catalogues": {
+      "/data-solutions-services": {
+        "title": "Data Solutions for Verification & AI Review",
+        "description": "Verify business records, validate fields and review AI output with Computyne. Get corrected data and a clear record of unresolved discrepancies."
+      },
+      "/data-entry-services": {
+        "title": "Data Entry Services",
+        "description": "Outsource online and offline data entry to Computyne. Bulk record capture, OCR-assisted transcription, CRM and database updates with managed quality checks."
+      },
+      "/ecommerce-catalog-management-services": {
+        "title": "Ecommerce Catalog Management Services",
+        "description": "Outsource product listings, SKU enrichment and marketplace updates to Computyne. Choose manual catalog management or human review of AI-generated content."
+      },
+      "/ecommerce-product-data-entry-services": {
+        "title": "Ecommerce Product Data Entry Services",
+        "description": "Outsource product data entry for Shopify, Amazon and other stores. Get manual SKU entry, human checks on AI drafts and bulk uploads. Request a sample file."
+      },
+      "/image-data-entry-services": {
+        "title": "Image Data Entry Services",
+        "description": "Outsource image data entry and OCR-assisted extraction. Convert scans, photos, forms and tables into structured, searchable records with human review."
+      },
+      "/bill-of-lading-data-entry-services": {
+        "title": "Bill of Lading Data Entry Services",
+        "description": "Outsource bill of lading data entry and BOL processing for shipment records, OCR capture, freight validation and billing reconciliation with managed QA."
+      },
+      "/logistics-data-entry-services": {
+        "title": "Logistics Data Entry Services",
+        "description": "Outsource logistics data entry to Computyne for orders, inventory, shipment tracking and freight documentation. TMS, WMS and ERP-ready records."
+      },
+      "/appraisal-data-entry-services": {
+        "title": "Appraisal & Valuation Data Entry Services",
+        "description": "Outsource appraisal and valuation data entry for property reports, comparable sales and lender records. Structured data, review controls and secure handling."
+      },
+      "/mortgage-data-entry-support": {
+        "title": "Mortgage Data Entry Support",
+        "description": "Outsource mortgage data entry for Form 1003 applications, loan indexing, underwriting support, loan boarding and closing records with controlled access."
+      },
+      "/real-estate-property-listing-services": {
+        "title": "Real Estate Property Listing Services",
+        "description": "Outsource property listing data entry, MLS and IDX updates, portal listings, descriptions and CRM maintenance. Accurate, platform-ready real estate records."
+      }
+    },
+    "AI training data and workflow automation": {
+      "/ai-agents-workflow-automation": {
+        "title": "AI Agents & Workflow Automation Services",
+        "description": "Build custom AI agents, n8n and Make workflows, MCP integrations and RAG systems with Computyne. Start with a free automation consultation."
+      },
+      "/automation-stack": {
+        "title": "AI Workflow Automation Tools & Integrations",
+        "description": "Explore the orchestration platforms, model interfaces and integration tools Computyne uses to build AI agents and automate business workflows."
+      },
+      "/data-annotation-services": {
+        "title": "Managed Data Annotation Services for AI",
+        "description": "Outsource data annotation to Computyne for NLP, computer vision and multimodal AI. Managed labeling teams, calibrated guidelines and quality-reviewed datasets."
+      },
+      "/data-labeling-services": {
+        "title": "Managed Data Labeling Services for AI & ML",
+        "description": "Managed data labeling services for AI: image, video, text and LiDAR labels, human review and scoped COCO, YOLO or JSON exports. Request a tailored quote."
+      },
+      "/image-annotation-services": {
+        "title": "Image Annotation Services for Computer Vision",
+        "description": "Outsource image annotation for computer vision: bounding boxes, segmentation, polygons, 3D cuboids and keypoints. Managed labeling and review by Computyne."
+      },
+      "/text-annotation-services": {
+        "title": "Text Annotation & NLP Labeling Services",
+        "description": "Managed text annotation services for NLP and LLM data: NER, sentiment, intent classification and semantic linking. Calibrated guidelines and human review."
+      },
+      "/video-annotation-services": {
+        "title": "Video Annotation & Object Tracking Services",
+        "description": "Managed video annotation for AI: object tracking, bounding boxes, segmentation, keypoints and LiDAR-linked frames. Temporal review and scoped delivery."
+      },
+      "/multimodal-annotation-services": {
+        "title": "Multimodal Annotation & Vision-Language Data",
+        "description": "Multimodal annotation for vision-language and generative AI: image-text pairs, audio-text alignment, video events and sensor fusion. Managed review and delivery."
+      }
+    },
+    "Dedicated teams": {
+      "/hire-data-entry-specialists": {
+        "title": "Hire Data Entry Specialists from India",
+        "description": "Hire dedicated data entry specialists from India for CRM, invoices, product catalogues and documents. Managed delivery, quality checks and flexible pricing."
+      },
+      "/hire-data-science-specialist": {
+        "title": "Hire Data Science Specialists from India",
+        "description": "Hire dedicated data scientists from India for machine learning, predictive analytics, BI dashboards and data engineering. Flexible, managed specialist support."
+      },
+      "/hire-graphic-designers": {
+        "title": "Hire Graphic Designers & Image Editors",
+        "description": "Hire dedicated graphic designers from India for branding, ads, e-commerce images and print. Managed creative delivery from $5/hour with a free five-hour pilot."
+      },
+      "/hire-prompt-engineers": {
+        "title": "Hire Prompt Engineers from India",
+        "description": "Hire dedicated prompt engineers from India for LLM prompt design, evaluation, fine-tuning support and AI workflows. Flexible engagement from $12/hour."
+      },
+      "/hire-resources": {
+        "title": "Hire Remote Staff in India for Back-Office Work",
+        "description": "Hire remote staff in India for research, data entry, admin, analytics, AI prompts and design. Compare six specialist roles and rates. Request a quote."
+      },
+      "/hire-virtual-assistants": {
+        "title": "Hire Virtual Assistants from India",
+        "description": "Hire dedicated virtual assistants from India for admin, e-commerce, research and customer support. Flexible hours, managed delivery and a free pilot."
+      },
+      "/hire-web-researchers": {
+        "title": "Hire Dedicated Web Researchers from India",
+        "description": "Hire dedicated web researchers from India for market intelligence, B2B leads and competitor research. Managed delivery, source checks and flexible engagement."
+      }
+    },
+    "Industries": {
+      "/real-estate": {
+        "title": "Real Estate Data Management & Outsourcing",
+        "description": "Outsource real estate data management, property research and listing updates. Get checked property records and document support for your portfolio."
+      },
+      "/logistics-and-transportation": {
+        "title": "Logistics BPO & Freight Back-Office Services",
+        "description": "Outsource freight audits, shipment data entry and logistics document checks. Receive matched charges and exceptions for your transport team to review."
+      },
+      "/ecommerce": {
+        "title": "Ecommerce BPO & Marketplace Outsourcing",
+        "description": "Outsource product listing, catalogue updates, order processing and marketplace support. Get product data checked against supplier files and channel rules."
+      },
+      "/ites": {
+        "title": "ITES, Data Processing & KPO Services",
+        "description": "Outsource data processing, research and back-office support for IT-enabled services. Set review rules for automated records and escalate unclear cases."
+      },
+      "/finance-and-accounting": {
+        "title": "Finance & Accounting Outsourcing Services",
+        "description": "Outsource accounts payable, invoice checks and reconciliations. Get validated records and a clear list of exceptions for your finance team."
+      },
+      "/energy-and-utilities": {
+        "title": "Energy & Utilities BPO Services",
+        "description": "Managed energy and utility back-office support for meter-to-cash, billing, customer operations, regulatory reporting and asset data management."
+      },
+      "/healthcare": {
+        "title": "Healthcare BPO & Revenue Cycle Support",
+        "description": "Outsource healthcare administration, billing support, medical records, payer operations and credentialing workflows with agreed privacy and review controls."
+      },
+      "/staffing-and-recruitment": {
+        "title": "Staffing & Recruitment Outsourcing Services",
+        "description": "Managed recruitment back-office support for resume formatting, candidate data collection, ATS record maintenance and recruitment administration."
+      }
+    },
+    "Case studies and articles": {
+      "/case-studies": {
+        "title": "Case Studies",
+        "description": "Explore Computyne case studies across data processing, document extraction, data quality, logistics, ecommerce and AI-enabled workflows."
+      },
+      "/blog": {
+        "title": "Data Operations, AI & Business Process Insights",
+        "description": "Explore practical guidance on data processing, data quality, document automation, ecommerce catalog operations and business process outsourcing from Computyne."
+      }
+    }
+  },
+  "faq": [
+    {
+      "question": "Can you review only the fields our OCR system cannot read?",
+      "path": "/data-extraction-services",
+      "answer": "Yes. Share the source document, extracted values and the fields your system flagged. A reviewer compares each field with the document and returns a correction or an unresolved status when the source is unclear."
+    },
+    {
+      "question": "How can I trace a collected value back to its source?",
+      "path": "/data-collection-services",
+      "answer": "Ask for a source URL or document reference, collection date and record ID in the output. Agree how to handle conflicting sources before collection starts so your team can audit a sample without repeating the research."
+    },
+    {
+      "question": "What is the difference between data validation and data verification?",
+      "path": "/data-validation-services",
+      "answer": "Validation tests a rule, such as whether a postal code has the expected format. Verification compares that code with a trusted address source. A value can pass the first test and fail the second."
+    },
+    {
+      "question": "Can reviewers correct labels predicted by our model?",
+      "path": "/data-annotation-services",
+      "answer": "Yes. Define the labels, acceptance rules and examples of ambiguous cases. Reviewers can accept or correct predicted labels and send uncertain examples for a second decision. Keep a sample of accepted predictions in the quality review."
+    },
+    {
+      "question": "Should I clean a database once or outsource ongoing maintenance?",
+      "path": "/data-management-services",
+      "answer": "A one-time cleanup suits a migration or a backlog. Ongoing maintenance is useful when imports, new suppliers or changing customer records introduce fresh errors. Measure how quickly duplicates and incomplete records return after the first cleanup."
+    },
+    {
+      "question": "How do you handle records that look similar but may be different customers?",
+      "path": "/data-cleansing-services",
+      "answer": "Agree which identifiers are strong enough to merge records. For example, a shared address alone may describe several customers. Keep uncertain matches separate and return the matching fields for review before changing the master record."
+    },
+    {
+      "question": "Can an outsourced team review invoice exceptions without authorising payments?",
+      "path": "/finance-and-accounting",
+      "answer": "Yes. A reviewer can compare flagged invoice lines with purchase orders and receipts, record the reason for each mismatch and return the evidence to accounts payable. Your authorised staff retain payment approval."
+    },
+    {
+      "question": "What information helps a freight team challenge an invoice discrepancy?",
+      "path": "/logistics-and-transportation",
+      "answer": "Start with the shipment reference, invoice line, contracted rate and supporting documents. An exception report can show the amount billed, expected charge, difference and reason for review so your team can decide whether to contact the carrier."
+    },
+    {
+      "question": "Can you check property listings collected by an automated feed?",
+      "path": "/real-estate",
+      "answer": "Yes. Specify the approved sources and fields, such as address, listing status and price. Reviewers compare the feed against those sources and flag conflicting or unavailable information for your property team."
+    },
+    {
+      "question": "Can you check parsed CVs against the original files?",
+      "path": "/staffing-and-recruitment",
+      "answer": "Yes. Reviewers compare extracted job titles, dates, qualifications and contact fields with the CV. If the source is unclear, they flag the field for your recruiter. Your team retains hiring decisions."
+    },
+    {
+      "question": "Can you verify a directory using websites only, without calls or emails?",
+      "path": "/web-research-services",
+      "answer": "Yes. Specify the official websites reviewers may use and the fields to check. For each record, request the source URL, the date checked and a status for values that are confirmed, changed, unpublished or unclear."
+    },
+    {
+      "question": "When should I choose manual data entry over automated extraction?",
+      "path": "/data-entry-services",
+      "answer": "Manual entry works well with irregular forms, handwritten changes and small mixed batches. For repeated layouts, test extraction on a representative sample and have people review ambiguous fields. Compare cost per accepted record and correction rates."
+    },
+    {
+      "question": "Can a dedicated specialist work in our existing review queue?",
+      "path": "/hire-resources",
+      "answer": "Yes, subject to agreed access. Share the task instructions, examples of acceptable work and the cases to escalate. A pilot can show how many records need a second review before you decide on staffing."
+    },
+    {
+      "question": "Can you verify AI-generated company information before it enters our CRM?",
+      "path": "/data-enrichment-services",
+      "answer": "Yes. Specify approved sources and which fields may be changed. Reviewers can compare suggested values with published evidence, retain the source and flag conflicts before an import. Leave unsupported fields blank or unchanged."
+    },
+    {
+      "question": "How do we decide which steps need human approval?",
+      "path": "/ai-agents-workflow-automation",
+      "answer": "Start with the consequence of an error. An agent can prepare a draft or classify a record, while a person approves a payment, a customer message or a change to master data. Test these boundaries on typical and unusual cases before launch."
+    },
+    {
+      "question": "Can your team check AI-generated product attributes before publication?",
+      "path": "/ecommerce",
+      "answer": "Yes. Provide the supplier file, SKU list and marketplace rules. Reviewers compare sizes, units, materials and variant relationships with the source and return unsupported claims for a decision before publication."
+    },
+    {
+      "question": "How should we review an image model’s bounding boxes?",
+      "path": "/image-annotation-services",
+      "answer": "Define how tightly boxes should fit, how to label partial objects and which objects to exclude. Check missed objects as well as misplaced boxes. Use a small agreed set of labelled images to compare reviewer decisions."
+    },
+    {
+      "question": "How do I check that a recurring web feed has not silently lost records?",
+      "path": "/web-scraping-services",
+      "answer": "Compare record counts and missing fields with earlier deliveries. Check a sample against approved source pages when values change unexpectedly. Keep source URLs and collection dates so the team can distinguish a real change from an extraction issue."
+    }
+  ]
+}

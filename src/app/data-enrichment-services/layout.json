@@ -1,0 +1,183 @@
+{
+  "slug": "data-enrichment-services",
+  "label": "Data Enrichment capabilities",
+  "breadcrumb": "Data Enrichment Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CRM",
+      "company registries",
+      "CSV"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "Dynamics 365"
+    ],
+    [
+      "Email validation",
+      "CRM",
+      "CSV"
+    ],
+    [
+      "Industry codes",
+      "licensed datasets",
+      "SQL"
+    ],
+    [
+      "SQL",
+      "CRM",
+      "CSV"
+    ],
+    [
+      "CRM",
+      "marketing automation",
+      "BI"
+    ]
+  ],
+  "outputs": [
+    "Enrichment field brief",
+    "Match rules and source list",
+    "Sample update file",
+    "Enriched dataset and statuses",
+    "CRM-ready file and source log"
+  ],
+  "outputDetails": [
+    "List of required attributes, use cases, definitions and field-level acceptance rules.",
+    "Approved matching identifiers, reference sources and rules for conflicting evidence.",
+    "Sample records showing supported additions, unavailable attributes and match statuses.",
+    "Enriched file with retained record IDs, new values and evidence or review flags.",
+    "Mapped CRM update file, change summary and proposed refresh priorities."
+  ],
+  "processCta": [
+    "Discuss your data enrichment requirements",
+    "Share existing record identifiers, target fields, permitted sources and CRM import rules. We will help define scope and expected outputs.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Enriched account profiles with documented review status.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Permitted sources, business rules, access and final approval."
+  ],
+  "qualityIntro": "Agree acceptance criteria and information-handling rules before processing. We separate supported results from issues requiring review.",
+  "faqTitle": "Data Enrichment questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Target attributes"
+    ],
+    [
+      "research",
+      "Entity matching"
+    ],
+    [
+      "review",
+      "Source evidence"
+    ],
+    [
+      "lock",
+      "CRM update rules"
+    ],
+    [
+      "clock",
+      "Refresh cadence"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_enrichment_services_solution_view",
+    "data_enrichment_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data enrichment",
+  "processTitle": "How we deliver data enrichment",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Enrichment workspace",
+    "kind": "enrichment",
+    "sources": [
+      [
+        "research",
+        "CRM accounts"
+      ],
+      [
+        "document",
+        "Company sources"
+      ],
+      [
+        "review",
+        "Field rules"
+      ]
+    ],
+    "stages": [
+      "Match entities",
+      "Add context",
+      "Review fields"
+    ],
+    "output": "Enriched account profiles",
+    "metrics": [
+      "Defined rules",
+      "Exception reporting",
+      "Client approval"
+    ],
+    "overview": "Account profile enrichment",
+    "columns": [
+      "Field",
+      "New value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Industry",
+        "Manufacturing",
+        "Checked"
+      ],
+      [
+        "Size band",
+        "51-200",
+        "Checked"
+      ],
+      [
+        "Revenue",
+        "Unavailable",
+        "Review"
+      ]
+    ],
+    "note": "Missing evidence is flagged instead of creating a guessed value."
+  },
+  "whyIntro": "Outsourcing data enrichment gives your organization dedicated operational capacity with clear review responsibilities. Here is how Computyne addresses your challenges and what your business gains.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Incomplete profiles limit how effectively sales, marketing and operations teams can segment accounts, prioritize opportunities and understand the customers they already serve. The value of enrichment depends on adding relevant context, not merely more fields.",
+  "challengeImpact": [
+    "Slower account qualification and less relevant targeting.",
+    "Stale segmentation, inaccurate reports and misdirected outreach.",
+    "Unreliable lead scoring and extra manual verification."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data enrichment",
+    "items": [
+      "CRM accounts lack useful company or decision-maker context.",
+      "Sales or marketing teams need consistent segmentation fields.",
+      "Existing company profiles require periodic updates."
+    ],
+    "brief": "Share the existing account list, target attributes and intended use."
+  },
+  "challengeTitle": "Why incomplete account profiles limit business growth"
+}

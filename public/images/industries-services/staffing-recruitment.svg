@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" role="img" aria-label="Abstract recruitment workflow with candidate profiles and connected records">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071f31"/><stop offset=".58" stop-color="#113b51"/><stop offset="1" stop-color="#173e53"/></linearGradient>
+  <linearGradient id="glass" x2="1" y2="1"><stop stop-color="#b5e2eb" stop-opacity=".35"/><stop offset="1" stop-color="#bcd9e3" stop-opacity=".04"/></linearGradient>
+  <linearGradient id="warm" x2="1" y2="0"><stop stop-color="#f5ae7a"/><stop offset="1" stop-color="#f6d4b4"/></linearGradient>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="12"/></filter>
+  <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#9ec6d2" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="900" height="640" fill="url(#bg)"/><rect width="900" height="640" fill="url(#grid)"/>
+<ellipse cx="650" cy="266" rx="250" ry="170" fill="#93c3d7" opacity=".12" filter="url(#glow)"/>
+<g fill="none" stroke="#e4bc95" stroke-opacity=".62" stroke-width="3">
+ <path d="M246 338 C338 338 341 191 448 191 H560"/><path d="M246 338 C342 338 355 332 560 332"/><path d="M246 338 C338 338 343 477 560 477"/>
+</g>
+<g fill="#ffcfaa"><circle cx="448" cy="191" r="6"/><circle cx="449" cy="332" r="6"/><circle cx="447" cy="477" r="6"/></g>
+<g transform="translate(90 182)">
+ <rect x="0" y="0" width="230" height="310" rx="24" fill="#123a4e" stroke="#9ac4d0" stroke-opacity=".55" stroke-width="2"/>
+ <rect x="15" y="15" width="200" height="280" rx="16" fill="url(#glass)"/>
+ <circle cx="115" cy="87" r="44" fill="#f6cfad" opacity=".95"/><path d="M48 204c7-54 44-80 67-80s60 26 67 80" fill="#86b5c6"/>
+ <rect x="45" y="233" width="140" height="9" rx="4" fill="#b4d9e4"/><rect x="65" y="252" width="100" height="7" rx="3" fill="#b4d9e4" opacity=".55"/>
+ <rect x="152" y="28" width="44" height="24" rx="12" fill="url(#warm)"/>
+</g>
+<g transform="translate(565 114)">
+ <rect width="245" height="145" rx="20" fill="#163e52" stroke="#b7d7df" stroke-opacity=".6" stroke-width="2"/>
+ <circle cx="47" cy="49" r="19" fill="#e8c2a0"/><path d="M17 98c3-25 18-37 30-37s27 12 30 37" fill="#8abdcf"/>
+ <rect x="96" y="38" width="105" height="10" rx="5" fill="#c6e6e8"/><rect x="96" y="60" width="81" height="7" rx="3" fill="#8db3c3"/>
+ <rect x="96" y="91" width="94" height="22" rx="11" fill="#dcb99a" opacity=".88"/>
+</g>
+<g transform="translate(565 278)">
+ <rect width="245" height="145" rx="20" fill="#163e52" stroke="#b7d7df" stroke-opacity=".6" stroke-width="2"/>
+ <circle cx="47" cy="49" r="19" fill="#aacdd7"/><path d="M17 98c3-25 18-37 30-37s27 12 30 37" fill="#e0ac90"/>
+ <rect x="96" y="38" width="106" height="10" rx="5" fill="#c6e6e8"/><rect x="96" y="60" width="74" height="7" rx="3" fill="#8db3c3"/>
+ <rect x="96" y="91" width="94" height="22" rx="11" fill="#dcb99a" opacity=".88"/>
+</g>
+<g transform="translate(565 442)">
+ <rect width="245" height="145" rx="20" fill="#163e52" stroke="#b7d7df" stroke-opacity=".6" stroke-width="2"/>
+ <circle cx="47" cy="49" r="19" fill="#edc09f"/><path d="M17 98c3-25 18-37 30-37s27 12 30 37" fill="#82aabc"/>
+ <rect x="96" y="38" width="104" height="10" rx="5" fill="#c6e6e8"/><rect x="96" y="60" width="84" height="7" rx="3" fill="#8db3c3"/>
+ <rect x="96" y="91" width="94" height="22" rx="11" fill="#dcb99a" opacity=".88"/>
+</g>
+<g opacity=".5" fill="#bde4ea"><circle cx="78" cy="108" r="3"/><circle cx="843" cy="99" r="3"/><circle cx="847" cy="560" r="4"/></g>
+</svg>

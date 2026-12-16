@@ -1,0 +1,72 @@
+/* Contact-only layout; shared case-study quote form remains unchanged. */
+.ct-page{background:linear-gradient(120deg,#fff 30%,#fff3ed);padding-bottom:64px}
+.ct-page .ct-wrap{width:calc(100% - 48px);max-width:1566px;margin-inline:auto}
+.ct-page .ct-hero{position:relative;isolation:isolate;overflow:hidden;padding:150px 0 42px;background:#fff8f4}
+.ct-page .ct-hero::before{content:"";position:absolute;inset:0 0 0 42%;z-index:-2;background:url('/images/bg/contact-us.webp') center/cover no-repeat}
+.ct-page .ct-hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#fff 12%,#fff8f4 39%,rgba(255,248,244,.94) 48%,rgba(255,248,244,.12) 78%)}
+.ct-page .ct-heroCopy{max-width:660px;width:54%}
+.ct-page .ct-kicker{display:block;color:#b94713;font-size:13px;font-weight:800;letter-spacing:.06em;margin-bottom:10px}
+.ct-page .ct-hero h1{font-size:clamp(34px,3.6vw,56px);line-height:1.12;letter-spacing:-1.4px;font-weight:800;margin:0 0 15px}
+.ct-page .ct-hero p,.ct-page .ct-locationIntro p{color:var(--muted);font-size:17px;line-height:1.65;margin:0}
+.ct-page .ct-trust{list-style:none;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));padding:16px 8px;margin:0;background:#eaf1fa;border:1px solid #e2e8f4;border-radius:14px}
+.ct-page .ct-trust li{display:flex;align-items:center;justify-content:center;gap:9px;padding:6px 10px;font-size:13px;font-weight:700;line-height:1.4;border-right:1px solid #cbd8e9}
+.ct-page .ct-trust li:last-child{border:0}
+.ct-page .ct-trust li span{display:grid;place-items:center;background:#b94713;color:#fff;border-radius:50%;width:22px;height:22px;flex:0 0 22px}
+.ct-page .cs-quoteFormSection{margin:24px 0 34px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);scroll-margin-top:120px;border-radius:20px}
+.ct-page .cs-quoteVisual{padding:clamp(24px,3vw,48px);background:radial-gradient(ellipse at 100% 110%,#d35b24 0%,transparent 48%),linear-gradient(145deg,#081a32,#183d62)}
+.ct-page .cs-quoteVisualCopy{margin:0 0 22px}
+.ct-page .cs-quoteVisualCopy h2,.ct-page .cs-quoteVisualCopy p{max-width:520px}
+.ct-page .cs-quoteJourney{margin-bottom:22px}
+.ct-page .cs-quoteJourneyStep strong{font-size:14px}.ct-page .cs-quoteJourneyStep small{font-size:12px}
+.ct-page .cs-quoteFormPanel{padding:clamp(24px,3vw,44px)}
+.ct-page .ct-locations{display:grid;grid-template-columns:minmax(0,.7fr) repeat(2,minmax(0,1fr));gap:22px;align-items:stretch}
+.ct-page .ct-locationIntro{padding:12px 0}
+.ct-page .ct-locationIntro h2{font-size:clamp(26px,2.5vw,38px);line-height:1.15;font-weight:800;margin:0 0 12px;letter-spacing:-.7px}
+.ct-page .ct-locationIntro a{display:block;color:#a43e12;font-weight:650;margin-top:10px;overflow-wrap:anywhere}
+.ct-page .ct-office{background:#fff;border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px #0c1d360b;display:flex;flex-direction:column}
+.ct-page .ct-officeCopy{padding:22px;flex:1}
+.ct-page .ct-office h3{font-size:23px;font-weight:750;margin:0 0 10px;line-height:1.25}
+.ct-page .ct-office address{font-style:normal;color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+.ct-page .ct-office iframe{display:block;width:100%;height:170px;border:0}
+.ct-page a:focus-visible{outline:2px solid #b94713;outline-offset:3px}
+@media(max-width:1050px){.ct-page .ct-trust{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}.ct-page .ct-trust li:nth-child(3n){border:0}.ct-page .ct-locations{grid-template-columns:repeat(2,minmax(0,1fr))}.ct-page .ct-locationIntro{grid-column:1/-1}}
+@media(max-width:700px){.ct-page{padding-bottom:36px}.ct-page .ct-wrap{width:calc(100% - 32px)}.ct-page .ct-hero{padding:112px 0 32px}.ct-page .ct-heroCopy{width:100%}.ct-page .ct-hero::before{inset:0;opacity:.18}.ct-page .ct-hero::after{background:linear-gradient(90deg,#fff 0%,rgba(255,248,244,.8) 100%)}.ct-page .ct-break{display:none}.ct-page .ct-trust{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px 4px}.ct-page .ct-trust li{justify-content:flex-start;font-size:12px;padding:6px}.ct-page .ct-trust li:nth-child(3n){border-right:1px solid #cbd8e9}.ct-page .ct-trust li:nth-child(2n){border:0}.ct-page .cs-quoteFormSection,.ct-page .ct-locations{grid-template-columns:minmax(0,1fr)}.ct-page .cs-quoteVisual{min-height:0}.ct-page .ct-locationIntro{grid-column:auto}}
+
+/* V36: contact hero and trust band aligned with the blog library. */
+.ct-page{background:#f5f7fa}
+.ct-page .ct-hero{padding:clamp(48px,7vw,110px) 0 54px;background:linear-gradient(112deg,#fff 45%,#fff2eb 100%)}
+.ct-page .ct-hero::before,.ct-page .ct-hero::after{display:none}
+.ct-page .ct-crumb{display:flex;align-items:center;gap:12px;font-size:13px;color:#63758d;margin-bottom:32px}.ct-crumb a{color:inherit}.ct-crumb [aria-current]{color:#b94714}
+.ct-page .ct-heroGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(30px,4vw,64px);align-items:center}
+.ct-page .ct-heroCopy{width:100%;max-width:660px}.ct-page .ct-hero h1{margin:18px 0;color:#10213a}.ct-page .ct-hero h1 span{color:#f36523}
+.ct-page .ct-topics{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 26px}.ct-topics span{border:1px solid #dce5ef;border-radius:30px;padding:7px 12px;background:white;color:#263c57;font-size:12px}
+.ct-page .ct-primary{display:inline-flex;padding:14px 20px;background:#c54b14;color:#fff;border-radius:10px;font-size:14px;font-weight:750}
+.ct-page .ct-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding-bottom:24px}.ct-page .ct-tile{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;min-height:168px;padding:23px;background:#fff;border:1px solid #dce5ef;border-radius:18px;box-shadow:0 12px 26px #10213a0a;overflow:hidden;color:#10213a;text-decoration:none}.ct-page .ct-tile:nth-child(even){transform:translateY(24px)}.ct-page .ct-tile:first-child{border-color:#ffc4a8}.ct-page .ct-tile::after{content:"";position:absolute;bottom:0;left:0;width:38px;height:3px;background:#f36523}.ct-page .ct-tile:first-child::after{width:100%}.ct-page .ct-icon{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:linear-gradient(135deg,#ff884b,#ed5719);color:white;font-size:23px;margin-bottom:8px}.ct-page .ct-tile strong{font-size:clamp(22px,2.2vw,32px);line-height:1.15}.ct-page .ct-tile>span:last-child{font-size:14px;color:#526783;overflow-wrap:anywhere}
+.ct-page .ct-trustBand{background:#eaf1fa;border-block:1px solid #dce5ef}.ct-page .ct-trust{width:calc(100% - 48px);max-width:1566px;margin:auto;border:0;border-radius:0;background:transparent}
+@media(max-width:900px){.ct-page .ct-heroGrid{grid-template-columns:minmax(0,1fr)}.ct-page .ct-hero{padding-top:48px}.ct-page .ct-tiles{max-width:650px}}
+@media(max-width:480px){.ct-page .ct-tiles{gap:10px;padding-bottom:0}.ct-page .ct-tile{padding:15px;min-height:145px}.ct-page .ct-tile:nth-child(even){transform:none}.ct-page .ct-tile strong{font-size:20px}.ct-page .ct-tile>span:last-child{font-size:12px}.ct-page .ct-trust{width:calc(100% - 24px)}}
+
+/* V37: achievement cards; decorative graphics are not data charts. */
+.ct-page .ct-metric{min-height:184px;gap:8px;padding:24px;background:linear-gradient(145deg,#fff 65%,#fff6f0);transition:box-shadow .25s,border-color .25s}
+.ct-page .ct-metric:hover{box-shadow:0 14px 32px #10213a15;border-color:#ffc4a8}
+.ct-page .ct-metric .ct-icon{box-shadow:0 7px 16px #f3652333;position:relative;z-index:1}
+.ct-page .ct-metric .ct-icon svg{width:25px;height:25px}
+.ct-page .ct-metric strong{font-size:clamp(30px,3vw,46px);font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums;position:relative;z-index:1}
+.ct-page .ct-metric>span:last-child{position:relative;z-index:1;line-height:1.4}
+.ct-page .ct-metricGraphic{position:absolute;right:16px;top:18px;width:clamp(55px,8vw,100px);height:auto;color:#e76b32;opacity:.55;pointer-events:none}
+@media(max-width:480px){.ct-page .ct-metric{min-height:150px;padding:14px}.ct-page .ct-metric strong{font-size:29px}.ct-page .ct-metricGraphic{width:52px;right:8px;top:15px}}
+@media(prefers-reduced-motion:reduce){.ct-page .ct-metric{transition:none}}
+
+/* V38: consistent contact-page section rhythm, without changing form internals. */
+.ct-page{padding-bottom:80px}
+.ct-page .ct-wrap > .cs-quoteFormSection{margin-block:64px 80px}
+.ct-page .ct-locations{gap:24px}
+@media(max-width:1050px){
+  .ct-page{padding-bottom:64px}
+  .ct-page .ct-wrap > .cs-quoteFormSection{margin-block:48px 64px}
+}
+@media(max-width:700px){
+  .ct-page{padding-bottom:40px}
+  .ct-page .ct-wrap > .cs-quoteFormSection{margin-block:32px 40px}
+  .ct-page .ct-locations{gap:16px}
+}

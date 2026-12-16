@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/hire-prompt-engineers#webpage",
+      "name": "Hire Prompt Engineers from India | Computyne",
+      "url": "https://www.computyne.com/hire-prompt-engineers",
+      "description": "Hire dedicated prompt engineers from India for LLM prompt design, evaluation, fine-tuning support and AI workflows. Flexible engagement from $12/hour.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/hire-prompt-engineers#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/hire-prompt-engineers#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a prompt engineer do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A prompt engineer designs, tests and maintains instructions, examples and context for AI models. The role may include system prompts, structured outputs, evaluation datasets, prompt libraries and workflow integration. The goal is to improve performance on defined business tasks, not guarantee that every model response is correct."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hire dedicated prompt engineers from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dedicated prompt engineers from India provide specialist capacity without requiring you to recruit and manage an entire additional team. Computyne coordinates the engagement, agreed evaluation work and documentation, while your technical team retains authority over model selection, data access and production deployment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between prompt engineering and fine-tuning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Prompt engineering changes the instructions, context and examples supplied to an existing model. Fine-tuning adjusts model parameters using training data. Start by measuring prompt performance; when prompting alone does not meet your requirements, assess whether fine-tuning, retrieval or application changes are justified."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to hire a prompt engineer from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Indicative hourly rates are $12 to $20, part-time rates are $800 to $1,400 per month, and full-time rates are $1,600 to $2,500 per month. Defined projects are quoted separately. Final USD pricing depends on your scope, specialist availability and agreed commercial terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hire a prompt engineer for a one-off project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Project-based engagements can be scoped for a prompt audit, prompt library, evaluation assignment or AI workflow integration. Agree the required inputs, expected deliverables, milestones and acceptance criteria before work begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can a prompt engineer start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We confirm an onboarding schedule once we understand your AI stack, required skills and scope. Specialist availability, confidentiality arrangements, test data and authorised system access determine when work can begin. Share your requirements during a consultation so we can propose a realistic start date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure prompt quality and reduce hallucinations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree success criteria, build representative test cases and compare candidate prompts with the baseline. Checks can cover grounded claims, correct fields, format, tone and unsafe or inconsistent responses. Grounding and validation can reduce some errors but cannot eliminate hallucinations; high-risk outputs require human review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential information when using AI models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We scope information handling under Computyne’s published ISO 27001 framework, including confidentiality and authorised access. Before sharing production data, agree approved model endpoints, provider settings, retention and tool permissions. Application-level controls and human approvals remain necessary; prompts alone cannot guarantee security or regulatory compliance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which AI models and platforms can your prompt engineers work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our specialists can be matched to GPT, Claude, Gemini, Llama, Mistral and Cohere, alongside orchestration tools such as LangChain and LlamaIndex. We confirm the exact model versions, API access, platform requirements and specialist experience before assigning the work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can your prompt engineers integrate AI into our business workflows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, within the agreed technical scope. We support prompt-driven tasks in approved business tools and API-based applications, including multi-turn conversations and tool-use flows. Integration depends on system access, engineering requirements, output validation and your team’s release process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you also prepare training and evaluation data for LLMs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Computyne offers data annotation, labelling and preparation of human-feedback examples alongside prompt engineering. We can scope training and evaluation examples to your task definitions, formatting requirements and quality criteria. Keep representative held-out evaluation data separate from training data when assessing model performance."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-prompt-engineers#service",
+      "name": "Dedicated prompt engineers from India",
+      "serviceType": "Managed offshore prompt engineering staffing",
+      "url": "https://www.computyne.com/hire-prompt-engineers",
+      "description": "Hire dedicated prompt engineers to improve how large language models perform in your business. Computyne specialists design and evaluate prompts, build reusable libraries, support fine-tuning and integrate AI into approved workflows. Get ongoing technical capacity to turn inconsistent AI responses into documented, measurable improvements.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/hire-prompt-engineers#webpage"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses requiring dedicated LLM prompt engineering and evaluation support"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/hire-prompt-engineers#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hire Resources",
+          "item": "https://www.computyne.com/hire-resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hire Prompt Engineers",
+          "item": "https://www.computyne.com/hire-prompt-engineers"
+        }
+      ]
+    }
+  ]
+}

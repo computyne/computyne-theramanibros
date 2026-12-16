@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/hire-web-researchers#webpage",
+      "name": "Hire Dedicated Web Researchers from India | Computyne",
+      "url": "https://www.computyne.com/hire-web-researchers",
+      "description": "Hire dedicated web researchers from India for market intelligence, B2B leads and competitor research. Managed delivery, source checks and flexible engagement.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/hire-web-researchers#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/hire-web-researchers#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a dedicated web researcher do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dedicated web researcher gathers, verifies and organises online information against a defined brief. Typical assignments include market research, competitor monitoring, company profiling, B2B prospect research and database updates. Computyne delivers structured datasets or research briefs using agreed sources, field definitions and review criteria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hire web researchers from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hiring web researchers from India gives your business access to dedicated research capacity without establishing a separate local research operation. Computyne combines specialist resources with managed execution, agreed quality checks and reporting, allowing your internal teams to concentrate on interpreting findings and making decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between a web researcher and a virtual assistant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A web researcher specialises in finding, checking and organising information from online sources. A virtual assistant covers broader operational duties such as scheduling, inbox management and administrative support. Choose a web researcher when your principal requirement is structured research, evidence verification or recurring information updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to hire a web researcher from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on working hours, research complexity, source access, required fields, validation depth and delivery schedule. Computyne offers part-time, full-time, project-based and team arrangements. We provide a tailored quotation after reviewing your research requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hire a part-time or full-time dedicated researcher?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can engage a part-time or full-time researcher, scope a defined project or add a managed research team. The working schedule, responsibilities, source permissions and reporting arrangements are agreed before the engagement begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I request a free research pilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Computyne offers a free pilot project, subject to scope and eligibility. Agree a representative research sample, authorised sources, expected output and acceptance criteria so you can evaluate the proposed approach before expanding the engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you ensure research accuracy and data freshness?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree source priorities, field definitions and freshness requirements before starting. Research checks can include cross-referencing material facts, reviewing dates, identifying duplicate records and documenting source references. Conflicting or unavailable information is flagged rather than treated as verified. Refresh frequency is agreed for recurring research."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle data privacy and GDPR requirements?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne agrees confidentiality, permitted source access, data handling and retention arrangements before processing. Where personal data is involved, applicable privacy obligations and contractual responsibilities must be assessed for the specific project. Public availability alone does not establish permission to collect or reuse personal data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which research tools and delivery formats do you support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on the assignment and authorised access, researchers can use tools such as LinkedIn Sales Navigator, Apollo.io, Semrush, Crunchbase and Google Trends. Findings can be prepared in Excel, CSV, Google Sheets, research reports or CRM-ready formats, including Salesforce and HubSpot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can a web research engagement start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The start date depends on researcher availability, research complexity, approved source access and any required training. We confirm the onboarding schedule after reviewing your brief, sample deliverables and working arrangements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a researcher monitor competitors and refresh our database regularly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Recurring research can include competitor pricing, product changes, company profiles and existing database updates. We agree the entities, fields, authorised sources and refresh frequency in advance, then report material changes, completed work and unresolved items."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-web-researchers#service",
+      "name": "Dedicated web researchers from India",
+      "serviceType": "Managed offshore web research staffing",
+      "url": "https://www.computyne.com/hire-web-researchers",
+      "description": "Build a dependable research capability without expanding your in-house team. Computyne’s dedicated web researchers gather, verify and organise online information for market intelligence, competitor tracking, B2B prospect research and recurring data collection. Work with specialists who follow your research brief and deliver findings in the formats your teams need.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/hire-web-researchers#webpage"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses requiring dedicated web research and business intelligence support"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/hire-web-researchers#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hire Resources",
+          "item": "https://www.computyne.com/hire-resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hire Web Researchers",
+          "item": "https://www.computyne.com/hire-web-researchers"
+        }
+      ]
+    }
+  ]
+}

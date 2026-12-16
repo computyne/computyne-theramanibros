@@ -1,0 +1,13 @@
+'use client';
+import React from 'react';
+
+// A shared accessible explorer for routes which formerly depended on the external industry UI.
+// Panels are server-provided children; every service description remains in the initial markup.
+export default class SolutionExplorer extends React.Component {
+ constructor(props){super(props);this.state={active:0,horizontal:false};this.tabs=[];this.sync=()=>this.setState({horizontal:this.media.matches});}
+ componentDidMount(){this.media=window.matchMedia('(max-width: 1000px)');this.sync();if(this.media.addEventListener)this.media.addEventListener('change',this.sync);else this.media.addListener(this.sync);}
+ componentWillUnmount(){if(this.media?.removeEventListener)this.media.removeEventListener('change',this.sync);else this.media?.removeListener(this.sync);}
+ select(i,focus=false){this.setState({active:i},()=>{if(focus){this.tabs[i]?.focus({preventScroll:true});this.tabs[i]?.scrollIntoView({block:'nearest',inline:'nearest'});}});}
+ move(e,i){const n=this.props.items.length,h=this.state.horizontal;let next;if(e.key==='Home')next=0;else if(e.key==='End')next=n-1;else if(e.key===(h?'ArrowRight':'ArrowDown'))next=(i+1)%n;else if(e.key===(h?'ArrowLeft':'ArrowUp'))next=(i+n-1)%n;else return;e.preventDefault();this.select(next,true);}
+ render(){const {items,children,prefix='standard-services'}=this.props,{active,horizontal}=this.state;return <div data-cp-solution-workspace><div data-cp-solution-nav><div data-cp-rail-heading><span>EXPLORE OUR SERVICES</span><span>{String(items.length).padStart(2,'0')}</span></div><div data-cp-solution-rail role="tablist" aria-label="Explore service capabilities" aria-orientation={horizontal?'horizontal':'vertical'}>{items.map((item,i)=><button type="button" key={i} id={`${prefix}-tab-${i}`} aria-controls={`${prefix}-panel-${i}`} role="tab" aria-selected={active===i} tabIndex={active===i?0:-1} onClick={()=>this.select(i)} onKeyDown={e=>this.move(e,i)} ref={el=>{this.tabs[i]=el}}><span data-cp-rail-number>{String(i+1).padStart(2,'0')}</span><span>{item}</span><span data-cp-rail-arrow aria-hidden="true">→</span></button>)}</div><p data-cp-rail-hint>{horizontal?'Scroll to explore services.':'Select a service to explore its scope.'}</p></div><div data-cp-solution-panels>{React.Children.map(children,(child,i)=><div data-cp-solution-panel role="tabpanel" id={`${prefix}-panel-${i}`} aria-labelledby={`${prefix}-tab-${i}`} hidden={active!==i} tabIndex={active===i?0:-1} key={i}>{child}</div>)}</div><noscript><style>{`[id^="${prefix}-panel-"][hidden]{display:block!important}[data-cp-solution-rail]{display:none!important}`}</style></noscript></div>}
+}

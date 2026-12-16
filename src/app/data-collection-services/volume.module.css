@@ -1,0 +1,229 @@
+.model {
+  margin-top: 24px;
+  padding: clamp(22px, 2.3vw, 36px);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(28px, 4vw, 64px);
+  border: 1px solid #cce1e3;
+  border-radius: var(--radius);
+  background: linear-gradient(112deg, #e6f4f2, #eff8f7);
+  --site-copy-size: 16px;
+}
+.model .copy p {
+  margin: 9px 0 16px;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px 10px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  line-height: 1.55;
+}
+.row label {
+  font-weight: 650;
+  color: var(--ink);
+  margin: 0;
+}
+.model .row button {
+  color: #056367;
+  background: none;
+  border: 0;
+  border-radius: 3px;
+  padding: 5px 0;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.model .row button:hover {
+  color: #102e43;
+}
+.copy input.slider {
+  width: 100%;
+  display: block;
+  box-sizing: border-box;
+  height: 36px;
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 4px;
+  accent-color: #006b6f;
+  cursor: pointer;
+  appearance: none;
+  background: linear-gradient(
+      90deg,
+      #007578 0 var(--flag-share),
+      #91bab9 var(--flag-share) 100%
+    )
+    center / calc(100% - 16px) 6px no-repeat;
+}
+.slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  border: 6px solid #006b6f;
+  box-shadow: 0 2px 4px #28475442;
+}
+.slider::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: white;
+  border: 6px solid #006b6f;
+  box-shadow: 0 2px 4px #28475442;
+}
+.readout {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 2vw, 34px);
+  padding: clamp(17px, 1.8vw, 27px);
+  background: #fff;
+  box-shadow: 0 6px 22px #1236470a;
+  border-radius: 14px;
+  border: 1px solid #d5e7e6;
+  font-variant-numeric: tabular-nums;
+}
+.dial {
+  width: clamp(108px, 10.5vw, 158px);
+  flex: none;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(
+    #007978 var(--flag-share),
+    #e0eeef var(--flag-share)
+  );
+  box-shadow: inset 0 0 0 1px #10425108;
+}
+.dial > div {
+  width: 78%;
+  height: 78%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 3px;
+  border-radius: 50%;
+  line-height: 1.2;
+  box-shadow: 0 0 8px #1236470a;
+}
+.dial b {
+  font-size: clamp(21px, 2vw, 33px);
+  letter-spacing: -0.05em;
+}
+.dial span {
+  color: #426275;
+  font-weight: 550;
+  font-size: 13px;
+}
+.readout dl {
+  flex: 1;
+  min-width: 0;
+}
+.readout dl > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px 12px;
+  padding: 12px 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.readout dl > div + div {
+  border-top: 1px solid #dae6e6;
+}
+.readout dl > div:first-child {
+  padding-top: 0;
+}
+.readout dl > div:last-child {
+  color: var(--teal);
+  padding-bottom: 0;
+}
+.readout dl > div:last-child dt {
+  font-weight: 700;
+}
+.readout dl dt {
+  font-weight: 530;
+}
+.readout dl dd {
+  font-weight: 710;
+  font-size: 18px;
+}
+.readout dl > div:last-child dd {
+  font-size: clamp(20px, 1.7vw, 27px);
+  letter-spacing: -0.03em;
+}
+@media (max-width: 1100px) {
+  .model {
+    gap: 22px;
+    grid-template-columns: 1fr 1.05fr;
+  }
+  .readout {
+    gap: 16px;
+    padding: 18px 16px;
+  }
+  .readout dl > div {
+    font-size: 14px;
+  }
+}
+@media (max-width: 960px) {
+  .model {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .readout {
+    gap: clamp(18px, 5vw, 60px);
+    padding: 21px clamp(16px, 4vw, 40px);
+  }
+  .dial {
+    width: 128px;
+  }
+}
+@media (max-width: 540px) {
+  .model {
+    padding: 20px 16px 16px;
+  }
+  .row,
+  .model .row button {
+    font-size: 13px;
+  }
+  .readout {
+    padding: 18px;
+    gap: 14px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .readout dl > div {
+    padding-block: 9px;
+  }
+  .dial {
+    width: 112px;
+    justify-self: center;
+  }
+}
+@media (forced-colors: active) {
+  .copy input.slider {
+    appearance: auto;
+  }
+  .dial {
+    border: 1px solid CanvasText;
+  }
+}
+@media print {
+  .copy .row,
+  .copy .slider {
+    display: none !important;
+  }
+  .model {
+    break-inside: avoid;
+  }
+}

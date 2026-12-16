@@ -1,0 +1,178 @@
+{
+  "slug": "text-annotation-services",
+  "label": "Text Annotation Services capabilities",
+  "breadcrumb": "Text Annotation Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Class taxonomy",
+      "JSONL",
+      "CSV"
+    ],
+    [
+      "Span offsets",
+      "BIO tags",
+      "JSONL"
+    ],
+    [
+      "Polarity classes",
+      "aspect tags",
+      "language guidelines"
+    ],
+    [
+      "Intent taxonomy",
+      "dialogue IDs",
+      "JSONL"
+    ],
+    [
+      "Entity IDs",
+      "relation types",
+      "knowledge graphs"
+    ]
+  ],
+  "outputs": [
+    "Annotation scope and task definition",
+    "Calibrated guidelines and class map",
+    "Pilot dataset and QA findings",
+    "Reviewed production batches",
+    "Dataset handover and quality report"
+  ],
+  "outputDetails": [
+    "Approved task boundaries, sample requirements, annotation units and entity types and offsets, intent and sentiment classes, glossary and overlapping-span conventions.",
+    "Versioned labeling instructions, example library, assigned access permissions and treatment of nested spans, mixed sentiment, unresolved intent and ambiguous entity links.",
+    "Reviewed sample records, acceptance results, documented rule decisions and test export in JSONL, CSV, token tags or structured span records.",
+    "Document classes, entity offsets, linked concepts and review logs, with pending items and review decisions.",
+    "Batch totals, accepted and pending counts, agreed quality measures, class versions and export manifest; future scope for new intents, vocabulary changes and corrections to ambiguous text labels."
+  ],
+  "processCta": [
+    "Plan your text annotation project",
+    "Share anonymized text, label definitions, examples of boundary cases, target languages, and the desired offsets or output schema. We can help assess the pilot, reviewer coverage and delivery options.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Annotation quality and review",
+    "Data security and governance"
+  ],
+  "qualityOutcomes": [
+    "Accepted labels, review decisions and unresolved exceptions.",
+    "Approved access, tool permissions and escalation."
+  ],
+  "ownership": [
+    "Agreed text annotation production, calibration, review and reporting.",
+    "Data rights, ontology approval, model evaluation and deployment decisions."
+  ],
+  "qualityIntro": "Quality is defined by the intended task and acceptance rules. Agree span-level precision/recall against agreed references, class agreement and reviewer acceptance and information-handling requirements before production; model performance remains a separate engineering responsibility.",
+  "faqTitle": "Text Annotation Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "science",
+      "Annotation methods"
+    ],
+    [
+      "review",
+      "Quality and review"
+    ],
+    [
+      "lock",
+      "Data security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "text_annotation_services_solution_view",
+    "text_annotation_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing text annotation",
+  "processTitle": "How we deliver text annotation",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "textann",
+    "title": "Language annotation studio",
+    "sources": [
+      [
+        "document",
+        "Documents"
+      ],
+      [
+        "entry",
+        "Conversations"
+      ],
+      [
+        "science",
+        "Domain glossary"
+      ]
+    ],
+    "stages": [
+      "Mark spans",
+      "Classify intent",
+      "Adjudicate"
+    ],
+    "output": "Structured NLP labels",
+    "metrics": [
+      "Offsets",
+      "Taxonomy",
+      "Review log"
+    ],
+    "overview": "NER and intent review",
+    "columns": [
+      "Text span",
+      "Label",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Aster Labs",
+        "ORG",
+        "Checked"
+      ],
+      [
+        "12 June",
+        "DATE",
+        "Checked"
+      ],
+      [
+        "Not bad at all",
+        "Sentiment",
+        "Review"
+      ]
+    ],
+    "note": "Context decides the label; unclear wording is reviewed."
+  },
+  "whyIntro": "Outsourcing text annotation is about more than increasing label volume. Computyne combines managed production, task-specific review and controlled handover so your team can focus on building and evaluating models.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "The apparent simplicity of text hides important differences in meaning, context and classification. Small inconsistencies in linguistic rules can multiply across a corpus and create difficult-to-diagnose model errors.",
+  "challengeImpact": [
+    "Noisy entity extraction targets and repeated correction of training examples.",
+    "Weak routing supervision and unreliable sentiment evaluation.",
+    "Uneven label quality across datasets and slower multi-language expansion."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource text annotation",
+    "items": [
+      "Your NLP team needs NER spans, intent classes or semantic labels at scale.",
+      "Ambiguous language is causing repeated engineering review.",
+      "You need recurring annotation as new domains, languages or user intents emerge."
+    ],
+    "brief": "Share anonymized text, label definitions, examples of boundary cases, target languages, and the desired offsets or output schema."
+  },
+  "challengeTitle": "Why language labeling requires more than reading and tagging"
+}

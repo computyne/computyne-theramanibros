@@ -9,7 +9,7 @@ const BlogTagsWidget = ({tags = []}) => {
                 <div className="tagcloud">
                     {tags?.length
                         ? tags?.map((tag, idx) => (
-                            <Link key={idx} href="#">
+                            <Link key={idx} href="/blog">
                                 {" "}
                                 {tag}
                             </Link>

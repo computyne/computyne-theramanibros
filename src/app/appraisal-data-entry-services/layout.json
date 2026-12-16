@@ -1,0 +1,185 @@
+{
+  "slug": "appraisal-data-entry-services",
+  "label": "Appraisal & Valuation Data Entry Services capabilities",
+  "breadcrumb": "Appraisal & Valuation Data Entry Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "TOTAL",
+      "ACI",
+      "appraisal templates",
+      "UAD"
+    ],
+    [
+      "Valuation platforms",
+      "spreadsheets",
+      "report templates"
+    ],
+    [
+      "Comparable grids",
+      "MLS exports",
+      "spreadsheets"
+    ],
+    [
+      "Lender systems",
+      "appraisal templates",
+      "secure LOS"
+    ],
+    [
+      "Validation rules",
+      "review registers",
+      "UAD mappings"
+    ],
+    [
+      "OCR",
+      "PDF",
+      "CSV",
+      "document repositories"
+    ]
+  ],
+  "outputs": [
+    "Appraisal field specification",
+    "Mapping and access plan",
+    "Reviewed report sample",
+    "Structured appraisal dataset",
+    "Review and delivery summary"
+  ],
+  "outputDetails": [
+    "Report-version inventory, field definitions, units and source reference requirements.",
+    "Approved template mappings, processing instructions and access boundaries.",
+    "Sample field output and documented exceptions for approval.",
+    "Mapped report records, comparable grids and discrepancy register with source references.",
+    "Accepted records, pending exceptions and quality measures for the reporting period."
+  ],
+  "processCta": [
+    "Discuss your appraisal and valuation data entry requirements",
+    "Share anonymized appraisal reports, report versions, target fields, comparable grids and review requirements. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed appraisal and valuation data entry execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for appraisal and valuation data entry before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Appraisal & Valuation Data Entry Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "appraisal_data_entry_services_solution_view",
+    "appraisal_data_entry_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing appraisal and valuation data entry",
+  "processTitle": "How we deliver appraisal and valuation data entry",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "appraisal",
+    "title": "Appraisal record preparation",
+    "sources": [
+      [
+        "document",
+        "Property report"
+      ],
+      [
+        "entry",
+        "Comparable grid"
+      ],
+      [
+        "brief",
+        "Lender template"
+      ]
+    ],
+    "stages": [
+      "Match property",
+      "Capture values",
+      "Check source"
+    ],
+    "output": "Reviewed appraisal records",
+    "metrics": [
+      "Report version",
+      "Effective date",
+      "Reviewer approval"
+    ],
+    "overview": "Comparable and valuation review",
+    "columns": [
+      "Field",
+      "Recorded value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Subject ID",
+        "PROP-221",
+        "Checked"
+      ],
+      [
+        "Area",
+        "1,850 sq ft",
+        "Checked"
+      ],
+      [
+        "Adjustment",
+        "Reviewer required",
+        "Review"
+      ]
+    ],
+    "note": "Appraiser conclusions and adjustments remain unchanged."
+  },
+  "whyIntro": "Outsourcing appraisal and valuation data entry helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "An appraisal record must preserve the context behind each figure: the subject property, date, source, unit and appraiser's reported opinion. Losing that context makes administrative errors difficult to identify before an analyst uses the data.",
+  "challengeImpact": [
+    "Repeat investigations, reconciliation and avoidable collateral review delays.",
+    "Inconsistent comparisons, import errors and unreliable portfolio reporting.",
+    "Less time for valuation analysis and delayed completion of administrative reviews."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource appraisal and valuation data entry",
+    "items": [
+      "Your appraisers repeatedly enter comparable grids or property characteristics.",
+      "You need to organize archived reports or lender collateral files.",
+      "The target platform uses a different schema or appraisal report version."
+    ],
+    "brief": "Share anonymized appraisal reports, report versions, target fields, comparable grids and review requirements."
+  },
+  "challengeTitle": "Why incomplete or inconsistent appraisal records slow down reviews"
+}

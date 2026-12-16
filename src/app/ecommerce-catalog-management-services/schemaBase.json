@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ecommerce-catalog-management-services#service",
+      "name": "eCommerce Catalogue Management Services",
+      "serviceType": "Outsourced eCommerce catalogue management",
+      "url": "https://www.computyne.com/ecommerce-catalog-management-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides eCommerce catalogue management services for retailers, brands and distributors that need consistent product attributes, logical taxonomies and reliable lifecycle updates across their stores and marketplaces. We enrich, validate and maintain product records against agreed rules, helping teams publish dependable information and manage catalogue changes at scale."
+    }
+  ]
+}

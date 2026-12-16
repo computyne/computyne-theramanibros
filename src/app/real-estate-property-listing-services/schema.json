@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/real-estate-property-listing-services#webpage",
+      "url": "https://www.computyne.com/real-estate-property-listing-services",
+      "name": "Real Estate Property Listing Services | Computyne",
+      "description": "Outsource property listing data entry, MLS and IDX updates, portal listings, descriptions and CRM maintenance. Accurate, platform-ready real estate records.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/real-estate-property-listing-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/real-estate-property-listing-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is real estate property listing data entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is the capture and maintenance of approved property details, listing prices, statuses, descriptions, media and agent references in MLS, portal and CRM records. Computyne prepares structured records and updates for review, helping property businesses reduce repetitive entry and maintain consistent listing information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support residential and commercial property listings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, within agreed field and platform requirements. Residential listings typically include rooms, area, amenities, price and availability. Commercial records may include supplied lease terms, rent, floor area and investment figures. We preserve the units and basis of each approved value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which MLS systems and property portals are supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne's published service includes Matrix, Paragon, Flexmls, Zillow, Realtor.com, Rightmove, Zoopla, Domain and commercial platforms. Access and supported functions vary by local board, account and channel. Confirm your platform and participant permissions before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between MLS and IDX data entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MLS is a listing database governed by its applicable participant and board requirements. IDX allows eligible participants to display approved MLS data under defined rules. Our support maps and reviews fields for these workflows, while display rights and publication remain with authorized participants."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you keep property listings accurate across platforms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use the approved listing master as the source for mapped channel records. Critical fields such as price, status, property identity and media associations receive agreed checks. Missing or conflicting values are recorded for the broker rather than published without approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you write listing descriptions and prepare images?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, based on supplied factual property information, approved media and brand guidance. We can prepare descriptions, feature fields, image labels, alternative text and sequencing. The broker approves claims, disclosures, advertising compliance and final publication; we avoid unsupported or discriminatory wording."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you manage ongoing property price and status updates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, using agreed update triggers, source priority and processing schedules. We capture authorized changes and report pending or rejected updates. Portal propagation times and feed availability are outside the control of the data entry team and should be considered in the delivery plan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work directly in our real estate CRM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Direct updates can be scoped for authorized CRM accounts and fields. We confirm the required record IDs, duplicate rules and system permissions first. Alternatively, we prepare mapped files so your own team can review and import approved records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does property listing data entry cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on listing volume, channel count, attributes, media and the frequency of maintenance. Computyne publishes indicative hourly and monthly dedicated rates along with per-listing quotations. Confirm the precise commercial terms and scope, especially where multiple portals or custom descriptions are involved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we test listing quality with a pilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The published listing service offers an eligible free pilot of 10 to 25 listings. We agree sample scope, authorized access, output format and review criteria with your team. A useful sample includes several property types or channels and representative update scenarios."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/real-estate-property-listing-services#service",
+      "name": "Real Estate Property Listing Services",
+      "url": "https://www.computyne.com/real-estate-property-listing-services",
+      "serviceType": "Real Estate Property Listing Services",
+      "description": "Keep property details, prices, availability and media consistent across your MLS, property portals and CRM. Computyne provides managed real estate listing data entry for brokers, developers, property managers and investment teams. We prepare platform-ready records and review approved information so your authorized publishing team can bring listings to market efficiently.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/real-estate-property-listing-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/real-estate-property-listing-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions Services",
+          "item": "https://www.computyne.com/data-solutions-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Real Estate Property Listing Services",
+          "item": "https://www.computyne.com/real-estate-property-listing-services"
+        }
+      ]
+    }
+  ]
+}

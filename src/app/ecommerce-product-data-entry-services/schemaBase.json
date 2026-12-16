@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#webpage",
+      "url": "https://www.computyne.com/ecommerce-product-data-entry-services",
+      "name": "Outsourced eCommerce Product Data Entry Services for Retail",
+      "description": "Computyne provides eCommerce product data entry services for retailers, brands and marketplaces that need consistent product titles, specifications, stock keeping units and variant information across online sales channels. We prepare, validate and update listings against agreed requirements, helping your teams reduce rework and launch products with reliable information.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ecommerce-product-data-entry-services#service",
+      "url": "https://www.computyne.com/ecommerce-product-data-entry-services",
+      "name": "eCommerce Product Data Entry Services",
+      "serviceType": "eCommerce Product Data Entry Services",
+      "description": "Computyne provides eCommerce product data entry services for retailers, brands and marketplaces that need consistent product titles, specifications, stock keeping units and variant information across online sales channels. We prepare, validate and update listings against agreed requirements, helping your teams reduce rework and launch products with reliable information.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

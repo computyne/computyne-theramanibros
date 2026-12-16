@@ -1,0 +1,575 @@
+{
+  "hero": {
+    "title": "Outsourced Data Entry Services for Accurate Business Records",
+    "tagline": "Capture once. Review carefully. Deliver with confidence.",
+    "description": "Keep your business records complete and available without expanding your internal processing team. Computyne provides outsourced online and offline data entry, document transcription, CRM and database updates, and specialist industry processing. We map your source information to the required format, check critical fields and manage exceptions before delivery.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Accurate, organized records that your teams can actually use"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized data entry capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data entry supports business operations"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data entry engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your data entry workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data entry"
+    ]
+  },
+  "overview": [
+    "Data entry services involve transferring specified information from source documents, forms, spreadsheets and business applications into structured records. Computyne provides managed data entry outsourcing for businesses with recurring processing needs, system migrations or large document backlogs. We focus on preserving the source meaning and mapping each field to the destination, whether the output is a spreadsheet, database or authorized direct entry into an existing application.",
+    "Our teams handle customer and supplier records, survey responses, invoices, property information, logistics documents and product data. We combine manual capture with OCR-assisted extraction where appropriate. For example, a scanned registration form may contain a readable account number but an unclear handwritten address. The readable fields can be captured, while the address is flagged for further review instead of being guessed. This distinction prevents seemingly complete records from creating expensive corrections later.",
+    "With an agreed SOP, your team can outsource the repetitive work while maintaining control of business rules, system access and final approvals. We establish field definitions, sample quality targets and reporting requirements before wider processing, then deliver validated records and exception summaries at the agreed frequency. Whether you need a single import-ready batch or ongoing database maintenance, our service is organized around the actual records your business needs rather than keystrokes alone."
+  ],
+  "challenges": [
+    [
+      "Manual workloads prevent timely updates",
+      "Teams responsible for customers or finance spend hours typing information from forms, spreadsheets and documents. Backlogs accumulate when the same staff must handle both operational decisions and routine data entry.",
+      "clock"
+    ],
+    [
+      "Small capture errors create expensive corrections",
+      "A transposed identifier, missing decimal or incorrectly mapped field can cause an import failure or associate a transaction with the wrong record. Duplicate entries may remain unnoticed until reconciliation or reporting.",
+      "review"
+    ],
+    [
+      "Source formats vary across batches",
+      "Handwritten forms, low-quality scans and spreadsheets use different layouts and levels of completeness. A fixed automated template cannot reliably interpret every source, especially when records contain missing or ambiguous values.",
+      "document"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Online & Offline Data Entry Services",
+      "short": "Online & Offline Data Entry Services",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Online & Offline Data Entry Services",
+      "description": "Outsource routine entry without replacing your business systems. We capture fields using agreed rules, preserve source IDs and reconcile record counts so imported information can be traced to the original batch.",
+      "example": "Forms, spreadsheets and business documents",
+      "output": "Mapped and validated data records",
+      "review": "Mandatory fields and batch totals",
+      "bullets": [
+        "Capture online and offline records from approved source formats",
+        "Apply field mapping, formatting and data organization rules",
+        "Handle confidential information within agreed access restrictions",
+        "Process bulk batches and recurring queues with quality and volume reporting"
+      ]
+    },
+    {
+      "title": "Image and Document Data Entry",
+      "short": "Image and Document Data Entry",
+      "key": "document",
+      "url": "/image-data-entry-services",
+      "link": "Explore Image and Document Data Entry",
+      "description": "Convert visual information into data that can be searched, imported and reviewed. OCR may accelerate readable text; specialist checks are essential for handwritten notes, small characters and poorly aligned tables.",
+      "example": "Scans, photographs and PDFs",
+      "output": "Searchable text and structured field exports",
+      "review": "Compare extracted values with the original document",
+      "bullets": [
+        "Extract required data from scanned images and source documents",
+        "Use OCR-assisted capture with manual checks for uncertain values",
+        "Organize text and fields into searchable structured records",
+        "Prepare compatible outputs and flag conversion exceptions"
+      ]
+    },
+    {
+      "title": "Logistics Data Entry Services",
+      "short": "Logistics Data Entry Services",
+      "key": "truck",
+      "url": "/logistics-data-entry-services",
+      "link": "Explore Logistics Data Entry Services",
+      "description": "Keep shipment, order and stock data available to the teams that need it. Reference-level review supports freight reconciliation and operational reporting without assuming that a document confirms an event that has not been verified.",
+      "example": "Orders, shipment documents and inventory files",
+      "output": "Updated shipment and order records",
+      "review": "Reference, quantity and milestone checks",
+      "bullets": [
+        "Capture shipment, freight and delivery details",
+        "Enter inventory, order and supply-chain information",
+        "Prepare records for billing, reconciliation and operational reporting",
+        "Record shipment and order exceptions for visibility and follow-up"
+      ]
+    },
+    {
+      "title": "Bill of Lading Data Entry",
+      "short": "Bill of Lading Data Entry",
+      "key": "document",
+      "url": "/bill-of-lading-data-entry-services",
+      "link": "Explore Bill of Lading Data Entry",
+      "description": "Use a specialist freight-document workflow when a shipment record requires more than general transcription. We compare required fields with supporting documents and route unresolved discrepancies to the shipper or carrier before approval.",
+      "example": "Bills of lading and related shipment documents",
+      "output": "Reviewed BOL field register",
+      "review": "Consignee, cargo and reference consistency",
+      "bullets": [
+        "Capture shipment parties, freight details and routing information",
+        "Flag documentation gaps and discrepancies for compliance review",
+        "Verify required fields and prepare records for authorized processing",
+        "Structure BOL information against agreed carrier and trade documentation rules"
+      ]
+    },
+    {
+      "title": "Appraisal & Valuation Data Entry",
+      "short": "Appraisal & Valuation Data Entry",
+      "key": "house",
+      "url": "/appraisal-data-entry-services",
+      "link": "Explore Appraisal & Valuation Data Entry",
+      "description": "Prepare appraisal information for licensed reviewers and finance teams. We transcribe reported values, property details and supporting comparable records without changing professional opinions or independently selecting valuations.",
+      "example": "Appraisal reports and property evidence",
+      "output": "Indexed appraisal data and comparable records",
+      "review": "Property identity and reported value consistency",
+      "bullets": [
+        "Enter property appraisal and documented valuation fields",
+        "Standardize report records for audit and authorized review",
+        "Organize financial and comparable data for analysis",
+        "Compare captured fields with source reports and flag differences"
+      ]
+    },
+    {
+      "title": "Real Estate Property Listing Data Entry",
+      "short": "Real Estate Property Listing Data Entry",
+      "key": "house",
+      "url": "/real-estate-property-listing-services",
+      "link": "Explore Real Estate Property Listing Data Entry",
+      "description": "Keep property information consistent from the broker's instructions through the MLS and portal publishing workflow. We capture approved details, prepare updates and maintain traceability to the source before your authorized publishing owner releases them.",
+      "example": "Approved listing instructions",
+      "output": "Listing and CRM records",
+      "review": "Price, status and required attribute checks",
+      "bullets": [
+        "Enter property information, pricing and listing status",
+        "Map approved fields to MLS and property portal formats",
+        "Prepare complete attributes and descriptions for discovery and review",
+        "Process listing updates and maintain property record consistency"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your data entry requirements",
+    "Share sample source documents, required output fields, estimated record count and expected delivery schedule. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce data-entry overhead",
+      [
+        [
+          "Lower administrative workload",
+          "Move repetitive capture and routine correction out of your core team's queue."
+        ],
+        [
+          "More predictable costs",
+          "Scope the work using record complexity and review effort instead of ad hoc overtime."
+        ],
+        [
+          "Flexible staffing",
+          "Increase capacity for defined backlogs or recurring volumes without permanent hiring."
+        ]
+      ]
+    ],
+    [
+      "Improve the reliability of business records",
+      [
+        [
+          "Fewer avoidable entry errors",
+          "Catch common format and transcription problems before release."
+        ],
+        [
+          "Less rework after import",
+          "Use target-system field mappings and sample checks to reduce preventable rejections."
+        ],
+        [
+          "More reliable reports",
+          "Maintain consistent values and original record identifiers for reconciliation."
+        ]
+      ]
+    ],
+    [
+      "Keep data available to the right team",
+      [
+        [
+          "Faster access to structured records",
+          "Keep recurring record updates moving through agreed delivery cycles."
+        ],
+        [
+          "Clear backlog visibility",
+          "Track accepted, pending and exception records."
+        ],
+        [
+          "Easier volume changes",
+          "Plan additional processing effort when new batches arrive."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Documented managed processing",
+      "We establish the source-to-field map, train the assigned processing team on your instructions and review the batch against agreed criteria. This gives you a defined workflow without managing each routine task internally."
+    ],
+    [
+      "Field-level validation and source comparison",
+      "We check mandatory fields, apply allowed-value rules and compare critical values with source material. Unclear values are recorded separately for approval rather than forced into a complete record."
+    ],
+    [
+      "Agreed batch schedules and reporting",
+      "We organize the workload by source type and urgency, reconcile batches and provide agreed status reports. Processing windows and capacity are planned against a representative sample."
+    ]
+  ],
+  "industries": [
+    [
+      "Finance & Accounting",
+      "Capture supplier invoices, transaction references and account fields for authorized finance workflows.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "E-commerce & Retail",
+      "Enter product, order and inventory records into approved catalog and operational systems.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Real Estate",
+      "Maintain property and listing fields from approved instructions and documents.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Capture delivery, order and carrier records for shipment visibility and billing support.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Healthcare",
+      "Digitize authorized administrative records and claim references within defined safeguards.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Technology & ITES",
+      "Populate CRM and customer account databases and prepare mapped migration files.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Manufacturing & Supply Chain",
+      "Enter supplier, bill-of-materials and stock reference data for operational planning.",
+      "",
+      "factory"
+    ],
+    [
+      "Education & EdTech",
+      "Capture admission, survey and administrative records with access and retention controls.",
+      "",
+      "education"
+    ]
+  ],
+  "process": [
+    [
+      "Define the record and source fields",
+      "Review source formats, mandatory fields, unique IDs, target formats and acceptance criteria. Establish which information must remain unchanged and which can be standardized."
+    ],
+    [
+      "Prepare the capture workflow",
+      "Agree manual or OCR-assisted methods, system permissions, batch identifiers and output delivery. Document procedures for confidential records and rejected source files."
+    ],
+    [
+      "Run a representative sample",
+      "Capture typical and difficult records, compare critical fields with source values and review outcomes with your team. Use the sample to estimate workload and clarify acceptance."
+    ],
+    [
+      "Capture, validate and reconcile",
+      "Process records in planned batches, check required values and report differences. Reconcile source and output counts, preserving original identifiers for traceability."
+    ],
+    [
+      "Deliver and monitor ongoing work",
+      "Supply files or complete authorized updates at the agreed cadence. Review error patterns, processing volumes and changing source layouts with the responsible owner."
+    ]
+  ],
+  "quality": [
+    [
+      "Define field-level rules",
+      "Agree valid formats, required values and duplicate handling before entry begins. Use examples to clarify ambiguous source fields and naming conventions."
+    ],
+    [
+      "Review critical entries",
+      "Apply appropriate rule checks, source comparisons or double-entry verification to critical fields. Reconcile totals and batch counts before handing over approved records."
+    ],
+    [
+      "Preserve unresolved information",
+      "Do not manufacture a missing name, amount or identifier. Keep the original reference, reason for the exception and required client decision in the review register."
+    ]
+  ],
+  "security": [
+    [
+      "Limit system access",
+      "Provide named, role-restricted accounts for authorized applications. Restrict exports and access to sensitive source fields based on the agreed purpose."
+    ],
+    [
+      "Handle data through approved channels",
+      "Confirm secure transfer and storage, data retention and deletion before production. Use redacted samples for scoping and restrict production data to the authorized workspace."
+    ],
+    [
+      "Separate processing from decisions",
+      "The client approves changes to authoritative master records, regulated information and business-critical transactions. Define incident reporting and escalation responsibilities."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to record counts, number of fields, source readability, output format, required checks and delivery frequency. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined data entry backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing data entry work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring data entry workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative data entry inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on record counts, number of fields, source readability, output format, required checks and delivery frequency. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages data entry, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex data entry workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "See how our teams captured foreclosure records for a property business and checked invoices for a logistics provider.",
+  "cases": [
+    [
+      "Real estate · Property data",
+      "Foreclosure data collection and entry for a US real estate company",
+      "A property investment business needed dependable foreclosure information. Computyne combined automated collection, record standardisation and specialist verification to update the client’s CRM.",
+      [
+        [
+          "99%",
+          "data accuracy"
+        ],
+        [
+          "70%",
+          "faster turnaround"
+        ]
+      ],
+      "/case-studies/foreclosure-data-entry-collection-services-usa-real-estate",
+      "house"
+    ],
+    [
+      "Logistics | Related AI automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Solutions Services",
+      "Outsource the daily work of capturing, validating and maintaining business information with Computyne.",
+      "/data-solutions-services",
+      "entry"
+    ],
+    [
+      "Data Extraction Services",
+      "Convert PDFs, scanned forms, websites and business databases into structured records.",
+      "/data-extraction-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ],
+    [
+      "Hire Data Entry Specialists",
+      "Hire experienced data entry specialists from India to maintain CRM records, capture invoices, update product catalogues and digitise business documents.",
+      "/hire-data-entry-specialists",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are data entry outsourcing services?",
+      "Outsourced data entry services transfer information from approved source files into structured digital records. Computyne manages the agreed capture, formatting, quality checks and delivery, allowing businesses to reduce repetitive internal work. Projects can cover one-off batches, recurring records or ongoing managed operations."
+    ],
+    [
+      "Service scope",
+      "When should I choose manual data entry over automated extraction?",
+      "Manual entry works well with irregular forms, handwritten changes and small mixed batches. For repeated layouts, test extraction on a representative sample and have people review ambiguous fields. Compare cost per accepted record and correction rates."
+    ],
+    [
+      "Service scope",
+      "What is the difference between online and offline data entry?",
+      "Online data entry usually takes place directly within an authorized web application or database. Offline data entry typically creates or updates a local structured file for subsequent delivery and import. The right method depends on system access, security, connectivity and how your team reviews records."
+    ],
+    [
+      "Methods & systems",
+      "Can you enter data from handwritten documents and scanned PDFs?",
+      "Yes, where the source is suitable for processing. OCR-assisted capture can accelerate readable text, while trained reviewers check unclear characters, handwriting and complex tables. We define the approach to illegible fields and mark unresolved information rather than guessing."
+    ],
+    [
+      "Methods & systems",
+      "Can you work directly in Salesforce, HubSpot or an ERP?",
+      "Computyne supports CRM and ERP data entry, subject to your approved access arrangements, platform version and workflow requirements. We first review field mappings and test a representative update. Where direct entry is not appropriate, we can provide mapped import files for your team's review."
+    ],
+    [
+      "Quality & controls",
+      "How do you maintain accuracy in bulk data entry?",
+      "We define mandatory fields and error criteria before production, then use rule checks, source-to-record comparison and appropriate sampling or double-key review. Batch reconciliation checks that all inputs are accounted for. We separately report exceptions and define accuracy by field or record with your team."
+    ],
+    [
+      "Quality & controls",
+      "What happens if the source data is incomplete?",
+      "Missing, unclear and conflicting fields are flagged with the source reference and reason for review. We agree beforehand whether supported values can be corrected, whether records may be partially delivered and who can authorize a change to the original source information."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you handle large backlogs and ongoing data maintenance?",
+      "Yes. We can scope a bulk processing project or recurring delivery arrangement based on source types, estimated volume and review complexity. A representative sample establishes expected capacity and turnaround before larger batches are scheduled. Regular reports help your team monitor the work queue."
+    ],
+    [
+      "Delivery & maintenance",
+      "Which output file formats can you provide?",
+      "Common outputs include Excel, CSV and other structured formats such as JSON or XML where agreed. We can also enter records into approved systems when access and validation requirements are confirmed. The final deliverable should preserve original identifiers and meet your destination schema."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does outsourcing data entry cost?",
+      "Data entry pricing depends on the number of records and fields, source quality, processing complexity, required review and delivery schedule. Choose a scoped project or managed recurring capacity. Share a representative sample so we can estimate the effort and provide a relevant quotation."
+    ],
+    [
+      "Quality & controls",
+      "How is sensitive data handled during data entry?",
+      "We agree permitted uses, access permissions, transfer, storage, retention and deletion requirements before processing. Use sanitized files for initial scoping. Additional privacy or sector-specific contractual requirements must be reviewed before confidential or regulated records are shared."
+    ]
+  ],
+  "seo": {
+    "title": "Data Entry Services | Computyne",
+    "description": "Outsource online and offline data entry to Computyne. Bulk record capture, OCR-assisted transcription, CRM and database updates with managed quality checks.",
+    "canonical": "https://www.computyne.com/data-entry-services",
+    "alt": "Data Entry Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Internal employees spend substantial time transferring fields and rechecking existing records instead of serving customers or analyzing business information.",
+    "Manual data entry can misread identifiers, omit fields or create duplicate records that flow into operational systems.",
+    "Growing queues prevent departments from receiving updated records when they need them, especially during migrations or seasonal peaks."
+  ]
+}

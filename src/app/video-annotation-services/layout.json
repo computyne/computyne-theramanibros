@@ -1,0 +1,183 @@
+{
+  "slug": "video-annotation-services",
+  "label": "Video Annotation Services capabilities",
+  "breadcrumb": "Video Annotation Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CVAT",
+      "frame indices",
+      "box tracks"
+    ],
+    [
+      "Contour tracks",
+      "polyline vertices",
+      "frame IDs"
+    ],
+    [
+      "Frame masks",
+      "class maps",
+      "segmentation exports"
+    ],
+    [
+      "Skeleton schema",
+      "keypoint tracks",
+      "timestamps"
+    ],
+    [
+      "Point clouds",
+      "camera frames",
+      "calibration data"
+    ],
+    [
+      "Track IDs",
+      "interpolation",
+      "event logs"
+    ]
+  ],
+  "outputs": [
+    "Annotation scope and task definition",
+    "Calibrated guidelines and class map",
+    "Pilot dataset and QA findings",
+    "Reviewed production batches",
+    "Dataset handover and quality report"
+  ],
+  "outputDetails": [
+    "Approved task boundaries, sample requirements, annotation units and frame indexing, track identity, visibility, occlusion, interpolation, geometry and event timing.",
+    "Versioned labeling instructions, example library, assigned access permissions and treatment of fragmented tracks, missing frames, inaccurate interpolation and ambiguous reappearance.",
+    "Reviewed sample records, acceptance results, documented rule decisions and test export in CVAT-native tracks, frame-level JSON, masks or another agreed sequence-compatible export.",
+    "Frame geometry, stable track ids, event intervals and sequence review records, with pending items and review decisions.",
+    "Batch totals, accepted and pending counts, agreed quality measures, class versions and export manifest; future scope for new scenes, rare motion events and corrections to fragmented tracks."
+  ],
+  "processCta": [
+    "Plan your video annotation project",
+    "Share redacted clips, frame rate and sampling requirements, object classes, track identity and occlusion rules, target format and review depth. We can help assess the pilot, reviewer coverage and delivery options.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Annotation quality and review",
+    "Data security and governance"
+  ],
+  "qualityOutcomes": [
+    "Accepted labels, review decisions and unresolved exceptions.",
+    "Approved access, tool permissions and escalation."
+  ],
+  "ownership": [
+    "Agreed video annotation production, calibration, review and reporting.",
+    "Data rights, ontology approval, model evaluation and deployment decisions."
+  ],
+  "qualityIntro": "Quality is defined by the intended task and acceptance rules. Agree frame-level localization, track continuity, ID-switch review and event timing and information-handling requirements before production; model performance remains a separate engineering responsibility.",
+  "faqTitle": "Video Annotation Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "science",
+      "Annotation methods"
+    ],
+    [
+      "review",
+      "Quality and review"
+    ],
+    [
+      "lock",
+      "Data security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "video_annotation_services_solution_view",
+    "video_annotation_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing video annotation",
+  "processTitle": "How we deliver video annotation",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "videoann",
+    "title": "Temporal annotation studio",
+    "sources": [
+      [
+        "document",
+        "Video clips"
+      ],
+      [
+        "entry",
+        "Frame metadata"
+      ],
+      [
+        "science",
+        "Track rules"
+      ]
+    ],
+    "stages": [
+      "Mark keyframes",
+      "Maintain IDs",
+      "Review sequence"
+    ],
+    "output": "Reviewed frame and track labels",
+    "metrics": [
+      "Track identity",
+      "Timing",
+      "Frame coverage"
+    ],
+    "overview": "Track continuity review",
+    "columns": [
+      "Track",
+      "Frame range",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Track 07",
+        "F010–F024",
+        "Checked"
+      ],
+      [
+        "Track 12",
+        "F018–F031",
+        "Checked"
+      ],
+      [
+        "Track 09",
+        "Occlusion gap",
+        "Review"
+      ]
+    ],
+    "note": "Track identities and timing are reviewed across the sequence."
+  },
+  "whyIntro": "Outsourcing video annotation is about more than increasing label volume. Computyne combines managed production, task-specific review and controlled handover so your team can focus on building and evaluating models.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Video introduces a time dimension that affects geometry, identity and event timing. The workload depends on the number of relevant frames and objects, not simply the length or size of a media file.",
+  "challengeImpact": [
+    "Fragmented trajectories and inconsistent identity supervision.",
+    "Incorrect geometry across sequences and repeated manual corrections.",
+    "Invalid temporal examples and avoidable integration work."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource video annotation",
+    "items": [
+      "Your model needs stable object identities or frame-level geometry.",
+      "Long clips or complex motion are increasing internal labeling effort.",
+      "You need reviewed tracks, segmentation masks or sensor-linked video labels."
+    ],
+    "brief": "Share redacted clips, frame rate and sampling requirements, object classes, track identity and occlusion rules, target format and review depth."
+  },
+  "challengeTitle": "What makes video annotation harder than labeling still images?"
+}

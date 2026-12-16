@@ -1,0 +1,622 @@
+{
+  "hero": {
+    "title": "Data Solutions for Verification and AI Review",
+    "tagline": "Human-in-the-loop (HITL) review for business records.",
+    "description": "Computyne reviewers compare AI and OCR output with source documents, validate fields against your rules and correct errors. Your team receives verified records, supporting references and a list of issues that need a decision.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "How reviewers check your records"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Verification and validation by workflow"
+    ],
+    "industries": [
+      "Industries we support",
+      "Data solutions for your industry"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data solutions engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your data solutions workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data solutions"
+    ]
+  },
+  "overview": [
+    "Our reviewers verify the details in each flagged record against the files, images or websites you approve. They then validate the values against your requirements, including required fields, accepted formats and rules for matching related records.",
+    "For example, an AI tool may read an invoice number correctly but link it to the wrong shipment. A reviewer compares the invoice with the bill of lading, corrects the reference when the evidence is clear and flags conflicting information for your team.",
+    "Choose a sample project, recurring batches or a dedicated review team. Before work begins, we agree on access, review criteria and who can approve a correction. We return the checked records in your preferred format along with a report of exceptions."
+  ],
+  "challenges": [
+    [
+      "Repeated manual entry across applications",
+      "Operations staff re-enter information from supplier files, invoices and industry documents into multiple systems. With no shared identifiers or mapping rules, each additional copy creates an opportunity for inconsistency and repeated effort.",
+      "entry"
+    ],
+    [
+      "One process cannot fit every source",
+      "A property listing, a freight document and a loan application require different fields, evidence and review boundaries. Generic capture templates may leave important attributes incomplete or conceal exceptions that need specialist attention.",
+      "review"
+    ],
+    [
+      "Workloads grow faster than internal capacity",
+      "New product launches, acquisitions and document backlogs can increase volumes without increasing the time available to experienced staff. Ad hoc hiring or relying on one person makes quality and scheduling difficult to sustain.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "AI Data Validation",
+      "short": "AI Data Validation",
+      "key": "entry",
+      "url": "/data-validation-services",
+      "link": "Explore AI Data Validation",
+      "description": "Add human review to your AI workflow. Send the results your system flags or a sample of completed records for a quality check.",
+      "example": "AI output and approved sources",
+      "output": "Verified records and exceptions",
+      "review": "Source checks, field rules and escalation",
+      "bullets": [
+        "Verify extracted values against the source document or website",
+        "Validate required fields, formats and relationships between records",
+        "Record corrections and the evidence behind them",
+        "Flag unclear cases for an authorised decision"
+      ]
+    },
+    {
+      "title": "Image Data Review",
+      "short": "Image Data Review",
+      "key": "document",
+      "url": "/image-data-entry-services",
+      "link": "Explore Image Data Review",
+      "description": "Make visual information searchable and usable within product and document workflows. We associate each image with the correct item or record, capture supported attributes, and preserve the source reference so uncertain values can be checked.",
+      "example": "Product photographs and scanned files",
+      "output": "Indexed images and structured attributes",
+      "review": "Image identity and attribute review",
+      "bullets": [
+        "Assign category, attribute and keyword metadata to approved product images",
+        "Capture supported dimensions, colors, materials and specifications from images and accompanying sources",
+        "Enter descriptive alternative text and approved image descriptions",
+        "Review asset quality, format requirements and record associations before handover"
+      ]
+    },
+    {
+      "title": "Logistics Data Verification",
+      "short": "Logistics Data Verification",
+      "key": "truck",
+      "url": "/logistics-data-entry-services",
+      "link": "Explore Logistics Data Verification",
+      "description": "Keep freight information available to operations and finance teams when documents originate in several systems. We capture shipment fields, update approved milestones and report gaps rather than assuming that missing delivery information is confirmed.",
+      "example": "Orders, freight documents and delivery evidence",
+      "output": "Structured shipment records",
+      "review": "Shipment identity and milestone reconciliation",
+      "bullets": [
+        "Enter shipment records from digital and paper-based documentation",
+        "Record carriers, routes and agreed rates in TMS or ERP fields",
+        "Capture delivery confirmations and proof-of-delivery references",
+        "Maintain status updates and exceptions for operational review"
+      ]
+    },
+    {
+      "title": "Bill of Lading Review",
+      "short": "Bill of Lading Review",
+      "key": "document",
+      "url": "/bill-of-lading-data-entry-services",
+      "link": "Explore Bill of Lading Review",
+      "description": "Prepare structured bill-of-lading records for freight coordination, reconciliation and authorized submission. Consistent reference matching helps identify discrepancies in weights, parties and shipment instructions before an authorized owner releases the document.",
+      "example": "Shipping instructions, BOLs and manifests",
+      "output": "Reviewed bill-of-lading records",
+      "review": "Cargo quantities, parties and references",
+      "bullets": [
+        "Capture shipper, consignee, cargo and routing details",
+        "Compare fields with available purchase orders, manifests and customs documentation",
+        "Process paper, PDF, EDI and authorized carrier portal sources",
+        "Flag missing fields, conflicting references and exceptions requiring approval"
+      ]
+    },
+    {
+      "title": "Appraisal Data Review",
+      "short": "Appraisal Data Review",
+      "key": "house",
+      "url": "/appraisal-data-entry-services",
+      "link": "Explore Appraisal Data Review",
+      "description": "Reduce administrative work associated with property valuation reporting by transferring approved appraisal information into consistent templates. The appraiser remains responsible for professional judgment, comparable selection and valuation conclusions.",
+      "example": "Appraisal reports and comparable-sale evidence",
+      "output": "Structured valuation report data",
+      "review": "Transcription fidelity and source references",
+      "bullets": [
+        "Capture property characteristics and reported residential or commercial valuation information",
+        "Enter comparable sales and documented market-condition observations",
+        "Process legacy 1004, 1073 and 2055 forms or agreed contemporary data schemas",
+        "Check required fields and flag discrepancies for appraiser or lender review"
+      ]
+    },
+    {
+      "title": "Mortgage File Review",
+      "short": "Mortgage File Review",
+      "key": "invoice",
+      "url": "/mortgage-data-entry-support",
+      "link": "Explore Mortgage File Review",
+      "description": "Give loan operations teams an organized file rather than another document backlog. We support administrative capture from applications, financial evidence and closing files; credit decisions and regulatory determinations remain with the lender.",
+      "example": "Applications, income evidence and loan documents",
+      "output": "Indexed loan file records",
+      "review": "Borrower and loan identifier matching",
+      "bullets": [
+        "Capture application information from Form 1003 and relevant supporting forms",
+        "Transcribe reported income, assets, employment and supporting document details",
+        "Enter title, appraisal and closing information using agreed loan-file fields",
+        "Index conditions and report incomplete or conflicting information to the authorized owner"
+      ]
+    },
+    {
+      "title": "Real Estate Property Listing Services",
+      "short": "Real Estate Property Listing Services",
+      "key": "house",
+      "url": "/real-estate-property-listing-services",
+      "link": "Explore Real Estate Property Listing Services",
+      "description": "Maintain consistent property records across approved listing systems, broker websites and CRMs. We help agents spend less time rekeying property details while preserving the approval process for price, publication and material claims.",
+      "example": "Approved property instructions and images",
+      "output": "Platform-ready listing records",
+      "review": "Price, property identity and status review",
+      "bullets": [
+        "Enter MLS listings using required field sets and local board instructions",
+        "Prepare portal-specific details for platforms such as Zillow, Rightmove and Zoopla",
+        "Create and maintain property records in the authorized CRM",
+        "Associate photographs, metadata and approved listing descriptions with each property"
+      ]
+    },
+    {
+      "title": "Product Data Validation",
+      "short": "Product Data Validation",
+      "key": "cart",
+      "url": "/ecommerce-product-data-entry-services",
+      "link": "Explore Product Data Validation",
+      "description": "Turn manufacturer information into usable product listings rather than incomplete catalog spreadsheets. We map attributes and variants to your destination channels, review source values and prepare updates for your merchandising team's approval.",
+      "example": "Supplier catalogs and product assets",
+      "output": "Channel-ready SKU and variant records",
+      "review": "GTIN, variant, price and availability checks",
+      "bullets": [
+        "Create SKU records with supported attributes, specifications and category mappings",
+        "Prepare accurate product titles, descriptions and feature bullets from approved materials",
+        "Enter pricing, inventory and variant information across agreed channels",
+        "Check channel requirements for Amazon, eBay, Shopify and B2B catalogs",
+        "Prepare and validate bulk import files before release"
+      ]
+    },
+    {
+      "title": "Graphic Design and Image Editing Support",
+      "short": "Graphic Design and Image Editing Support",
+      "key": "spark",
+      "url": "/hire-graphic-designers",
+      "link": "Explore Graphic Design and Image Editing Support",
+      "description": "Complement data-intensive operations with creative production support for product images, reports and campaign assets. A separate specialist engagement can handle design requirements where the underlying data and brand instructions have already been agreed.",
+      "example": "Brand brief and source assets",
+      "output": "Approved creative production files",
+      "review": "Asset identity, format and approval",
+      "bullets": [
+        "Edit approved product images and prepare marketplace-ready visuals",
+        "Produce catalog graphics, banners and data-led visual assets",
+        "Follow brand guidelines for reports, presentations and campaign graphics",
+        "Prepare print-ready marketing files against agreed production specifications"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your data solutions requirements",
+    "Share anonymized examples, the destination applications, monthly volumes and the fields you need captured. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Lower operating overhead",
+      [
+        [
+          "Less recruitment and training effort",
+          "Reduce the management time associated with routine data-entry positions."
+        ],
+        [
+          "More time for business priorities",
+          "Keep internal employees focused on customers, analysis and decisions."
+        ],
+        [
+          "Predictable delivery costs",
+          "Compare a scoped service fee with your existing cost per accepted record."
+        ]
+      ]
+    ],
+    [
+      "Dependable records across functions",
+      [
+        [
+          "Fewer avoidable corrections",
+          "Catch missing or inconsistent fields before approved import."
+        ],
+        [
+          "Reliable downstream reporting",
+          "Keep identifier and format differences from distorting reports."
+        ],
+        [
+          "Traceable delivery",
+          "Retain agreed source links and exception history for review."
+        ]
+      ]
+    ],
+    [
+      "Capacity that fits your demand",
+      [
+        [
+          "Quicker backlog clearance",
+          "Assign dedicated effort to outstanding records without interrupting core staff."
+        ],
+        [
+          "Flexible operating capacity",
+          "Adjust processing scope as agreed workloads change."
+        ],
+        [
+          "Easier system adoption",
+          "Prepare consistent records for migrations and ongoing platform updates."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed specialist capacity",
+      "We allocate workflow-specific resources, agree SOPs and maintain a documented review process. Routine processing and reporting are handled as an ongoing operation, rather than as isolated assignments."
+    ],
+    [
+      "Service-specific mapping and review",
+      "We agree a destination field map and source-of-truth rules for each workflow. Batch review checks required values and references, with uncertain cases isolated for the appropriate owner."
+    ],
+    [
+      "Flexible processing arrangements",
+      "Match project volume, source difficulty and coverage windows to the appropriate managed delivery model. A sample and volume forecast establish realistic throughput before scaling."
+    ]
+  ],
+  "industries": [
+    [
+      "E-commerce & Retail",
+      "Create and maintain SKU, price, stock and product-media records for online sales operations.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Real Estate & Property",
+      "Capture listing details, property characteristics and appraisal records for approved databases.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Process shipment, BOL, carrier and delivery records to support dispatch and billing.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Finance & Accounting",
+      "Capture invoice, supplier and transaction fields with documented review and approval boundaries.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Healthcare",
+      "Organize authorized administrative records and claims-document references under agreed safeguards.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Technology & ITES",
+      "Maintain structured CRM, support and master records during ongoing operations and system changes.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Manufacturing & Distribution",
+      "Enter product specifications, supplier records and inventory movements for operational systems.",
+      "",
+      "factory"
+    ],
+    [
+      "Mortgage & Lending",
+      "Index application, collateral and closing data for authorized loan operations.",
+      "",
+      "brief"
+    ]
+  ],
+  "process": [
+    [
+      "Review the source and business requirements",
+      "We examine representative inputs across the requested disciplines, identify mandatory fields and discuss target systems, expected volume and exceptions. Agree what constitutes an accepted record."
+    ],
+    [
+      "Map the workflow and permissions",
+      "Develop the operating instructions for each source-to-system workflow. Set up the approved access method, define validation rules and establish the treatment of ambiguous values."
+    ],
+    [
+      "Validate a representative pilot",
+      "Process a sample that includes normal records as well as incomplete and unusual inputs. Review the output with your team before setting production throughput and acceptance measures."
+    ],
+    [
+      "Process and review production batches",
+      "Allocate specialists by workflow and apply documented capture, validation and reconciliation steps. Escalate records with missing evidence or conflicting values to the agreed owner."
+    ],
+    [
+      "Report delivery and refine the service",
+      "Provide the agreed volume, turnaround and quality reports. Review recurrent failure patterns and update instructions when business systems or acceptance criteria change."
+    ]
+  ],
+  "quality": [
+    [
+      "Agree acceptance by service",
+      "Define the required fields, document versions and permitted transformations for each discipline. Record whether a field is mandatory, optional or requires owner approval."
+    ],
+    [
+      "Inspect critical fields and totals",
+      "Apply rule checks and agreed source-to-field comparisons to critical identifiers, amounts and statuses. Reconcile input, delivered and rejected records by batch."
+    ],
+    [
+      "Escalate unclear information",
+      "Keep incomplete, ambiguous or conflicting records in a review queue. Record the reason and responsible owner rather than silently filling gaps."
+    ]
+  ],
+  "security": [
+    [
+      "Separate access by workflow",
+      "Use authorized accounts and limit access to necessary applications and records. Mortgage, healthcare and other sensitive engagements require separate contractual and regulatory assessment."
+    ],
+    [
+      "Control source and output handling",
+      "Agree secure transfer, storage, retention and deletion requirements before production. Use sanitized samples and approved storage locations, not personal devices or public sharing links."
+    ],
+    [
+      "Keep approval with the business",
+      "The client retains regulated decisions, publication, payments and authorization to amend source records. Escalate material discrepancies and suspected incidents to the designated owner."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to source formats, required fields, system access, record complexity, volumes, coverage windows and review depth. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined data solutions backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing data solutions work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring data solutions workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative data solutions inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on source formats, required fields, system access, record complexity, volumes, coverage windows and review depth. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages data solutions, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex data solutions workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "See how our teams captured foreclosure records for a property business and checked invoices for a logistics provider.",
+  "cases": [
+    [
+      "Real estate · Property data",
+      "Foreclosure data collection and entry for a US real estate company",
+      "A property investment business needed dependable foreclosure information. Computyne combined automated collection, record standardisation and specialist verification to update the client’s CRM.",
+      [
+        [
+          "99%",
+          "data accuracy"
+        ],
+        [
+          "70%",
+          "faster turnaround"
+        ]
+      ],
+      "/case-studies/foreclosure-data-entry-collection-services-usa-real-estate",
+      "house"
+    ],
+    [
+      "Logistics | Related AI automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Collection Services",
+      "Build the datasets your analytics, sales and AI teams depend on.",
+      "/data-collection-services",
+      "entry"
+    ],
+    [
+      "Data Extraction Services",
+      "Convert PDFs, scanned forms, websites and business databases into structured records.",
+      "/data-extraction-services",
+      "entry"
+    ],
+    [
+      "Data Management Services",
+      "Turn fragmented enterprise data into reliable records your teams can use.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What do your data solutions cover?",
+      "We verify records against approved sources, validate fields against business rules and review AI and OCR output. Common projects include checking shipment references, mortgage files, property listings and product attributes."
+    ],
+    [
+      "Service scope",
+      "How does human-in-the-loop review work?",
+      "Your system flags uncertain results for review. A specialist checks the source, records any correction and sends unclear cases to your team. We agree on the rules for accepting or escalating a result before we begin."
+    ],
+    [
+      "Methods & systems",
+      "Which platforms can Computyne work with?",
+      "Our published offering includes CRM and ERP systems, commerce platforms, TMS applications and specialist real estate or mortgage software. We review your exact version, input templates and authorized access method before confirming compatibility. If direct system entry is unsuitable, we can agree structured file delivery."
+    ],
+    [
+      "Methods & systems",
+      "Can you process both physical and digital sources?",
+      "We can work from approved scans, photographs, PDFs, spreadsheets and structured exports. Physical documents normally need an agreed digitization arrangement before offshore processing. OCR-assisted capture can speed up legible documents, but unreadable or unsupported fields are routed for review."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure data accuracy?",
+      "We agree what counts as an error and whether accuracy is assessed per field or per record. Review methods may include validation rules, source comparison, sampling and double-key checks for critical fields. Results are reported with their measurement basis and unresolved exceptions, rather than a universal accuracy guarantee."
+    ],
+    [
+      "Quality & controls",
+      "Can regulated or confidential records be outsourced?",
+      "Sensitive workflows can be evaluated for suitability, subject to contractual, privacy, access and regulatory requirements. We agree the required safeguards before receiving production information. Computyne supports administrative processing; the authorized client retains regulated decisions such as underwriting, clinical assessment and payment approvals."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can the same engagement cover multiple data disciplines?",
+      "Yes, where the required capabilities and security arrangements are confirmed. We can define separate work queues, operating instructions and quality measures under a coordinated engagement. Distinct workflows may require different resources, access permissions and service levels."
+    ],
+    [
+      "Delivery & maintenance",
+      "What outputs and reports do you provide?",
+      "Depending on scope, delivery may include Excel or CSV files, structured JSON or XML, mapped imports or authorized direct system updates. Agreed reporting can include volume, accepted records, unresolved exceptions and quality metrics. Source identifiers are retained where needed for reconciliation."
+    ],
+    [
+      "Pricing & engagement",
+      "How much do outsourced data solutions cost?",
+      "Cost depends on the number of fields, source readability, record volumes, review depth and system access. The hub publishes indicative hourly and dedicated monthly rates as well as per-record and managed-project options. Final terms and the accuracy measurement method should be confirmed in your quote."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we test a pilot before committing?",
+      "Computyne's data solutions page offers an eligible free pilot of up to 500 records. Share a representative sanitized sample with both typical and difficult cases. We agree the sample size, output fields and acceptance criteria before processing so your team can evaluate fit, quality and expected effort."
+    ]
+  ],
+  "seo": {
+    "title": "Data Solutions for Verification & AI Review | Computyne",
+    "description": "Verify business records, validate fields and review AI output with Computyne. Get corrected data and a clear record of unresolved discrepancies.",
+    "canonical": "https://www.computyne.com/data-solutions-services",
+    "alt": "Computyne data verification and review workflow"
+  },
+  "benefitChallenges": [
+    "Internal teams repeatedly recruit and train staff for routine processing, while supervisors must maintain quality across shifting volumes.",
+    "Different departments interpret fields differently and duplicate identifiers when transferring information between systems.",
+    "Product launches, shipment surges and portfolio migrations do not arrive at a steady rate, yet in-house staffing is relatively fixed."
+  ]
+}

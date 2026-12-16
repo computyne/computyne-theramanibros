@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/image-annotation-services#webpage",
+      "url": "https://www.computyne.com/image-annotation-services",
+      "name": "Image Annotation Services for Computer Vision | Computyne",
+      "description": "Outsource image annotation for computer vision: bounding boxes, segmentation, polygons, 3D cuboids and keypoints. Managed labeling and review by Computyne.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/image-annotation-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/image-annotation-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are image annotation services for computer vision?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Image annotation services add structured labels to visual data for a defined computer vision task. Examples include bounding boxes for detection, segmentation masks for pixel-level classes and landmarks for feature detection. Computyne manages agreed visual labeling, review and delivery while your team defines the class taxonomy and model requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "When should I use bounding boxes, masks or keypoints?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bounding boxes are useful when a model needs object location and class. Masks provide finer spatial boundaries when pixel-level scene understanding matters. Keypoints represent named landmarks or pose structures. The right choice depends on the model architecture, the required output and the available training budget; a representative pilot helps estimate each task's review effort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with CVAT, Labelbox or SuperAnnotate?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes tool-agnostic image annotation support including these platforms. We confirm the client-approved version, task configuration, permissions and output requirements before production. Supported formats depend on the selected tool and geometry type; an agreed export sample helps prevent unexpected loss of labels or attributes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle occluded objects and medical or 3D images?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The project defines whether to label visible regions, estimated extents or an uncertainty flag. Specialized medical, thermal and depth-aware image tasks require suitable input evidence, reviewer expertise and access controls. We confirm these requirements before accepting the work; labels for clinical or safety-critical systems are not independently validated medical or safety decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you annotate segmentation masks for medical imaging and inspection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes pixel-level image annotation and specialized medical-imaging support. We confirm the image format, region classes, boundary definitions and reviewer expertise for each project. Inspection or medical masks must reflect the approved task; clinical interpretation and model safety validation remain with the qualified project owner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure image annotation quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree when to measure bounding-box or mask overlap and when to review keypoint placement or class coverage. Check for missed objects as well as annotation fit. A threshold is meaningful only when the reference labels, sampling rules and measurement unit are specified. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when annotators disagree?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For unclear boundaries, missed objects, occluded landmarks and insufficient depth evidence, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential training data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes ISO/IEC 27001-aligned information security practices. For image annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What will we receive after a image annotation project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deliverables can include reviewed boxes, masks, polygons, cuboids or landmark records with class maps. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in COCO, YOLO, CVAT-native or other agreed geometry-compatible exports helps your team validate compatibility with its own ingestion and training workflows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does image annotation outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on annotation geometry, image resolution, objects per image, boundary complexity, class definitions and review coverage. We first agree the annotation unit (image, object, mask, landmark set or accepted geometry) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we start a pilot and scale image annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate visual classes, shape types, visible extent, background classes, keypoint order and occlusion conventions and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/image-annotation-services#service",
+      "name": "Image Annotation Services",
+      "url": "https://www.computyne.com/image-annotation-services",
+      "serviceType": "Image Annotation Services",
+      "description": "Turn raw images into structured supervision for computer vision with Computyne's managed image annotation services. From bounding boxes and semantic segmentation to polygons, 3D cuboids and keypoints, we work to your visual taxonomy and geometry conventions. Get reviewed annotations in the agreed format, with a flexible workflow from calibration to production batches.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/image-annotation-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "AI product, machine learning and enterprise data teams"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/image-annotation-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Annotation Services",
+          "item": "https://www.computyne.com/data-annotation-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Image Annotation Services",
+          "item": "https://www.computyne.com/image-annotation-services"
+        }
+      ]
+    }
+  ]
+}

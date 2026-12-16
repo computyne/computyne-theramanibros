@@ -1,0 +1,198 @@
+{
+  "slug": "staffing-and-recruitment",
+  "label": "Staffing & Recruitment solutions",
+  "breadcrumb": "Staffing & Recruitment",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Word",
+      "PDF",
+      "Google Docs where approved",
+      "client templates"
+    ],
+    [
+      "Approved research platforms",
+      "public professional sources",
+      "spreadsheets"
+    ],
+    [
+      "ATS where authorized",
+      "CRM",
+      "Excel",
+      "CSV"
+    ],
+    [
+      "ATS reports",
+      "spreadsheets",
+      "approved validation rules"
+    ],
+    [
+      "ATS",
+      "document templates",
+      "approved communication tools"
+    ]
+  ],
+  "outputs": [
+    "Recruitment workflow brief",
+    "Approved template and data mapping",
+    "Reviewed sample and correction notes",
+    "Reviewed profiles and administrative records",
+    "Delivery and quality summary"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your staffing & recruitment requirements",
+    "Share anonymized candidate examples, the approved resume template, ATS fields, permitted sources, consent requirements and review rules.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For recruitment back-office operations, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "Staffing & Recruitment outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "staffing_and_recruitment_solution_view",
+    "staffing_and_recruitment_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing recruitment back-office operations",
+  "processTitle": "How we deliver managed support for recruitment back-office operations",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "Recruitment operations workspace",
+    "kind": "recruitment",
+    "sources": [
+      [
+        "document",
+        "Candidate resumes"
+      ],
+      [
+        "research",
+        "Approved research"
+      ],
+      [
+        "entry",
+        "ATS records"
+      ]
+    ],
+    "stages": [
+      "Preserve source",
+      "Format & map",
+      "Review profiles"
+    ],
+    "output": "Recruiter-ready candidate records",
+    "metrics": [
+      "Template checks",
+      "Source fidelity",
+      "Recruiter approval"
+    ],
+    "overview": "Candidate profile review",
+    "columns": [
+      "Profile field",
+      "Evidence",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Resume format",
+        "Approved template",
+        "Checked"
+      ],
+      [
+        "Employment dates",
+        "Source CV",
+        "Checked"
+      ],
+      [
+        "Qualification",
+        "Evidence missing",
+        "Review"
+      ]
+    ],
+    "note": "Missing qualifications remain unresolved for recruiter review."
+  },
+  "whyIntro": "The value of outsourcing recruitment back-office operations is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Recruitment teams compete on timely, accurate candidate submissions. Repetitive formatting, inconsistent database records and incomplete source information can reduce recruiter capacity, delay presentations and create avoidable correction work.",
+  "challengeImpact": [
+    "Less time for candidate engagement and slower preparation of submissions.",
+    "Repeated data checks and less dependable candidate search results.",
+    "Privacy exposure, inaccurate submissions and additional recruiter review."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "Recruiters spend time reformatting resumes instead of speaking with candidates",
+      "Candidate profiles need reliable ATS-ready records",
+      "Research or database updates create recurring backlogs"
+    ],
+    "brief": "Share anonymized candidate examples, the approved resume template, ATS fields, permitted sources, consent requirements and review rules."
+  },
+  "challengeTitle": "Operational challenges in recruitment back-office operations",
+  "coverageIntro": "Our proposed recruitment support workflows address the operational needs of talent businesses and internal recruiting teams, from candidate document preparation and research to database maintenance and recurring administration.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/staffing-and-recruitment-desktop.webp",
+      "width": 1600,
+      "height": 760
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/staffing-and-recruitment-medium.webp",
+      "width": 1000,
+      "height": 475
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/staffing-and-recruitment-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

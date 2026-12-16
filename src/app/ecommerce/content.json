@@ -1,0 +1,581 @@
+{
+  "hero": {
+    "title": "eCommerce BPO & Marketplace Back-Office Outsourcing Services",
+    "tagline": "Better product data. Smoother commerce operations.",
+    "description": "Scale your online business without expanding every back-office function. Computyne provides managed eCommerce support for product catalogs, order processing, inventory and pricing updates, customer operations and marketplace administration. Get operational capacity that follows your channel rules, brand guidelines and approval processes.",
+    "actions": [
+      "Get a Custom Quote",
+      "Discuss Your Requirements"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "Managed delivery",
+      "Defined scope and accountability"
+    ],
+    [
+      "Quality review",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled access",
+      "Approved systems and permissions"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing support"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Managed commerce operations from product setup to customer support"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Manage the operational lifecycle of multi-channel commerce"
+    ],
+    "industries": [
+      "Industry coverage",
+      "Who we support across eCommerce"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-controlled delivery with clear approval ownership"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right support model for eCommerce operations"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Managed outsourcing, internal operations or specialist tools?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Relevant projects and published results"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for eCommerce operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about eCommerce operations"
+    ]
+  },
+  "overview": [
+    "eCommerce BPO services allow brands, retailers and marketplace sellers to outsource repetitive operational tasks without handing over their commercial strategy. Computyne supports the activities that keep online stores running: product information management, order and return administration, inventory and pricing updates, marketplace operations and creative production. Work can be organized around a single store, a product information management (PIM) system or a multi-channel catalog with different marketplace requirements.",
+    "The same product may need different titles, attribute mappings, image sizes and category rules on Amazon, Shopify, WooCommerce or another marketplace. Product records must also remain aligned with inventory, approved prices, orders and customer enquiries. We define source-of-truth records, review required fields and track rejected updates or unresolved exceptions. A pricing change or refund that requires approval is routed to your designated owner rather than treated as an ordinary data entry task.",
+    "Whether launching new SKUs, preparing for a seasonal campaign or maintaining recurring operations, Computyne can support a scoped project or managed resource arrangement. We agree workloads, platform access, response expectations and quality criteria before production begins. Your team retains control of pricing strategy, inventory commitments, seller account decisions and customer policies, while the delivery team helps maintain consistent records, reviewed outputs and progress reporting across approved channels."
+  ],
+  "challenges": [
+    [
+      "Inconsistent product content across channels",
+      "A supplier file may use different size values, attributes or image references than a marketplace expects. Repeated manual mapping across stores creates inconsistent product records and can lead to rejected listings.",
+      "cart"
+    ],
+    [
+      "Inventory and price discrepancies",
+      "Sales channels may update at different times, while promotions, stock adjustments and supplier changes create exceptions. Incorrect quantities or stale prices need review before they affect availability or margins.",
+      "science"
+    ],
+    [
+      "Order and customer service backlogs",
+      "Returns, delivery enquiries and unresolved order issues require attention during peak campaigns. If the order record and customer communication are not connected, teams repeat checks and may provide inconsistent information.",
+      "message"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "eCommerce Catalog Management",
+      "short": "eCommerce Catalog Management",
+      "key": "cart",
+      "url": "/ecommerce-catalog-management-services",
+      "link": "Explore related service",
+      "description": "Build a maintainable product information workflow across approved stores and marketplaces. Define product identifiers, attributes, category mappings and source precedence before preparing platform-specific updates.",
+      "example": "Supplier catalogs, PIM records and channel rules",
+      "output": "Channel-ready product catalog",
+      "review": "SKU identity, attributes and policy review",
+      "bullets": [
+        "Create, enrich and standardize SKU records",
+        "Map taxonomy, categories and normalized attributes",
+        "Organize product images and approved content",
+        "Monitor listing errors and policy-related exceptions"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Order Processing & Fulfillment Support",
+      "short": "Order Processing & Fulfillment Support",
+      "key": "truck",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Keep order records and status information aligned across approved systems. Review missing fields, exceptions and return requests while fulfillment commitments and refunds remain with your authorized team.",
+      "example": "Order feeds, shipment statuses and return rules",
+      "output": "Updated order and exception register",
+      "review": "Order identity and approved status checks",
+      "bullets": [
+        "Validate incoming orders and record status changes",
+        "Process returns and RMA records under approved policies",
+        "Support invoice reconciliation and order lifecycle tracking",
+        "Monitor turnaround and order exception reports"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Inventory & Pricing Management",
+      "short": "Inventory & Pricing Management",
+      "key": "science",
+      "url": "/competitor-analysis-services",
+      "link": "Explore related service",
+      "description": "Coordinate approved inventory and price information, identify conflicts and prepare comparison reports. Define stock source, promotion dates and pricing authority before allowing updates.",
+      "example": "Inventory feeds, price lists and promotion rules",
+      "output": "Reviewed inventory and price updates",
+      "review": "SKU match, price authority and timestamp",
+      "bullets": [
+        "Review stock synchronization across authorized channels",
+        "Prepare matched competitor-price observations",
+        "Apply approved promotion dates and pricing rules",
+        "Organize demand and inventory planning data"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Customer Support & Experience Management",
+      "short": "Customer Support & Experience Management",
+      "key": "message",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Support customer enquiries and service records using approved scripts, escalation paths and channel permissions. Keep the conversation connected to the relevant order or return, with sensitive decisions routed to your team.",
+      "example": "Customer messages, order history and support policies",
+      "output": "Documented support responses and cases",
+      "review": "Case identity and policy adherence",
+      "bullets": [
+        "Support approved email, chat or voice workflows",
+        "Handle order enquiries and route complaints or exceptions",
+        "Maintain CRM records and interaction histories",
+        "Prepare agreed service and satisfaction reports"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Marketplace Seller Operations Support",
+      "short": "Marketplace Seller Operations Support",
+      "key": "brief",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Maintain the operational information behind marketplace accounts, including onboarding files, content readiness and account-health observations. The seller retains responsibility for account policies, legal obligations and remediation decisions.",
+      "example": "Seller documents, listing data and account notices",
+      "output": "Marketplace readiness and exception register",
+      "review": "Document completeness and policy escalation",
+      "bullets": [
+        "Prepare seller onboarding and catalog readiness records",
+        "Track account-health notifications and pending issues",
+        "Organize policy review and supporting documentation",
+        "Prepare operational dashboards and governance reports"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "eCommerce Design and Image Editing Support",
+      "short": "eCommerce Design and Image Editing Support",
+      "key": "design",
+      "url": "/hire-graphic-designers",
+      "link": "Explore related service",
+      "description": "Support high-volume production of approved product images and campaign assets. Follow channel dimensions, naming conventions and brand guidelines; check source assets, image edits and delivery versions before release.",
+      "example": "Product photos, brand guides and channel specifications",
+      "output": "Reviewed product images and creative files",
+      "review": "Image dimensions, accuracy and brand approval",
+      "bullets": [
+        "Edit product images, remove backgrounds and correct color",
+        "Prepare images to approved marketplace specifications",
+        "Produce approved banners, catalog and social creative assets",
+        "Organize bulk image outputs and consistency checks"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    }
+  ],
+  "support": [
+    "Need support for your specific ecommerce workflow?",
+    "Share channel names, SKU count, example product files, update frequency, order volumes and the approval rules for prices, refunds and publishing.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Faster catalog and campaign readiness",
+      [
+        [
+          "Less repeated listing preparation",
+          ""
+        ],
+        [
+          "More predictable launch readiness",
+          ""
+        ],
+        [
+          "Consistent product information",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Reduced order and inventory rework",
+      [
+        [
+          "Fewer avoidable record discrepancies",
+          ""
+        ],
+        [
+          "Clearer exception queues",
+          ""
+        ],
+        [
+          "Better operational visibility",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Flexible capacity for commerce growth",
+      [
+        [
+          "Less recruitment overhead",
+          ""
+        ],
+        [
+          "More time for growth initiatives",
+          ""
+        ],
+        [
+          "Capacity aligned to peaks",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Reusable product data workflows",
+      "We map approved attributes, prepare channel-specific records and review rejected fields before publication."
+    ],
+    [
+      "Cross-system reference checks",
+      "We reconcile SKU and order identifiers, track discrepancies and route stock, price or refund approvals to your owner."
+    ],
+    [
+      "Managed back-office delivery",
+      "We agree workloads and priorities, organize specialists around channel requirements and report progress as volumes change."
+    ]
+  ],
+  "industries": [
+    [
+      "Marketplace sellers",
+      "Support listing records, seller operations, order exceptions and account-health observations across approved marketplace accounts.",
+      "",
+      "cart"
+    ],
+    [
+      "Direct-to-consumer brands",
+      "Maintain branded product content, inventory updates and customer operations for growing D2C storefronts.",
+      "",
+      "marketing"
+    ],
+    [
+      "Omnichannel retailers",
+      "Align product identifiers, stock information and approved prices across online stores, marketplaces and retail systems.",
+      "",
+      "entry"
+    ],
+    [
+      "Wholesalers & distributors",
+      "Organize large supplier catalogs, product specifications, variants and B2B price records for sales channels.",
+      "",
+      "truck"
+    ],
+    [
+      "Manufacturers & product brands",
+      "Convert technical product documentation into consistent commercial product information and reusable assets.",
+      "",
+      "factory"
+    ],
+    [
+      "Fashion & apparel retailers",
+      "Maintain size, color and material attributes, image sets and variant relationships for changing seasonal assortments.",
+      "",
+      "design"
+    ],
+    [
+      "Consumer electronics & home goods",
+      "Capture structured specifications, model identifiers, compatibility attributes and product imagery for accurate comparisons.",
+      "",
+      "prompt"
+    ],
+    [
+      "Marketplace & retail technology platforms",
+      "Support merchant onboarding data, catalog normalization and recurring quality review for platform-managed product records.",
+      "",
+      "science"
+    ]
+  ],
+  "process": [
+    [
+      "Define channels and product scope",
+      "Identify stores, product categories, order queues and approved system permissions."
+    ],
+    [
+      "Map product and operational rules",
+      "Agree SKU identifiers, required attributes, order statuses, price authority and return policies."
+    ],
+    [
+      "Test representative records",
+      "Review example products, variants and orders against approved platform rules."
+    ],
+    [
+      "Execute and review updates",
+      "Prepare listings, maintain records and route pricing, stock or customer exceptions as agreed."
+    ],
+    [
+      "Report and improve",
+      "Review rejected fields, pending approvals, volume trends and agreed service indicators."
+    ]
+  ],
+  "quality": [
+    [
+      "Check product and order identity",
+      "Confirm SKU, variant and order references. Review mandatory attributes, units and image requirements against approved channel specifications."
+    ],
+    [
+      "Validate updates and approvals",
+      "Check prices, availability, refunds and content against the authorized source. Return unsupported or conflicting changes for review."
+    ],
+    [
+      "Track platform exceptions",
+      "Document rejected feeds, missing evidence and unresolved service cases. Review recurrent issues with the channel owner before changing rules."
+    ]
+  ],
+  "security": [
+    [
+      "Role-based marketplace access",
+      "Agree account roles, store permissions and approved API access. Avoid sharing master credentials or unauthorized customer exports."
+    ],
+    [
+      "Protect customer and brand information",
+      "Define handling, retention and removal of order details, customer records and proprietary assets. Use approved storage and communication channels."
+    ],
+    [
+      "Commercial decisions stay with you",
+      "Your team authorizes price changes, refunds, account actions, inventory commitments and final publication decisions."
+    ]
+  ],
+  "pricingIntro": "Choose a defined project, recurring processing arrangement or dedicated managed team. Pricing depends on sKU count, number of channels, product complexity, order volume, media requirements, update cadence and support hours. The commercial scope and review responsibilities are agreed before production.",
+  "prices": [
+    [
+      "Defined project",
+      "Custom quote",
+      "Per agreed scope",
+      "Address a backlog or defined ecommerce project with agreed deliverables and acceptance criteria.",
+      [
+        "Defined scope and workload",
+        "Agreed deliverable format",
+        "Review and exception handling"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain recurring work queues for eCommerce operations, with defined priorities, reporting and review procedures.",
+      [
+        "Recurring volume and cadence",
+        "Defined processing cutoffs",
+        "Quality and progress reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Dedicated managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Add managed specialist capacity for ongoing ecommerce requirements across agreed workflows.",
+      [
+        "Matched resources",
+        "Defined access and responsibilities",
+        "Agreed quality and escalation rules"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Scoped sample / pilot",
+      "Terms agreed",
+      "Representative sample",
+      "Evaluate a representative ecommerce workload, including difficult examples, before expanding the engagement.",
+      [
+        "Sample acceptance criteria",
+        "Effort and feasibility review",
+        "Agreed scope and commercial terms"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Your quotation is based on sKU count, number of channels, product complexity, order volume, media requirements, update cadence and support hours. Share channel names, SKU count, example product files, update frequency, order volumes and the approval rules for prices, refunds and publishing. We confirm the review effort and deliverables before proposing commercial terms.",
+  "comparisonIntro": "The best approach to eCommerce operations depends on the workload, internal expertise and decision boundaries. Compare the ongoing ownership of tools, processing, quality and review rather than price alone.",
+  "comparison": [
+    [
+      "Computyne managed delivery",
+      "Computyne coordinates the agreed processing queue, assigned resources, quality review and reporting. Your authorized team approves scope, rules and sensitive decisions.",
+      "Recurring work or defined projects requiring capacity and documented review."
+    ],
+    [
+      "In-house operations",
+      "Your organization recruits, trains, allocates work and supervises all processing and quality controls.",
+      "Permanent functions requiring close internal coordination or direct decision authority."
+    ],
+    [
+      "Independent contractors",
+      "Your team normally defines assignments and agrees review, access and coverage terms with each contractor.",
+      "Discrete assignments where internal management capacity is available."
+    ],
+    [
+      "Software-only automation",
+      "Your team owns configuration, input quality, output validation and exception handling unless separately contracted.",
+      "Stable repeatable workflows with established internal support and review."
+    ]
+  ],
+  "caseIntro": "One project focused on matching competitor prices to products. The other kept catalogue details consistent across product listings.",
+  "cases": [
+    [
+      "RETAIL · PRODUCT DATA",
+      "Catalog management and SEO-integrated product listing",
+      "A GCC retailer established reusable product records and a coordinated catalog workflow across markets.",
+      [
+        [
+          "55%",
+          "Reduction in time to market"
+        ],
+        [
+          "40%",
+          "Increase in organic visibility"
+        ]
+      ],
+      "/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing",
+      "cart"
+    ],
+    [
+      "RELATED PROJECT · MANUFACTURING",
+      "Automated competitor price benchmarking",
+      "A multinational tyre manufacturer replaced manual price tracking with automated market observations.",
+      [
+        [
+          "80%",
+          "Less manual effort"
+        ],
+        [
+          "2.5%",
+          "Improved gross margins"
+        ]
+      ],
+      "/case-studies/automated-competitor-price-benchmarking-web-research",
+      "science"
+    ]
+  ],
+  "related": [
+    [
+      "eCommerce Product Data Entry",
+      "Capture product attributes, variants and marketplace fields in approved upload formats.",
+      "/ecommerce-product-data-entry-services",
+      "productentry"
+    ],
+    [
+      "Data Enrichment Services",
+      "Add supported product and business attributes to improve record completeness and usefulness.",
+      "/data-enrichment-services",
+      "enrichment"
+    ],
+    [
+      "Data Validation Services",
+      "Review catalog fields, source evidence and exceptions before records reach customer-facing systems.",
+      "/data-validation-services",
+      "validate"
+    ],
+    [
+      "Hire Virtual Assistants",
+      "Add dedicated administrative support for recurring seller and customer operations.",
+      "/hire-virtual-assistants",
+      "virtualassist"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are eCommerce BPO services?",
+      "eCommerce BPO services cover agreed back-office activities such as catalog management, order administration, stock and pricing updates, marketplace operations and customer support. A managed provider supplies execution capacity while the retailer retains commercial strategy, store ownership and approvals."
+    ],
+    [
+      "Service scope",
+      "Can your team check AI-generated product attributes before publication?",
+      "Yes. Provide the supplier file, SKU list and marketplace rules. Reviewers compare sizes, units, materials and variant relationships with the source and return unsupported claims for a decision before publication."
+    ],
+    [
+      "Service scope",
+      "Can you manage product listings on Amazon and Shopify?",
+      "Computyne can support product data preparation and authorized listing maintenance for relevant marketplace and storefront platforms. We confirm the channel, category rules, required fields and approved access before work. The seller remains responsible for listing claims, account policies and final publication decisions."
+    ],
+    [
+      "Methods & systems",
+      "How do you manage product variants and different channel rules?",
+      "We agree a master product identifier and the parent-child or variant relationships, then map required attributes to each channel. For example, size and color values can be standardized internally and converted to the marketplace-specific format. Unsupported values are flagged instead of invented."
+    ],
+    [
+      "Methods & systems",
+      "Can you help with inventory and competitor price monitoring?",
+      "Yes, scope can include approved inventory updates and matched competitor-price observations. We define how offers, variants and timestamps are compared. Your team controls pricing and inventory commitments, including whether to act on a reported difference."
+    ],
+    [
+      "Quality & controls",
+      "How do you handle order returns and refunds?",
+      "Our team can record return requests, maintain RMA references and prepare approved processing steps. Refund amounts, financial adjustments and exceptions follow the retailer’s policy and authorization rules. Cases outside the agreed scope are escalated rather than automatically approved."
+    ],
+    [
+      "Quality & controls",
+      "How do you protect marketplace accounts and customer information?",
+      "We agree restricted account roles, approved systems, access removal and data-retention procedures. Customer information and proprietary assets should be accessed only for defined operational tasks. The project scope specifies escalation contacts and approval rules for sensitive actions."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you support large catalogs and seasonal demand?",
+      "Yes, an engagement can be designed around bulk product onboarding, promotional periods or recurring catalog maintenance. We estimate effort from category complexity, attribute requirements, media volume and change frequency. Capacity and turnaround targets are agreed for each workload."
+    ],
+    [
+      "Delivery & maintenance",
+      "How is eCommerce outsourcing performance measured?",
+      "Useful measures may include accepted listing records, rejected feed items, order exception turnaround, reviewed updates and service queues. We agree the measurement definitions and reporting cadence in advance, separating processing performance from sales outcomes that depend on broader commercial factors."
+    ],
+    [
+      "Pricing & engagement",
+      "How much do eCommerce outsourcing services cost?",
+      "Cost depends on the number of SKUs, channels, order volumes, content requirements, system access and support hours. A quotation may cover a defined catalog project, recurring operations or a dedicated managed team. Provide example product files and expected workloads for an estimate."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample catalog or store?",
+      "Yes. A scoped batch or channel-specific pilot can evaluate field mapping, platform requirements, image standards and quality review before wider rollout. We agree the sample, deliverables, commercial terms and acceptance criteria upfront."
+    ]
+  ],
+  "seo": {
+    "title": "Ecommerce BPO & Marketplace Outsourcing | Computyne",
+    "description": "Outsource product listing, catalogue updates, order processing and marketplace support. Get product data checked against supplier files and channel rules.",
+    "canonical": "https://www.computyne.com/ecommerce",
+    "alt": "Computyne eCommerce managed outsourcing services"
+  },
+  "benefitChallenges": [
+    "Product updates queue behind routine operational work, delaying new assortment or promotional activity.",
+    "Disconnected product, order and stock records lead to repeated checks and exceptions during fulfillment.",
+    "Campaigns and seasonal volumes can outgrow existing catalog, order and service teams."
+  ]
+}

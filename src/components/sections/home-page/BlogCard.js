@@ -27,7 +27,7 @@ const BlogCard = ({blog, idx}) => {
             <div className="blog-content">
                 <div className="blog-meta">
 					<span className="categories">
-						<Link href="#">
+						<Link href="/blog">
 							{" "}
                             {category}
 						</Link>

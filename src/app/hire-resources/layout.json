@@ -1,0 +1,104 @@
+{
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "outputs": [
+    "Scoped task brief",
+    "Matched specialist profile",
+    "Agreed sample and reporting line",
+    "Approved access and working record",
+    "Reviewed files, exceptions and progress report"
+  ],
+  "tools": [
+    [
+      "Salesforce",
+      "HubSpot",
+      "Zoho CRM",
+      "Approved research tools"
+    ],
+    [
+      "QuickBooks",
+      "Xero",
+      "SAP",
+      "NetSuite",
+      "Approved spreadsheets"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "Shopify",
+      "Approved calendar and task tools"
+    ],
+    [
+      "Python",
+      "SQL",
+      "Power BI",
+      "Tableau"
+    ],
+    [
+      "Approved language model",
+      "Python",
+      "SQL"
+    ],
+    [
+      "Adobe applications",
+      "Figma",
+      "Canva"
+    ]
+  ],
+  "label": "Explore specialist roles",
+  "slug": "hire-resources",
+  "parent": true,
+  "breadcrumb": "Hire Resources",
+  "heroSecondaryIntent": "pilot",
+  "qualityHeadings": [
+    "How we check your work",
+    "How we protect your data"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and a clear exception record",
+    "Agreed access, handling and escalation rules"
+  ],
+  "ownership": [
+    "Manages delivery and quality checks.",
+    "Controls priorities, permissions and approvals."
+  ],
+  "faqTitle": "Your specialist brief",
+  "faqLabels": [
+    [
+      "brief",
+      "Role and deliverable"
+    ],
+    [
+      "clock",
+      "Hours and working window"
+    ],
+    [
+      "review",
+      "Review and approvals"
+    ]
+  ],
+  "qualityIntro": "Agree how work will be checked, how information will be handled and which decisions stay with your team before your specialist starts.",
+  "processCta": [
+    "Start with a representative task",
+    "Agree a sample output and review criteria before expanding your workload.",
+    "pilot",
+    null
+  ],
+  "budgetTitle": "Example hourly budget",
+  "events": [
+    "hire_resources_role_view",
+    "hire_resources_enquiry_intent"
+  ],
+  "whyTitle": "Specialist expertise with accountable delivery",
+  "processTitle": "From a sample task to a working relationship",
+  "outputDetails": [
+    "Documented formats, volume, deadline and exception owner.",
+    "",
+    "",
+    "Secure work log for source references, changes and missing information.",
+    "Agreed files or system updates, editable source files where scoped, open items and reporting."
+  ]
+}

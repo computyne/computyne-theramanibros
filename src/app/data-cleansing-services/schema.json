@@ -1,0 +1,230 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-cleansing-services#webpage",
+      "url": "https://www.computyne.com/data-cleansing-services",
+      "name": "Data Cleansing Services | Computyne",
+      "description": "Outsource data cleansing for B2B, CRM, customer and product databases. Computyne provides deduplication, field correction and documented quality checks.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-cleansing-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-cleansing-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are data cleansing services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data cleansing identifies duplicates, invalid values, obsolete records and inconsistent formats, then corrects or flags them using approved rules. Computyne delivers reviewed records and a log of relevant corrections. The scope may include CRM, product, supplier or customer data; each needs its own correction and acceptance rules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you clean Salesforce or other CRM databases?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to approved access and object mapping. We can review accounts, contacts, leads and other agreed objects in an export or approved environment, preserving relationships and record IDs where required. Test an export or authorized workspace before writing changes back to production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle duplicate records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We define exact and fuzzy match rules, review duplicate groups and agree survivor criteria. Uncertain matches are flagged for approval rather than merged without evidence. Define exact and similarity criteria, survivorship and protected relationships before approving merges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is product data cleansing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Product cleansing resolves duplicate SKUs, inconsistent units, missing attributes and taxonomy errors. It helps prepare a more consistent product master for PIM, ERP and commerce channels. Keep variants separate and validate product attributes against relevant supplier or master records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you remove invalid or outdated contacts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can identify contacts requiring correction, suppression or archival review based on approved evidence and policies. Removal is governed by your retention and approval requirements. An unavailable email or phone is not necessarily proof that an entire customer record should be deleted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you retain a record of changes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, the scope can include original identifiers, proposed corrections, merge decisions and unresolved exceptions, so your team can reconcile or approve updates before import. A change log makes approved corrections and unresolved exceptions easier to reconcile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How frequently should a database be cleaned?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frequency depends on incoming data, change rates and the impact of errors. A recurring program can focus on changed records rather than reprocessing the entire database each time. Set the frequency according to record turnover, import frequency and the consequences of stale information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does data cleansing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on data volumes, defect types, matching complexity, systems and required review. A representative sample supports a more realistic quotation. Dataset complexity, duplicate review effort, field rules and import requirements influence price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample before outsourcing data cleansing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share an anonymized record sample, known quality issues, matching rules and system requirements. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. A sample should include known duplicates, ambiguous candidates and protected identifiers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is our information protected during data cleansing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Use appropriate permissions for source and corrected exports and agree a retention and access-removal process."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-cleansing-services#service",
+      "name": "Data Cleansing Services",
+      "url": "https://www.computyne.com/data-cleansing-services",
+      "serviceType": "Data Cleansing Services",
+      "description": "Outsource data cleansing for B2B, CRM, customer and product databases. Computyne provides deduplication, field correction and documented quality checks.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-cleansing-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Cleansing Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "B2B Data Cleansing",
+              "description": "Remove stale, redundant and inconsistent business contact data.",
+              "url": "https://www.computyne.com/list-building-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRM & Salesforce Data Cleansing",
+              "description": "Repair relationships and field inconsistencies within CRM workflows."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Product Data Cleansing",
+              "description": "Resolve duplicate products and inconsistent supplier attributes.",
+              "url": "https://www.computyne.com/ecommerce-catalog-management-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "E-commerce Data Cleansing",
+              "description": "Reconcile commerce records across sales channels and operational systems.",
+              "url": "https://www.computyne.com/ecommerce-catalog-management-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customer Data Cleansing",
+              "description": "Maintain usable customer records within authorised purposes and retention rules."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Validation",
+              "description": "Resolve redundant records and check the remaining data against rules.",
+              "url": "https://www.computyne.com/data-validation-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Standardization & Formatting",
+              "description": "Prevent import and reporting failures caused by conflicting formats.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-cleansing-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Cleansing Services",
+          "item": "https://www.computyne.com/data-cleansing-services"
+        }
+      ]
+    }
+  ]
+}

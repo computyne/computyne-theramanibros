@@ -1,0 +1,415 @@
+{
+  "kind": "validation",
+  "seo": {
+    "title": "Data Validation Services for CRM & B2B Records | Computyne",
+    "description": "Verify B2B contacts and company data, check email addresses and flag duplicate CRM records. Get proposed corrections, source evidence and unresolved exceptions.",
+    "canonical": "https://www.computyne.com/data-validation-services"
+  },
+  "hero": {
+    "title": "Data Validation Services",
+    "tagline": "See which records to use, correct or hold.",
+    "description": "Computyne validates CRM records, verifies B2B contacts and checks potential duplicates. Human reviewers investigate conflicts flagged by rules or AI and return proposed corrections with supporting evidence.",
+    "actions": [
+      "Get a free quote",
+      "View case study"
+    ]
+  },
+  "trust": [
+    [
+      "lock",
+      "ISO 27001",
+      "Information security"
+    ],
+    [
+      "globe",
+      "Source evidence",
+      "For corrections"
+    ],
+    [
+      "user",
+      "Human review",
+      "Flagged records"
+    ],
+    [
+      "layers",
+      "Merge controls",
+      "Client approval"
+    ],
+    [
+      "download",
+      "Flexible delivery",
+      "CSV, Excel or JSON"
+    ]
+  ],
+  "intro": {
+    "title": "A valid email can still reach the wrong person",
+    "paragraphs": [
+      "Data validation checks whether a record follows your rules. Data verification checks it against a trusted source. An email address can pass a format check even after the employee has left the company.",
+      "Our team combines format checks with source research. For CRM data validation, we compare company domains, roles and locations, then investigate discrepancies that could change account ownership or outreach decisions.",
+      "You receive confirmed values, proposed corrections and unresolved records in separate groups. Each proposed change can include its source and check date, giving your team a way to approve updates before import."
+    ],
+    "example": "Contact record review",
+    "table": [
+      [
+        "Field",
+        "CRM value",
+        "Review result"
+      ],
+      [
+        "Company",
+        "Birch Lane Ltd",
+        "Confirmed"
+      ],
+      [
+        "Website",
+        "birch.example",
+        "Matches source"
+      ],
+      [
+        "Country",
+        "United States",
+        "US"
+      ],
+      [
+        "Job title",
+        "Director",
+        "Sources differ"
+      ]
+    ],
+    "note": [
+      "The current title is disputed.",
+      "Keep the original value pending confirmation from the account owner."
+    ]
+  },
+  "solutionsTitle": "Which records need validation?",
+  "services": [
+    {
+      "label": "Contact details",
+      "icon": "user",
+      "title": "Business email validation and phone verification",
+      "description": "Check contact details before adding them to an outreach list. Where permitted, we compare published business information with the person’s current employer and role.",
+      "checks": [
+        "Check email syntax and company domains",
+        "Review phone country codes and number formats",
+        "Flag shared inboxes and changes in job title",
+        "Separate invalid contacts from unconfirmed ownership"
+      ],
+      "example": [
+        "Contact list",
+        "Status file",
+        "Affiliation"
+      ],
+      "cta": "Discuss contact details"
+    },
+    {
+      "label": "Addresses",
+      "icon": "pin",
+      "title": "Business address verification services",
+      "description": "Compare street, unit, locality and postal code with approved reference data. Keep registered offices and delivery sites separate when your CRM needs both.",
+      "checks": [
+        "Standardize addresses for the destination country",
+        "Compare postal codes with the stated locality",
+        "Flag missing unit numbers and obsolete locations",
+        "Distinguish branch addresses from headquarters"
+      ],
+      "example": [
+        "Site register",
+        "Address file",
+        "Site type"
+      ],
+      "cta": "Discuss addresses"
+    },
+    {
+      "label": "Company records",
+      "icon": "factory",
+      "title": "B2B company data validation and verification",
+      "description": "Check company identity and operating status against approved directories and company sources. Different trading names can refer to the same legal entity.",
+      "checks": [
+        "Compare legal names, trading names and domains",
+        "Verify parent companies and subsidiary relationships",
+        "Record a source and check date for proposed changes",
+        "Mark unsupported company details as unconfirmed"
+      ],
+      "example": [
+        "Account file",
+        "Verified fields",
+        "Entity match"
+      ],
+      "cta": "Discuss company records"
+    },
+    {
+      "label": "Duplicates",
+      "icon": "layers",
+      "title": "CRM data deduplication and record matching",
+      "description": "Identify possible duplicate accounts and contacts. A reviewer compares the evidence so you can preserve separate branches and customer histories.",
+      "checks": [
+        "Compare names, domains, phone numbers and addresses",
+        "Explain why each record pair was flagged",
+        "Agree which system owns each conflicting field",
+        "Keep original record IDs for approved merges"
+      ],
+      "example": [
+        "CRM export",
+        "Match pairs",
+        "Merge approval"
+      ],
+      "cta": "Discuss duplicates"
+    },
+    {
+      "label": "Recurring checks",
+      "icon": "chart",
+      "title": "Ongoing data quality monitoring",
+      "description": "Use recurring checks to spot stale records, incomplete fields and unusual changes in duplicate rates. Compare each cycle with the last to find recurring import problems.",
+      "checks": [
+        "Measure completeness by field and source",
+        "Track duplicate rates across successive imports",
+        "Set refresh intervals by field and business risk",
+        "Separate new data errors from unresolved issues"
+      ],
+      "example": [
+        "Weekly feed",
+        "Change report",
+        "New defects"
+      ],
+      "cta": "Discuss recurring checks"
+    },
+    {
+      "label": "AI review",
+      "icon": "ai",
+      "title": "AI data validation and human-in-the-loop review",
+      "description": "Review AI-suggested matches, unusual values and training data against your acceptance rules. Our reviewers document the evidence behind each decision.",
+      "checks": [
+        "Check training examples for missing inputs",
+        "Flag inconsistent labels against annotation guidelines",
+        "Route uncertain matches for human approval",
+        "Log false matches to help refine validation rules"
+      ],
+      "example": [
+        "Flagged rows",
+        "Review log",
+        "False matches"
+      ],
+      "cta": "Discuss AI review"
+    }
+  ],
+  "delivery": {
+    "title": "Who decides whether to merge CRM records?",
+    "options": [
+      [
+        "Manual data verification",
+        "Your team approves any merge. For high-value accounts, a reviewer checks company websites and approved directories to establish which business owns a domain or operates at a location."
+      ],
+      [
+        "Human review of AI matches",
+        "In human-in-the-loop (HITL) validation, AI suggests possible matches. Reviewers compare the companies’ legal names, addresses and domains, then explain why they recommend merging two records or keeping them separate."
+      ]
+    ],
+    "benefitsTitle": "Benefits of outsourcing data validation",
+    "benefits": [
+      [
+        "Protect account history",
+        "Reviewing likely duplicates before a merge reduces the risk of combining separate customers and their transaction histories."
+      ],
+      [
+        "Reduce wasted outreach",
+        "Sales teams can filter out outdated roles and questionable addresses before uploading a campaign list."
+      ],
+      [
+        "Find recurring defects",
+        "A report by error type shows whether a particular source or import rule keeps introducing the same issue."
+      ]
+    ]
+  },
+  "industries": {
+    "title": "How teams use data validation",
+    "rows": [
+      [
+        "Real estate",
+        "Cross-check parcel IDs and property addresses."
+      ],
+      [
+        "Retail & ecommerce",
+        "Check SKU duplicates and inconsistent attributes."
+      ],
+      [
+        "Manufacturing",
+        "Verify supplier identities and branch relationships."
+      ],
+      [
+        "Healthcare",
+        "Review public provider contacts and practice locations."
+      ],
+      [
+        "Logistics",
+        "Compare shipment references with carrier records."
+      ],
+      [
+        "Finance",
+        "Reconcile vendor IDs across billing systems."
+      ],
+      [
+        "Business services",
+        "Check employer names and current contact roles."
+      ],
+      [
+        "AI & machine learning",
+        "Review missing labels and conflicting annotations."
+      ]
+    ]
+  },
+  "process": {
+    "title": "From a sample to a reviewed correction file",
+    "steps": [
+      [
+        "Scope",
+        "Profile the file for gaps and duplicate candidates."
+      ],
+      [
+        "Rules",
+        "Agree valid values and trusted sources."
+      ],
+      [
+        "Pilot",
+        "Review sample corrections and exceptions."
+      ],
+      [
+        "Review",
+        "Run rules and investigate disputed matches."
+      ],
+      [
+        "Delivery",
+        "Return approved changes and an audit file."
+      ]
+    ]
+  },
+  "qualityTitle": "How we measure data quality and protect CRM records",
+  "controls": [
+    {
+      "title": "Quality assurance",
+      "items": [
+        [
+          "Measure errors by field",
+          "Track completeness, duplicate candidates and failed checks separately. Test a sample of both accepted and flagged records for missed errors."
+        ],
+        [
+          "Define acceptance criteria",
+          "Set a sample size and tolerances for each critical field. Record the cause of failed checks and retest corrected records before release."
+        ]
+      ]
+    },
+    {
+      "title": "Security and compliance",
+      "items": [
+        [
+          "Control who can make changes",
+          "Agree read and write permissions. Use a proposed change file when only the account owner may update a live system."
+        ],
+        [
+          "Agree handling requirements",
+          "Computyne uses ISO 27001 information security controls. Before transfer, agree on access roles, confidentiality terms, retention and deletion. Identify any GDPR requirements that apply to your project."
+        ]
+      ]
+    }
+  ],
+  "why": {
+    "title": "What you can expect from our data validation team",
+    "reasons": [
+      [
+        "Evidence for disputed values",
+        "We keep the original value next to the recommendation and record the supporting source when a change needs approval."
+      ],
+      [
+        "Clear rules for uncertain records",
+        "Your team decides when a source is authoritative and which conflicts must go back to the record owner."
+      ],
+      [
+        "Checks matched to business risk",
+        "We can prioritize account IDs, payment references or other critical fields separately from routine formatting corrections."
+      ]
+    ]
+  },
+  "casesTitle": "Client results from data validation projects",
+  "cases": [
+    {
+      "sector": "Healthcare technology",
+      "title": "Verifying physician contacts for outreach",
+      "summary": "Researchers enriched a US physician list and manually checked contact details. The client received more than 25,000 verified records.",
+      "metric": "45%",
+      "outcome": "improvement in email deliverability",
+      "url": "/case-studies/how-data-mining-helped-build-us-physicians-database"
+    },
+    {
+      "sector": "Canadian real estate",
+      "title": "Reviewing municipal assessment data",
+      "summary": "A property intelligence company combined municipal records from different formats. Specialists checked high-value entries and resolved inconsistencies.",
+      "metric": "35%",
+      "outcome": "improvement in data accuracy",
+      "url": "/case-studies/appraisal-valuation-data-mining-for-canadian-cre-intelligence-company"
+    }
+  ],
+  "pricingTitle": "What determines the cost of data validation?",
+  "pricing": [
+    [
+      "One-time project",
+      "Scope a CRM cleanup by record count, duplicate rate and fields requiring evidence."
+    ],
+    [
+      "Recurring batches",
+      "Schedule refreshes around campaign dates, migrations or reporting deadlines."
+    ],
+    [
+      "Dedicated team",
+      "Keep reviewers available for ongoing verification, disputed records and merge requests."
+    ]
+  ],
+  "related": [
+    [
+      "Data Cleansing Services",
+      "/data-cleansing-services"
+    ],
+    [
+      "Data Enrichment Services",
+      "/data-enrichment-services"
+    ],
+    [
+      "Data Annotation Services",
+      "/data-annotation-services"
+    ]
+  ],
+  "faqTitle": "What businesses ask about data validation",
+  "faqs": [
+    [
+      "Can you check CRM duplicates without changing live records?",
+      "Yes. We can return a file of possible matches with the original record IDs, matching fields and reasons for review. Your team can approve a merge, keep the records separate or request more evidence before any CRM update."
+    ],
+    [
+      "What is the difference between data validation and data verification?",
+      "Validation tests a rule, such as whether a postal code has the expected format. Verification compares that code with a trusted address source. A value can pass the first test and fail the second."
+    ],
+    [
+      "Which data validation techniques do you use?",
+      "We use required-field, format, range, uniqueness and cross-field checks. Common data validation examples include detecting duplicate customer IDs and flagging a shipment date that precedes the order date."
+    ],
+    [
+      "How does AI data verification work?",
+      "Automated data validation tools can score likely matches or flag outliers. Reviewers compare those suggestions with approved evidence. We record the outcome so the same ambiguous pattern can be handled consistently."
+    ],
+    [
+      "Can you validate training data for machine learning?",
+      "Yes. Training data validation checks for incomplete examples, duplicates and conflicting labels. Data annotation quality assurance adds a review against your labeling guidelines. Model performance testing is a separate scope."
+    ],
+    [
+      "What affects data validation outsourcing costs?",
+      "A data validation company estimates effort from record volume, field count, source access and the share of cases that need investigation. A sample helps distinguish routine formatting work from complex verification."
+    ],
+    [
+      "Do you offer data cleansing and validation services together?",
+      "Yes. Data quality services can include standardizing values, verifying disputed facts and preparing a correction file. You choose whether we deliver proposed changes or update an authorized system."
+    ]
+  ],
+  "pilot": {
+    "title": "Which fields matter most to your team?",
+    "description": "Describe your record volume, trusted sources and the decisions that need human review."
+  },
+  "solutionsIntro": "Explore contact verification, CRM deduplication and human review of AI suggestions. Each example shows the file you receive and what needs approval."
+}

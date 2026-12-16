@@ -1,0 +1,140 @@
+{
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "outputs": [
+    "Process map and success criteria",
+    "Approved architecture and permission plan",
+    "Working pilot and evaluation evidence",
+    "Tested integration and release checklist",
+    "Deployment documentation and support plan"
+  ],
+  "outputDetails": [
+    "Current workflow, representative samples and business baseline.",
+    "Model, tools, data boundaries and approval rules.",
+    "Representative test cases, outputs and unresolved issues.",
+    "Failure tests, access checks and client acceptance.",
+    "Configuration, runbooks, ownership and monitoring details."
+  ],
+  "tools": [
+    [
+      "OpenAI GPT",
+      "Anthropic Claude",
+      "Google Gemini",
+      "Llama",
+      "Mistral",
+      "DeepSeek",
+      "Cohere",
+      "LangChain"
+    ],
+    [
+      "n8n",
+      "Make",
+      "Zapier",
+      "Power Automate",
+      "Pipedream",
+      "Pabbly Connect",
+      "Activepieces"
+    ],
+    [
+      "MCP",
+      "REST APIs",
+      "Salesforce",
+      "HubSpot",
+      "Slack",
+      "GitHub",
+      "Jira",
+      "Notion",
+      "PostgreSQL"
+    ],
+    [
+      "Vector databases",
+      "LangChain",
+      "Knowledge bases",
+      "SharePoint",
+      "Google Drive",
+      "Confluence"
+    ],
+    [
+      "LangGraph",
+      "CrewAI",
+      "AutoGen",
+      "Vellum AI",
+      "Relevance AI",
+      "Claude Code"
+    ],
+    [
+      "OCR",
+      "ERP APIs",
+      "Power Automate",
+      "Python",
+      "SQL"
+    ],
+    [
+      "CRM & ERP",
+      "Microsoft 365",
+      "Google Workspace",
+      "Shopify",
+      "QuickBooks",
+      "Xero",
+      "Workday",
+      "Helpdesk APIs"
+    ]
+  ],
+  "label": "Explore automation solutions",
+  "slug": "ai-agents-workflow-automation",
+  "parent": false,
+  "breadcrumb": "AI Agents & Workflow Automation",
+  "heroSecondaryIntent": "pilot",
+  "qualityHeadings": [
+    "How we validate automation",
+    "How we govern tools and data"
+  ],
+  "qualityOutcomes": [
+    "Tested outputs and documented failure paths",
+    "Agreed permissions, data boundaries and approval rules"
+  ],
+  "ownership": [
+    "Designs, builds and evaluates the agreed workflow; documents integration, limitations and support obligations.",
+    "Controls access, data policies, business decisions, sensitive approvals and production authorisation."
+  ],
+  "faqTitle": "Your AI automation questions",
+  "faqLabels": [
+    [
+      "spark",
+      "Custom AI agents"
+    ],
+    [
+      "handover",
+      "Workflow integrations"
+    ],
+    [
+      "prompt",
+      "Models & MCP"
+    ],
+    [
+      "review",
+      "Testing & approvals"
+    ],
+    [
+      "lock",
+      "Data security"
+    ]
+  ],
+  "qualityIntro": "Agree the task boundaries, test criteria, data permissions and production approval before the build begins.",
+  "processCta": [
+    "Start with one well-defined workflow",
+    "Bring your process map and anonymised examples to discuss feasibility and delivery scope.",
+    "consult",
+    "Book a Free Automation Consultation"
+  ],
+  "budgetTitle": "What determines your automation quote?",
+  "events": [
+    "ai_automation_solution_view",
+    "ai_automation_enquiry_intent"
+  ],
+  "whyTitle": "Make automation useful, accountable and maintainable",
+  "processTitle": "From automation discovery to monitored production"
+}

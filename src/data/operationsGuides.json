@@ -1,0 +1,168 @@
+[
+  {
+    "id": 26,
+    "slug": "back-office-outsourcing-sop-documentation-offshore-teams",
+    "layout": "modern",
+    "guide": "sop",
+    "title": "Scaling Back-Office Operations Without Headcount Bloat: A COO's Blueprint for SOP Documentation and Offshore Pods",
+    "subtitle": "Follow a supplier invoice from inbox to approval. Write a one-page SOP, test an offshore pod and compare in-house and offshore costs per completed task.",
+    "imgAlt": "An offshore team’s invoice processing procedure shows how to check a supplier invoice and resolve exceptions.",
+    "smallImg": "/images/blog/hero/invoice-sop-desk-600.webp",
+    "smallImgAlt": "An invoice processing flowchart in a binder beside a supplier invoice.",
+    "date": "15 Dec 2026",
+    "date2": "Dec 15, 2026",
+    "day": 15,
+    "month": "Dec",
+    "category": "Back Office Outsourcing",
+    "readTime": "8 min read",
+    "tags": [
+      "back office outsourcing",
+      "back office operations outsourcing",
+      "offshore teams",
+      "offshore staffing",
+      "business process outsourcing"
+    ],
+    "author": "By: Computyne Editorial",
+    "toc": [
+      {
+        "id": "headcount",
+        "label": "When another hire will help"
+      },
+      {
+        "id": "sort-the-work",
+        "label": "Which back-office tasks can move offshore?"
+      },
+      {
+        "id": "document-sops",
+        "label": "How to document SOPs for outsourcing"
+      },
+      {
+        "id": "offshore-pods",
+        "label": "How an offshore pod compares with a single hire"
+      },
+      {
+        "id": "move-a-process-offshore",
+        "label": "How to pilot one process offshore"
+      },
+      {
+        "id": "cost-per-task",
+        "label": "What does each completed task cost?"
+      },
+      {
+        "id": "scaling-up",
+        "label": "When to expand the pod"
+      },
+      {
+        "id": "takeaway",
+        "label": "Your handover checklist"
+      },
+      {
+        "id": "further-reading",
+        "label": "Further reading"
+      }
+    ],
+    "meta": {
+      "metaTitle": "Back-Office Outsourcing, SOPs and Cost per Task | Computyne",
+      "metaDescription": "Plan a back-office handover with an eight-part SOP example, a pilot checklist and a calculator comparing in-house and offshore costs per task.",
+      "keywords": [
+        "back office outsourcing",
+        "back office operations outsourcing",
+        "offshore teams",
+        "offshore staffing",
+        "business process outsourcing"
+      ],
+      "canonical": "https://www.computyne.com/blog/back-office-outsourcing-sop-documentation-offshore-teams"
+    },
+    "img": "/images/blog/hero/invoice-sop-desk-1500.webp",
+    "primaryKeyword": "back office outsourcing",
+    "topic": "Back Office Outsourcing"
+  },
+  {
+    "id": 27,
+    "slug": "virtual-assistants-and-ai-tools-lean-leadership-teams",
+    "layout": "modern",
+    "guide": "assistant",
+    "title": "Virtual Assistants + AI Tools: The 2027 Model for Lean Leadership Teams",
+    "subtitle": "See what AI drafts, what a virtual assistant checks and when a leader steps in. Explore five workflows and weigh time saved against extra corrections across 100 customer enquiries.",
+    "imgAlt": "A virtual assistant reviews an AI-drafted reply to a customer enquiry in a shared inbox.",
+    "smallImg": "/images/blog/hero/assistant-inbox-desk-600.webp",
+    "smallImgAlt": "A virtual assistant checking an AI-drafted email on a laptop.",
+    "date": "15 Dec 2026",
+    "dateModified": "15 Dec 2026",
+    "date2": "Dec 15, 2026",
+    "day": 15,
+    "month": "Dec",
+    "category": "Virtual Assistants",
+    "readTime": "11 min read",
+    "tags": [
+      "virtual assistants and AI",
+      "AI virtual assistant",
+      "virtual assistant services",
+      "AI tools for business operations",
+      "virtual assistant outsourcing"
+    ],
+    "author": "Computyne",
+    "authorProfile": {
+      "type": "Organization",
+      "role": "Virtual assistant services",
+      "photo": "/icon.svg"
+    },
+    "toc": [
+      {
+        "id": "three-layers",
+        "label": "Who owns each part of the work?"
+      },
+      {
+        "id": "five-workflows",
+        "label": "Five workflows for AI and a virtual assistant"
+      },
+      {
+        "id": "tools-by-function",
+        "label": "Which tools does the team actually need?"
+      },
+      {
+        "id": "automate-or-delegate",
+        "label": "When to automate, delegate or decide"
+      },
+      {
+        "id": "operational-risks",
+        "label": "Where AI-assisted work can go wrong"
+      },
+      {
+        "id": "six-steps",
+        "label": "Six steps for a first pilot"
+      },
+      {
+        "id": "performance",
+        "label": "How to measure the results"
+      },
+      {
+        "id": "lean-leadership",
+        "label": "What changes for the founder in 2027?"
+      },
+      {
+        "id": "takeaway",
+        "label": "Your pilot checklist"
+      },
+      {
+        "id": "further-reading",
+        "label": "Further reading"
+      }
+    ],
+    "meta": {
+      "metaTitle": "Virtual Assistants and AI Tools for Lean Teams in 2027 | Computyne",
+      "metaDescription": "Explore five virtual assistant and AI workflows for lean teams in 2027. Compare review time, corrections and cost per reply in a worked example.",
+      "keywords": [
+        "virtual assistants and AI",
+        "AI virtual assistant",
+        "virtual assistant services",
+        "AI tools for business operations",
+        "virtual assistant outsourcing"
+      ],
+      "canonical": "https://www.computyne.com/blog/virtual-assistants-and-ai-tools-lean-leadership-teams"
+    },
+    "img": "/images/blog/hero/assistant-inbox-desk-1500.webp",
+    "primaryKeyword": "virtual assistants and AI",
+    "topic": "Virtual Assistants"
+  }
+]

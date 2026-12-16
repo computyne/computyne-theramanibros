@@ -1,0 +1,180 @@
+{
+  "slug": "data-mining-services",
+  "label": "Mining capabilities",
+  "breadcrumb": "Data Mining Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Web datasets",
+      "SQL",
+      "spreadsheets"
+    ],
+    [
+      "CRM",
+      "clustering",
+      "statistical analysis"
+    ],
+    [
+      "Cloud databases",
+      "SQL",
+      "batch analysis"
+    ],
+    [
+      "NLP",
+      "text classification",
+      "OCR"
+    ],
+    [
+      "CRM",
+      "SQL",
+      "BI"
+    ],
+    [
+      "SQL",
+      "statistical methods",
+      "reporting"
+    ],
+    [
+      "Approved clinical datasets",
+      "statistics"
+    ],
+    [
+      "Approved APIs",
+      "NLP",
+      "BI"
+    ],
+    [
+      "OCR",
+      "legacy exports",
+      "SQL"
+    ]
+  ],
+  "outputs": [
+    "Analysis brief",
+    "Prepared dataset",
+    "Analytical results",
+    "Reviewed findings",
+    "Decision-support package"
+  ],
+  "outputDetails": [
+    "Question, definitions and success criteria.",
+    "Data dictionary and quality observations.",
+    "Patterns, groups or anomaly indicators.",
+    "Evaluation notes, caveats and reproducible definitions.",
+    "Findings, evidence and documentation."
+  ],
+  "processCta": [
+    "Review your data mining requirements",
+    "Share business question, sample datasets, data dictionary and intended analytical output. We will help scope the deliverables.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Analytical findings with agreed review checks.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Source permissions, business rules and final acceptance."
+  ],
+  "qualityIntro": "Define acceptance, permitted access and responsibilities before processing. We flag uncertainty and review issues against agreed criteria rather than silently filling gaps.",
+  "faqTitle": "Data Mining Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Scope & deliverables"
+    ],
+    [
+      "research",
+      "Sources & methods"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Access & permissions"
+    ],
+    [
+      "clock",
+      "Pricing & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_mining_services_solution_view",
+    "data_mining_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data mining",
+  "processTitle": "From business question to reviewable findings",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Data mining intelligence workspace",
+    "kind": "mining",
+    "sources": [
+      [
+        "entry",
+        "Transactions"
+      ],
+      [
+        "team",
+        "Customer data"
+      ],
+      [
+        "document",
+        "Text records"
+      ]
+    ],
+    "stages": [
+      "Prepare data",
+      "Discover patterns",
+      "Review findings"
+    ],
+    "output": "Analytical findings",
+    "metrics": [
+      "Defined population",
+      "Method notes",
+      "Quality checks"
+    ],
+    "overview": "Customer segmentation",
+    "columns": [
+      "Segment",
+      "Observed pattern",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Group A",
+        "Repeat orders",
+        "Matched"
+      ],
+      [
+        "Group B",
+        "Seasonal demand",
+        "Matched"
+      ],
+      [
+        "Group C",
+        "Sparse history",
+        "Review"
+      ]
+    ],
+    "note": "Sparse segments need further evidence before interpretation."
+  },
+  "whyIntro": "Outsourcing data mining helps organisations uncover useful patterns without maintaining every preparation and analysis workflow internally. Computyne combines data preparation, appropriate analytical methods and documented findings to support better-informed business decisions.",
+  "benefitIcons": [
+    "review",
+    "team",
+    "science"
+  ]
+}

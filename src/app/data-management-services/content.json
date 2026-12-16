@@ -1,0 +1,625 @@
+{
+  "hero": {
+    "title": "Outsourced Data Management Services",
+    "tagline": "Clean records. Connected systems. Dependable decisions.",
+    "description": "Turn fragmented enterprise data into reliable records your teams can use. Computyne manages cleansing, enrichment, validation, standardization and ongoing maintenance around your CRM, ERP and analytics requirements. Build a consistent data foundation without maintaining a separate in-house processing operation.",
+    "actions": [
+      "Get a Free Quote",
+      "Request a Free Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Manage the full data lifecycle with one accountable team"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Managed data management solutions across your data lifecycle"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data management adds business value"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks with controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data management engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complete your data management workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data management"
+    ]
+  },
+  "overview": [
+    "Data management services help businesses organize, improve and maintain information across their operational systems. Computyne combines specialist processing and repeatable quality controls to address duplicate, incomplete and inconsistent records, whether the data resides in a CRM, an ERP platform or a warehouse. We define the required outcomes before changing source records. The problem is rarely a shortage of information; it is the effort needed to reconcile conflicting data and keep it usable across departments. We focus on customer, supplier, product and operational records that affect everyday decisions.",
+    "Our scope covers cleansing, enrichment, appending, validation, normalization and ongoing data hygiene. We also manage competitive datasets and digital product catalogs. Each workflow uses field-level specifications, approved reference sources, documented exceptions and output mappings aligned to the systems consuming the data. For example, a CRM migration may require duplicate-account review, field mapping and a controlled import, whereas a supplier master may need consistent names, addresses and classification codes. Scope each dataset against the business rules and target application that will use it.",
+    "For businesses with changing data volumes, a managed service can replace periodic firefighting with a structured maintenance program. Start with an audit and representative sample, then choose a defined cleanup, recurring refresh or dedicated team. Your organization retains approval authority over policies, system access and final acceptance. A defined quality baseline, change log and exception register make it easier to evaluate progress before expanding a project into ongoing database maintenance."
+  ],
+  "challenges": [
+    [
+      "Fragmented records across CRM and ERP",
+      "A customer may have different account IDs in the CRM, billing platform and reporting database. Product and supplier identifiers can also drift between systems as teams enter data independently.",
+      "entry"
+    ],
+    [
+      "Unclear ownership and data standards",
+      "Teams often apply different definitions of an active customer, approved supplier or complete product record. Without documented business rules, corrections made in one system can contradict another, and staff spend time resolving the same discrepancy.",
+      "review"
+    ],
+    [
+      "Recurring maintenance and cleanup backlogs",
+      "An initial database cleanup does not stop new records, updates and imports from introducing fresh defects. Internal teams struggle to maintain quality alongside their core responsibilities, particularly during migrations and periods of rapid growth.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Data Enrichment Services",
+      "short": "Data Enrichment Services",
+      "key": "entry",
+      "url": "/data-enrichment-services",
+      "link": "Explore Data Enrichment Services",
+      "description": "Add useful context to incomplete business and customer records.",
+      "example": "Existing account and contact records",
+      "output": "Enriched record set",
+      "review": "Check source, match and field completeness",
+      "bullets": [
+        "Complete missing fields using permitted public and licensed sources",
+        "Add company industry, size, turnover and headcount",
+        "Enhance customer profiles with verified contact and demographic attributes where authorised",
+        "Append available technology signals and intent attributes for account-based marketing",
+        "Map enriched fields to CRM, marketing platforms and custom databases"
+      ],
+      "detail": "Build customer and account profiles with attributes relevant to sales segmentation, supplier reviews or business reporting. Agree on the required attributes and preserve the original entity key so additions can be reconciled."
+    },
+    {
+      "title": "Data Cleansing Services",
+      "short": "Data Cleansing Services",
+      "key": "review",
+      "url": "/data-cleansing-services",
+      "link": "Explore Data Cleansing Services",
+      "description": "Correct inaccurate or redundant information before it affects business systems.",
+      "example": "Multi-source database exports",
+      "output": "Clean records and merge log",
+      "review": "Check survivor rules and retained identifiers",
+      "bullets": [
+        "Identify and merge duplicates with exact, rule-based and assisted matching",
+        "Correct inconsistent date, phone and address formats",
+        "Flag or remove obsolete, invalid and test records with approval",
+        "Unify field values across categories and classifications",
+        "Prepare clean imports for CRM, ERP and database environments"
+      ],
+      "detail": "Resolve inaccurate formats, duplicate entities and stale information before a migration, campaign or operational report. Separate proposed corrections from uncertain records requiring approval."
+    },
+    {
+      "title": "Data Appending Services",
+      "short": "Data Appending Services",
+      "key": "team",
+      "url": "/data-appending-services",
+      "link": "Explore Data Appending Services",
+      "description": "Fill specified gaps without replacing valid existing information.",
+      "example": "Records with missing attributes",
+      "output": "Append file with match status",
+      "review": "Confirm identity and source permission",
+      "bullets": [
+        "Add email fields with deliverability checks",
+        "Append authorised mobile, direct-dial and switchboard numbers",
+        "Complete and format postal addresses",
+        "Add permitted professional profile and social URLs",
+        "Append relevant demographic and company attributes for segmentation"
+      ],
+      "detail": "Complete missing fields in existing records through supported matches rather than indiscriminate replacement. Deliver field-level results so system owners can accept changes without losing usable values."
+    },
+    {
+      "title": "Data Validation Services",
+      "short": "Data Validation Services",
+      "key": "review",
+      "url": "/data-validation-services",
+      "link": "Explore Data Validation Services",
+      "description": "Check information against defined business rules and appropriate evidence.",
+      "example": "Records and acceptance rules",
+      "output": "Validation status and exception register",
+      "review": "Inspect source evidence and rules",
+      "bullets": [
+        "Check email syntax, domain and available mailbox signals",
+        "Validate international and local phone formats",
+        "Verify addresses against permitted postal references",
+        "Cross-reference legal registries and approved industry sources",
+        "Apply business-specific field and acceptance rules"
+      ],
+      "detail": "Check data against business rules and approved references before import or downstream use. Distinguish a format-valid field from an evidence-confirmed attribute and report unresolved values."
+    },
+    {
+      "title": "Data Standardization Services",
+      "short": "Data Standardization Services",
+      "key": "entry",
+      "url": "/data-standarization-services",
+      "link": "Explore Data Standardization Services",
+      "description": "Bring information from disparate sources into a common structure.",
+      "example": "Conflicting field formats",
+      "output": "Normalized import dataset",
+      "review": "Verify units, field mappings and transformations",
+      "bullets": [
+        "Unify naming conventions for organizations, roles and product categories",
+        "Normalize dates, currencies and measurement units",
+        "Align address structure with target systems and regional rules",
+        "Map product taxonomies and industry classifications",
+        "Format output for CRM, ERP and analytics imports"
+      ],
+      "detail": "Align names, dates, currencies, units and classifications to the requirements of your target CRM, ERP or analytics environment. Use a mapping dictionary to make transformations consistent across future batches."
+    },
+    {
+      "title": "Data Hygiene Management",
+      "short": "Data Hygiene Management",
+      "key": "clock",
+      "url": "/data-hygiene-services",
+      "link": "Explore Data Hygiene Management",
+      "description": "Maintain database quality over repeatable refresh and review cycles.",
+      "example": "Live records and change rules",
+      "output": "Refreshed records and health report",
+      "review": "Compare change history and unresolved issues",
+      "bullets": [
+        "Schedule refreshes for records that have changed",
+        "Maintain authorised suppression lists for bounces and opt-outs",
+        "Identify stale or inactive entries for archival review",
+        "Monitor duplicates as new records arrive",
+        "Report data quality trends against agreed measures"
+      ],
+      "detail": "Monitor data quality after an initial correction cycle by checking new records, scheduled refreshes and recurring defects. Prioritize issues according to business impact and maintain a review queue."
+    },
+    {
+      "title": "Competitor Analysis & Intelligence",
+      "short": "Competitor Analysis & Intelligence",
+      "key": "science",
+      "url": "/competitor-analysis-services",
+      "link": "Explore Competitor Analysis & Intelligence",
+      "description": "Organize approved market observations for commercial decision-making.",
+      "example": "Competitor list and monitoring brief",
+      "output": "Comparable competitive intelligence",
+      "review": "Check product match, date and source",
+      "bullets": [
+        "Track competitor prices, products and features across channels",
+        "Benchmark market position from permitted public sources and filings",
+        "Compare positioning and messaging across competitors",
+        "Schedule monitoring and agreed change notifications",
+        "Provide structured intelligence for dashboards and management reports"
+      ],
+      "detail": "Support pricing and merchandising teams with documented competitor offers, assortment observations and comparable products. Keep the source, currency, variant and observation date attached to each comparison."
+    },
+    {
+      "title": "E-commerce Catalog Management",
+      "short": "E-commerce Catalog Management",
+      "key": "cart",
+      "url": "/ecommerce-catalog-management-services",
+      "link": "Explore E-commerce Catalog Management",
+      "description": "Maintain complete, consistent product information across commerce systems.",
+      "example": "Supplier files and product rules",
+      "output": "Channel-ready catalog records",
+      "review": "Check SKU, taxonomy and attributes",
+      "bullets": [
+        "Create listings and enrich standardized product attributes",
+        "Optimize titles and descriptions around accurate product facts and relevant search terms",
+        "Structure product categories and classification rules",
+        "Organize image tags, alt text and digital assets",
+        "Map records to each approved marketplace and storefront requirement"
+      ],
+      "detail": "Organize product taxonomy, SKU relationships, attributes and approved media across your commerce channels. Prepare catalog updates for review against channel-specific listing rules."
+    }
+  ],
+  "support": [
+    "Have a specific data management requirement?",
+    "Share record samples, source systems, target fields, quality rules and refresh expectations. We can define a practical scope and delivery model.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Lower data operating overhead",
+      [
+        [
+          "Less duplicated effort",
+          "Coordinate related tasks instead of commissioning separate overlapping cleanups."
+        ],
+        [
+          "Predictable scoped costs",
+          "Plan delivery around an agreed backlog, workload and review effort."
+        ],
+        [
+          "More time for core operations",
+          "Release internal operations and IT staff from routine record maintenance."
+        ]
+      ]
+    ],
+    [
+      "Reliable cross-system records",
+      [
+        [
+          "Fewer broken joins",
+          "Preserve matching identifiers for more dependable cross-system relationships."
+        ],
+        [
+          "Less manual reconciliation",
+          "Reduce manual comparisons between inconsistent departmental exports."
+        ],
+        [
+          "More dependable reporting",
+          "Give managers a more consistent basis for KPI reporting."
+        ]
+      ]
+    ],
+    [
+      "Sustainable data quality",
+      [
+        [
+          "Fewer repeated cleanup projects",
+          "Address new issues during scheduled maintenance cycles."
+        ],
+        [
+          "Current operational data",
+          "Keep key business fields aligned with approved current sources."
+        ],
+        [
+          "Flexible capacity",
+          "Increase processing capacity when new systems or business units are added."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "One coordinated management workflow",
+      "We organize audit, transformation and recurring review around the same data rules. Combining related work under one scope helps prevent separate cleansing and enrichment teams from making contradictory changes. A single baseline and shared acceptance rules also make resource requirements easier to plan."
+    ],
+    [
+      "Shared data definitions and controlled correction",
+      "We reconcile records, document mappings and review exceptions before import. Documented identifiers, field mappings and exception handling allow data owners to understand what changed before authorizing updates. This matters when the same entity appears in several applications."
+    ],
+    [
+      "Scheduled quality maintenance",
+      "We define refresh cycles, ownership and quality measures, then track recurring issues. A maintenance calendar and recurring review queue help address new defects close to the point of entry rather than waiting for the next large cleanup project."
+    ]
+  ],
+  "industries": [
+    [
+      "Real Estate",
+      "Support consistent ownership, location and property reference data across listing and investment systems.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Connect carrier, shipment and vendor identifiers for operations and reporting.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "E-commerce & Retail",
+      "Keep product and customer master data aligned with storefront, order and inventory systems.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Technology & ITES",
+      "Reconcile company, contact, service and CRM account records across sales tools.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Finance & Accounting",
+      "Organize supplier master records and counterparty details for finance-team review.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Energy & Utilities",
+      "Maintain equipment, service-location and contractor reference data across operational systems.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Healthcare",
+      "Maintain authorized administrative and provider records with clearly defined access and acceptance rules.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Telecommunications",
+      "Reconcile subscriber account references, service plans and operational location records where authorized.",
+      "",
+      "telecom"
+    ]
+  ],
+  "process": [
+    [
+      "Audit the data",
+      "Review systems, record types and existing quality problems.Review systems, record types and existing quality problems."
+    ],
+    [
+      "Agree rules",
+      "Define field ownership, match criteria, allowed values and outputs.Define field ownership, match criteria, allowed values and outputs."
+    ],
+    [
+      "Test a sample",
+      "Run representative cleanup, enrichment and mapping.Run representative cleanup, enrichment and mapping."
+    ],
+    [
+      "Manage the workflow",
+      "Process agreed batches, reconcile changes and validate quality.Process agreed batches, reconcile changes and validate quality."
+    ],
+    [
+      "Deliver and maintain",
+      "Transfer results and agree recurring health checks and reporting.Transfer results and agree recurring health checks and reporting."
+    ]
+  ],
+  "quality": [
+    [
+      "Measure the baseline",
+      "Assess completeness, duplicates, consistency and freshness using agreed definitions. Profile the same population of records before and after processing to distinguish genuine improvement from changes in sample size."
+    ],
+    [
+      "Review transformations",
+      "Check record identity, field mapping and merge decisions against representative samples. Reconcile record counts, primary keys, mapping rules and protected master fields against the agreed specification."
+    ],
+    [
+      "Resolve discrepancies",
+      "Retain unresolved values and trace changes for client review. Record which source or data owner resolves conflicting values, and retain the outstanding items in the maintenance queue."
+    ]
+  ],
+  "security": [
+    [
+      "Authorized access",
+      "Agree permitted sources, role-based access and the minimum information required for the assignment. Limit access to the customer, supplier or product domains assigned to the team; separate unrelated system permissions."
+    ],
+    [
+      "Controlled handling",
+      "Define approved storage, transfer, retention and deletion arrangements before sharing production records. Retain the original export and approved change file only for the agreed reconciliation period."
+    ],
+    [
+      "Client approval and escalation",
+      "Agree approval authority, handling of uncertain records and escalation of security or policy concerns. Assign a master-data owner to approve merges, field precedence and production imports."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model based on record volume, entity types, source quality, matching complexity, refresh cadence and target systems. Confirm commercial terms and acceptance criteria before work starts.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "A defined database audit, migration preparation or repair of a known customer, supplier or product dataset.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Scheduled cleansing, enrichment and validation cycles with a documented quality baseline and issue queue.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "A managed data operations team for multiple systems, business units or continuing master-data workloads.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Free pilot",
+      "Subject to eligibility",
+      "Use a representative export to assess defect patterns, mapping complexity and acceptance criteria.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Request a Free Pilot"
+    ]
+  ],
+  "budgetExample": "Pricing depends on record volume, entity types, source quality, matching complexity, refresh cadence and target systems. Provide a sample and the required output format to receive a tailored quotation.",
+  "comparisonIntro": "Compare who owns the data management workflow, tools and review. The best model depends on your data and business requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, quality review and reporting; your team approves scope and acceptance.",
+      "Multiple systems and recurring quality, enrichment and maintenance workloads."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent master-data ownership and policy decisions that require internal authority."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Well-defined routine rules with technical staff available to maintain mappings and handle exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded database audit or migration task with internal oversight."
+    ]
+  ],
+  "caseIntro": "See how a consulting firm improved its Salesforce records and a telecoms team reconciled customer data across systems.",
+  "cases": [
+    [
+      "TELECOMMUNICATIONS · DATA QUALITY",
+      "Telecom data cleansing and record reconciliation",
+      "A telecommunications enterprise consolidated fragmented information through an AI-assisted cleansing framework.",
+      [
+        [
+          "7.5M+",
+          "Customer and account records validated"
+        ],
+        [
+          "850k+",
+          "Duplicate or obsolete entries removed"
+        ]
+      ],
+      "/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise",
+      "review"
+    ],
+    [
+      "CONSULTING · CRM DATA",
+      "Salesforce data cleansing and enrichment",
+      "A consulting firm improved customer and prospect records for account-based marketing.",
+      [
+        [
+          "100k+",
+          "Records reviewed"
+        ],
+        [
+          "52%",
+          "Reported conversion increase"
+        ]
+      ],
+      "/case-studies/salesforce-data-cleansing-enrichment",
+      "team"
+    ]
+  ],
+  "related": [
+    [
+      "Data Collection Services",
+      "Gather approved business and operational information from relevant sources and deliver organized datasets for your requirements.",
+      "/data-collection-services",
+      "entry"
+    ],
+    [
+      "Data Extraction Services",
+      "Capture specific fields from documents, digital records and approved sources; prepare structured outputs with validation and review.",
+      "/data-extraction-services",
+      "entry"
+    ],
+    [
+      "Data Mining Services",
+      "Identify useful patterns, segments and relationships in available data to support analysis and informed business decisions.",
+      "/data-mining-services",
+      "entry"
+    ],
+    [
+      "Data Entry Services",
+      "Capture and organize information in agreed templates, databases and business systems with field-level quality checks.",
+      "/data-entry-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are data management services?",
+      "Data management covers organizing, cleansing, enriching, validating and maintaining business information. A managed provider applies defined rules to keep records useful across operational systems and provides quality reporting and exception handling. A managed service can cover a one-time repair or the continuing upkeep of multiple datasets. Define ownership and delivery requirements at the start."
+    ],
+    [
+      "Service scope",
+      "Should I clean a database once or outsource ongoing maintenance?",
+      "A one-time cleanup suits a migration or a backlog. Ongoing maintenance is useful when imports, new suppliers or changing customer records introduce fresh errors. Measure how quickly duplicates and incomplete records return after the first cleanup."
+    ],
+    [
+      "Service scope",
+      "How is data management different from data cleansing?",
+      "Cleansing is one part of data management. It corrects errors and redundant records; management also defines how data is structured, enriched, verified, delivered and maintained over time. Cleansing is one part of the lifecycle; management additionally coordinates structure, enrichment, validation and ongoing upkeep."
+    ],
+    [
+      "Methods & systems",
+      "Can you work with multiple CRM and ERP systems?",
+      "We can scope work across approved CRM, ERP and database exports, including Salesforce, HubSpot, SAP and Oracle environments. Access, supported fields and integration arrangements are confirmed before processing. Agree the system of record and target identifiers before importing updates so linked records remain traceable."
+    ],
+    [
+      "Methods & systems",
+      "What is a master data record?",
+      "A master record is the approved representation of a business entity, such as a customer, product or supplier. It uses defined identifiers, attribute ownership and rules for resolving conflicting source values. A reliable master record retains stable entity identifiers and approved attribute values, rather than simply copying the latest source."
+    ],
+    [
+      "Quality & controls",
+      "Can you maintain data after an initial cleanup?",
+      "Yes. Agree the refresh frequency, incoming sources, allowed changes and quality measures. A recurring program can review new records and unresolved exceptions rather than repeating a full cleanup each time. Recurring cycles can track changes, check new inputs and review previously unresolved exceptions."
+    ],
+    [
+      "Quality & controls",
+      "How do you manage duplicates without losing information?",
+      "We establish match rules and survivor criteria, preserve necessary source identifiers and record merge decisions. Ambiguous matches are escalated rather than combined automatically. Define which record survives and which fields or relationships must be preserved before any merge."
+    ],
+    [
+      "Delivery & maintenance",
+      "Which data quality measures can be reported?",
+      "Completeness, validity, uniqueness, consistency and freshness can be measured against an agreed baseline. Source coverage and sampling methods should be documented so results can be interpreted correctly. Useful measures include completeness, duplication, rule-pass rates and the size and age of the exception backlog. Define denominators before comparing results."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does outsourced data management cost?",
+      "A quotation depends on record volume, systems, matching complexity, source quality and update frequency. A representative sample helps define the scope before pricing is finalized. Provide a sample export, record count, target system and required update cadence; these determine review effort and delivery capacity."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample before outsourcing data management?",
+      "Yes. Share record samples, source systems, target fields, quality rules and refresh expectations. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. A sample also helps identify the authoritative source for each important field and quantify unresolved records before production."
+    ],
+    [
+      "Quality & controls",
+      "How is our information protected during data management?",
+      "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Agree which staff need access to each data domain and whether a segregated export or restricted system workspace is preferable."
+    ]
+  ],
+  "seo": {
+    "title": "Data Management Services | Computyne",
+    "description": "Outsource data management to Computyne for cleansing, enrichment, validation and database maintenance. Managed delivery for CRM, ERP and analytics systems.",
+    "canonical": "https://www.computyne.com/data-management-services",
+    "alt": "Data Management Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Separate cleanup projects and specialist tools consume time and budget.",
+    "Conflicting identifiers and field values undermine reporting and integration.",
+    "A successful cleanup deteriorates as new information enters the systems."
+  ]
+}

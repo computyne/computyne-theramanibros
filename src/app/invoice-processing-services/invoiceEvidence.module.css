@@ -1,0 +1,157 @@
+.evidence,.evidence *{box-sizing:border-box}
+.evidence{color:#0f2a4a;position:relative;isolation:isolate}
+.evidence .wrap{width:calc(100% - 96px);max-width:1620px;min-width:0;margin-inline:auto}
+.evidence .eyebrow{display:block;color:#087f8c;font-size:12px;font-weight:750;line-height:1.5;letter-spacing:.13em;text-transform:uppercase;margin-bottom:15px}
+.evidence .eyebrow:before{content:"";display:inline-block;vertical-align:middle;width:26px;height:3px;background:#f36523;margin-right:10px}
+.evidence .wrap h2{font-size:clamp(30px,3vw,46px);line-height:1.16;letter-spacing:-.035em;color:#0f2a4a;font-weight:700;margin:0 0 22px}
+.evidence .wrap h3{font-size:clamp(21px,1.75vw,27px);line-height:1.3;letter-spacing:-.025em;color:#0f2a4a;font-weight:700;margin:0 0 16px}
+.evidence .wrap p{font-size:16px;line-height:1.75;letter-spacing:0;color:#4d6271;margin:0 0 18px;overflow-wrap:break-word}
+.evidence .wrap p:last-child{margin-bottom:0}
+.evidence svg{display:block;flex:none}
+.evidence a{color:inherit}
+.evidence a:focus-visible{outline:3px solid #f36523;outline-offset:5px}
+
+.casesSection{padding:clamp(58px,6vw,98px) 0;background:linear-gradient(140deg,#fff,#f8fbfc 65%,#eff8f7)}
+.casesSection .casesHeader{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:clamp(28px,6vw,94px);align-items:end;margin-bottom:36px}
+.casesSection .casesHeader h2{margin-bottom:0;max-width:680px}
+.casesSection .casesIntro{padding:0 0 2px;border-left:2px solid #b3d6d6;padding-left:26px}
+.casesSection .casesIntro p{max-width:720px}
+.casesSection .caseGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;align-items:stretch}
+.casesSection .caseCard{min-width:0;background:#fff;border:1px solid #d2e4e5;border-radius:20px;overflow:hidden;box-shadow:0 12px 35px #0f2a4a06;transition:border-color .2s,box-shadow .2s}
+.casesSection .caseCard:has(a:hover){border-color:#83b9bc;box-shadow:0 15px 38px #0f2a4a12}
+.casesSection .caseCard:has(a:focus-visible){outline:3px solid #f36523;outline-offset:4px}
+.casesSection .caseLink{display:flex;flex-direction:column;height:100%;text-decoration:none;outline:0}
+.casesSection .caseLink:focus-visible{outline:0}
+.casesSection .caseContent{display:flex;flex-direction:column;flex:1;padding:30px 32px 24px}
+.casesSection .caseContent h3{max-width:620px;font-size:clamp(23px,1.9vw,29px);margin-bottom:16px}
+.casesSection .caseContent .caseBody{font-size:16px;line-height:1.75;margin-bottom:22px;color:#4d6271}
+.casesSection .resultLedger{margin-top:0}
+.casesSection .ledgerHeader{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);gap:22px;font-size:11px;line-height:1.45;text-transform:uppercase;letter-spacing:.085em;color:#667e88;padding:12px 0;border-top:1px solid #dbe7e8;border-bottom:1px solid #dbe7e8;font-weight:700}
+.casesSection .projectResults{margin:0;padding:0}
+.casesSection .projectResults>div{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1fr);align-items:center;gap:22px;padding:17px 0;border-bottom:1px solid #e4eeee;min-height:78px}
+.casesSection .projectResults dt{font-size:15px;line-height:1.55;color:#48606e;margin:0}
+.casesSection .projectResults dd{font-size:17px;line-height:1.45;color:#0f2a4a;font-weight:650;margin:0;overflow-wrap:break-word}
+.casesSection .projectResults .numericResult{font-size:clamp(23px,2.1vw,32px);font-weight:700;letter-spacing:-.035em;color:#087f8c;line-height:1.3}
+.casesSection .caseAction{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:auto;padding-top:24px;color:#087f8c;font-size:14px;line-height:1.5;font-weight:700}
+.casesSection .caseAction>svg{width:22px;height:22px;flex:none;color:#f36523}
+.casesSection .caseLink:hover .caseAction>span{text-decoration:underline;text-underline-offset:4px}
+.casesSection .projectTrace{height:118px;position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;padding:24px 22px;background:radial-gradient(ellipse at 50% 100%,#0c72807a,transparent 70%),linear-gradient(135deg,#0b2338,#0b3d50);overflow:hidden;border-bottom:1px solid #226579}
+.casesSection .projectTrace:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#86b4c010 1px,transparent 1px),linear-gradient(90deg,#86b4c010 1px,transparent 1px);background-size:24px 24px;z-index:-1}
+.casesSection .traceSheet{width:42px;height:56px;border-radius:5px;background:#eaf6f6;border:1px solid #bbf0e8;box-shadow:0 8px 18px #0003;transform:rotate(-9deg);padding:11px 8px;position:relative}
+.casesSection .traceSheet span{display:block;width:18px;height:5px;background:#0ea5a4;margin-bottom:7px;border-radius:1px}
+.casesSection .traceSheet i{display:block;width:100%;height:2px;background:#91b1be;margin-top:5px}
+.casesSection .traceSheet i:last-child{width:60%}
+.casesSection .traceLine{height:1px;width:clamp(25px,4.5vw,70px);background:linear-gradient(90deg,#448ca0,#8bd8ce);position:relative;margin-inline:10px}
+.casesSection .traceLine:after{content:"";position:absolute;width:5px;height:5px;background:#abf0e5;border-radius:50%;left:50%;top:-2px;box-shadow:0 0 9px #79eee6}
+.casesSection .traceHub{width:58px;height:58px;display:grid;place-items:center;border:1px solid #94d2d5aa;background:linear-gradient(135deg,#d1fff72b,#4caeb81a);border-radius:16px;box-shadow:inset 0 1px #dbfcfa24,0 8px 18px #0002;color:#b5f5ed}
+.casesSection .traceHub svg{width:31px;height:31px}
+.casesSection .traceOutput{display:grid;grid-template-columns:1fr 1fr;gap:5px;width:51px;height:43px;padding:7px;border:1px solid #6fb1b9;border-radius:7px;background:#123c52;transform:rotate(5deg)}
+.casesSection .traceOutput span{background:#86d6d360;border:1px solid #81cdc73d;border-radius:2px}
+.casesSection .traceCheck{width:23px;height:23px;border-radius:50%;background:#0ea5a4;border:1px solid #b4f9e9;display:grid;place-items:center;color:#fff;margin:-34px 0 0 -7px;position:relative}
+.casesSection .traceCheck svg{width:14px;height:14px}
+.casesSection .specialistTrace{background:radial-gradient(ellipse at 75% 0%,#ad5d2449,transparent 65%),linear-gradient(125deg,#0b2338,#18485a)}
+.casesSection .specialistTrace .traceHub{border-color:#e5b38b96;color:#ffe3bd;background:linear-gradient(135deg,#f4b37c29,#794a2b21)}
+.casesSection .specialistTrace .traceSheet{transform:rotate(6deg)}
+.casesSection .specialistTrace .traceOutput{transform:rotate(-5deg)}
+.casesSection .feedback{display:grid;grid-template-columns:minmax(180px,.55fr) minmax(0,1.6fr);gap:40px;background:radial-gradient(ellipse at 95% 5%,#12647561,transparent 55%),#0e2a43;color:#fff;margin-top:32px;border-radius:20px;padding:clamp(28px,3vw,48px);position:relative;overflow:hidden}
+.casesSection .feedbackIntro{display:flex;flex-direction:column;align-items:flex-start}
+.casesSection .feedbackSymbol{font-family:Georgia,serif;color:#f49b6e;font-size:80px;line-height:.95;height:57px;display:block}
+.casesSection .feedbackIntro h3{font-size:20px;color:#fff;margin:13px 0 18px;letter-spacing:-.01em}
+.casesSection .feedbackRule{display:block;width:55px;height:2px;background:#719ca555;margin-top:auto}
+.casesSection .feedbackCopy{min-width:0}
+.casesSection .feedbackCopy blockquote{background:none;border:0;padding:0;margin:0 0 22px;color:#fff;font-style:normal}
+.casesSection .feedbackCopy blockquote p{font-size:clamp(21px,2vw,29px);font-weight:500;line-height:1.55;letter-spacing:-.015em;color:#fff;margin:0}
+.casesSection .feedbackCopy cite{display:block;font-style:normal;color:#bceae5;font-size:14px;font-weight:650;line-height:1.55;margin:0 0 9px}
+.casesSection .feedbackSource{display:inline-block;font-size:12px;line-height:1.6;color:#b5cbd6;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#617c8c}
+.casesSection a.feedbackSource:hover{color:#fff;text-decoration-color:#fff}
+.casesSection .interpretation{display:flex;align-items:flex-start;gap:22px;margin-top:30px;padding:6px 0 0;max-width:1390px}
+.casesSection .interpretationMark{width:44px;height:44px;display:grid;place-items:center;border:1px solid #bcdad9;background:#edf8f5;color:#087f8c;border-radius:50%;flex:none;margin-top:3px}
+.casesSection .interpretationMark svg{width:24px;height:24px}
+.casesSection .interpretation h3{font-size:22px;margin:0 0 9px}
+.casesSection .interpretation p{font-size:15px;color:#526874;line-height:1.75}
+
+.scopeSection{padding:clamp(48px,5vw,76px) 0;background:#fff}
+.scopeSection .scopeLayout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.2fr);gap:clamp(32px,6vw,100px);align-items:center;border-top:1px solid #dbe8e9;padding-top:42px}
+.scopeSection .scopeHeading h2{font-size:clamp(29px,2.6vw,40px);margin-bottom:24px;max-width:610px}
+.scopeSection .scopeIdentity{display:flex;align-items:center;width:210px;color:#087f8c}
+.scopeSection .scopeIdentity>span{display:grid;place-items:center;width:39px;height:39px;border:1px solid #cce2e0;border-radius:50%;background:#f4faf8;flex:none}
+.scopeSection .scopeIdentity svg{width:21px;height:21px}
+.scopeSection .scopeIdentity i{height:1px;flex:1;background:#b7d8d6}
+.scopeSection .scopeCopy p{font-size:17px;line-height:1.8;color:#45606f}
+.scopeSection .scopeBoundary{display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:#4e6d79;font-size:12px;line-height:1.5;margin-top:25px;padding-top:22px;border-top:1px solid #dae9e9}
+.scopeSection .scopeBoundary i{width:23px;height:1px;background:#98bec1}
+.scopeSection .scopeBoundary strong{font-weight:650;color:#087f8c}
+.scopeSection .scopeControl{margin-left:auto;padding:5px 9px;border-left:2px solid #f36523;background:#fff5ee;color:#8d4d2c;font-size:11px}
+
+.authoritySection{padding:10px 0 clamp(42px,4vw,66px);background:#f2f9f9}
+.authoritySection .authorityPanel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(30px,5vw,76px);align-items:center;padding:clamp(28px,3.6vw,56px);border:1px solid #24566d;border-radius:24px;background:radial-gradient(ellipse at 100% 0%,#0c657475,transparent 65%),linear-gradient(125deg,#0b243b,#103b51);color:#fff;box-shadow:0 16px 40px #0f2a4a0b;position:relative;isolation:isolate;overflow:hidden}
+.authoritySection .authorityPanel:after{content:"";position:absolute;right:0;top:0;bottom:0;width:45%;z-index:-1;background-image:radial-gradient(#a5d6dc1c .7px,transparent .7px);background-size:16px 16px;mask-image:linear-gradient(90deg,transparent,#000)}
+.authoritySection .eyebrow{color:#a2e3dc}
+.authoritySection .authorityCopy h2{color:#fff;font-size:clamp(28px,2.6vw,41px);margin-bottom:22px}
+.authoritySection .authorityCopy p{color:#c8dce5;font-size:16px;line-height:1.85}
+.authoritySection .authorityBoundary{min-width:0;padding:14px 0}
+.authoritySection .laneLabel{display:block;font-size:10px;letter-spacing:.13em;font-weight:700;color:#8db6c6;margin-bottom:15px}
+.authoritySection .supportLane>div{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#dceef1;font-size:14px;line-height:1.4;font-weight:600}
+.authoritySection .supportLane>div>i{height:1px;background:#487989;flex:1;max-width:29px}
+.authoritySection .authorityDivider{display:flex;align-items:center;gap:14px;margin:23px 0}
+.authoritySection .authorityDivider>i{height:1px;background:#5ba4aa70;flex:1}
+.authoritySection .authorityDivider>span{display:grid;place-items:center;width:44px;height:49px;flex:none;color:#d0fff3;background:linear-gradient(130deg,#43afad4a,#07364955);border:1px solid #82d6cd;border-radius:13px;box-shadow:0 7px 24px #052032}
+.authoritySection .authorityDivider svg{width:26px;height:26px}
+.authoritySection .authorityLane{padding:20px;border:1px solid #86bfc370;border-radius:13px;background:linear-gradient(120deg,#b3f5ee0e,#eefeff05);box-shadow:inset 0 1px #b7edeb12}
+.authoritySection .authorityLaneTitle{display:flex;gap:10px;align-items:center;margin-bottom:17px;font-size:10px;line-height:1.5;color:#b7eee5;font-weight:700;letter-spacing:.08em}
+.authoritySection .authorityLaneTitle svg{width:22px;height:22px;color:#ffc496}
+.authoritySection .authorityDecisions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 18px}
+.authoritySection .authorityDecisions span{font-size:12px;color:#dbe9ed;line-height:1.5;padding-left:12px;position:relative}
+.authoritySection .authorityDecisions span:before{content:"";width:4px;height:4px;position:absolute;left:0;top:7px;background:#ecaa7d;border-radius:1px}
+
+.exceptionSection{padding:clamp(52px,5.5vw,86px) 0;background:#fff}
+.exceptionSection .exceptionLayout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,80px);align-items:center}
+.exceptionSection .exceptionCopy h2{font-size:clamp(30px,2.6vw,42px);max-width:620px}
+.exceptionSection .exceptionCopy p{font-size:16px;line-height:1.8}
+.exceptionSection .exceptionCopy .exceptionNote{font-size:13px;line-height:1.65;color:#71838e;border-left:2px solid #ccdedd;margin:22px 0 0;padding:0 0 0 15px}
+.exceptionSection .exceptionFigure{margin:0;min-width:0;border-radius:21px;background:radial-gradient(ellipse at 50% 55%,#d7f1eb8c,transparent 75%),linear-gradient(135deg,#f3f9f8,#edf5f8);border:1px solid #d7e6e7;padding:26px;position:relative;isolation:isolate;overflow:hidden}
+.exceptionSection .exceptionFigure:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#7ea5b30b 1px,transparent 1px),linear-gradient(90deg,#7ea5b30b 1px,transparent 1px);background-size:24px 24px;z-index:-1}
+.exceptionSection .figureLabel{display:flex;gap:9px;align-items:center;color:#527b85;font-size:10px;letter-spacing:.1em;font-weight:700;line-height:1.5;margin-bottom:23px}
+.exceptionSection .figureLabel svg{width:18px;height:18px;color:#087f8c}
+.exceptionSection .comparisonDocuments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:center}
+.exceptionSection .comparisonDocument{display:flex;flex-direction:column;min-width:0;padding:19px 14px 14px;min-height:233px;position:relative;background:#fff;border:1px solid #cbdde0;border-radius:8px;box-shadow:0 9px 18px #15384d0d;color:#0f2a4a}
+.exceptionSection .comparisonDocument:first-child{transform:rotate(-3deg)}
+.exceptionSection .comparisonDocument:last-child{transform:rotate(3deg)}
+.exceptionSection .comparisonDocument .documentLabel{font-size:10px;line-height:1.45;font-weight:700;color:#4d6f7c;text-transform:uppercase;letter-spacing:.055em;min-height:29px}
+.exceptionSection .comparisonDocument .documentRule{width:29px;height:3px;background:#0ea5a4;margin:12px 0 17px;border-radius:2px}
+.exceptionSection .comparisonDocument strong{font-size:clamp(31px,3vw,47px);line-height:1.1;font-weight:650;letter-spacing:-.045em;color:#0f2a4a;margin:0 0 6px}
+.exceptionSection .comparisonDocument .documentCaption{color:#5e7984;font-size:11px;line-height:1.5}
+.exceptionSection .documentLines{display:grid;gap:5px;margin:18px 0 15px;max-width:90%}
+.exceptionSection .documentLines i{display:block;height:2px;background:#d5e2e5;width:100%}
+.exceptionSection .documentLines i:nth-child(2){width:87%}.exceptionSection .documentLines i:last-child{width:62%}
+.exceptionSection .documentDetail{font-size:9px;line-height:1.5;color:#6e838c;margin-top:auto;padding-top:9px;border-top:1px solid #edf2f3}
+.exceptionSection .receiptDocument{border-color:#dca986;box-shadow:0 9px 18px #a8571b0e}
+.exceptionSection .receiptDocument .documentRule{background:#f36523}
+.exceptionSection .receiptDocument strong{color:#a85b2f}
+.exceptionSection .varianceFlag{display:flex;gap:13px;align-items:center;background:#0f2a4a;border:1px solid #0f2a4a;border-radius:11px;color:#fff;padding:17px 20px;margin-top:23px;box-shadow:0 6px 13px #0f2a4a0b}
+.exceptionSection .flagIcon{display:grid;place-items:center;width:31px;height:34px;border-radius:8px;color:#ffbf8a;background:#ffffff0b;flex:none}
+.exceptionSection .flagIcon svg{width:22px;height:22px}
+.exceptionSection .varianceFlag strong{display:block;color:#fff;font-size:16px;line-height:1.4;font-weight:650;letter-spacing:-.015em}
+.exceptionSection .varianceFlag div>span{display:block;color:#b8d0db;font-size:12px;line-height:1.5;margin-top:4px}
+
+@media(max-width:1100px){
+  .evidence .wrap{width:calc(100% - 64px)}
+  .casesSection .casesHeader{gap:34px;grid-template-columns:1fr 1fr}.casesSection .caseGrid{gap:20px}.casesSection .caseContent{padding:25px 23px 23px}.casesSection .caseContent h3{font-size:23px}.casesSection .caseContent .caseBody{font-size:15px}.casesSection .projectResults>div,.casesSection .ledgerHeader{gap:15px}.casesSection .projectResults dt{font-size:14px}.casesSection .projectResults dd{font-size:15px}.casesSection .projectResults .numericResult{font-size:25px}
+  .scopeSection .scopeLayout{gap:40px}.scopeSection .scopeControl{margin-left:0}.scopeSection .scopeCopy p{font-size:16px}
+  .authoritySection .authorityPanel{gap:35px;padding:34px;grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}.authoritySection .authorityCopy h2{font-size:32px}.authoritySection .authorityCopy p{font-size:15px}.authoritySection .authorityLane{padding:16px}.authoritySection .authorityDecisions{gap:9px 12px}.authoritySection .authorityDecisions span{font-size:11px}
+  .exceptionSection .exceptionLayout{gap:34px}.exceptionSection .exceptionFigure{padding:20px}.exceptionSection .comparisonDocuments{gap:8px}.exceptionSection .comparisonDocument{padding:15px 10px 12px;min-height:222px}.exceptionSection .comparisonDocument .documentLabel{font-size:8px;min-height:25px}.exceptionSection .comparisonDocument strong{font-size:35px}.exceptionSection .comparisonDocument .documentCaption{font-size:9px}.exceptionSection .documentDetail{font-size:8px}
+}
+@media(max-width:850px){
+  .casesSection .casesHeader{grid-template-columns:1fr;gap:20px}.casesSection .casesIntro{padding-left:20px}.casesSection .caseGrid{grid-template-columns:1fr;gap:24px}.casesSection .caseContent{padding:28px}.casesSection .caseContent h3{font-size:25px}.casesSection .caseContent .caseBody{font-size:16px}.casesSection .projectResults>div{min-height:70px}.casesSection .projectResults dt{font-size:15px}.casesSection .projectResults dd{font-size:17px}.casesSection .projectResults .numericResult{font-size:29px}.casesSection .projectTrace{height:110px}.casesSection .traceLine{width:65px}.casesSection .feedback{grid-template-columns:1fr;gap:21px;padding:30px}.casesSection .feedbackIntro{flex-direction:row;align-items:center;gap:20px}.casesSection .feedbackSymbol{height:45px;font-size:64px}.casesSection .feedbackIntro h3{margin:0;font-size:19px}.casesSection .feedbackRule{margin:0 0 0 auto}.casesSection .feedbackCopy blockquote p{font-size:23px}.casesSection .interpretation h3{font-size:21px}
+  .scopeSection .scopeLayout{grid-template-columns:1fr;gap:24px;padding-top:32px}.scopeSection .scopeHeading{display:grid;grid-template-columns:1fr auto;align-items:start;gap:0 20px}.scopeSection .scopeHeading .eyebrow{grid-column:1/-1}.scopeSection .scopeHeading h2{margin-bottom:0;font-size:32px}.scopeSection .scopeIdentity{width:150px;padding-top:2px}.scopeSection .scopeIdentity>span{width:33px;height:33px}.scopeSection .scopeIdentity svg{width:18px;height:18px}.scopeSection .scopeBoundary{margin-top:20px}
+  .authoritySection .authorityPanel{grid-template-columns:1fr;gap:20px}.authoritySection .authorityCopy h2{font-size:33px}.authoritySection .authorityCopy p{font-size:16px}.authoritySection .authorityBoundary{max-width:580px;width:100%;margin-inline:auto}.authoritySection .authorityDecisions span{font-size:13px}.authoritySection .authorityLane{padding:20px}
+  .exceptionSection .exceptionLayout{grid-template-columns:1fr;gap:28px}.exceptionSection .exceptionFigure{padding:26px;max-width:650px;width:100%;margin-inline:auto}.exceptionSection .comparisonDocument{padding:19px 15px 15px;min-height:232px}.exceptionSection .comparisonDocument .documentLabel{font-size:10px;min-height:29px}.exceptionSection .comparisonDocument .documentCaption{font-size:11px}.exceptionSection .documentDetail{font-size:9px}.exceptionSection .comparisonDocuments{gap:13px}.exceptionSection .comparisonDocument strong{font-size:43px}
+}
+@media(max-width:560px){
+  .evidence .wrap{width:calc(100% - 36px)}.evidence .wrap h2{font-size:30px;line-height:1.2}.evidence .eyebrow{font-size:11px}.evidence .wrap p{font-size:15px;line-height:1.75}
+  .casesSection{padding:48px 0}.casesSection .casesHeader{margin-bottom:26px}.casesSection .caseContent{padding:22px 20px}.casesSection .caseContent h3{font-size:23px}.casesSection .caseContent .caseBody{font-size:15px}.casesSection .ledgerHeader{font-size:9px;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}.casesSection .projectResults>div{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:14px;padding:15px 0;min-height:72px}.casesSection .projectResults dt{font-size:13px}.casesSection .projectResults dd{font-size:14px}.casesSection .projectResults .numericResult{font-size:24px}.casesSection .caseAction{font-size:13px;padding-top:20px}.casesSection .traceLine{width:34px}.casesSection .projectTrace{height:101px}.casesSection .traceHub{width:49px;height:49px;border-radius:13px}.casesSection .traceHub svg{width:27px;height:27px}.casesSection .feedback{padding:24px;gap:18px}.casesSection .feedbackCopy blockquote p{font-size:21px}.casesSection .feedbackCopy cite{font-size:13px}.casesSection .feedbackSource{font-size:11px}.casesSection .interpretation{gap:14px;margin-top:24px}.casesSection .interpretationMark{width:36px;height:36px}.casesSection .interpretationMark svg{width:20px;height:20px}.casesSection .interpretation h3{font-size:19px;line-height:1.4}.casesSection .interpretation p{font-size:14px}
+  .scopeSection{padding:42px 0}.scopeSection .scopeLayout{padding-top:30px}.scopeSection .scopeHeading{grid-template-columns:1fr;gap:0}.scopeSection .scopeHeading h2{font-size:29px}.scopeSection .scopeIdentity{display:none}.scopeSection .scopeCopy p{font-size:15px}.scopeSection .scopeBoundary{font-size:11px;gap:10px}.scopeSection .scopeControl{font-size:10px}.scopeSection .scopeBoundary i{width:15px}
+  .authoritySection{padding:5px 0 42px}.authoritySection .authorityPanel{padding:26px 22px;border-radius:19px;gap:17px}.authoritySection .authorityCopy h2{font-size:29px}.authoritySection .authorityCopy p{font-size:15px;line-height:1.8}.authoritySection .authorityLane{padding:16px}.authoritySection .supportLane>div{font-size:12px;gap:6px}.authoritySection .laneLabel{font-size:9px}.authoritySection .authorityLaneTitle{font-size:9px}.authoritySection .authorityDecisions span{font-size:11px}.authoritySection .authorityDivider{margin:19px 0}
+  .exceptionSection{padding:46px 0}.exceptionSection .exceptionCopy h2{font-size:30px}.exceptionSection .exceptionCopy p{font-size:15px}.exceptionSection .exceptionCopy .exceptionNote{font-size:12px}.exceptionSection .exceptionFigure{padding:18px 14px;border-radius:18px}.exceptionSection .figureLabel{font-size:9px;gap:7px;margin-bottom:20px}.exceptionSection .comparisonDocuments{gap:7px}.exceptionSection .comparisonDocument{padding:13px 9px 11px;min-height:208px}.exceptionSection .comparisonDocument .documentLabel{font-size:8px;line-height:1.5;min-height:24px}.exceptionSection .comparisonDocument .documentRule{margin:11px 0 14px;width:23px}.exceptionSection .comparisonDocument strong{font-size:34px}.exceptionSection .comparisonDocument .documentCaption{font-size:9px}.exceptionSection .documentDetail{font-size:7px}.exceptionSection .documentLines{margin:15px 0 12px}.exceptionSection .varianceFlag{padding:14px 12px;gap:9px;margin-top:19px}.exceptionSection .varianceFlag strong{font-size:14px}.exceptionSection .varianceFlag div>span{font-size:11px}.exceptionSection .flagIcon{width:26px;height:30px}.exceptionSection .flagIcon svg{width:19px;height:19px}
+}
+@media(prefers-reduced-motion:reduce){.evidence *{transition:none!important}}

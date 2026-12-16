@@ -1,0 +1,825 @@
+{
+  "hero": {
+    "title": "Outsourced Resume Formatting Services for Recruitment Teams",
+    "tagline": "Consistent CVs for faster submissions",
+    "description": "Computyne turns candidate CVs into branded, ATS-friendly documents for recruiters, staffing firms and hiring platforms. We format the supplied information, check it against the original and prepare Word, PDF or structured records for your team.",
+    "actions": [
+      {
+        "label": "Request a Quote",
+        "intent": "quote"
+      },
+      {
+        "label": "Start a Free Pilot",
+        "intent": "pilot"
+      }
+    ],
+    "eyebrow": "Recruitment support",
+    "highlights": [
+      [
+        "Agency branding",
+        "Your templates and styles"
+      ],
+      [
+        "ATS-friendly",
+        "Consistent sections"
+      ],
+      [
+        "Word and PDF",
+        "Editable and shareable files"
+      ],
+      [
+        "Human review",
+        "Source-to-CV checks"
+      ],
+      [
+        "Batch processing",
+        "One role or a large intake"
+      ]
+    ]
+  },
+  "headings": {
+    "overview": {
+      "label": "OVERVIEW",
+      "title": "Turn candidate resumes into submission-ready profiles",
+      "intro": []
+    },
+    "solutions": {
+      "label": "OUR SOLUTIONS",
+      "title": "Managed resume formatting for every recruitment workflow",
+      "intro": []
+    },
+    "impact": {
+      "label": "THE IMPACT",
+      "title": "Business benefits of outsourcing resume and CV formatting",
+      "intro": []
+    },
+    "industries": {
+      "label": "INDUSTRY APPLICATIONS",
+      "title": "Recruitment teams and specialist hiring environments",
+      "intro": []
+    },
+    "deliverables": {
+      "label": "INPUTS & OUTPUTS",
+      "title": "From raw CVs to usable candidate documents and records",
+      "intro": []
+    },
+    "process": {
+      "label": "OUR PROCESS",
+      "title": "How our resume formatting process works in five steps",
+      "intro": []
+    },
+    "quality": {
+      "label": "QUALITY & GOVERNANCE",
+      "title": "Keep candidate facts intact and presentation consistent",
+      "intro": []
+    },
+    "measures": {
+      "label": "PERFORMANCE MEASUREMENT",
+      "title": "Measure resume formatting quality and delivery",
+      "intro": []
+    },
+    "security": {
+      "label": "SECURITY & COMPLIANCE",
+      "title": "Protect candidate data and maintain recruitment confidentiality",
+      "intro": []
+    },
+    "why": {
+      "label": "WHY COMPUTYNE",
+      "title": "Why choose Computyne for outsourced CV formatting?",
+      "intro": []
+    },
+    "technology": {
+      "label": "TECHNOLOGY",
+      "title": "Resume formatting and ATS workflow compatibility",
+      "intro": [
+        "Work with your existing recruitment document workflow"
+      ]
+    },
+    "engagement": {
+      "label": "COMMERCIAL & ONBOARDING",
+      "title": "Engagement models and pricing for resume formatting services",
+      "intro": [
+        "Resume formatting quotes depend on document volume, source quality, templates, required fields, review depth and turnaround. Agree batch, recurring or dedicated delivery, acceptance criteria and pilot eligibility before processing candidate data."
+      ]
+    },
+    "evidence": {
+      "label": "CASE STUDIES",
+      "title": "How two recruitment agencies prepared CVs for clients",
+      "intro": [
+        "A UK recruiter needed consistent branding across candidate profiles. An Australian agency needed a faster way to prepare CVs for several sectors."
+      ]
+    },
+    "related": {
+      "label": "RELATED SERVICES",
+      "title": "Extend your recruitment document operations",
+      "intro": [
+        "Connect complementary document and data workflows to your resume formatting engagement."
+      ]
+    },
+    "faq": {
+      "label": "FREQUENTLY ASKED QUESTIONS",
+      "title": "Resume and CV formatting services FAQs",
+      "intro": []
+    }
+  },
+  "overview": {
+    "paragraphs": [
+      "Recruiters receive CVs from job boards, email and applicant tracking systems (ATS). Each candidate organises dates, roles and qualifications differently, so even a shortlist for one vacancy can take hours to prepare.",
+      "We apply your template, put sections in the agreed order and standardise headings, dates and spacing. Reviewers compare the formatted CV with the original. They flag missing details and preserve the candidate’s employment history and qualifications.",
+      "Choose editable Word files, client-facing PDFs or structured fields for your ATS. Your recruiters decide which profiles to send and when to share them."
+    ],
+    "challengeHeading": "Where recruitment teams lose time",
+    "challenges": [
+      {
+        "title": "Inconsistent source documents",
+        "paragraphs": [
+          "Different layouts, scanned files and irregular employment dates require manual preparation before a profile can be reviewed."
+        ]
+      },
+      {
+        "title": "Client-specific submission rules",
+        "paragraphs": [
+          "Recruiters must switch between agency templates, client requirements and role-specific presentation conventions."
+        ]
+      },
+      {
+        "title": "Hiring peaks and urgent vacancies",
+        "paragraphs": [
+          "A surge in applications or a time-sensitive shortlist can create queues when document preparation competes with candidate engagement."
+        ]
+      },
+      {
+        "title": "Incomplete or difficult-to-parse information",
+        "paragraphs": [
+          "Complex layouts and missing fields can disrupt ATS ingestion and make relevant qualifications harder to find."
+        ]
+      }
+    ]
+  },
+  "solutions": [
+    {
+      "title": "ATS-Optimised Resume Formatting",
+      "description": "Prepare candidate documents using clear structures designed to support machine reading and recruiter review.",
+      "bullets": [
+        "Standard headings and predictable section order",
+        "Text-based, machine-readable layouts and compatible fonts",
+        "Role-relevant keywords drawn from verified source content",
+        "Document structure for ATS parsing and screening workflows"
+      ]
+    },
+    {
+      "title": "Professional & White-Label CV Formatting",
+      "description": "Present each candidate consistently under your recruitment brand, using your approved house style.",
+      "bullets": [
+        "Agency logos, headers, footers and brand styling",
+        "Consistent typography, spacing, alignment and page breaks",
+        "Clear presentation of achievements and relevant experience",
+        "Custom client layouts, template creation and editable output"
+      ]
+    },
+    {
+      "title": "Resume Data Capture",
+      "description": "Convert unstructured candidate documents into agreed fields and consistently organised profiles.",
+      "bullets": [
+        "Capture names, authorised contact fields and candidate identifiers",
+        "Organise work history, education and qualifications",
+        "Map skills and professional experience to approved fields",
+        "Validate captured data against source documents and flag gaps"
+      ]
+    },
+    {
+      "title": "Industry-Specific Resume Formatting",
+      "description": "Adapt the document to the sector, role and client brief without inventing candidate credentials.",
+      "bullets": [
+        "Sector-specific headings, terminology and layout conventions",
+        "Role-relevant skills and documented achievements",
+        "Approved summary rewriting and section restructuring",
+        "Tailored presentation for executive, technical and specialist roles"
+      ]
+    },
+    {
+      "title": "Bulk Resume Formatting for Enterprises",
+      "description": "Manage recurring queues, campaigns and large batches of candidate documents with repeatable rules.",
+      "bullets": [
+        "High-volume CV standardisation across recruitment desks",
+        "Batch intake, priority queues and agreed naming conventions",
+        "Consistent templates and review checkpoints across profiles",
+        "Capacity planning for seasonal demand and urgent submissions"
+      ]
+    },
+    {
+      "title": "Resume Parsing Services",
+      "description": "Extract and structure candidate information for agreed recruitment data workflows, with review of ambiguous fields.",
+      "bullets": [
+        "Tool-assisted extraction from Word, PDF and readable scans",
+        "Structure skills, employers, titles and employment dates",
+        "Map parsed fields to agreed ATS-ready output specifications",
+        "Review incomplete or uncertain fields before release"
+      ]
+    }
+  ],
+  "benefitGroups": [
+    {
+      "title": "Cost and operational efficiency",
+      "items": [
+        {
+          "title": "Control document processing costs",
+          "text": "Shift routine formatting from recruitment consultants to a scoped operational workflow, reducing the need to divert specialist resources."
+        },
+        {
+          "title": "Give recruiters time back",
+          "text": "Release time for sourcing, candidate calls, interviews and client relationships instead of repetitive document editing."
+        },
+        {
+          "title": "Accelerate submission preparation",
+          "text": "Standard templates and a managed queue help reduce manual preparation between candidate intake and client review."
+        }
+      ]
+    },
+    {
+      "title": "Growth, capacity and scalability",
+      "items": [
+        {
+          "title": "Absorb hiring-volume fluctuations",
+          "text": "Plan capacity for recruitment drives, new client accounts and peak workloads without building permanent formatting capacity for every surge."
+        },
+        {
+          "title": "Support time-sensitive placements",
+          "text": "Set priority handling and delivery windows around submission deadlines; confirm express capacity in advance."
+        },
+        {
+          "title": "Improve candidate presentation for shortlisting",
+          "text": "Make relevant experience and qualifications easier for hiring managers to compare, supporting informed shortlisting without promising interview or placement outcomes."
+        }
+      ]
+    },
+    {
+      "title": "Quality, governance and risk reduction",
+      "items": [
+        {
+          "title": "Protect agency brand consistency",
+          "text": "Apply the same approved layout, font and section rules across consultants, offices and client accounts."
+        },
+        {
+          "title": "Support ATS readability and accuracy",
+          "text": "Use structured headings and source-based checks to reduce avoidable transcription and layout errors; validate parsing with the receiving system."
+        },
+        {
+          "title": "Meet client-specific presentation requirements",
+          "text": "Tailor templates, section order, summaries and skill emphasis to agreed client and sector requirements."
+        },
+        {
+          "title": "Maintain candidate confidentiality",
+          "text": "Agree secure transfer, access permissions and confidentiality requirements before processing personal information."
+        }
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "title": "Recruitment and staffing agencies",
+      "text": "Recurring branded CVs for permanent, temporary and contract placements across multiple consultants and client accounts.",
+      "url": "/staffing-and-recruitment"
+    },
+    {
+      "title": "Executive search and leadership advisory",
+      "text": "Consistently presented senior profiles that retain career chronology, leadership responsibilities and documented achievements.",
+      "url": "/staffing-and-recruitment"
+    },
+    {
+      "title": "Property, real estate and construction recruitment",
+      "text": "Structured project histories, asset classes, professional qualifications and built-environment experience.",
+      "url": null
+    },
+    {
+      "title": "Finance, accounting and professional services recruiters",
+      "text": "Clear presentation of qualifications, employment progression, functional expertise and sector experience.",
+      "url": null
+    },
+    {
+      "title": "Technology, engineering and technical staffing",
+      "text": "Readable technical skills, tools, project responsibilities and certifications as supplied by candidates.",
+      "url": null
+    },
+    {
+      "title": "RPO and enterprise talent acquisition",
+      "text": "Repeatable processing of application batches and candidate profiles for internal hiring managers.",
+      "url": "/staffing-and-recruitment"
+    },
+    {
+      "title": "HR technology, job portals and talent platforms",
+      "text": "Structured capture and document preparation for candidate databases, searchable records and downstream workflows.",
+      "url": null
+    },
+    {
+      "title": "Multi-sector recruitment consultancies",
+      "text": "Template variations for distinct client accounts, disciplines and regional presentation requirements.",
+      "url": "/staffing-and-recruitment"
+    }
+  ],
+  "deliverables": {
+    "records": [
+      {
+        "title": "Branded formatting",
+        "paragraphs": [],
+        "terms": [
+          {
+            "label": "Typical inputs",
+            "value": "Original CV, agency template, approved brand rules"
+          },
+          {
+            "label": "Expected deliverables",
+            "value": "Formatted DOCX or PDF; approved sections and layout"
+          }
+        ]
+      },
+      {
+        "title": "ATS-friendly formatting",
+        "paragraphs": [],
+        "terms": [
+          {
+            "label": "Typical inputs",
+            "value": "Source CV, receiving-system requirements"
+          },
+          {
+            "label": "Expected deliverables",
+            "value": "Text-based document in agreed structure; sample parse review"
+          }
+        ]
+      },
+      {
+        "title": "Data capture / parsing",
+        "paragraphs": [],
+        "terms": [
+          {
+            "label": "Typical inputs",
+            "value": "CVs, field definitions, mapping rules"
+          },
+          {
+            "label": "Expected deliverables",
+            "value": "Structured XLSX/CSV or agreed record layout; exceptions"
+          }
+        ]
+      },
+      {
+        "title": "Scanned CV conversion",
+        "paragraphs": [],
+        "terms": [
+          {
+            "label": "Typical inputs",
+            "value": "Readable PDF/JPG and template"
+          },
+          {
+            "label": "Expected deliverables",
+            "value": "Editable Word document; uncertain text flagged"
+          }
+        ]
+      },
+      {
+        "title": "Bulk processing",
+        "paragraphs": [],
+        "terms": [
+          {
+            "label": "Typical inputs",
+            "value": "Batch list, priorities, template IDs"
+          },
+          {
+            "label": "Expected deliverables",
+            "value": "Named output files; delivery manifest and agreed status reporting"
+          }
+        ]
+      },
+      {
+        "title": "Optional content refinement",
+        "paragraphs": [],
+        "terms": [
+          {
+            "label": "Typical inputs",
+            "value": "Recruiter brief, verified CV, approved editing instructions"
+          },
+          {
+            "label": "Expected deliverables",
+            "value": "Reorganised or edited summary, with factual changes referred for approval"
+          }
+        ]
+      }
+    ],
+    "example": {
+      "title": "Example: formatting a scanned construction CV",
+      "text": "A construction recruitment team receives a scanned CV with several projects and inconsistent date formats. The agreed workflow converts readable text, retains project details and qualifications, applies the client’s template and flags an unclear employment date. The recruiter receives an editable document for approval before it is submitted."
+    },
+    "formats": {
+      "title": "Document and output formats",
+      "chips": [
+        "DOCX",
+        "PDF",
+        "Google Docs",
+        "XLSX / CSV"
+      ],
+      "text": "Word (DOCX), PDF and Google Docs are available according to the agreed workflow. For structured capture, specify the field layout, file format and destination before the pilot. Scanned documents may require additional review; unreadable content is not guessed."
+    }
+  },
+  "process": [
+    {
+      "title": "Define the submission standard",
+      "paragraphs": [
+        "Review sample resumes, existing templates, target roles, volume patterns and client rules. Agree output fields, authorised edits, turnaround expectations and acceptance criteria."
+      ]
+    },
+    {
+      "title": "Establish templates and run a pilot",
+      "paragraphs": [
+        "Create or adapt the approved template and test it against representative source files, including scans and complex CVs. Obtain recruiter sign-off on the sample and exception rules."
+      ]
+    },
+    {
+      "title": "Format and capture candidate details",
+      "paragraphs": [
+        "Process authorised documents in the agreed order. Apply templates, structure sections and capture relevant fields using suitable tools and manual review."
+      ]
+    },
+    {
+      "title": "Review and resolve exceptions",
+      "paragraphs": [
+        "Check the output against the original for names, dates, employers, skills and qualifications; review layout and record discrepancies. Refer unresolved facts to the authorised contact."
+      ]
+    },
+    {
+      "title": "Deliver and refine",
+      "paragraphs": [
+        "Return approved-format files through the agreed channel, report completion and exceptions where scoped, and update rules after authorised template changes."
+      ]
+    }
+  ],
+  "quality": [
+    {
+      "title": "Source-to-output verification",
+      "paragraphs": [
+        "Compare critical details with the original resume; do not add unverified achievements or qualifications."
+      ]
+    },
+    {
+      "title": "Template and layout review",
+      "paragraphs": [
+        "Check fonts, margins, section order, logos, page breaks and document readability."
+      ]
+    },
+    {
+      "title": "Field-level validation",
+      "paragraphs": [
+        "Review mapped fields, chronology and formatting rules; flag missing information instead of completing it by assumption."
+      ]
+    },
+    {
+      "title": "ATS sample testing",
+      "paragraphs": [
+        "Where access and scope permit, test representative outputs against the receiving parser and record mapping exceptions."
+      ]
+    },
+    {
+      "title": "Human quality review",
+      "paragraphs": [
+        "Use manual checks alongside formatting and extraction tools; agree sampling or full review based on document complexity."
+      ]
+    },
+    {
+      "title": "Exception and version control",
+      "paragraphs": [
+        "Agree escalation paths, template ownership, file naming, change approvals and release checks."
+      ]
+    }
+  ],
+  "measures": [
+    {
+      "title": "First-pass acceptance",
+      "paragraphs": [
+        "Percentage of reviewed CVs accepted without rework."
+      ]
+    },
+    {
+      "title": "Field accuracy",
+      "paragraphs": [
+        "Percentage of checked fields that match the original CV, with critical fields agreed in advance."
+      ]
+    },
+    {
+      "title": "On-time delivery",
+      "paragraphs": [
+        "Percentage of CVs due in a given period that arrive within the agreed window."
+      ]
+    },
+    {
+      "title": "Turnaround time",
+      "paragraphs": [
+        "Time from receipt of complete source material to delivery, with agreed pauses recorded separately."
+      ]
+    },
+    {
+      "title": "Exception rate",
+      "paragraphs": [
+        "Percentage of CVs with missing details or unresolved formatting questions."
+      ]
+    },
+    {
+      "title": "Throughput",
+      "paragraphs": [
+        "Number of CVs completed in a given period, grouped by complexity when needed."
+      ]
+    }
+  ],
+  "security": [
+    {
+      "title": "Confidentiality and controlled access",
+      "paragraphs": [
+        "We protect candidate contact details and employment histories through confidentiality agreements, controlled access and encrypted file transfers."
+      ]
+    },
+    {
+      "title": "Authorised processing environment",
+      "paragraphs": [
+        "Before processing begins, agree which fields may be handled, approved delivery environments, authorised users and the permitted purpose of the work."
+      ]
+    },
+    {
+      "title": "Retention, incident response and continuity",
+      "paragraphs": [
+        "Define retention and deletion arrangements, access logging, incident escalation, continuity measures and subcontractor restrictions as part of the engagement."
+      ]
+    },
+    {
+      "title": "Privacy and international transfers",
+      "paragraphs": [
+        "Where the UK GDPR, EU GDPR or other applicable privacy requirements apply, confirm the parties’ responsibilities, data processing terms and any required international transfer safeguards with your privacy team."
+      ]
+    },
+    {
+      "title": "Recruiter responsibilities",
+      "paragraphs": [
+        "The recruiter retains responsibility for candidate consent or other lawful basis, employment decisions, verification of qualifications and final submission."
+      ]
+    },
+    {
+      "title": "Formatting and screening boundaries",
+      "paragraphs": [
+        "Formatting is not background screening, assessment or independent confirmation of a candidate’s suitability."
+      ]
+    }
+  ],
+  "why": [
+    {
+      "title": "Recruitment project experience",
+      "paragraphs": [
+        "Our teams have prepared CVs for UK and Australian recruiters, applying agency templates to documents that arrive in different formats."
+      ]
+    },
+    {
+      "title": "Managed delivery rather than another editing tool",
+      "paragraphs": [
+        "Combine formatting specialists with processing tools and manual review so your team can delegate an operational task rather than manage every document itself."
+      ]
+    },
+    {
+      "title": "Template-led implementation",
+      "paragraphs": [
+        "Build the workflow around the recruiter’s approved layout, file naming, presentation and content rules."
+      ]
+    },
+    {
+      "title": "Multi-format handling",
+      "paragraphs": [
+        "Convert diverse source formats into editable or client-facing documents, reviewing difficult scans and complex layouts."
+      ]
+    },
+    {
+      "title": "Flexible workload planning",
+      "paragraphs": [
+        "Discuss dedicated, recurring or batch-based processing based on your volume, urgency and variation in candidate documents."
+      ]
+    },
+    {
+      "title": "Quality review with clear ownership",
+      "paragraphs": [
+        "Agree which fields and formatting criteria are checked and who approves exceptions, scope changes and release."
+      ]
+    }
+  ],
+  "technology": [
+    {
+      "title": "Document editing",
+      "paragraphs": [],
+      "terms": [
+        {
+          "label": "Relevant platforms / formats",
+          "value": "Microsoft Word, Google Docs, PDF"
+        },
+        {
+          "label": "Implementation considerations",
+          "value": "Agree templates, edit rights and rendering expectations."
+        }
+      ]
+    },
+    {
+      "title": "Batch tracking",
+      "paragraphs": [],
+      "terms": [
+        {
+          "label": "Relevant platforms / formats",
+          "value": "Microsoft Excel; XLSX/CSV"
+        },
+        {
+          "label": "Implementation considerations",
+          "value": "Define unique IDs, field types, statuses and file naming."
+        }
+      ]
+    },
+    {
+      "title": "Applicant tracking systems",
+      "paragraphs": [],
+      "terms": [
+        {
+          "label": "Relevant platforms / formats",
+          "value": "ATS or recruitment CRM selected by the customer"
+        },
+        {
+          "label": "Implementation considerations",
+          "value": "Agree export/import formats, parser behaviour and authorised access; direct integration requires separate assessment."
+        }
+      ]
+    },
+    {
+      "title": "Document capture",
+      "paragraphs": [],
+      "terms": [
+        {
+          "label": "Relevant platforms / formats",
+          "value": "PDF/JPG and readable scanned inputs"
+        },
+        {
+          "label": "Implementation considerations",
+          "value": "Assess scan quality; confirm extraction and manual review rules."
+        }
+      ]
+    },
+    {
+      "title": "File exchange",
+      "paragraphs": [],
+      "terms": [
+        {
+          "label": "Relevant platforms / formats",
+          "value": "Customer-approved secure transfer environment"
+        },
+        {
+          "label": "Implementation considerations",
+          "value": "Agree permissions, retention, delivery path and audit requirements."
+        }
+      ]
+    }
+  ],
+  "solutionsCta": {
+    "title": "Scope your CV formatting requirements",
+    "text": "Discuss your recruitment templates, candidate document formats, expected volumes and submission rules.",
+    "action": {
+      "label": "Discuss Your Requirements",
+      "intent": "consult"
+    }
+  },
+  "processCta": {
+    "title": "Test the formatting workflow with a sample",
+    "text": "Use representative, approved or anonymised CVs to agree template fit, source accuracy, exception handling and delivery expectations.",
+    "action": {
+      "label": "Start a Free Pilot",
+      "intent": "pilot"
+    }
+  },
+  "engagement": [
+    {
+      "kind": "Engagement model",
+      "title": "Fixed-scope batch",
+      "text": "Best suited to: Backlogs, migrations and campaigns. Commercial scope to agree: Document count, complexity, templates and acceptance.",
+      "action": {
+        "label": "Request a Quote",
+        "intent": "quote"
+      },
+      "note": ""
+    },
+    {
+      "kind": "Engagement model",
+      "title": "Recurring managed processing",
+      "text": "Best suited to: Daily or weekly incoming CVs. Commercial scope to agree: Forecast volumes, priority rules, turnaround windows and reporting.",
+      "action": {
+        "label": "Request a Quote",
+        "intent": "quote"
+      },
+      "note": ""
+    },
+    {
+      "kind": "Engagement model",
+      "title": "Dedicated processing team",
+      "text": "Best suited to: Sustained high volumes or multiple accounts. Commercial scope to agree: Capacity, coverage, supervision, escalation and change control.",
+      "action": {
+        "label": "Request a Quote",
+        "intent": "quote"
+      },
+      "note": ""
+    },
+    {
+      "kind": "Engagement model",
+      "title": "Pilot and phased scale-up",
+      "text": "Best suited to: New workflow or complex template requirements. Commercial scope to agree: Representative samples, success criteria, eligibility and scale-up plan.",
+      "action": {
+        "label": "Start a Free Pilot",
+        "intent": "pilot"
+      },
+      "note": ""
+    },
+    {
+      "kind": "Pricing guidance",
+      "title": "What determines the price?",
+      "text": "Document count, average length, source quality, number of templates, required fields, content editing, review depth, delivery windows and access requirements. A quotation can be prepared once these factors are understood.",
+      "action": null,
+      "note": "Pricing confirmed after scope review"
+    },
+    {
+      "kind": "Pilot and acceptance",
+      "title": "Start with a representative sample",
+      "text": "Include simple and complex documents, at least one template, any required ATS fields and your acceptance rules. Discuss free-pilot eligibility and the scope of work before sharing candidate data.",
+      "action": {
+        "label": "Start a Free Pilot",
+        "intent": "pilot"
+      },
+      "note": ""
+    }
+  ],
+  "cases": [
+    {
+      "href": "/case-studies/resume-formatting-services-staffing-recruitment",
+      "category": "UK RECRUITMENT",
+      "categoryLabel": "CASE STUDY",
+      "title": "UK staffing and recruitment company",
+      "text": "Computyne converted incoming documents to the agency’s template and checked each formatted CV against the original.",
+      "resultsLabel": "Project results",
+      "metrics": [
+        {
+          "value": "60%",
+          "label": "Faster turnaround"
+        },
+        {
+          "value": "99.5%",
+          "label": "Formatting accuracy"
+        }
+      ],
+      "linkLabel": "Read the UK recruitment formatting case study"
+    },
+    {
+      "href": "/case-studies/transforming-raw-resume-into-structure-resume",
+      "category": "AUSTRALIAN RECRUITMENT",
+      "categoryLabel": "CASE STUDY",
+      "title": "Australian multi-disciplinary recruitment company",
+      "text": "The team used Word templates and an Excel tracker to prepare candidate profiles for accounting, construction and financial services roles.",
+      "resultsLabel": "Project results",
+      "metrics": [
+        {
+          "value": "30 min",
+          "label": "Reported per-resume turnaround"
+        },
+        {
+          "value": "ATS-ready",
+          "label": "Consistent output"
+        }
+      ],
+      "linkLabel": "Read the Australian resume formatting case study"
+    }
+  ],
+  "related": [
+    {
+      "href": "/document-processing-services",
+      "title": "Document Processing",
+      "text": "Manage broader document conversion and processing requirements.",
+      "linkLabel": "Explore Document Processing"
+    },
+    {
+      "href": "/document-digitization-services",
+      "title": "Document Digitisation",
+      "text": "Convert scanned records into usable digital documents.",
+      "linkLabel": "Explore Document Digitisation"
+    },
+    {
+      "href": "/data-entry-services",
+      "title": "Data Entry",
+      "text": "Capture authorised information into structured records.",
+      "linkLabel": "Explore Data Entry"
+    },
+    {
+      "href": "/data-validation-services",
+      "title": "Data Validation",
+      "text": "Review data fields against agreed rules.",
+      "linkLabel": "Explore Data Validation"
+    },
+    {
+      "href": "/data-cleansing-services",
+      "title": "Data Cleansing",
+      "text": "Standardise and correct existing candidate database records where authorised.",
+      "linkLabel": "Explore Data Cleansing"
+    }
+  ]
+}

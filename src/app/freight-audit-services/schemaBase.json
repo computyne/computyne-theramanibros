@@ -1,0 +1,96 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "email": "info@computyne.com",
+      "telephone": "+1-402-513-7304"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/freight-audit-services#webpage",
+      "url": "https://www.computyne.com/freight-audit-services",
+      "name": "Outsourced Freight Audit Services for Better Cost Control",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/freight-audit-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/freight-audit-services#service",
+      "name": "Freight Audit Services",
+      "url": "https://www.computyne.com/freight-audit-services",
+      "serviceType": "Outsourced Freight Audit and Payment Support",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides outsourced freight audit services for shippers, freight forwarders, third-party logistics providers and transportation finance teams, covering carrier invoice validation, rate verification, discrepancy resolution and freight payment support. We combine automated checks with specialist human review to identify billing exceptions and prepare reliable records for your financial systems.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Our Freight Audit and Invoice Processing Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freight Invoice Auditing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freight Bill Data Entry and Processing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freight Rate Verification and Cost Validation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pre-Payment Freight Auditing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Post-Payment Freight Audit and Recovery Support"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freight Audit Discrepancy Resolution"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freight Audit and Payment Support"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freight Spend Analytics and Reporting"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

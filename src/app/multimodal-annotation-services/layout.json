@@ -1,0 +1,178 @@
+{
+  "slug": "multimodal-annotation-services",
+  "label": "Multimodal Annotation Services capabilities",
+  "breadcrumb": "Multimodal Annotation Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Visual grounding",
+      "OCR spans",
+      "JSONL"
+    ],
+    [
+      "Timecodes",
+      "transcripts",
+      "speaker turns"
+    ],
+    [
+      "Clip IDs",
+      "event intervals",
+      "audio timestamps"
+    ],
+    [
+      "LiDAR",
+      "camera calibration",
+      "coordinate transforms"
+    ],
+    [
+      "Entity IDs",
+      "relation schemas",
+      "event timestamps"
+    ]
+  ],
+  "outputs": [
+    "Annotation scope and task definition",
+    "Calibrated guidelines and class map",
+    "Pilot dataset and QA findings",
+    "Reviewed production batches",
+    "Dataset handover and quality report"
+  ],
+  "outputDetails": [
+    "Approved task boundaries, sample requirements, annotation units and source IDs, cross-modal relationships, time and spatial tolerances, grounding and uncertainty rules.",
+    "Versioned labeling instructions, example library, assigned access permissions and treatment of missing source modalities, mismatched timestamps, unresolved entities and unsupported associations.",
+    "Reviewed sample records, acceptance results, documented rule decisions and test export in paired JSONL records, timestamps, region IDs or task-specific sensor formats.",
+    "Aligned pairs, timestamped segments, relationship records and source references, with pending items and review decisions.",
+    "Batch totals, accepted and pending counts, agreed quality measures, class versions and export manifest; future scope for new modality pairs, revised grounding instructions and alignment corrections."
+  ],
+  "processCta": [
+    "Plan your multimodal annotation project",
+    "Share redacted paired examples, the source IDs and alignment metadata, target relationship schema, timing tolerances and required export. We can help assess the pilot, reviewer coverage and delivery options.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Annotation quality and review",
+    "Data security and governance"
+  ],
+  "qualityOutcomes": [
+    "Accepted labels, review decisions and unresolved exceptions.",
+    "Approved access, tool permissions and escalation."
+  ],
+  "ownership": [
+    "Agreed multimodal annotation production, calibration, review and reporting.",
+    "Data rights, ontology approval, model evaluation and deployment decisions."
+  ],
+  "qualityIntro": "Quality is defined by the intended task and acceptance rules. Agree pairing accuracy, timestamp tolerance, grounding agreement and reviewer acceptance and information-handling requirements before production; model performance remains a separate engineering responsibility.",
+  "faqTitle": "Multimodal Annotation Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "science",
+      "Annotation methods"
+    ],
+    [
+      "review",
+      "Quality and review"
+    ],
+    [
+      "lock",
+      "Data security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "multimodal_annotation_services_solution_view",
+    "multimodal_annotation_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing multimodal annotation",
+  "processTitle": "How we deliver multimodal annotation",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "multiann",
+    "title": "Cross-modal annotation studio",
+    "sources": [
+      [
+        "document",
+        "Image regions"
+      ],
+      [
+        "entry",
+        "Audio waveform"
+      ],
+      [
+        "science",
+        "Sensor records"
+      ]
+    ],
+    "stages": [
+      "Match sources",
+      "Link evidence",
+      "Review alignment"
+    ],
+    "output": "Aligned multimodal dataset",
+    "metrics": [
+      "Region IDs",
+      "Timecodes",
+      "Entity links"
+    ],
+    "overview": "Cross-modal alignment review",
+    "columns": [
+      "Pair",
+      "Evidence",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Image + caption",
+        "Region R-04",
+        "Checked"
+      ],
+      [
+        "Audio + transcript",
+        "00:12–00:15",
+        "Checked"
+      ],
+      [
+        "Camera + LiDAR",
+        "Timing offset",
+        "Review"
+      ]
+    ],
+    "note": "Unmatched source observations are flagged, not forced into pairs."
+  },
+  "whyIntro": "Outsourcing multimodal annotation is about more than increasing label volume. Computyne combines managed production, task-specific review and controlled handover so your team can focus on building and evaluating models.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "The value of a multimodal example depends on the links between its parts. A correct transcript or image label can still be wrong for the training task if it points to the wrong recording, region or event.",
+  "challengeImpact": [
+    "Misleading temporal supervision and expensive alignment corrections.",
+    "Weak spatial grounding and harder-to-evaluate model responses.",
+    "Repeated data joins, missing relationships and inconsistent training examples."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource multimodal annotation",
+    "items": [
+      "You need linked image-text, audio-text or sensor examples, not independent labels.",
+      "A model task depends on accurate timestamps or region-to-language references.",
+      "Multiple modalities need a common ontology and review process."
+    ],
+    "brief": "Share redacted paired examples, the source IDs and alignment metadata, target relationship schema, timing tolerances and required export."
+  },
+  "challengeTitle": "Cross-modal errors can undermine otherwise accurate labels"
+}

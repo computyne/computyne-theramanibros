@@ -1,0 +1,612 @@
+{
+  "hero": {
+    "title": "Outsourced Data Cleansing Services",
+    "tagline": "Fewer duplicates. Correct records. Reliable systems.",
+    "description": "Remove duplicate, outdated and inconsistent information from CRM, B2B, customer and product databases. Computyne combines rule-led correction, record matching and specialist review to deliver clean datasets, documented merge decisions and import-ready records that reduce avoidable rework across your business.",
+    "actions": [
+      "Get a Free Quote",
+      "Request a Free Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Correct the data defects that slow down your teams"
+    ],
+    "solutions": [
+      "Our solutions",
+      "CRM, customer and product data cleansing solutions"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data cleansing adds business value"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks with controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data cleansing engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Related services for cleaner, more reliable data"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data cleansing"
+    ]
+  },
+  "overview": [
+    "Data cleansing services identify and correct inaccurate, incomplete, obsolete or redundant records in business databases. Computyne supports organizations that need dependable CRM, product, customer and operational data without diverting their internal teams into repeated manual cleanup. We define what makes a record acceptable before changes are applied. The service is often used before a CRM migration, a campaign launch, product catalog consolidation or a reporting-system rollout. It helps teams remove known defects without throwing away valid information that is needed for business continuity.",
+    "Our work includes duplicate detection, survivor-record review, contact field verification, product attribute correction and format normalization. CRM relationships, existing record identifiers and required audit history are considered when resolving duplicate clusters. Data that cannot be confidently corrected is returned for review rather than silently altered. For example, two Salesforce contacts may refer to the same person but contain different recent activity or suppression information. We define matching and survivorship rules, review ambiguous candidates and preserve protected relationships before merging or proposing corrections.",
+    "Choose a scoped cleanup before a migration or campaign, or establish recurring cleansing cycles for a frequently updated database. We test the rules against a representative sample and supply a change or merge report alongside the cleaned output, helping your team understand what changed and why. A representative baseline and change report allow you to evaluate which defects were resolved, what still requires evidence and which values should be protected from further updates. Recurring cleansing can also support databases with frequent new records."
+  ],
+  "challenges": [
+    [
+      "Duplicate records distort the customer and product view",
+      "An account may appear under several names or emails, and the same product may be loaded under multiple supplier references. Simple exact matching misses many of these records, while unreviewed fuzzy matching can merge separate customers or products.",
+      "entry"
+    ],
+    [
+      "Incomplete and outdated information causes rework",
+      "Contact details, classifications, addresses and product attributes can become outdated or may never have been captured correctly. Staff spend time correcting fields during daily work, and stale records can continue to influence sales, service and procurement decisions.",
+      "review"
+    ],
+    [
+      "Cleanup projects can introduce new errors",
+      "Deleting invalid-looking values or automatically overwriting fields without agreed survivor rules can remove useful history and verified information. Inconsistent formats also create import failures when cleansed datasets are moved back into production systems.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "B2B Data Cleansing",
+      "short": "B2B Data Cleansing",
+      "key": "team",
+      "url": "/list-building-services",
+      "link": "Explore B2B Data Cleansing",
+      "description": "Remove stale, redundant and inconsistent business contact data.",
+      "example": "B2B database",
+      "output": "Clean contact and account file",
+      "review": "Check identity, format and suppression flags",
+      "bullets": [
+        "Identify duplicate contacts and company records for approved consolidation",
+        "Check email syntax, domains and available mailbox indicators",
+        "Verify and normalize phone formats by country",
+        "Normalize job titles and seniority classifications",
+        "Unify company names and review parent-subsidiary relationships",
+        "Check addresses against permitted authoritative postal references"
+      ],
+      "detail": "Profile business account and contact lists for duplicate entities, missing details and outdated fields. Prioritize corrections that affect account routing, segmentation and operational use, then preserve evidence and unresolved records."
+    },
+    {
+      "title": "CRM & Salesforce Data Cleansing",
+      "short": "CRM & Salesforce Data Cleansing",
+      "key": "entry",
+      "url": "",
+      "link": "Explore CRM & Salesforce Data Cleansing",
+      "description": "Repair relationships and field inconsistencies within CRM workflows.",
+      "example": "CRM export and object mapping",
+      "output": "CRM cleanup file and merge report",
+      "review": "Check object relationships and survivor fields",
+      "bullets": [
+        "Review duplicate Salesforce accounts, contacts, leads and opportunities",
+        "Identify duplicate companies and contacts in HubSpot",
+        "Normalize approved fields in Zoho, Pipedrive and Dynamics",
+        "Resolve lead, contact and account relationship inconsistencies",
+        "Check contact email and phone fields in the CRM",
+        "Map custom values to approved picklists and taxonomy"
+      ],
+      "detail": "Clean Salesforce or other approved CRM exports without losing account-contact relationships and protected activity or consent fields. Map corrected values to the target schema and prepare proposed merges or updates for review."
+    },
+    {
+      "title": "Product Data Cleansing",
+      "short": "Product Data Cleansing",
+      "key": "cart",
+      "url": "/ecommerce-catalog-management-services",
+      "link": "Explore Product Data Cleansing",
+      "description": "Resolve duplicate products and inconsistent supplier attributes.",
+      "example": "Supplier feeds and SKU data",
+      "output": "Clean product master",
+      "review": "Check product identity and units",
+      "bullets": [
+        "Identify duplicate SKUs and review product consolidation",
+        "Normalize units, color names and sizing conventions",
+        "Correct product title and description formats for channel requirements",
+        "Flag missing attributes and fill them from approved sources",
+        "Correct misclassified products against approved taxonomy",
+        "Validate GTIN, EAN and UPC structure and reconcile reference conflicts"
+      ],
+      "detail": "Detect duplicate SKUs, inconsistent attributes and invalid technical specifications in product master data. Define identifiers and category-specific acceptance rules so similar but distinct products are not combined."
+    },
+    {
+      "title": "E-commerce Data Cleansing",
+      "short": "E-commerce Data Cleansing",
+      "key": "cart",
+      "url": "/ecommerce-catalog-management-services",
+      "link": "Explore E-commerce Data Cleansing",
+      "description": "Reconcile commerce records across sales channels and operational systems.",
+      "example": "Store, marketplace and ERP exports",
+      "output": "Consistent commerce records",
+      "review": "Reconcile orders and stock identifiers",
+      "bullets": [
+        "Review duplicate customer accounts across order history",
+        "Normalize order and transaction fields for reporting",
+        "Check inventory records against agreed stock and location references",
+        "Standardize supplier and vendor fields for procurement",
+        "Reconcile records across storefronts, marketplaces and ERP"
+      ],
+      "detail": "Prepare cleaner product listings, categories, variants and storefront records for approved commerce channels. Review inconsistent descriptions, missing attributes and mapping errors against the product master and channel rules."
+    },
+    {
+      "title": "Customer Data Cleansing",
+      "short": "Customer Data Cleansing",
+      "key": "team",
+      "url": "",
+      "link": "Explore Customer Data Cleansing",
+      "description": "Maintain usable customer records within authorised purposes and retention rules.",
+      "example": "Customer records and suppression rules",
+      "output": "Reviewed customer data",
+      "review": "Check identity and retained permissions",
+      "bullets": [
+        "Identify duplicate customer records across systems",
+        "Correct inaccurate email, telephone and postal fields where verified",
+        "Normalize customer names and character encoding",
+        "Apply unsubscribe, bounce and opt-out suppression requirements",
+        "Follow agreed UK and EU privacy handling requirements where applicable",
+        "Flag deceased or inactive contacts for approved removal or archival"
+      ],
+      "detail": "Review customer records for duplicate candidates, incomplete contact fields and inconsistent addresses or formats. Retain permitted-use and suppression information and do not remove records solely because a field is unavailable."
+    },
+    {
+      "title": "Data Deduplication & Validation",
+      "short": "Data Deduplication & Validation",
+      "key": "review",
+      "url": "/data-validation-services",
+      "link": "Explore Data Deduplication & Validation",
+      "description": "Resolve redundant records and check the remaining data against rules.",
+      "example": "Duplicate clusters and quality rules",
+      "output": "Reviewed survivor records and audit log",
+      "review": "Check merges, exceptions and quality measures",
+      "bullets": [
+        "Use exact and fuzzy matching for high-volume duplicate review",
+        "Apply type, length, format and allowed-value checks",
+        "Compare matching records across approved sources",
+        "Create approved survivor records from duplicate groups",
+        "Report completeness, accuracy, consistency and freshness measures",
+        "Supply merge and resolution reporting after review"
+      ],
+      "detail": "Use approved exact and similarity-based rules to identify possible duplicate entities, then validate candidate matches before proposing merges. Preserve survivor identifiers and report ambiguous pairs."
+    },
+    {
+      "title": "Data Standardization & Formatting",
+      "short": "Data Standardization & Formatting",
+      "key": "entry",
+      "url": "/data-standarization-services",
+      "link": "Explore Data Standardization & Formatting",
+      "description": "Prevent import and reporting failures caused by conflicting formats.",
+      "example": "Mixed regional and system formats",
+      "output": "Normalized import file",
+      "review": "Verify conversion rules",
+      "bullets": [
+        "Normalize date and time representations across regions",
+        "Format phone fields using applicable country and E.164 conventions",
+        "Align address structure with approved postal requirements",
+        "Standardize text case and encoding without altering meaning",
+        "Reconcile currency, decimal and unit formats",
+        "Prepare output for approved CRM and ERP imports"
+      ],
+      "detail": "Normalize field formats and organize records to support reliable imports and analysis. Keep data types, leading zeros and required fields consistent with the approved target system."
+    }
+  ],
+  "support": [
+    "Have a specific data cleansing requirement?",
+    "Share an anonymized record sample, known quality issues, matching rules and system requirements. We can define a practical scope and delivery model.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Less avoidable rework",
+      [
+        [
+          "Fewer repeated corrections",
+          "Resolve common errors once using consistent approved rules."
+        ],
+        [
+          "Less manual reconciliation",
+          "Reduce time comparing inconsistent customer or product records."
+        ],
+        [
+          "More usable records",
+          "Give downstream teams cleaner data in usable formats."
+        ]
+      ]
+    ],
+    [
+      "More dependable outreach and reporting",
+      [
+        [
+          "Fewer unusable contact records",
+          "Use reviewed contact and account records in approved workflows."
+        ],
+        [
+          "Clearer customer views",
+          "Maintain valid relationships and protect relevant identifiers."
+        ],
+        [
+          "More reliable reporting",
+          "Improve the reliability of business counts and reports."
+        ]
+      ]
+    ],
+    [
+      "Lower cost of maintaining quality",
+      [
+        [
+          "Reduced internal workload",
+          "Choose a defined cleanup rather than maintaining specialist tools for occasional work."
+        ],
+        [
+          "Flexible volume support",
+          "Increase support for migration or backlog peaks."
+        ],
+        [
+          "Predictable scoped delivery",
+          "Establish a repeatable cleanup scope when new defects arise."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Rule-based cleansing and review",
+      "We profile defects, apply approved corrections and document merge decisions. Profile the defect types before cleaning rather than applying blanket removal rules. Approved correction and merge decisions can be reviewed and compared with the original export."
+    ],
+    [
+      "Contact and relationship checks",
+      "We review available evidence, normalize attributes and preserve valid relationships and suppression status. Preserve entity keys, verified fields and relationship information when correcting contacts or other records. Separate unverifiable values from confirmed defects to avoid unnecessary removal."
+    ],
+    [
+      "Flexible cleanup and recurring delivery",
+      "We scope record types and defects, run a sample and match capacity to the agreed workload. Assess the source dataset and test the most complex cases in a sample. Agree a one-time scope or maintenance cycle based on the defects that are causing the greatest operational burden."
+    ]
+  ],
+  "industries": [
+    [
+      "Technology & ITES",
+      "Clean duplicate CRM accounts, contacts and service reference records before migration or campaign use.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "E-commerce & Retail",
+      "Correct product attributes and customer records that affect listing filters and order processing.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance & Accounting",
+      "Reconcile supplier records and approved counterparty data to support dependable finance reports.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Real Estate",
+      "Clean property listing duplicates and incomplete address or entity records.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Standardize carrier and shipment references and resolve duplicate operational records.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Healthcare",
+      "Correct inconsistent administrative and provider data under authorized access rules.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Energy & Utilities",
+      "Resolve duplicate contractor, equipment and service-location records.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Telecommunications",
+      "Clean duplicate subscriber or service-reference records according to agreed permissions.",
+      "",
+      "telecom"
+    ]
+  ],
+  "process": [
+    [
+      "Profile the defects",
+      "Measure duplicate candidates, missing values and inconsistent formats.Measure duplicate candidates, missing values and inconsistent formats."
+    ],
+    [
+      "Approve cleansing rules",
+      "Define survivor fields, correction rules and protected values.Define survivor fields, correction rules and protected values."
+    ],
+    [
+      "Review a representative batch",
+      "Test matching and correction rules on sample records.Test matching and correction rules on sample records."
+    ],
+    [
+      "Clean and reconcile",
+      "Apply approved rules, preserve required keys and flag uncertain records.Apply approved rules, preserve required keys and flag uncertain records."
+    ],
+    [
+      "Deliver and measure",
+      "Compare results with the agreed baseline and deliver mapped updates.Compare results with the agreed baseline and deliver mapped updates."
+    ]
+  ],
+  "quality": [
+    [
+      "Review match rules",
+      "Agree exact and fuzzy matching thresholds and acceptable false-match risk. Test duplicate detection against known matches and separate entities to assess the risk of incorrect merges."
+    ],
+    [
+      "Inspect corrections",
+      "Review representative corrections, preserved identifiers and relationship integrity. Review changes to required fields, survivor records, relationships and protected values before releasing the cleaned output."
+    ],
+    [
+      "Document every exception",
+      "Retain unresolved values and approved merge decisions in a reviewable log. Distinguish supported corrections from ambiguous candidates and keep a change log for reconciliation."
+    ]
+  ],
+  "security": [
+    [
+      "Authorized access",
+      "Agree permitted sources, role-based access and the minimum information required for the assignment. Limit access to the specific CRM export, product dataset or authorized application needed for cleanup."
+    ],
+    [
+      "Controlled handling",
+      "Define approved storage, transfer, retention and deletion arrangements before sharing production records. Preserve approved reconciliation copies and protect customer and supplier data throughout transfer and review."
+    ],
+    [
+      "Client approval and escalation",
+      "Agree approval authority, handling of uncertain records and escalation of security or policy concerns. Client owners authorize merges, deletions, protected-field updates and final system imports."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model based on record count, duplicate complexity, target fields, source quality, CRM relationships and review requirements. Confirm commercial terms and acceptance criteria before work starts.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Clean a defined database export, backlog or migration dataset with agreed corrections and merge rules.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Review new or changed records on a schedule to address recurring defects.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Provide managed cleansing capacity across customer, product or supplier datasets.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Free pilot",
+      "Subject to eligibility",
+      "Assess duplicate patterns, protected fields and representative correction outcomes before wider processing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Request a Free Pilot"
+    ]
+  ],
+  "budgetExample": "Pricing depends on record count, duplicate complexity, target fields, source quality, CRM relationships and review requirements. Provide a sample and the required output format to receive a tailored quotation.",
+  "comparisonIntro": "Compare who owns the data cleansing workflow, tools and review. The best model depends on your data and business requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, quality review and reporting; your team approves scope and acceptance.",
+      "Large cleanup backlogs, migration preparation or recurring multi-system defects."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent stewardship and system changes requiring direct internal authority."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Repeatable deterministic corrections with internal staff available to review uncertain merges."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A small known dataset with a defined correction rulebook and internal review."
+    ]
+  ],
+  "caseIntro": "See how a consulting firm improved its Salesforce records and a telecoms team reconciled customer data across systems.",
+  "cases": [
+    [
+      "TELECOMMUNICATIONS · DATA QUALITY",
+      "Telecom data cleansing and record reconciliation",
+      "A telecommunications enterprise consolidated fragmented information through an AI-assisted cleansing framework.",
+      [
+        [
+          "7.5M+",
+          "Customer and account records validated"
+        ],
+        [
+          "850k+",
+          "Duplicate or obsolete entries removed"
+        ]
+      ],
+      "/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise",
+      "review"
+    ],
+    [
+      "CONSULTING · CRM DATA",
+      "Salesforce data cleansing and enrichment",
+      "A consulting firm improved customer and prospect records for account-based marketing.",
+      [
+        [
+          "100k+",
+          "Records reviewed"
+        ],
+        [
+          "52%",
+          "Reported conversion increase"
+        ]
+      ],
+      "/case-studies/salesforce-data-cleansing-enrichment",
+      "team"
+    ]
+  ],
+  "related": [
+    [
+      "Data Management Services",
+      "Coordinate cleansing, enrichment, validation, standardization and ongoing database maintenance around shared business rules and data ownership.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Data Hygiene Services",
+      "Maintain database quality after cleanup through new-record checks, refresh cycles, duplicate monitoring and exception review.",
+      "/data-hygiene-services",
+      "entry"
+    ],
+    [
+      "Data Enrichment Services",
+      "Add relevant firmographic and account attributes to existing records for stronger segmentation, qualification and CRM reporting.",
+      "/data-enrichment-services",
+      "entry"
+    ],
+    [
+      "Data Appending Services",
+      "Complete specific email, phone, address and company fields using approved matching rules and field-level evidence.",
+      "/data-appending-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are data cleansing services?",
+      "Data cleansing identifies duplicates, invalid values, obsolete records and inconsistent formats, then corrects or flags them using approved rules. Computyne delivers reviewed records and a log of relevant corrections. The scope may include CRM, product, supplier or customer data; each needs its own correction and acceptance rules."
+    ],
+    [
+      "Service scope",
+      "How do you handle records that look similar but may be different customers?",
+      "Agree which identifiers are strong enough to merge records. For example, a shared address alone may describe several customers. Keep uncertain matches separate and return the matching fields for review before changing the master record."
+    ],
+    [
+      "Service scope",
+      "Can you clean Salesforce or other CRM databases?",
+      "Yes, subject to approved access and object mapping. We can review accounts, contacts, leads and other agreed objects in an export or approved environment, preserving relationships and record IDs where required. Test an export or authorized workspace before writing changes back to production."
+    ],
+    [
+      "Methods & systems",
+      "How do you handle duplicate records?",
+      "We define exact and fuzzy match rules, review duplicate groups and agree survivor criteria. Uncertain matches are flagged for approval rather than merged without evidence. Define exact and similarity criteria, survivorship and protected relationships before approving merges."
+    ],
+    [
+      "Methods & systems",
+      "What is product data cleansing?",
+      "Product cleansing resolves duplicate SKUs, inconsistent units, missing attributes and taxonomy errors. It helps prepare a more consistent product master for PIM, ERP and commerce channels. Keep variants separate and validate product attributes against relevant supplier or master records."
+    ],
+    [
+      "Quality & controls",
+      "Can you remove invalid or outdated contacts?",
+      "We can identify contacts requiring correction, suppression or archival review based on approved evidence and policies. Removal is governed by your retention and approval requirements. An unavailable email or phone is not necessarily proof that an entire customer record should be deleted."
+    ],
+    [
+      "Quality & controls",
+      "Will you retain a record of changes?",
+      "Yes, the scope can include original identifiers, proposed corrections, merge decisions and unresolved exceptions, so your team can reconcile or approve updates before import. A change log makes approved corrections and unresolved exceptions easier to reconcile."
+    ],
+    [
+      "Delivery & maintenance",
+      "How frequently should a database be cleaned?",
+      "Frequency depends on incoming data, change rates and the impact of errors. A recurring program can focus on changed records rather than reprocessing the entire database each time. Set the frequency according to record turnover, import frequency and the consequences of stale information."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does data cleansing cost?",
+      "Pricing depends on data volumes, defect types, matching complexity, systems and required review. A representative sample supports a more realistic quotation. Dataset complexity, duplicate review effort, field rules and import requirements influence price."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample before outsourcing data cleansing?",
+      "Yes. Share an anonymized record sample, known quality issues, matching rules and system requirements. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. A sample should include known duplicates, ambiguous candidates and protected identifiers."
+    ],
+    [
+      "Quality & controls",
+      "How is our information protected during data cleansing?",
+      "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Use appropriate permissions for source and corrected exports and agree a retention and access-removal process."
+    ]
+  ],
+  "seo": {
+    "title": "Data Cleansing Services | Computyne",
+    "description": "Outsource data cleansing for B2B, CRM, customer and product databases. Computyne provides deduplication, field correction and documented quality checks.",
+    "canonical": "https://www.computyne.com/data-cleansing-services",
+    "alt": "Data Cleansing Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Duplicates and incomplete fields cause repeated checks, failed imports and manual fixes.",
+    "Outdated contacts and inconsistent customer records distort campaign and operational metrics.",
+    "Large backlogs and seasonal data changes overwhelm internal cleanup capacity."
+  ]
+}

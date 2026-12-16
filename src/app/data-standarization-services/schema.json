@@ -1,0 +1,218 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-standarization-services#webpage",
+      "url": "https://www.computyne.com/data-standarization-services",
+      "name": "Data Standardization Services | Computyne",
+      "description": "Standardize enterprise data with Computyne. Normalize formats, fields, units, taxonomies and master records for consistent CRM, ERP and analytics imports.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-standarization-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-standarization-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is data standardization?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data standardization converts inconsistent field formats and definitions into an agreed common structure. It helps business systems compare, import and report on records consistently. The output is a consistent representation of a field according to a documented specification, not necessarily evidence that its underlying value is correct."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is standardization different from cleansing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standardization focuses on format and definition consistency. Cleansing focuses on correcting errors, outdated values and duplicates. A project may combine both when inconsistent values interfere with matching. Cleansing resolves defects; standardization makes the remaining values comparable and compatible across systems. Both can be scoped together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you normalize different units of measure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when source units and conversion rules are known. We document the target unit and review representative conversions. Missing or ambiguous source units are flagged rather than inferred. Conversions require known source units and approved conversion rules. Ambiguous values should be preserved and flagged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is master data standardization?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It aligns attributes and definitions for key entities such as products, vendors and customers. The scope includes approved identifiers, naming conventions, controlled values and rules for resolving conflicts. Agree the entity identifier, reference values and data owner before reconciling different source records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you prepare data for ERP or CRM migration?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can map source records to an agreed target schema and deliver an import-ready file. Your system owner confirms required fields, valid values and final import acceptance. Test a representative import against mandatory fields, types, allowed values and record relationships."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will original values be preserved?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Source values and identifiers can be retained in a separate mapping or change log. The retention and rollback approach is agreed before transformations are applied. A change register or separate original-value column can support reconciliation and rollback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you align data to industry classifications?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to the required taxonomy and reference rights. We document classification versions and flag records that do not fit a clear category. Specify the relevant taxonomy, classification edition and mapping rules. Unclear categories require review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What determines standardization project cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on source diversity, number of fields, transformation complexity, data volume and target system requirements. A representative sample establishes mapping effort. Source formats, number of fields, target schemas, ambiguous mappings and validation effort affect scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample before outsourcing data standardization?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share source files, target schema, data dictionary and required classification conventions. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Include representative unusual formats and boundary cases rather than only clean examples."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is our information protected during data standardization?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Control access to the source files, mapping specifications and transformed exports throughout the engagement."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-standarization-services#service",
+      "name": "Data Standardization Services",
+      "url": "https://www.computyne.com/data-standarization-services",
+      "serviceType": "Data Standardization Services",
+      "description": "Standardize enterprise data with Computyne. Normalize formats, fields, units, taxonomies and master records for consistent CRM, ERP and analytics imports.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-standarization-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Standardization Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Format Standardization",
+              "description": "Normalize field formats so data can move between systems."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Normalization & Structuring",
+              "description": "Transform dissimilar source structures into a usable schema."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Master Data Standardization",
+              "description": "Define consistent master attributes across important entities."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Cleansing & Standardization",
+              "description": "Remove errors while applying consistent value conventions.",
+              "url": "https://www.computyne.com/data-cleansing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Matching & Deduplication",
+              "description": "Identify corresponding records and resolve duplicate groups safely."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Industry & Compliance-Based Standardization",
+              "description": "Map records to required industry conventions and agreed governance policies."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-standarization-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Standardization Services",
+          "item": "https://www.computyne.com/data-standarization-services"
+        }
+      ]
+    }
+  ]
+}

@@ -11,7 +11,7 @@ const MobileMenuItem = ({children, text, url, submenuClass}) => {
 
     return (
         <li className={`has-dropdown ${isOpen ? "dropdown-opened" : ""}`}>
-            <Link href={url ? url : "#"}>{text}</Link>
+            <Link href={url ? url : "/"}>{text}</Link>
             <ul
                 className={`sub-menu ${submenuClass ? submenuClass : ""}`}
                 style={{display: !isOpen ? "none" : ""}}

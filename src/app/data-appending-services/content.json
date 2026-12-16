@@ -1,0 +1,594 @@
+{
+  "hero": {
+    "title": "Data Appending Services for B2B & CRM Records",
+    "tagline": "Fill the gaps. Preserve valid information.",
+    "description": "Complete missing business and contact fields without starting your database again. Computyne matches existing records to permitted sources, appends available email, phone, postal address, company and other approved attributes, and supplies a clear match and validation status for each update.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Complete the records you already own"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Contact, firmographic and CRM data appending solutions"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data appending adds business value"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks with controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data appending engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Related services for complete business records"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data appending"
+    ]
+  },
+  "overview": [
+    "Data appending services fill specific missing fields in existing databases. Computyne helps businesses complete contact, company and approved audience attributes by matching the records to appropriate reference sources. The goal is to add useful information without creating duplicates or replacing valid fields with uncertain values. Unlike a new list purchase, the append starts with your own account or customer identifiers and the fields you need completed. This helps focus processing on usable additions rather than indiscriminately expanding your database.",
+    "Typical assignments include business email and phone append, postal address completion, role updates, firmographic attributes, permitted demographic segments and custom CRM fields. Each batch starts with record identifiers and a target schema. Matching logic, available evidence and source restrictions determine which fields can be supplied and which must remain unresolved. For example, an account record with a confirmed website may need an industry classification and business telephone, while an address list may need standardized postal fields. Each added value should be traceable to a supported match, with an explicit status if it cannot be confirmed.",
+    "We return structured updates with match and validation statuses, preserving original record keys for reconciliation. A pilot or representative sample allows your team to check coverage before scaling to a wider database. Contact eligibility, suppression and permitted-use requirements are agreed before any personal information is processed. Match rate, field coverage and the quality of appended values are different measures. We agree these definitions, non-overwrite rules and the required output columns before a production batch."
+  ],
+  "challenges": [
+    [
+      "Missing contact and company fields",
+      "An existing account may have no business email, telephone, address or industry classification. Staff must search external references manually, slowing qualification and leaving operational or marketing records unusable for their intended task.",
+      "entry"
+    ],
+    [
+      "Ambiguous matches and accidental overwrites",
+      "Similar organization names, shared domains and contacts who have changed roles can cause false matches. Appending an attribute without confirming the entity may overwrite a correct field or attach information to an unrelated account.",
+      "review"
+    ],
+    [
+      "Source access and permitted-use gaps",
+      "Available contact information varies by geography, source and data category. A number or email may be present without evidence that it can be used for a particular outreach purpose, and suppression or retention requirements may affect what can be processed.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "B2B Contact Data Appending",
+      "short": "B2B Contact Data Appending",
+      "key": "team",
+      "url": "",
+      "link": "Explore B2B Contact Data Appending",
+      "description": "Complete missing contact fields for identified business records.",
+      "example": "Existing business contacts",
+      "output": "Matched contact updates",
+      "review": "Review match confidence",
+      "bullets": [
+        "Append verified business email fields",
+        "Add available authorised direct and business phone numbers",
+        "Complete professional role and job title fields",
+        "Update related company and firmographic details"
+      ],
+      "detail": "Complete approved business-contact records using matching rules based on company, role and other suitable identifiers. Preserve account relationships and differentiate contact data from evidence of marketing eligibility."
+    },
+    {
+      "title": "Email Data Appending",
+      "short": "Email Data Appending",
+      "key": "mail",
+      "url": "",
+      "link": "Explore Email Data Appending",
+      "description": "Add email information to records with a permitted contact purpose.",
+      "example": "Records missing email",
+      "output": "Email append file",
+      "review": "Check identity, permission and validation status",
+      "bullets": [
+        "Use permitted email sources and agreed contact policies",
+        "Run available syntax, domain and deliverability checks",
+        "Flag risky or undeliverable results rather than treating them as valid",
+        "Prepare marketing-ready records subject to outreach permissions"
+      ],
+      "detail": "Research and append available business email attributes where an approved source and match can be established. Return a validation status rather than treating a syntactically correct email as proof that a mailbox is reachable."
+    },
+    {
+      "title": "Phone Number Data Appending",
+      "short": "Phone Number Data Appending",
+      "key": "message",
+      "url": "",
+      "link": "Explore Phone Number Data Appending",
+      "description": "Complete available phone fields for permitted business use.",
+      "example": "Records with missing phone fields",
+      "output": "Phone append file",
+      "review": "Check format, source and restrictions",
+      "bullets": [
+        "Append authorised mobile and landline details",
+        "Check relevant do-not-call and suppression requirements",
+        "Format available numbers for agreed countries and markets",
+        "Identify plausible contact routes while reporting unconfirmed values"
+      ],
+      "detail": "Match and complete telephone attributes within the required markets and number formats. Consider supplied suppression requirements and keep uncertain matches in a review queue."
+    },
+    {
+      "title": "Firmographic Data Appending",
+      "short": "Firmographic Data Appending",
+      "key": "brief",
+      "url": "",
+      "link": "Explore Firmographic Data Appending",
+      "description": "Add company characteristics to support segmentation and research.",
+      "example": "Company IDs or domains",
+      "output": "Company attribute updates",
+      "review": "Verify entity match",
+      "bullets": [
+        "Append industry classifications and applicable SIC codes",
+        "Add available company size and revenue bands",
+        "Complete geographic fields and available postal business addresses",
+        "Identify verified ownership and organization structure"
+      ],
+      "detail": "Fill company profiles with supported industry, size, location, ownership and structure information. Use consistent classifications and document where a source offers an estimate rather than a confirmed value."
+    },
+    {
+      "title": "Demographic Data Appending",
+      "short": "Demographic Data Appending",
+      "key": "science",
+      "url": "",
+      "link": "Explore Demographic Data Appending",
+      "description": "Support lawful audience analysis with appropriate demographic attributes.",
+      "example": "Permitted audience dataset",
+      "output": "Approved demographic segments",
+      "review": "Review data minimization and usage purpose",
+      "bullets": [
+        "Add permitted age-band and demographic indicators where appropriate",
+        "Apply authorised household income bands where available",
+        "Include approved education and lifestyle segments",
+        "Summarize regional demographic characteristics without unnecessary personal detail"
+      ],
+      "detail": "Append only authorized audience attributes needed for the approved business purpose. Define acceptable categories, data sources and privacy restrictions before collecting or processing any personal information."
+    },
+    {
+      "title": "CRM Data Appending",
+      "short": "CRM Data Appending",
+      "key": "entry",
+      "url": "",
+      "link": "Explore CRM Data Appending",
+      "description": "Update missing CRM values without disrupting existing relationships.",
+      "example": "CRM field map and record IDs",
+      "output": "Mapped CRM update file",
+      "review": "Check record keys and non-overwrite rules",
+      "bullets": [
+        "Complete agreed CRM contact fields",
+        "Add relevant account-level attributes",
+        "Identify duplicate and inconsistent matches before applying updates",
+        "Prepare consistent data for CRM reporting"
+      ],
+      "detail": "Complete missing fields in CRM accounts, leads and contacts without breaking their original identifiers. Return a mapped change file with proposed values and unresolved matches for review."
+    },
+    {
+      "title": "Custom Data Appending",
+      "short": "Custom Data Appending",
+      "key": "prompt",
+      "url": "",
+      "link": "Explore Custom Data Appending",
+      "description": "Build an append workflow around a specific record structure or purpose.",
+      "example": "Custom schema and source list",
+      "output": "Scoped append dataset",
+      "review": "Check matching rules and exception codes",
+      "bullets": [
+        "Define custom entity matching logic",
+        "Combine authorised attributes from multiple sources",
+        "Process enterprise batches against agreed capacity",
+        "Deliver files through agreed secure channels and acceptance checks"
+      ],
+      "detail": "Define a custom append workflow when source keys, data fields or industry rules do not fit a standard batch. Agree matching thresholds, source precedence, output format and review responsibilities before scaling."
+    }
+  ],
+  "support": [
+    "Have a specific data appending requirement?",
+    "Share sample records, missing field list, permitted data sources and intended use. We can define a practical scope and delivery model.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "More complete business records",
+      [
+        [
+          "Fewer empty fields",
+          "Complete the fields required for your chosen workflow."
+        ],
+        [
+          "More usable records",
+          "Make a larger share of existing records useful without creating new entities."
+        ],
+        [
+          "Reduced manual lookup",
+          "Reduce time spent searching for individual missing details."
+        ]
+      ]
+    ],
+    [
+      "Less risk of wrong updates",
+      [
+        [
+          "Fewer misassigned attributes",
+          "Avoid attaching attributes to similar but unrelated accounts."
+        ],
+        [
+          "Preserved record identity",
+          "Keep original CRM identifiers available for reconciliation."
+        ],
+        [
+          "Clear exception visibility",
+          "Give data owners clear statuses for unresolved matches."
+        ]
+      ]
+    ],
+    [
+      "Efficient database updates",
+      [
+        [
+          "Lower lookup effort",
+          "Move routine field completion into a defined outsourced workload."
+        ],
+        [
+          "Flexible capacity",
+          "Adjust batch scope as new gaps and record volumes arise."
+        ],
+        [
+          "Import-ready updates",
+          "Review mapped additions before importing them into existing systems."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Targeted field completion",
+      "We match existing records to approved sources and append supported values. Start by measuring the missing fields that actually prevent a record from being used. This concentrates research effort on relevant attributes rather than paying to collect unnecessary values."
+    ],
+    [
+      "Match-led processing",
+      "We define confidence and non-overwrite rules, and flag uncertain matches. Keep match confidence and the proposed change attached to each original record. Review competing candidates and preserve existing values unless the agreed update rule authorizes a replacement."
+    ],
+    [
+      "Batch and recurring append delivery",
+      "We scope attributes, process representative samples and scale approved workflows. A representative batch reveals available field coverage and difficult matching scenarios. That evidence supports a more realistic estimate of recurring effort and delivery scope."
+    ]
+  ],
+  "industries": [
+    [
+      "Technology & ITES",
+      "Complete company and contact fields for approved software account workflows.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "E-commerce & Retail",
+      "Add missing permitted customer or vendor fields for catalog and order operations.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance & Accounting",
+      "Complete authorized organization and counterparty reference attributes.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Real Estate",
+      "Fill business attributes for broker, property service and vendor databases.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Complete carrier and shipper account contact details for operational coordination.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Healthcare",
+      "Append approved healthcare organization and provider attributes for administration.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Energy & Utilities",
+      "Add contractor and supplier information to procurement records.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Marketing & Advertising",
+      "Complete permissioned campaign data with clear suppression and update rules.",
+      "",
+      "marketing"
+    ]
+  ],
+  "process": [
+    [
+      "Specify missing fields",
+      "Identify target attributes and approved purpose.Identify target attributes and approved purpose."
+    ],
+    [
+      "Assess matching keys",
+      "Check IDs, domains and source suitability.Check IDs, domains and source suitability."
+    ],
+    [
+      "Review sample",
+      "Evaluate coverage and uncertain matches.Evaluate coverage and uncertain matches."
+    ],
+    [
+      "Complete approved fields",
+      "Apply matching and validation rules to the agreed batch.Apply matching and validation rules to the agreed batch."
+    ],
+    [
+      "Reconcile updates",
+      "Preserve original keys and confirm import rules.Preserve original keys and confirm import rules."
+    ]
+  ],
+  "quality": [
+    [
+      "Check match confidence",
+      "Define which identifiers and evidence support a match. Test known matches and similar-name non-matches to identify ambiguous cases before a wider append."
+    ],
+    [
+      "Verify appended values",
+      "Review relevant fields and availability signals against approved sources. Check the specific target attribute rather than treating a matched entity as proof that every supplied field is correct."
+    ],
+    [
+      "Report unresolved records",
+      "Distinguish matched, ambiguous and unavailable values. Retain input identifiers and report match rate and field fill rate as separate measures."
+    ]
+  ],
+  "security": [
+    [
+      "Authorized access",
+      "Agree permitted sources, role-based access and the minimum information required for the assignment. Agree permitted markets, fields and suppression requirements before supplying personal or contact information."
+    ],
+    [
+      "Controlled handling",
+      "Define approved storage, transfer, retention and deletion arrangements before sharing production records. Protect input records, matching keys and appended fields during transfer and any approved retention period."
+    ],
+    [
+      "Client approval and escalation",
+      "Agree approval authority, handling of uncertain records and escalation of security or policy concerns. Review unresolved matches and proposed replacements before importing; your team controls outreach eligibility."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model based on record volume, identifier quality, required fields, source availability, geography and match rules. Confirm commercial terms and acceptance criteria before work starts.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete specific missing attributes in a defined customer, business or CRM export.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Refresh agreed missing or changed fields at a scheduled cadence without overwriting protected values.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Maintain capacity for repeated multi-market and multi-field append assignments.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Review match quality, fill rate, source evidence and proposed updates before wider processing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on record volume, identifier quality, required fields, source availability, geography and match rules. Provide a sample and the required output format to receive a tailored quotation.",
+  "comparisonIntro": "Compare who owns the data appending workflow, tools and review. The best model depends on your data and business requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, quality review and reporting; your team approves scope and acceptance.",
+      "Large or recurring append batches requiring match review and controlled updates."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Ongoing stewardship where internal teams own source access and update approval."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Reliable matching keys and repeatable field completion with internal monitoring."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A small, well-defined missing-field project with client review."
+    ]
+  ],
+  "caseIntro": "See how a consulting firm improved its Salesforce records and a telecoms team reconciled customer data across systems.",
+  "cases": [
+    [
+      "CONSULTING · CRM DATA",
+      "Salesforce data cleansing and enrichment",
+      "A consulting firm improved customer and prospect records for account-based marketing.",
+      [
+        [
+          "100k+",
+          "Records reviewed"
+        ],
+        [
+          "52%",
+          "Reported conversion increase"
+        ]
+      ],
+      "/case-studies/salesforce-data-cleansing-enrichment",
+      "team"
+    ],
+    [
+      "TELECOMMUNICATIONS · DATA QUALITY",
+      "Telecom data cleansing and record reconciliation",
+      "A telecommunications enterprise consolidated fragmented information through an AI-assisted cleansing framework.",
+      [
+        [
+          "7.5M+",
+          "Customer and account records validated"
+        ],
+        [
+          "850k+",
+          "Duplicate or obsolete entries removed"
+        ]
+      ],
+      "/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise",
+      "review"
+    ]
+  ],
+  "related": [
+    [
+      "Data Enrichment Services",
+      "Add relevant firmographic and account attributes to existing records for stronger segmentation, qualification and CRM reporting.",
+      "/data-enrichment-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check required fields, source evidence and accepted formats; separate supported data from records that need correction or review.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "Data Management Services",
+      "Coordinate cleansing, enrichment, validation, standardization and ongoing database maintenance around shared business rules and data ownership.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Data Cleansing Services",
+      "Resolve duplicate candidates, inaccurate fields and inconsistent values using documented correction and survivorship rules.",
+      "/data-cleansing-services",
+      "review"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are data appending services?",
+      "Data appending adds missing attributes to existing records by matching them to appropriate sources. Fields may include company size, industry, contact details and other approved attributes depending on the brief. The result is a proposed update to an existing record, not a newly purchased list."
+    ],
+    [
+      "Service scope",
+      "How does email appending work?",
+      "We match records using agreed identifiers, check available email evidence and return the supported address and validation status. Source permission and applicable outreach restrictions must be confirmed separately. Domain and mailbox checks are separate from opt-in, and no validation method guarantees delivery."
+    ],
+    [
+      "Methods & systems",
+      "Can you append phone numbers internationally?",
+      "We can scope phone append by market and permitted source availability. Number formats and relevant suppression requirements are checked, with unconfirmed values marked for review. Coverage depends on market-specific sources, not simply on whether a number format exists."
+    ],
+    [
+      "Methods & systems",
+      "What is a match rate?",
+      "Match rate describes the share of input records linked to a supported source record under defined criteria. It differs from field fill rate and does not establish that outreach is lawful or that a contact will respond. Use the same input population and matching criteria when comparing vendors or sample outcomes."
+    ],
+    [
+      "Quality & controls",
+      "Do you append information to consumer records?",
+      "Only where a legitimate purpose, suitable sources, permitted data categories and privacy requirements have been established. Sensitive or unnecessary attributes should be excluded from the scope. Agree lawful processing requirements and exclude unnecessary sensitive information."
+    ],
+    [
+      "Quality & controls",
+      "Can you append data without overwriting existing records?",
+      "Yes. Define the target fields and update policy before processing. We can return proposed additions and corrections in a separate file linked to the original record identifiers. A separate delta file makes it possible to approve changes or reject individual proposed additions."
+    ],
+    [
+      "Delivery & maintenance",
+      "How are opt-outs and suppression lists handled?",
+      "Agree the applicable restrictions and supply relevant suppression or consent evidence before processing. Appended contact details do not constitute permission to send marketing messages or make calls. Your organization remains responsible for outreach permissions and applicable suppression requirements."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does data appending cost?",
+      "The quotation depends on the attributes, countries, number of records, source permissions and matching difficulty. A representative sample can establish realistic coverage before production. Include record count, target fields, markets, matching identifiers and expected refresh cycle in your brief."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample before outsourcing data appending?",
+      "Yes. Share sample records, missing field list, permitted data sources and intended use. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Review both confirmed matches and unresolved cases before scaling."
+    ],
+    [
+      "Quality & controls",
+      "How is our information protected during data appending?",
+      "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Document the permitted use, sources and retention period for appended attributes."
+    ]
+  ],
+  "seo": {
+    "title": "Data Appending Services | Computyne",
+    "description": "Complete missing CRM and B2B fields with Computyne data appending services. Email, phone, address and company attributes with match checks.",
+    "canonical": "https://www.computyne.com/data-appending-services",
+    "alt": "Data Appending Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Missing contact or account fields prevent teams from using records effectively.",
+    "Weak identity matching can attach details to the wrong entity.",
+    "Internal teams struggle to complete large batches of missing fields."
+  ]
+}

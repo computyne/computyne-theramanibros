@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-virtual-assistants#service",
+      "name": "Dedicated Virtual Assistants",
+      "serviceType": "Managed virtual assistant staffing",
+      "url": "https://www.computyne.com/hire-virtual-assistants",
+      "description": "Computyne helps businesses hire dedicated virtual assistants from India to manage administrative tasks, eCommerce operations, web research, customer support, social media, bookkeeping and real estate workflows. Our managed virtual assistants work within your agreed processes and systems, helping reduce operational workloads and free your team for higher-value activities.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.computyne.com/hire-virtual-assistants#offer-catalog"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.computyne.com/hire-virtual-assistants#offer-catalog",
+      "name": "Virtual assistant engagement models",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hourly / flexible"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Part-time (20 hrs/week)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Full-time (40 hrs/week)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Team VA package"
+          }
+        }
+      ]
+    }
+  ]
+}

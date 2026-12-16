@@ -1,0 +1,109 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ai-agents-workflow-automation#service",
+      "name": "AI Agents and Workflow Automation Services",
+      "serviceType": "Custom AI agents and workflow automation",
+      "url": "https://www.computyne.com/ai-agents-workflow-automation",
+      "description": "Computyne provides AI agents and workflow automation services for enterprises seeking to reduce repetitive work, connect business systems and improve operational efficiency through custom AI agents, intelligent process automation and MCP integrations. We design workflows around your business rules, with human oversight, testing and monitoring to support reliable deployment.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.computyne.com/ai-agents-workflow-automation#offer-catalog"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.computyne.com/ai-agents-workflow-automation#offer-catalog",
+      "name": "Custom agent development and workflow automation",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Custom AI Agent Development",
+            "description": "Build task-specific agents around your data, business rules and approved system access. Select the level of autonomy that the workflow actually needs.",
+            "provider": {
+              "@id": "https://www.computyne.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "n8n and Make Workflow Automation",
+            "description": "Connect existing applications through repeatable workflows, adding AI only where it improves the task.",
+            "provider": {
+              "@id": "https://www.computyne.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "MCP Server Development and Integration",
+            "description": "Expose approved resources and actions through the Model Context Protocol, with explicit permission boundaries.",
+            "provider": {
+              "@id": "https://www.computyne.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Agentic RAG Systems",
+            "description": "Give AI applications access to relevant approved organisational knowledge through retrieval-augmented generation (RAG).",
+            "provider": {
+              "@id": "https://www.computyne.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Multi-Agent Orchestration Systems",
+            "description": "Coordinate specialised agents when a single agent or conventional workflow is not sufficient.",
+            "provider": {
+              "@id": "https://www.computyne.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Intelligent Process Automation (IPA)",
+            "description": "Combine rules-based processing, AI interpretation and robotic process automation (RPA) where legacy software limits direct integrations.",
+            "provider": {
+              "@id": "https://www.computyne.com/#organization"
+            }
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI Workflow Automation by Business Function",
+            "description": "Select well-defined use cases from recurring business activities, then agree operational boundaries and measurable acceptance criteria.",
+            "provider": {
+              "@id": "https://www.computyne.com/#organization"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

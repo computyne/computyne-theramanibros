@@ -1,0 +1,181 @@
+{
+  "slug": "web-scraping-services",
+  "label": "Scraping capabilities",
+  "breadcrumb": "Web Scraping Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "HTML parsing",
+      "APIs",
+      "CSV"
+    ],
+    [
+      "Product feeds",
+      "CSV",
+      "JSON"
+    ],
+    [
+      "Product matching",
+      "scheduled feeds",
+      "BI"
+    ],
+    [
+      "Licensed feeds",
+      "APIs",
+      "CSV"
+    ],
+    [
+      "Job feeds",
+      "classification",
+      "JSON"
+    ],
+    [
+      "Filings",
+      "licensed market feeds",
+      "Excel"
+    ],
+    [
+      "Approved APIs",
+      "text analysis",
+      "CSV"
+    ],
+    [
+      "Custom parsers",
+      "APIs",
+      "JSON"
+    ],
+    [
+      "Crawlers",
+      "job scheduling",
+      "monitoring"
+    ]
+  ],
+  "outputs": [
+    "Collection scope",
+    "Extraction design",
+    "Sample feed",
+    "Checked web dataset",
+    "Managed delivery"
+  ],
+  "outputDetails": [
+    "Approved source list and acceptance criteria.",
+    "Schema, access plan and failure-handling rules.",
+    "Reviewed records and collection limitations.",
+    "Run status, field checks and exception report.",
+    "Data export, observation dates and maintenance plan."
+  ],
+  "processCta": [
+    "Review your web scraping requirements",
+    "Share approved URLs or feeds, target fields, record volumes and refresh schedule. We will help scope the deliverables.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Scheduled data feed with agreed review checks.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Source permissions, business rules and final acceptance."
+  ],
+  "qualityIntro": "Define acceptance, permitted access and responsibilities before processing. We flag uncertainty and review issues against agreed criteria rather than silently filling gaps.",
+  "faqTitle": "Web Scraping Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Scope & deliverables"
+    ],
+    [
+      "research",
+      "Sources & methods"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Access & permissions"
+    ],
+    [
+      "clock",
+      "Pricing & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "web_scraping_services_solution_view",
+    "web_scraping_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing web scraping",
+  "processTitle": "From approved sources to maintained data feeds",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Managed web collection monitor",
+    "kind": "web",
+    "sources": [
+      [
+        "cart",
+        "Retail pages"
+      ],
+      [
+        "house",
+        "Property feeds"
+      ],
+      [
+        "brief",
+        "Job listings"
+      ]
+    ],
+    "stages": [
+      "Check access",
+      "Extract & map",
+      "Monitor changes"
+    ],
+    "output": "Scheduled data feed",
+    "metrics": [
+      "Observation date",
+      "Run coverage",
+      "Schema checks"
+    ],
+    "overview": "Scheduled price observation",
+    "columns": [
+      "Product",
+      "Observed offer",
+      "Status"
+    ],
+    "rows": [
+      [
+        "SKU A-104",
+        "$49.00",
+        "Matched"
+      ],
+      [
+        "SKU B-208",
+        "$72.00",
+        "Matched"
+      ],
+      [
+        "SKU C-302",
+        "Unavailable",
+        "Review"
+      ]
+    ],
+    "note": "Unreachable sources are reported separately from price changes."
+  },
+  "whyIntro": "Outsourcing web scraping reduces the effort of maintaining data collection pipelines while providing repeatable, structured observations. Computyne scopes authorised sources, field mappings, monitoring and delivery around the information your business needs.",
+  "benefitIcons": [
+    "prompt",
+    "review",
+    "handover"
+  ]
+}

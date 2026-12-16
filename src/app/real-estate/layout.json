@@ -1,0 +1,201 @@
+{
+  "slug": "real-estate",
+  "label": "Real Estate solutions",
+  "breadcrumb": "Real Estate",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Property databases",
+      "spreadsheets",
+      "CRM"
+    ],
+    [
+      "Excel",
+      "CSV",
+      "property management systems"
+    ],
+    [
+      "OCR",
+      "PDF",
+      "document repositories"
+    ],
+    [
+      "Public records",
+      "licensed property feeds",
+      "GIS references"
+    ],
+    [
+      "Appraisal templates",
+      "Excel",
+      "comparable databases"
+    ],
+    [
+      "MLS where licensed",
+      "listing portals",
+      "CRM"
+    ]
+  ],
+  "outputs": [
+    "Property data specification",
+    "Field mapping and access plan",
+    "Reviewed sample and issue register",
+    "Updated property dataset and exceptions",
+    "Portfolio-ready records and review summary"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your real estate requirements",
+    "Share the property markets, sample records, licensed sources, mandatory fields and target application before requesting a quote.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For real estate operations, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "Real Estate outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "real_estate_solution_view",
+    "real_estate_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing real estate operations",
+  "processTitle": "How we deliver managed support for real estate operations",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "Property portfolio control centre",
+    "kind": "property",
+    "sources": [
+      [
+        "house",
+        "Property records"
+      ],
+      [
+        "document",
+        "Lease & appraisal files"
+      ],
+      [
+        "research",
+        "Market observations"
+      ]
+    ],
+    "stages": [
+      "Match assets",
+      "Review attributes",
+      "Track changes"
+    ],
+    "output": "Portfolio-ready property information",
+    "metrics": [
+      "Source references",
+      "Record identity",
+      "Approved updates"
+    ],
+    "overview": "Property record review",
+    "columns": [
+      "Property field",
+      "Evidence",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Property ID",
+        "Address + unit",
+        "Checked"
+      ],
+      [
+        "Floor area",
+        "Approved plan",
+        "Checked"
+      ],
+      [
+        "Lease expiry",
+        "Date conflict",
+        "Review"
+      ]
+    ],
+    "note": "Conflicting dates require authorized review."
+  },
+  "whyIntro": "The value of outsourcing real estate operations is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "A single inconsistent property identifier can disconnect a listing, an appraisal and a transaction record. Reliable real estate back-office support begins by understanding how these errors affect business operations, rather than treating every task as simple data entry.",
+  "challengeImpact": [
+    "Incorrect matches, duplicated records and slower transaction preparation.",
+    "Delayed publishing, outdated listings and repeated administrative work.",
+    "Less dependable analysis and unnecessary risk at the transaction stage."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "You manage listings across multiple portals",
+      "Your acquisition team needs consistent comparable property records",
+      "Lease and appraisal files are difficult to locate or reconcile"
+    ],
+    "brief": "Share the property markets, sample records, licensed sources, mandatory fields and target application before requesting a quote."
+  },
+  "challengeTitle": "Operational challenges in real estate operations",
+  "coverageIntro": "Our workflows are designed around the data needs of residential and commercial property businesses, from day-to-day operations to research and transaction preparation.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/real-estate-desktop.webp",
+      "width": 1600,
+      "height": 760
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/real-estate-medium.webp",
+      "width": 1000,
+      "height": 475
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/real-estate-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/logistics-data-entry-services#webpage",
+      "url": "https://www.computyne.com/logistics-data-entry-services",
+      "name": "Logistics Data Entry Services | Computyne",
+      "description": "Outsource logistics data entry to Computyne for orders, inventory, shipment tracking and freight documentation. TMS, WMS and ERP-ready records.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/logistics-data-entry-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/logistics-data-entry-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is logistics data entry outsourcing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Logistics data entry outsourcing captures and maintains order, inventory, shipment and freight documentation in agreed digital systems. Computyne manages the administrative processing, field validation and exception reporting so transport, warehouse and finance teams can use structured records for their own operational decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which logistics documents can you process?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We support customer purchase orders, inventory and stock records, shipment instructions, bills of lading, freight invoices, tracking records and proof of delivery. The specific fields and source documents are agreed during scoping. Unavailable evidence or unclear fields remain flagged."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with a TMS, WMS or ERP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to the platform, authorized access and agreed workflow. We can prepare mapped files or support approved system entry. During a sample we review shipment identifiers, stock locations, status codes and destination fields to identify potential integration or mapping issues."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage shipment tracking updates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We capture available events from approved carrier sources, preserving the reference, event date and observation time. Missing or conflicting milestones are reported separately. The frequency and completeness of updates depend on the source feeds and agreed processing cadence; we do not infer unconfirmed deliveries."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you check inventory data accuracy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We compare authorized stock records, SKU identifiers, locations, unit-of-measure fields and supplied counts using agreed reconciliation rules. Differences are documented for the inventory owner. We do not independently approve stock adjustments or assume physical inventory values are correct without the relevant evidence."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can logistics data entry support freight billing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can capture shipment references, BOL fields, proof of delivery and freight invoice details for reconciliation. Matching those records helps finance teams identify missing evidence or discrepancies. Freight audit, approval of rates and payment authorization are separately scoped responsibilities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you handle daily shipment batches and seasonal peaks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can scope recurring delivery and additional batch capacity based on record volume, document complexity and operating windows. A sample and expected volume forecast help establish achievable turnaround. Exceptions and changes in carrier formats are tracked so the workflow can be adjusted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do we receive after each processing batch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The agreed output may be an updated TMS, WMS or ERP record, a structured file or a reconciliation register. Reports can distinguish completed, rejected and unresolved records and include relevant source references. This supports follow-up by dispatch, inventory and finance owners."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is logistics data entry priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on order and shipment volumes, number of source formats, matching requirements, system access and processing schedules. We review a representative sample and propose a project or recurring engagement aligned with the required scope. No universal per-shipment rate applies to every workflow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is responsible for freight and regulatory approvals?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne supports administrative processing and checks using approved instructions. The carrier, shipper, broker or designated client owner remains responsible for freight release, regulated declarations, rate approvals and final decisions. Define escalation paths for uncertain values and documentation gaps before production."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/logistics-data-entry-services#service",
+      "name": "Logistics Data Entry Services",
+      "url": "https://www.computyne.com/logistics-data-entry-services",
+      "serviceType": "Logistics Data Entry Services",
+      "description": "Keep order, stock, shipment and freight records moving across your logistics systems. Computyne supports carriers, 3PLs, manufacturers and retailers with managed logistics data entry, shipment milestone updates and freight document capture. Reduce routine administration and provide operations and finance teams with structured, quality-checked records and visible exceptions.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/logistics-data-entry-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/logistics-data-entry-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions Services",
+          "item": "https://www.computyne.com/data-solutions-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Logistics Data Entry Services",
+          "item": "https://www.computyne.com/logistics-data-entry-services"
+        }
+      ]
+    }
+  ]
+}

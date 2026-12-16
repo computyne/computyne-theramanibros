@@ -1,0 +1,105 @@
+{
+  "widths": [
+    {
+      "width": 320,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 360,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 390,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 480,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 520,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 768,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 820,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 1000,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 1024,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 1280,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 1440,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 1920,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    },
+    {
+      "width": 2560,
+      "overflow": 0,
+      "gutterDelta": 0,
+      "solutions": true
+    }
+  ],
+  "errors": [],
+  "cta_and_details": "passed",
+  "source_content_counts": {
+    "services": 8,
+    "service_bullets": 41,
+    "benefits": 10,
+    "linked_industries": 8,
+    "additional_use_cases": 2,
+    "delivery_pairs": 4,
+    "workflow_steps": 5,
+    "quality_controls": 4,
+    "platform_categories": 6,
+    "commercial_models": 4,
+    "comparison_factors": 7,
+    "related_project_summaries": 1,
+    "FAQs": 12,
+    "related_services": 5
+  },
+  "metadata_schema_faq_parity": "passed",
+  "source_jsx_transpilation": "passed",
+  "css_top_level_parse": "passed",
+  "source_static_css_class_references": "passed",
+  "limitations": "Preview uses local stand-ins for shared Next.js components; production build, deployed route availability and live forms not tested."
+}

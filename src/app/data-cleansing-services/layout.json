@@ -1,0 +1,192 @@
+{
+  "slug": "data-cleansing-services",
+  "label": "Data Cleansing capabilities",
+  "breadcrumb": "Data Cleansing Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CRM",
+      "email validation",
+      "postal references"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "Zoho",
+      "Pipedrive",
+      "Dynamics 365"
+    ],
+    [
+      "PIM",
+      "GTIN",
+      "ERP"
+    ],
+    [
+      "Shopify",
+      "Amazon",
+      "eBay",
+      "ERP"
+    ],
+    [
+      "CRM",
+      "suppression lists",
+      "postal references"
+    ],
+    [
+      "SQL",
+      "matching rules",
+      "validation checks"
+    ],
+    [
+      "E.164",
+      "CRM",
+      "ERP",
+      "CSV"
+    ]
+  ],
+  "outputs": [
+    "Data quality baseline",
+    "Cleansing rulebook",
+    "Reviewed sample and merge log",
+    "Cleaned data and exception register",
+    "Import-ready records and QA report"
+  ],
+  "outputDetails": [
+    "Baseline counts by defect type, duplicate candidates and fields requiring review.",
+    "Approved rules covering protected values, matching thresholds, correction and survivorship.",
+    "Representative cleaned records with proposed merges and ambiguous candidates for review.",
+    "Corrected dataset, change history, retained original keys and unresolved exceptions.",
+    "Target-system import file, before-and-after quality summary and recommendations for recurring upkeep."
+  ],
+  "processCta": [
+    "Discuss your data cleansing requirements",
+    "Share an anonymized record sample, known quality issues, matching rules and system requirements. We will help define scope and expected outputs.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Cleaned business records with documented review status.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Permitted sources, business rules, access and final approval."
+  ],
+  "qualityIntro": "Agree acceptance criteria and information-handling rules before processing. We separate supported results from issues requiring review.",
+  "faqTitle": "Data Cleansing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Duplicate detection"
+    ],
+    [
+      "research",
+      "CRM relationships"
+    ],
+    [
+      "review",
+      "Field corrections"
+    ],
+    [
+      "lock",
+      "Merge approvals"
+    ],
+    [
+      "clock",
+      "Cleanup scope"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_cleansing_services_solution_view",
+    "data_cleansing_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data cleansing",
+  "processTitle": "How we deliver data cleansing",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Data cleansing workbench",
+    "kind": "cleanse",
+    "sources": [
+      [
+        "review",
+        "CRM exports"
+      ],
+      [
+        "document",
+        "Product feeds"
+      ],
+      [
+        "review",
+        "Quality rules"
+      ]
+    ],
+    "stages": [
+      "Profile defects",
+      "Resolve matches",
+      "Review changes"
+    ],
+    "output": "Cleaned business records",
+    "metrics": [
+      "Defined rules",
+      "Exception reporting",
+      "Client approval"
+    ],
+    "overview": "Duplicate and correction register",
+    "columns": [
+      "Record",
+      "Action",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Contact C-101",
+        "Format corrected",
+        "Checked"
+      ],
+      [
+        "Account A-202",
+        "Merge approved",
+        "Checked"
+      ],
+      [
+        "SKU P-305",
+        "Possible duplicate",
+        "Review"
+      ]
+    ],
+    "note": "Uncertain duplicate groups are not merged automatically."
+  },
+  "whyIntro": "Outsourcing data cleansing gives your organization dedicated operational capacity with clear review responsibilities. Here is how Computyne addresses your challenges and what your business gains.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Dirty data creates work for every team that relies on it. Before launching a CRM campaign, migrating a platform or generating operational reports, businesses need to know which records are duplicated, inaccurate, incomplete or no longer usable.",
+  "challengeImpact": [
+    "Repeated activity, misleading counts and broken record relationships.",
+    "Lower workflow reliability and higher maintenance costs.",
+    "Risk of data loss, failed updates and difficult reconciliation."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data cleansing",
+    "items": [
+      "Duplicate accounts or SKUs are affecting reports and workflows.",
+      "A CRM or ERP migration requires reviewed, import-ready records.",
+      "Your team needs to resolve a backlog of incomplete or stale fields."
+    ],
+    "brief": "Share an anonymized export, known defects and protected-field rules."
+  },
+  "challengeTitle": "How dirty data creates avoidable costs and rework"
+}

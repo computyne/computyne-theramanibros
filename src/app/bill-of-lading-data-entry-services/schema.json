@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#webpage",
+      "url": "https://www.computyne.com/bill-of-lading-data-entry-services",
+      "name": "Bill of Lading Data Entry Services | Computyne",
+      "description": "Outsource bill of lading data entry and BOL processing for shipment records, OCR capture, freight validation and billing reconciliation with managed QA.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is bill of lading data entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It involves capturing specified shipment information from bills of lading and related documents into structured digital records. Computyne supports field mapping, administrative validation and exception reporting for logistics and freight billing. Issuance or release of a legally effective BOL remains with the authorized party."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What information is captured from a BOL?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typical fields include shipper, consignee, carrier, BOL number, cargo description, package count, weight, origin, destination and approved handling instructions. Required attributes depend on the document type and target workflow. Missing or unclear values are flagged for review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you process paper, PDF, EDI and electronic BOL records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We support approved scanned and digital freight documents and can scope structured EDI or system-based data capture. Electronic BOL workflows require the applicable system, format and permissions to be confirmed. A scanned BOL or structured extract is not automatically an electronic transferable bill of lading."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you enter BOL data directly into our TMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where the system and authorized access method are agreed. We first confirm identifier relationships, required fields, status codes and review rules. We can also deliver mapped import files if your team prefers to retain direct system entry and approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you verify bill of lading data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We compare agreed critical fields with authorized shipping instructions and relevant supporting documents. Reference checks, cargo quantities and units are reviewed using defined rules. Missing or conflicting information receives an exception status rather than being treated as verified or automatically corrected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does BOL data validation ensure customs or trade compliance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Administrative checks can support compliance review by identifying missing or inconsistent documentation. They do not establish legal compliance or replace a customs broker, carrier or qualified reviewer. The authorized party retains responsibility for declarations, document issuance and applicable legal requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you use BOL data for shipment tracking?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can associate BOL and shipment identifiers with available authorized tracking events and document references. Update frequency depends on source availability and agreed processing schedules. Missing events are reported separately rather than interpreted as proof of delivery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does BOL processing support freight billing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can match BOL references with freight invoices, shipment records and delivery documentation according to agreed rules. Structured data helps finance teams review charges and resolve discrepancies. Actual rate determination, payment approval and disputed-charge decisions remain with the responsible owner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does outsourced BOL data entry cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on document volume, carrier formats, required fields, source quality, matching requirements and turnaround windows. Provide representative documents and your destination schema to receive a quotation. A pilot or sample can establish processing effort before a wider commitment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are freight documents and customer details protected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree named access, secure transfer and storage, retention rules and permitted use before production. Share sanitized examples during scoping. Sensitive shipment details, commercial terms and documents with legal significance must be handled only within authorized workflows."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#service",
+      "name": "Bill of Lading Data Entry Services",
+      "url": "https://www.computyne.com/bill-of-lading-data-entry-services",
+      "serviceType": "Bill of Lading Data Entry Services",
+      "description": "Turn shipping instructions, bills of lading and related freight documents into structured records for transport and billing workflows. Computyne captures shipment parties, cargo details, references and milestones, checks approved supporting documents and flags discrepancies before release. Support recurring domestic and international freight operations without expanding your administrative workload.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/bill-of-lading-data-entry-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions Services",
+          "item": "https://www.computyne.com/data-solutions-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bill of Lading Data Entry Services",
+          "item": "https://www.computyne.com/bill-of-lading-data-entry-services"
+        }
+      ]
+    }
+  ]
+}

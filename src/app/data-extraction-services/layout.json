@@ -1,0 +1,168 @@
+{
+  "slug": "data-extraction-services",
+  "label": "Extraction capabilities",
+  "breadcrumb": "Data Extraction Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "APIs",
+      "crawlers",
+      "JSON"
+    ],
+    [
+      "OCR",
+      "Excel",
+      "CSV"
+    ],
+    [
+      "SQL",
+      "NoSQL",
+      "ERP",
+      "CRM"
+    ],
+    [
+      "OCR",
+      "AI extraction",
+      "RPA"
+    ],
+    [
+      "Document parsing",
+      "field mapping",
+      "CSV"
+    ],
+    [
+      "Text",
+      "image",
+      "tables",
+      "JSON"
+    ]
+  ],
+  "outputs": [
+    "Field specification",
+    "Extraction mapping",
+    "Sample extract",
+    "Validated extract",
+    "Import-ready output"
+  ],
+  "outputDetails": [
+    "Approved samples, field definitions and output types.",
+    "Source-to-target rules and exception thresholds.",
+    "Structured output and quality findings.",
+    "Mapped records and an exception report.",
+    "Delivery summary and source references."
+  ],
+  "processCta": [
+    "Review your data extraction requirements",
+    "Share representative documents or source schemas, target fields and record volumes. We will help scope the deliverables.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Structured records with agreed review checks.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Source permissions, business rules and final acceptance."
+  ],
+  "qualityIntro": "Define acceptance, permitted access and responsibilities before processing. We flag uncertainty and review issues against agreed criteria rather than silently filling gaps.",
+  "faqTitle": "Data Extraction Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Scope & deliverables"
+    ],
+    [
+      "research",
+      "Sources & methods"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Access & permissions"
+    ],
+    [
+      "clock",
+      "Pricing & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_extraction_services_solution_view",
+    "data_extraction_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data extraction",
+  "processTitle": "From sample documents to structured output",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Document-to-data extraction",
+    "kind": "document",
+    "sources": [
+      [
+        "document",
+        "PDF / scans"
+      ],
+      [
+        "entry",
+        "Databases"
+      ],
+      [
+        "prompt",
+        "Web fields"
+      ]
+    ],
+    "stages": [
+      "Identify fields",
+      "Extract & map",
+      "Verify values"
+    ],
+    "output": "Structured records",
+    "metrics": [
+      "Field mapping",
+      "Source link",
+      "Review queue"
+    ],
+    "overview": "Invoice field extraction",
+    "columns": [
+      "Source field",
+      "Captured value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Invoice number",
+        "INV-1042",
+        "Matched"
+      ],
+      [
+        "Total",
+        "1,250.00",
+        "Matched"
+      ],
+      [
+        "Purchase order",
+        "Not shown",
+        "Review"
+      ]
+    ],
+    "note": "An absent purchase order is flagged, not guessed."
+  },
+  "whyIntro": "Outsourcing data extraction helps businesses turn documents and system records into usable data with less manual handling. Computyne combines source-specific extraction methods with field validation and structured delivery, so teams can spend more time using the information.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "entry"
+  ]
+}

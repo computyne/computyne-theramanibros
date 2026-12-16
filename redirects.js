@@ -1,4 +1,7 @@
 module.exports = [
+  { source: '/data-standardization-services', destination: '/data-standarization-services', permanent: true },
+  { source: '/data-collection-services/resume-formatting-services', destination: '/resume-formatting-services', permanent: true },
+  { source: '/industries', destination: '/#industries', permanent: true },
   { source: '/about', destination: '/about-us', permanent: true },
   { source: '/accounting-and-finance-back-office-solutions', destination: '/finance-and-accounting', permanent: true },
   { source: '/accounting-and-finance-back-office-solutions/', destination: '/finance-and-accounting', permanent: true },

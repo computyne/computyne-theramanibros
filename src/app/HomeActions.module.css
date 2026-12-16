@@ -1,0 +1,56 @@
+/* Same primary and secondary button treatments as Data Extraction Services. */
+.action {
+  --fill: #102d3d;
+  --hover: #1c4252;
+  --text: white;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  min-height: 48px;
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 12px 20px;
+  border: 1px solid var(--stroke, var(--fill));
+  border-radius: 7px;
+  font: 700 13px/1.5 var(--site-body-font);
+  letter-spacing: normal;
+  text-align: center;
+  cursor: pointer;
+}
+.action.bright {
+  --text: #111e2d;
+  --fill: #f36523;
+  --hover: #ffab76;
+}
+.action.outline {
+  --fill: #112b4660;
+  --stroke: #9db5c9;
+  --hover: #ffffff20;
+  --hover-stroke: white;
+}
+main .action:is(a, button, span) {
+  color: var(--text);
+  background: var(--fill);
+  text-decoration: none;
+}
+main .action:is(a, button):is(:hover, :focus-visible),
+main article:is(:hover, :focus-within) .action {
+  color: var(--text);
+  background: var(--hover);
+  border-color: var(--hover-stroke, var(--hover));
+}
+.action > :is(svg, span) { flex: none; font-size: 17px; line-height: 1; }
+.action > svg { width: 17px; height: 17px; }
+.links { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+@media (min-width: 1101px) {
+  .links { flex-shrink: 0; }
+}
+@media (max-width: 520px) {
+  .links { width: 100%; }
+  .links .action { width: 100%; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .action { transition: background-color .22s ease, border-color .22s ease; }
+}

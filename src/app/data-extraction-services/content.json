@@ -1,0 +1,415 @@
+{
+  "kind": "extraction",
+  "seo": {
+    "title": "Data Extraction Services for PDFs, Invoices & Web | Computyne",
+    "description": "Convert PDFs, invoices, emails and web pages into structured data. Computyne combines manual extraction, OCR and human review for CSV, JSON and ERP imports.",
+    "canonical": "https://www.computyne.com/data-extraction-services"
+  },
+  "hero": {
+    "title": "Data Extraction Services",
+    "tagline": "From scattered documents to import-ready rows.",
+    "description": "Computyne converts PDFs, invoices, scanned forms and web pages into structured data for Excel, CSV, JSON or ERP imports. Our reviewers check unclear text, missing rows and totals that don’t add up.",
+    "actions": [
+      "Get a free quote",
+      "View case study"
+    ]
+  },
+  "trust": [
+    [
+      "lock",
+      "ISO 27001",
+      "Information security"
+    ],
+    [
+      "entry",
+      "Field mapping",
+      "Import templates"
+    ],
+    [
+      "user",
+      "Human review",
+      "Flagged records"
+    ],
+    [
+      "po",
+      "Reconciliation",
+      "Rows and totals"
+    ],
+    [
+      "download",
+      "Flexible delivery",
+      "CSV, Excel or JSON"
+    ]
+  ],
+  "intro": {
+    "title": "Can each row be traced back to the document?",
+    "paragraphs": [
+      "Data extraction turns source documents into fields your software can use. On a multipage invoice, each quantity, unit price and tax amount must stay with the right line item and invoice number.",
+      "A clean PDF may need only a table parser. For scanned pages, optical character recognition (OCR) reads the text. Specialists then review broken rows, faint characters and totals that fail your reconciliation rules.",
+      "We map the results to your import template and test a sample. You can request the original file name, page reference and review status alongside each record so a disputed value is easy to locate."
+    ],
+    "example": "Invoice reconciliation",
+    "table": [
+      [
+        "Field",
+        "Invoice PDF",
+        "Import file"
+      ],
+      [
+        "Invoice",
+        "No. 00481",
+        "00481"
+      ],
+      [
+        "Date",
+        "4 Feb 2026",
+        "2026-02-04"
+      ],
+      [
+        "Item total",
+        "3 × $40",
+        "120.00"
+      ],
+      [
+        "Total due",
+        "$125.00",
+        "$5 difference"
+      ]
+    ],
+    "note": [
+      "The total needs a second look.",
+      "Check for a fee or missing line before releasing the invoice."
+    ]
+  },
+  "solutionsTitle": "Data extraction by source format",
+  "services": [
+    {
+      "label": "Documents & PDFs",
+      "icon": "invoice",
+      "title": "PDF data extraction and table conversion",
+      "description": "Extract fields from contracts, reports, applications and statements. We map tables to your Excel or CSV template and check that rows stay in sequence across page breaks.",
+      "checks": [
+        "Capture document IDs, dates and nested tables",
+        "Reconnect rows split across PDF pages",
+        "Exclude repeated column headers from the data",
+        "Preserve the source filename and page reference"
+      ],
+      "example": [
+        "PDF report",
+        "Table rows",
+        "Page breaks"
+      ],
+      "cta": "Discuss documents & PDFs"
+    },
+    {
+      "label": "Invoices",
+      "icon": "receipt",
+      "title": "Invoice data extraction for accounts payable",
+      "description": "Capture supplier details, purchase order numbers, invoice lines and tax amounts. Reviewers compare the extracted charges with the balance due before ERP import.",
+      "checks": [
+        "Keep leading zeros in invoice and purchase order IDs",
+        "Match quantities and unit prices to each line item",
+        "Separate discounts and credit notes from charges",
+        "Reconcile tax and subtotals with the invoice total"
+      ],
+      "example": [
+        "Invoice batch",
+        "ERP import",
+        "Totals"
+      ],
+      "cta": "Discuss invoices"
+    },
+    {
+      "label": "Scanned records",
+      "icon": "entry",
+      "title": "OCR data extraction from scanned documents",
+      "description": "Optical character recognition (OCR) reads scanned forms and images. A specialist checks uncertain characters against the original scan, especially when one digit could change a payment.",
+      "checks": [
+        "Route faint, skewed or blurred scans for review",
+        "Check low-confidence text against the source image",
+        "Verify decimal points and account number digits",
+        "Return unreadable fields with a page reference"
+      ],
+      "example": [
+        "Scanned forms",
+        "Field file",
+        "Unclear text"
+      ],
+      "cta": "Discuss scanned records"
+    },
+    {
+      "label": "Web & portals",
+      "icon": "globe",
+      "title": "Web data extraction from listings and portals",
+      "description": "Extract structured records from permitted product pages, online listings and portal exports. We compare layouts and check sudden changes in row counts.",
+      "checks": [
+        "Map page labels to a consistent set of fields",
+        "Retain the page URL and extraction date",
+        "Flag missing values after a layout change",
+        "Check for duplicate rows across paginated results"
+      ],
+      "example": [
+        "Listing pages",
+        "JSON feed",
+        "Schema drift"
+      ],
+      "cta": "Discuss web & portals"
+    },
+    {
+      "label": "Email & attachments",
+      "icon": "mail",
+      "title": "Email and attachment data extraction",
+      "description": "Turn order emails, shipping notices and attached files into a structured register. We match each attachment to its message before combining fields.",
+      "checks": [
+        "Capture order references and shipment dates",
+        "Link attachments to the original message",
+        "Identify revised orders in the same email thread",
+        "Flag conflicting dates or order numbers"
+      ],
+      "example": [
+        "Order emails",
+        "Order register",
+        "Revisions"
+      ],
+      "cta": "Discuss email & attachments"
+    },
+    {
+      "label": "Databases & AI",
+      "icon": "database",
+      "title": "Database extraction for analytics and AI",
+      "description": "Combine authorized exports from multiple systems using a common schema. For training data, source IDs help the model team trace a row back to its original example.",
+      "checks": [
+        "Map source columns to the target data types",
+        "Check join keys and one-to-many relationships",
+        "Reconcile row counts before and after joins",
+        "Exclude fields outside the approved export schema"
+      ],
+      "example": [
+        "Data exports",
+        "Joined tables",
+        "Row counts"
+      ],
+      "cta": "Discuss databases & AI"
+    }
+  ],
+  "delivery": {
+    "title": "When should a reviewer check OCR results?",
+    "options": [
+      [
+        "Manual document extraction",
+        "For small batches of irregular contracts or heavily marked forms, a specialist can read each document and map the required fields directly to your template."
+      ],
+      [
+        "AI extraction with human review",
+        "Automated extraction handles recurring layouts. In a human-in-the-loop (HITL) workflow, a reviewer checks uncertain OCR fields and failed totals, then records the reason for each correction."
+      ]
+    ],
+    "benefitsTitle": "Benefits of outsourcing data extraction",
+    "benefits": [
+      [
+        "Reduce rekeying",
+        "Accounts payable can import invoice lines directly into a tested template and concentrate on disputed charges."
+      ],
+      [
+        "Keep reports on schedule",
+        "Separate complete rows from exceptions so one unreadable scan need not delay every other record in a batch."
+      ],
+      [
+        "Resolve questions faster",
+        "A source page reference takes the reviewer straight to the evidence behind a disputed figure."
+      ]
+    ]
+  },
+  "industries": {
+    "title": "How teams use data extraction",
+    "rows": [
+      [
+        "Real estate",
+        "Extract assessment figures from municipal reports."
+      ],
+      [
+        "Retail & ecommerce",
+        "Map supplier price sheets to SKU-level rows."
+      ],
+      [
+        "Manufacturing",
+        "Capture part numbers from specification sheets."
+      ],
+      [
+        "Healthcare",
+        "Index permitted administrative forms by reference."
+      ],
+      [
+        "Logistics",
+        "Extract shipment IDs and weights from bills of lading."
+      ],
+      [
+        "Finance",
+        "Reconcile statements, invoices and credit notes."
+      ],
+      [
+        "Business services",
+        "Capture employer and role fields from résumés."
+      ],
+      [
+        "AI & machine learning",
+        "Convert permitted document tables into training examples."
+      ]
+    ]
+  },
+  "process": {
+    "title": "From a sample to a reviewed import file",
+    "steps": [
+      [
+        "Scope",
+        "Select representative files and difficult layouts."
+      ],
+      [
+        "Rules",
+        "Map each field to its target column."
+      ],
+      [
+        "Pilot",
+        "Test sample rows in your import system."
+      ],
+      [
+        "Review",
+        "Extract the batch and resolve discrepancies."
+      ],
+      [
+        "Delivery",
+        "Reconcile counts and release approved files."
+      ]
+    ]
+  },
+  "qualityTitle": "How we check extracted fields and protect documents",
+  "controls": [
+    {
+      "title": "Quality assurance",
+      "items": [
+        [
+          "Reconcile source and output",
+          "Compare page counts, document IDs, line totals and required fields. Hold unresolved discrepancies in a separate queue."
+        ],
+        [
+          "Define acceptance criteria",
+          "Set a sample size and tolerances for each critical field. Record the cause of failed checks and retest corrected records before release."
+        ]
+      ]
+    },
+    {
+      "title": "Security and compliance",
+      "items": [
+        [
+          "Limit document exposure",
+          "Define who may open source files, which fields require masking and when temporary copies must be removed."
+        ],
+        [
+          "Agree handling requirements",
+          "Computyne uses ISO 27001 information security controls. Before transfer, agree on access roles, confidentiality terms, retention and deletion. Identify any GDPR requirements that apply to your project."
+        ]
+      ]
+    }
+  ],
+  "why": {
+    "title": "What you can expect from our data extraction team",
+    "reasons": [
+      [
+        "Test the hardest layouts first",
+        "We include split tables, credit notes and poor scans in the pilot so the sample exposes work that needs manual review."
+      ],
+      [
+        "Check business rules as well as text",
+        "A correctly read quantity can still sit on the wrong row. We test row relationships and reconcile totals."
+      ],
+      [
+        "Fit your existing import",
+        "We match column names, date formats and decimal conventions to a sample accepted by your destination system."
+      ]
+    ]
+  },
+  "casesTitle": "Client results from data extraction projects",
+  "cases": [
+    {
+      "sector": "UK consulting",
+      "title": "Turning directory listings into market research",
+      "summary": "Analysts were copying business listings into research files. An extraction workflow consolidated records and removed duplicates.",
+      "metric": "50%",
+      "outcome": "less research time",
+      "url": "/case-studies/business-listing-data-extraction-services-for-consulting-firm"
+    },
+    {
+      "sector": "Recruitment",
+      "title": "Converting Handshake résumés into candidate records",
+      "summary": "Recruiters needed candidate details ready for screening. Automated capture moved résumé fields into a consistent structure.",
+      "metric": "40%",
+      "outcome": "faster hiring",
+      "url": "/case-studies/automating-resume-data-collection-from-handshake"
+    }
+  ],
+  "pricingTitle": "What affects data extraction pricing?",
+  "pricing": [
+    [
+      "One-time project",
+      "Estimate a backlog from page count, table complexity and the condition of scans."
+    ],
+    [
+      "Recurring batches",
+      "Plan capacity around typical batches, peak periods and expected exception rates."
+    ],
+    [
+      "Dedicated team",
+      "Assign reviewers to changing layouts, new suppliers and time-sensitive document queues."
+    ]
+  ],
+  "related": [
+    [
+      "Invoice Processing Services",
+      "/invoice-processing-services"
+    ],
+    [
+      "Web Scraping Services",
+      "/web-scraping-services"
+    ],
+    [
+      "Data Validation Services",
+      "/data-validation-services"
+    ]
+  ],
+  "faqTitle": "What businesses ask about data extraction",
+  "faqs": [
+    [
+      "Can you extract PDF tables into Excel without losing row references?",
+      "Yes. We map each field to an Excel column and keep the source filename and page number with the row when requested. A reviewer checks tables that span pages, removes repeated headers and flags rows that cannot be reconciled."
+    ],
+    [
+      "How does data extraction from PDF files work?",
+      "We first check whether the PDF contains readable text or scanned pages. We then map fields, extract tables and compare a sample with the original document before processing the full batch."
+    ],
+    [
+      "Can you extract data from changing layouts?",
+      "Yes. Send examples from several suppliers or time periods. We test repeated fields across versions and flag unfamiliar layouts for review."
+    ],
+    [
+      "When is human-in-the-loop data extraction useful?",
+      "Use it where a missed character or misplaced decimal could change an order or payment. AI data extraction handles repeatable patterns while reviewers inspect exceptions and sample accepted fields."
+    ],
+    [
+      "What happens if the source is unreadable?",
+      "The reviewer marks the field as unreadable and returns the document reference. Your team can supply a clearer copy or authorize a second source."
+    ],
+    [
+      "How is data extraction outsourcing priced?",
+      "A data extraction company needs the expected document volume, layout variety, fields per page and review rules. Per-page pricing can suit uniform forms. Complex tables may need a separate estimate."
+    ],
+    [
+      "Can you deliver files for an ERP or database?",
+      "Yes. Share the required column names, data types and a sample import. Typical outputs include CSV, Excel, XML and JSON, with rejected rows listed separately."
+    ]
+  ],
+  "pilot": {
+    "title": "What should your import file look like?",
+    "description": "Describe your source formats, monthly volume and target system to plan a pilot."
+  },
+  "solutionsIntro": "Select a file type or system to see what we capture and how we check the output before import."
+}

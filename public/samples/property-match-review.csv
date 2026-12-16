@@ -1,0 +1,4 @@
+example_id,source_a,record_a,value_a,source_b,record_b,value_b,review_decision,review_reason
+EX-01,MLS listing,MLS-018,18 Alder Court Unit 3B,Sale register,SALE-034,18 Alder Court Unit 3A,Keep separate,The sale relates to a different unit in the same building
+EX-02,MLS listing,MLS-117,Asking price USD 415000,Sale register,SALE-152,Closing price USD 407000,Retain both prices,The same property has a listing price and a recorded sale price
+EX-03,Portal listing,LIST-221,24 Park Lane,Parcel register,PAR-412,24 Park Lane Unit 2,Hold for evidence,The listing lacks a unit number and a unique parcel reference

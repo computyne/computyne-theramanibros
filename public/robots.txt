@@ -1,5 +1,4 @@
 # robots.txt for computyne.com
-# Last updated: 2026-05-11
 
 # -----------------------------------------------
 # Default rules for all crawlers

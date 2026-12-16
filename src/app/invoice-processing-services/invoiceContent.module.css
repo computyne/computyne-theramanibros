@@ -1,0 +1,51 @@
+.heroStack { flex-direction: column; align-items: stretch; }
+.faqQuestion.faqQuestion { font: inherit; color: inherit; margin: 0; }
+@media(min-width:1200px) { .invoiceIndustries.invoiceIndustries { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+.breadcrumb { margin-bottom: 28px; position: relative; z-index: 2; }
+.breadcrumb ol { display: flex; flex-wrap: wrap; gap: 9px 14px; list-style: none; padding: 0; margin: 0; color: #c4dce4; font-size: 13px; line-height: 1.6; }
+.breadcrumb li { display: flex; align-items: center; gap: 14px; }
+.breadcrumb li + li::before { content: '/'; color: #79a1ad; }
+.breadcrumb a { color: #d9eff2; }
+.breadcrumb a:hover { color: white; text-decoration: underline; text-underline-offset: 4px; }
+.breadcrumb span { color: #9fe9e5; }
+.metricNote.metricNote { max-width: none; margin: 15px 0 0; font-size: 13px; line-height: 1.7; color: #cee5eb; }
+.metricNote a { color: #a9f4ed; text-decoration: underline; text-underline-offset: 3px; }
+.whyPanel { padding: 22px 0 0 22px; border-left: 3px solid #0ea5a4; margin-top: 24px; }
+.whyPanel h3 { color: #0f2a4a; }
+.whyPanel p { margin-bottom: 0; }
+.overviewProof.overviewProof { margin-top: 38px; }
+.overviewProof h3 { margin-bottom: 18px; font-size: clamp(23px,2vw,30px); }
+.overviewProof article { padding: 0; }
+.proofLink { display: flex; flex-direction: column; height: 100%; padding: 24px; color: #0f2a4a; }
+.overviewProof h4 { min-height: 0; font-size: 20px; line-height: 1.35; }
+.overviewProof strong { font-size: clamp(23px,2.3vw,34px); }
+.overviewProof small { font-size: 13px; }
+.proofSource { display: flex; gap: 8px; align-items: center; margin-top: auto; padding-top: 18px; font-weight: 700; font-size: 13px; color: #087f83; }
+.proofLink:hover .proofSource { color: #a83e0b; text-decoration: underline; text-underline-offset: 4px; }
+.proofNote.proofNote { margin-top: 15px; max-width: 1180px; color: #526477; font-size: 13px; line-height: 1.7; }
+.overviewAction { margin-top: 22px; }
+.coverageGrid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 38px; margin: 26px 0 36px; border-top: 1px solid #4c808d; }
+.coverageGrid article { display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 17px; padding: 24px 0; border-bottom: 1px solid #4c808d; }
+.coverageIcon { display: grid; place-items: center; height: 48px; width: 48px; border: 1px solid #63a9b3; border-radius: 12px; color: #99eeea; background: #164b5c; }
+.coverageIcon svg { width: 26px; height: 26px; }
+.coverageGrid.coverageGrid h3 { font-size: 19px; color: white; line-height: 1.35; margin: 0 0 8px; }
+.coverageGrid.coverageGrid p { font-size: 15px; line-height: 1.7; color: #d9edf1; margin: 0; }
+.captureNote.captureNote { border-left: 3px solid #0ea5a4; padding: 14px 20px; margin: 24px 0 0; color: #40576a; background: #e5f3f4; font-size: 14px; }
+.processNote.processNote { color: #d5e6ed; border-top: 1px solid #5f939c; padding-top: 22px; margin: 28px 0 0; font-size: 14px; line-height: 1.7; }
+.artCaption.artCaption { color: #9acbd2; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; margin: 10px 0 0; }
+.twoPlans.twoPlans { grid-template-columns: repeat(2,minmax(0,1fr)); margin-top: 24px; }
+.pilot { display: grid; grid-template-columns: 56px minmax(0,1fr); gap: 22px; padding: 30px 0; margin-top: 30px; border-top: 1px solid #b8d4dc; border-bottom: 1px solid #b8d4dc; }
+.pilotIcon { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 16px; color: #087f83; background: #d3eeed; }
+.pilotIcon svg { width: 30px; height: 30px; }
+.pilot p { margin: 10px 0 0; }
+@media(max-width:760px) {
+  .breadcrumb { margin-bottom: 24px; }
+  .breadcrumb ol { font-size: 12px; gap: 7px 10px; }
+  .breadcrumb li { gap: 10px; }
+  .coverageGrid { grid-template-columns: 1fr; margin-bottom: 24px; }
+  .twoPlans.twoPlans { grid-template-columns: 1fr; }
+  .proofLink { padding: 20px; }
+  .pilot { grid-template-columns: 44px minmax(0,1fr); gap: 14px; }
+  .pilotIcon { width: 44px; height: 44px; border-radius: 12px; }
+  .whyPanel { padding-left: 17px; }
+}

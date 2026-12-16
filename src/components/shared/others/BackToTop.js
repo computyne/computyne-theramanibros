@@ -1,9 +1,9 @@
 "use client";
 import {useEffect, useState} from "react";
 
-const BackToTop = () => {
+const BackToTop = ({ homeProgress = false }) => {
     const [scrollValue, setScrollValue] = useState(0);
-    const [scrollTopPos, setScrollTopPos] = useState(0);
+    const [visible, setVisible] = useState(false);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -12,16 +12,19 @@ const BackToTop = () => {
             const calcHeight =
                 document.documentElement.scrollHeight -
                 document.documentElement.clientHeight;
-            const value = Math.round((scrollTopPos / calcHeight) * 100);
-            setScrollTopPos(scrollTopPos);
-            setScrollValue(value);
+            const value = calcHeight > 0 ? Math.round((scrollTopPos / calcHeight) * 100) : 0;
+            setVisible(scrollTopPos > 100);
+            setScrollValue(Math.min(100, Math.max(0, value)));
         };
 
-        window.addEventListener("scroll", handleScroll);
+        handleScroll();
+        window.addEventListener("scroll", handleScroll, {passive: true});
+        window.addEventListener("resize", handleScroll);
         window.addEventListener("load", handleScroll);
 
         return () => {
             window.removeEventListener("scroll", handleScroll);
+            window.removeEventListener("resize", handleScroll);
             window.removeEventListener("load", handleScroll);
         };
     }, []);
@@ -29,28 +32,33 @@ const BackToTop = () => {
     const scrollToTop = () => {
         document.documentElement.scrollTo({
             top: 0,
-            behavior: "smooth",
+            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
         });
     };
 
     return (
-        <div
+        <button
+            type="button"
             id="tj-back-to-top"
+            data-home-progress={homeProgress ? "" : undefined}
             onClick={scrollToTop}
-            className={scrollTopPos > 100 ? "active" : ""}
+            tabIndex={visible ? 0 : -1}
+            aria-label="Back to top"
+            title="Back to top"
+            className={visible ? "active" : ""}
+            data-near-end={scrollValue >= 96 ? "" : undefined}
             style={{
                 background: `conic-gradient(var(--tj-color-theme-primary) ${scrollValue}%, var(--tj-color-common-white) ${scrollValue}%)`,
-                cursor: "pointer",
             }}
         >
-			<span id="tj-back-to-top-percentage">
-				{scrollValue < 96 ? (
-                    `${scrollValue}%`
-                ) : (
-                    <i className="tji-arrow-up-long"></i>
-                )}
-			</span>
-        </div>
+            <span id="tj-back-to-top-percentage" aria-hidden="true">
+                <span>{scrollValue}%</span>
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                    <path d="M12 20V4m-7 7 7-7 7 7"/>
+                </svg>
+            </span>
+        </button>
     );
 };
 

@@ -1,0 +1,183 @@
+{
+  "slug": "data-hygiene-services",
+  "label": "Data Hygiene capabilities",
+  "breadcrumb": "Data Hygiene Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CRM",
+      "ERP",
+      "scheduled checks"
+    ],
+    [
+      "Validation rules",
+      "SQL",
+      "CRM"
+    ],
+    [
+      "Matching rules",
+      "SQL",
+      "CRM"
+    ],
+    [
+      "ETL",
+      "CSV",
+      "data dictionaries"
+    ],
+    [
+      "Audit logs",
+      "access controls",
+      "data dictionaries"
+    ],
+    [
+      "Quality dashboards",
+      "scheduled workflows",
+      "SQL"
+    ]
+  ],
+  "outputs": [
+    "Database health baseline",
+    "Maintenance plan",
+    "Pilot cycle report",
+    "Updated records and issue register",
+    "Periodic quality report"
+  ],
+  "outputDetails": [
+    "Initial data-health baseline by defect type, field and affected record population.",
+    "Maintenance plan defining incoming checks, refresh priorities, thresholds and issue ownership.",
+    "Pilot cycle report with defect counts, proposed corrections and unresolved examples.",
+    "Updated records or change files with recurring exception register and evidence where required.",
+    "Periodic quality report, backlog trend and recommendations for upstream process improvements."
+  ],
+  "processCta": [
+    "Discuss your data hygiene requirements",
+    "Share database sample, change feeds, quality baseline, governance policies and preferred review cadence. We will help define scope and expected outputs.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Maintained data quality with documented review status.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Permitted sources, business rules, access and final approval."
+  ],
+  "qualityIntro": "Agree acceptance criteria and information-handling rules before processing. We separate supported results from issues requiring review.",
+  "faqTitle": "Data Hygiene questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Quality baseline"
+    ],
+    [
+      "research",
+      "Change monitoring"
+    ],
+    [
+      "review",
+      "Duplicate checks"
+    ],
+    [
+      "lock",
+      "Issue ownership"
+    ],
+    [
+      "clock",
+      "Maintenance cycles"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_hygiene_services_solution_view",
+    "data_hygiene_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data hygiene",
+  "processTitle": "How we deliver data hygiene",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Database health workspace",
+    "kind": "hygiene",
+    "sources": [
+      [
+        "clock",
+        "CRM changes"
+      ],
+      [
+        "document",
+        "ERP updates"
+      ],
+      [
+        "review",
+        "Quality policies"
+      ]
+    ],
+    "stages": [
+      "Monitor",
+      "Refresh",
+      "Report"
+    ],
+    "output": "Maintained data quality",
+    "metrics": [
+      "Defined rules",
+      "Exception reporting",
+      "Client approval"
+    ],
+    "overview": "Recurring data health register",
+    "columns": [
+      "Control",
+      "Latest cycle",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Duplicate scan",
+        "Reviewed",
+        "Checked"
+      ],
+      [
+        "Format rules",
+        "Applied",
+        "Checked"
+      ],
+      [
+        "Stale accounts",
+        "Pending evidence",
+        "Review"
+      ]
+    ],
+    "note": "Unresolved issues stay open for the next review."
+  },
+  "whyIntro": "Outsourcing data hygiene gives your organization dedicated operational capacity with clear review responsibilities. Here is how Computyne addresses your challenges and what your business gains.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Clean data does not stay clean on its own. New imports, system changes and everyday business activity continually introduce duplicate records, stale values and inconsistent formats. An ongoing data hygiene program helps businesses manage those defects before they become disruptive.",
+  "challengeImpact": [
+    "Recurring cleanup costs and reduced confidence in business systems.",
+    "Stale contact records, inaccurate reports and avoidable operational errors.",
+    "Repeated defects, slower resolution and weaker governance."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data hygiene",
+    "items": [
+      "An initial cleanup is losing effectiveness as new records arrive.",
+      "High-change fields require recurring review and refresh cycles.",
+      "Data owners need consistent defect and exception reporting."
+    ],
+    "brief": "Share your current quality baseline, update frequency and priority fields."
+  },
+  "challengeTitle": "Why data quality deteriorates after a one-time cleanup"
+}

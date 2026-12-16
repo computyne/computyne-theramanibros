@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/real-estate#service",
+      "name": "Real Estate Outsourcing Services",
+      "serviceType": "Real estate data and back-office outsourcing",
+      "url": "https://www.computyne.com/real-estate",
+      "description": "Computyne provides real estate outsourcing services for property managers, brokerages, developers, investors and PropTech companies that need reliable property data, listing management, lease documentation and valuation support. Our managed back-office workflows help reduce administrative effort, improve record quality and keep property information ready for operational and investment decisions.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Real estate outsourcing solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Real Estate Data Management Services",
+              "description": "Maintain dependable property and portfolio records through documented data rules, controlled access and routine updates."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Data Entry & Processing",
+              "description": "Turn source documents and operational inputs into consistent system-ready property records, with checks against agreed templates."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Digital Document & Lease Management",
+              "description": "Convert property files and lease records into searchable, organised digital information that supports authorised teams."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Data Collection",
+              "description": "Collect and prepare property information from approved sources for ongoing research, analysis and portfolio operations."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Appraisal & Valuation Data Entry",
+              "description": "Prepare structured appraisal and valuation records for professional review, lender workflows and portfolio analysis."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Real Estate Property Listing Management",
+              "description": "Prepare and maintain consistent listing content across approved platforms, using your publication rules and asset information."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

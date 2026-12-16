@@ -1,0 +1,575 @@
+{
+  "hero": {
+    "title": "B2B List Building Services",
+    "tagline": "Right accounts. Relevant contacts. Cleaner CRM data.",
+    "description": "Give sales and marketing teams a prospect database built around their ideal customer profile. Computyne researches relevant businesses and permitted professional contact information, validates key fields and formats records for your CRM. Commission a custom list or ongoing database maintenance with targeting and verification criteria agreed upfront.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001:2022",
+      "Information security certification"
+    ],
+    [
+      "Custom scope",
+      "Source and field requirements"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Custom B2B lists built around your target accounts"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Build targeted business lists for your ideal customers"
+    ],
+    "industries": [
+      "Industries we support",
+      "How b2b list building supports different industries"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right list building model"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for your data operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about b2b list building"
+    ]
+  },
+  "overview": [
+    "B2B list building is the process of researching business accounts and relevant professional contacts according to defined commercial criteria. Computyne provides custom list building services for sales, marketing and research teams that need more targeted data than a generic purchased database. We begin with your ideal customer profile, exclusions, target roles and required fields.",
+    "Our specialists compile permitted business contact information, create structured databases, research public professional profiles and review business email or address fields. We can also clean existing CRM records and prepare Excel or CSV imports. Verification status, source dates and account matching are important: a technically valid email alone does not establish permission to contact someone or guarantee delivery.",
+    "With data processing experience since 2009, Computyne combines research with structured validation and database preparation. You receive records aligned with the agreed brief, while your team remains responsible for outreach decisions, consent requirements and use of the dataset."
+  ],
+  "challenges": [
+    [
+      "Poor targeting",
+      "Generic contact lists contain companies and job functions that do not fit your offer.",
+      "team"
+    ],
+    [
+      "Stale details",
+      "People change roles and employers, making old databases less useful.",
+      "clock"
+    ],
+    [
+      "Duplicate CRM records",
+      "Repeated accounts and inconsistent fields interfere with segmentation and reporting.",
+      "entry"
+    ],
+    [
+      "Unclear verification",
+      "An email labelled valid may still be unavailable or inappropriate for outreach.",
+      "flag"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "B2B Contacts Mining",
+      "short": "B2B contact mining",
+      "key": "team",
+      "url": "",
+      "link": "",
+      "description": "Research professional contacts and business accounts that match your ideal customer profile.",
+      "example": "Target account criteria and exclusions",
+      "output": "Matched professional contact records",
+      "review": "Company, role and date",
+      "bullets": [
+        "Identify permitted decision-maker details by region and sector",
+        "Build prospect lists around defined campaign audiences",
+        "Combine analyst research with appropriate automation",
+        "Deliver contacts with validation status and source context"
+      ]
+    },
+    {
+      "title": "B2B Database Creation",
+      "short": "Database creation",
+      "key": "entry",
+      "url": "",
+      "link": "",
+      "description": "Create a structured business database designed around the way your CRM and sales teams use information.",
+      "example": "CRM schema and target companies",
+      "output": "Custom business database",
+      "review": "Required fields and uniqueness",
+      "bullets": [
+        "Prepare business contact tables for CRM imports",
+        "Create databases for the agreed sectors and company types",
+        "Organise relevant fields for sales and marketing teams",
+        "Expand the record set as the approved scope grows"
+      ]
+    },
+    {
+      "title": "LinkedIn Contact Discovery",
+      "short": "Professional profiles",
+      "key": "research",
+      "url": "",
+      "link": "",
+      "description": "Research relevant publicly visible or licensed professional information under platform permissions.",
+      "example": "Target company and role filters",
+      "output": "Professional role research register",
+      "review": "Current role and source rights",
+      "bullets": [
+        "Identify relevant professional decision-making roles",
+        "Support account-based prospect research",
+        "Match job functions and employer attributes",
+        "Verify relevant profile details where permitted"
+      ]
+    },
+    {
+      "title": "Email Address Discovery",
+      "short": "Business email discovery",
+      "key": "mail",
+      "url": "",
+      "link": "",
+      "description": "Research business email fields and report verification results without claiming guaranteed delivery.",
+      "example": "Approved business prospects",
+      "output": "Business email status file",
+      "review": "Validation result and check date",
+      "bullets": [
+        "Compile permitted business email records",
+        "Apply email validation and flag uncertain results",
+        "Align discovered contacts with target account criteria",
+        "Format contact fields for approved CRM workflows"
+      ]
+    },
+    {
+      "title": "Data Cleansing of Records",
+      "short": "Contact data cleansing",
+      "key": "review",
+      "url": "/data-cleansing-services",
+      "link": "Explore Data Cleansing of Records",
+      "description": "Improve the quality of existing prospect records before they are reused or migrated.",
+      "example": "Existing contact database",
+      "output": "Cleaned contact file",
+      "review": "Duplicates, stale and uncertain entries",
+      "bullets": [
+        "Identify repeated and outdated contact records",
+        "Normalise field names and common CRM formats",
+        "Review and correct inaccurate business contact attributes",
+        "Prepare a more consistent dataset for outreach and reporting"
+      ]
+    },
+    {
+      "title": "CRM and Excel/CSV Data Entry",
+      "short": "CRM & spreadsheet entry",
+      "key": "entry",
+      "url": "/data-entry-services",
+      "link": "Explore CRM and Excel/CSV Data Entry",
+      "description": "Map and organise approved contact records for operational use in your sales systems.",
+      "example": "Field map and verified records",
+      "output": "CRM import or structured file",
+      "review": "Mapping and import checks",
+      "bullets": [
+        "Populate approved CRM records from checked sources",
+        "Prepare Excel workbooks and CSV contact imports",
+        "Align formats across sales and marketing databases",
+        "Preserve attributes used for segmentation and reporting"
+      ]
+    }
+  ],
+  "support": [
+    "Have a specific b2b list building requirement?",
+    "Share ideal customer profile, excluded accounts, target roles, countries and CRM fields. We can assess feasibility, define deliverables and propose a suitable engagement.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Improve prospect and account relevance",
+      [
+        [
+          "Less wasted prospecting effort",
+          "Focus research and outreach preparation on better-fit accounts."
+        ],
+        [
+          "More precise segmentation",
+          "Group prospects by relevant company and role attributes."
+        ],
+        [
+          "Stronger account prioritisation",
+          "Help sales teams identify accounts worth further review."
+        ]
+      ]
+    ],
+    [
+      "Reduce manual research and list overhead",
+      [
+        [
+          "More time for sales activity",
+          "Reduce repetitive contact searching and list preparation."
+        ],
+        [
+          "Flexible list-building capacity",
+          "Scale research to match campaign or territory requirements."
+        ],
+        [
+          "More current contact information",
+          "Review agreed fields as business records become outdated."
+        ]
+      ]
+    ],
+    [
+      "Improve CRM data quality",
+      [
+        [
+          "Less database cleanup",
+          "Reduce avoidable duplicate and formatting problems."
+        ],
+        [
+          "Easier CRM imports",
+          "Receive records mapped to the fields used by your teams."
+        ],
+        [
+          "More dependable segmentation",
+          "Use validation status and relevant source context when reviewing records."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "ICP-led account and contact research",
+      "We agree company size, industry, location, relevant roles and exclusions, then research permitted business information against those criteria."
+    ],
+    [
+      "Managed research and refresh support",
+      "We build lists in agreed batches, review business contact attributes where permitted and scope refreshes to account or role changes."
+    ],
+    [
+      "Validation, deduplication and CRM mapping",
+      "We normalise fields, identify duplicate records, flag uncertain verification results and prepare the agreed import format. Outreach permissions remain your responsibility."
+    ]
+  ],
+  "industries": [
+    [
+      "Technology, SaaS & IT services",
+      "Build target-account lists of software vendors and IT service providers by product category, company size, market and relevant purchasing or technical roles.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "E-commerce & retail",
+      "Compile retailer, merchant, brand and supplier accounts with permitted business contact information for partnership and vendor outreach.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Healthcare & life sciences",
+      "Build organisation-level lists of healthcare providers, medical suppliers and relevant professional roles for permitted B2B outreach; exclude patient data.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Finance & banking",
+      "Compile financial organisations and relevant business roles for relationship development, with permitted contact sources and client-defined outreach rules.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Real estate & property services",
+      "Research brokerages, developers, asset managers and property-service firms with relevant professional roles for B2B account development.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & transportation",
+      "Research carriers, freight forwarders, warehouses and distribution companies with suitable business contacts for vendor and account development.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Energy & utilities",
+      "Compile utilities, renewable developers and energy-service companies with relevant procurement, operations or partnership roles for permitted B2B research.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Marketing & advertising agencies",
+      "Create segmented business-account and decision-maker lists for agency prospecting, pitching and partnership development.",
+      "",
+      "marketing"
+    ]
+  ],
+  "process": [
+    [
+      "Define targeting",
+      "Agree ideal customer profile, target roles, geography, exclusions and required fields."
+    ],
+    [
+      "Select permitted sources",
+      "Review business databases, public company sources and platform access conditions."
+    ],
+    [
+      "Research a sample",
+      "Build a representative list, match accounts and review contact fields."
+    ],
+    [
+      "Build and validate",
+      "Research the approved scope, normalise fields, deduplicate and flag uncertainty."
+    ],
+    [
+      "Prepare delivery",
+      "Map the file to CRM requirements and agree any recurring update or suppression process."
+    ]
+  ],
+  "quality": [
+    [
+      "Define qualification criteria",
+      "Agree account and role fit, field requirements, exclusions and accepted status values."
+    ],
+    [
+      "Verify and deduplicate",
+      "Review permitted business details, match accounts and record validation status."
+    ],
+    [
+      "Flag uncertain contacts",
+      "Report unavailable or outdated attributes; do not invent contact data or promise deliverability."
+    ]
+  ],
+  "security": [
+    [
+      "Purpose-limited sourcing",
+      "Use permitted professional and business information, with source terms and privacy requirements reviewed."
+    ],
+    [
+      "Restricted data handling",
+      "Agree access, transfer, retention and any suppression requirements for the dataset."
+    ],
+    [
+      "Outreach accountability",
+      "Your team controls lawful use, consent or other applicable basis, opt-outs and campaign decisions."
+    ]
+  ],
+  "pricingIntro": "Choose an engagement around targeting complexity, geography, number of accounts or contacts, source access, required fields and refresh frequency. Confirm acceptance criteria and commercial terms before work begins.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Commission a defined b2b list building assignment with agreed outputs.",
+      [
+        "Defined input and acceptance criteria",
+        "Agreed delivery schedule",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed delivery schedule",
+      "Maintain a repeatable flow of b2b list building deliverables.",
+      [
+        "Agreed source coverage and cadence",
+        "Change and exception reporting",
+        "Delivery format agreed upfront"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing service agreement",
+      "Assign ongoing capacity to b2b list building requirements as volume or scope changes.",
+      [
+        "Agreed roles and responsibilities",
+        "Capacity matched to workload",
+        "Review and reporting cadence"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Scope and terms agreed upfront",
+      "Evaluate a representative sample before committing to production.",
+      [
+        "Representative inputs",
+        "Agreed sample checks",
+        "Review of feasibility and next steps"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on targeting complexity, geography, number of accounts or contacts, source access, required fields and refresh frequency. Share representative inputs and the required output (Excel, CSV or CRM-compatible field mappings) to receive a tailored proposal.",
+  "comparisonIntro": "Compare the cost and responsibility of running b2b list building internally, using a tool or commissioning a managed service. The best option depends on your data and operational requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate the agreed workflow, capacity and quality review. Your team approves scope, access and acceptance.",
+      "Recurring or complex b2b list building with defined outputs."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, methods and review.",
+      "Work requiring close internal control or permanent specialist capacity."
+    ],
+    [
+      "Self-service software",
+      "Your team configures tools, monitors outputs and resolves exceptions.",
+      "Repeatable inputs and existing technical capacity."
+    ],
+    [
+      "Independent contractor",
+      "Management and quality responsibilities vary by contract.",
+      "Small, well-defined assignments with internal review available."
+    ]
+  ],
+  "caseIntro": "See how our researchers built a physician directory and verified business listings for a consulting firm.",
+  "cases": [
+    [
+      "HEALTHCARE · DATA MINING",
+      "Building a US physicians database through data mining",
+      "Developed a structured professional database for the client’s approved business research and outreach.",
+      [
+        [
+          "25k+",
+          "Physician records"
+        ],
+        [
+          "45%",
+          "Higher email deliverability"
+        ]
+      ],
+      "/case-studies/how-data-mining-helped-build-us-physicians-database",
+      "team"
+    ],
+    [
+      "CONSULTING · BUSINESS DATA",
+      "Business listing data extraction for a consulting firm",
+      "Prepared and reviewed business listing records to support the client’s research workflow.",
+      [
+        [
+          "100%",
+          "Reported verified accuracy"
+        ],
+        [
+          "50%",
+          "Less manual research time"
+        ]
+      ],
+      "/case-studies/business-listing-data-extraction-services-for-consulting-firm",
+      "research"
+    ]
+  ],
+  "related": [
+    [
+      "Web Research Services",
+      "Investigate markets, companies and competitors using documented sources.",
+      "/web-research-services",
+      "research"
+    ],
+    [
+      "Data Enrichment Services",
+      "Add relevant, authorised attributes to existing records.",
+      "/data-enrichment-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Review data against defined rules and approved reference sources.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "Hire Web Researchers",
+      "Add dedicated research capacity for recurring assignments.",
+      "/hire-web-researchers",
+      "team"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are B2B list building services?",
+      "B2B list building services research and organise business accounts and permitted professional contact details around defined targeting criteria. Computyne prepares lists for sales, marketing or research teams and agrees the required fields and verification checks."
+    ],
+    [
+      "Service scope",
+      "Can you build a list for our ideal customer profile?",
+      "Yes. Specify the target sectors, company sizes, regions, job functions and exclusions. We review a representative sample so your team can confirm the criteria before wider research."
+    ],
+    [
+      "Service scope",
+      "What fields can a custom prospect list include?",
+      "Depending on source rights and availability, records may include business name, website, industry, location, relevant professional role, permitted business contact fields and verification status. Agree the specific attributes during scoping."
+    ],
+    [
+      "Service scope",
+      "Can you research LinkedIn professional profiles?",
+      "We can use permitted professional research methods and approved platform access. We do not assume unrestricted access to private profiles, personal contact information or prohibited automated collection."
+    ],
+    [
+      "Quality & security",
+      "How do you verify prospect records?",
+      "We match accounts and roles against appropriate evidence, validate available contact fields, remove duplicates and flag uncertainty. Validation is a point-in-time check, not a guarantee of future email delivery or permission to contact."
+    ],
+    [
+      "Quality & security",
+      "Can I use purchased or researched contact data for outreach?",
+      "That depends on the applicable jurisdiction, source terms, data type and your intended use. Your organisation must establish its lawful basis, consent or other relevant requirements and honour opt-outs. We review collection boundaries during scoping."
+    ],
+    [
+      "Delivery & pricing",
+      "What does B2B list building cost?",
+      "Quotes depend on the number of records, target specificity, source availability, required attributes and verification effort. Share your ideal customer profile and sample requirements for an estimate."
+    ],
+    [
+      "Delivery & pricing",
+      "Can you deliver lists ready for Salesforce or HubSpot?",
+      "Yes, when the target field requirements are agreed. We can prepare mapped Excel or CSV imports or scope an authorised CRM workflow. Your team confirms field ownership and import rules."
+    ],
+    [
+      "Getting started",
+      "Can you clean and enrich our existing contact database?",
+      "Yes. We can review existing records for duplicates, outdated fields and missing approved attributes. Agree the matching rules, source policy and whether new values should replace or supplement existing ones."
+    ],
+    [
+      "Getting started",
+      "Can we order an ongoing prospect list refresh?",
+      "Yes, subject to scope. Specify the accounts to monitor, required updates, verification frequency and exclusions or suppression rules. We can agree a recurring delivery plan."
+    ]
+  ],
+  "seo": {
+    "title": "B2B List Building Services | Computyne",
+    "description": "Custom B2B list building services for targeted business prospects, contact verification and CRM-ready databases. Request a tailored list building quote.",
+    "canonical": "https://www.computyne.com/list-building-services",
+    "alt": "B2B List Building Services — Computyne managed data workflow"
+  },
+  "benefitChallenges": [
+    "Generic purchased lists frequently include businesses and job functions that do not match the target audience.",
+    "Contact discovery, verification and database updates can consume time that sales teams need for conversations.",
+    "Stale contact details, duplicate accounts and inconsistent fields create errors in CRM imports and campaign reporting."
+  ]
+}

@@ -1,0 +1,425 @@
+{
+  "kind": "collection",
+  "seo": {
+    "title": "Data Collection Services for Business & AI | Computyne",
+    "description": "Outsource web, B2B and AI training data collection. Get source links, coverage checks and human review for missing or conflicting records. Request a pilot.",
+    "canonical": "https://www.computyne.com/data-collection-services"
+  },
+  "hero": {
+    "title": "Data Collection Services",
+    "tagline": "Know where every record came from.",
+    "description": "Computyne collects B2B company, product and market data from approved websites, directories and feeds. Researchers check uncertain matches and deliver records with source links and collection dates.",
+    "actions": [
+      "Get a free quote",
+      "View case study"
+    ]
+  },
+  "trust": [
+    [
+      "lock",
+      "ISO 27001",
+      "Information security"
+    ],
+    [
+      "link",
+      "Source tracking",
+      "URLs and dates"
+    ],
+    [
+      "user",
+      "Human review",
+      "Flagged records"
+    ],
+    [
+      "chart",
+      "Coverage checks",
+      "By market segment"
+    ],
+    [
+      "download",
+      "Flexible delivery",
+      "CSV, Excel or JSON"
+    ]
+  ],
+  "intro": {
+    "title": "Which suppliers meet your criteria?",
+    "paragraphs": [
+      "Data collection starts with deciding which records belong in your dataset. A directory may list 600 suppliers, but how many make the product you need in your target region?",
+      "Before we search, we agree on whether to include distributors, when to list branches separately and which source takes priority if two sites disagree. Our researchers test those rules on a sample.",
+      "You receive a structured file with source references and collection dates. A coverage summary separates confirmed matches from missing fields and excluded records, so procurement can follow up without repeating the research."
+    ],
+    "example": "Supplier research",
+    "table": [
+      [
+        "Field",
+        "Source listing",
+        "Supplier record"
+      ],
+      [
+        "Business",
+        "North Mill Ltd.",
+        "North Mill Ltd."
+      ],
+      [
+        "Location",
+        "Leeds, UK",
+        "Leeds • GB"
+      ],
+      [
+        "Employees",
+        "Over 200",
+        "201+"
+      ],
+      [
+        "Sales",
+        "Undisclosed",
+        "Not published"
+      ]
+    ],
+    "note": [
+      "The supplier hasn’t published sales figures.",
+      "The record flags the gap so buyers can ask the supplier directly."
+    ]
+  },
+  "solutionsTitle": "What data do you need to collect?",
+  "services": [
+    {
+      "label": "Company research",
+      "icon": "factory",
+      "title": "B2B data collection and company research",
+      "description": "Build a prospect list by territory, industry and company size. Researchers check trading names against company websites and distinguish headquarters from local branches.",
+      "checks": [
+        "Filter accounts by location, sector and employee count",
+        "Capture published business contacts and job titles",
+        "Link branch records to the right parent company",
+        "Include a source URL and check date for each account"
+      ],
+      "example": [
+        "Target market",
+        "Account list",
+        "Branch matches"
+      ],
+      "cta": "Discuss company research"
+    },
+    {
+      "label": "Market intelligence",
+      "icon": "chart",
+      "title": "Market research and competitor price monitoring",
+      "description": "Track competitor offers across markets. A price change only tells you something useful when you can compare the same product, pack size and sales channel.",
+      "checks": [
+        "Record the market, currency and observation date",
+        "Separate regular prices from promotional offers",
+        "Match product variants and flag pack size differences",
+        "Track price and stock changes across collection dates"
+      ],
+      "example": [
+        "Retail sites",
+        "Price history",
+        "Offer terms"
+      ],
+      "cta": "Discuss market intelligence"
+    },
+    {
+      "label": "Product catalogs",
+      "icon": "box",
+      "title": "Product data collection for ecommerce catalogs",
+      "description": "Gather product specifications and images from approved supplier feeds. We map supplier terminology to your catalog while keeping each sellable variant distinct.",
+      "checks": [
+        "Match supplier SKUs to product names and categories",
+        "Keep size and color variants under separate IDs",
+        "Preserve source units alongside converted dimensions",
+        "Report missing product attributes by category"
+      ],
+      "example": [
+        "Supplier feeds",
+        "SKU catalog",
+        "Variants"
+      ],
+      "cta": "Discuss product catalogs"
+    },
+    {
+      "label": "Web sources",
+      "icon": "globe",
+      "title": "Web data collection services",
+      "description": "Combine approved web pages, online directories and data feeds. Scheduled checks capture changes and flag gaps for a researcher to investigate.",
+      "checks": [
+        "Set a refresh schedule for each website or feed",
+        "Save the source address and capture date for each row",
+        "Compare record counts with the previous collection",
+        "Distinguish removed listings from unavailable sites"
+      ],
+      "example": [
+        "Source list",
+        "Change file",
+        "Missing rows"
+      ],
+      "cta": "Discuss web sources"
+    },
+    {
+      "label": "Property records",
+      "icon": "bank",
+      "title": "Real estate data collection and listing research",
+      "description": "Combine public property records, assessment dates and listing details in one file. Address matching helps distinguish units that share a street address.",
+      "checks": [
+        "Keep parcel identifiers with the issuing jurisdiction",
+        "Match building and unit numbers across sources",
+        "Separate asking prices from recorded sale prices",
+        "Date changes in listing status and assessed value"
+      ],
+      "example": [
+        "Public records",
+        "Property file",
+        "Unit matches"
+      ],
+      "cta": "Discuss property records"
+    },
+    {
+      "label": "AI datasets",
+      "icon": "ai",
+      "title": "AI training data collection",
+      "description": "Build a training dataset from permitted examples. We agree on a sampling plan and review coverage before handing the records to your annotation team.",
+      "checks": [
+        "Set sample targets by language, category and format",
+        "Document data provenance and permitted use",
+        "Remove duplicate examples from the sample count",
+        "Identify underrepresented groups before labeling"
+      ],
+      "example": [
+        "Sample brief",
+        "Dataset index",
+        "Coverage"
+      ],
+      "cta": "Discuss AI datasets"
+    }
+  ],
+  "delivery": {
+    "title": "When does web data collection need human review?",
+    "options": [
+      [
+        "Manual supplier research",
+        "Manual data collection suits a new market where researchers must interpret product descriptions, inspect local directories or distinguish a reseller from a manufacturer."
+      ],
+      [
+        "Automated collection with human review",
+        "Automated data collection works well for stable catalogs. If half the listings disappear, a human-in-the-loop (HITL) review can catch a broken feed before those products are marked as discontinued."
+      ]
+    ],
+    "benefitsTitle": "Benefits of outsourcing data collection",
+    "benefits": [
+      [
+        "See gaps before outreach",
+        "A coverage report shows which territories have enough prospects and where a second source could change the result."
+      ],
+      [
+        "Spend less time reconciling lists",
+        "Consistent company IDs help sales teams combine research from multiple markets without counting a branch twice."
+      ],
+      [
+        "Track real market changes",
+        "Dated observations let analysts distinguish a price movement from a change in pack size or currency."
+      ]
+    ],
+    "example": {
+      "name": "Market research",
+      "sources": [
+        "Company sites",
+        "Catalogs",
+        "Directories"
+      ],
+      "review": "Check source coverage",
+      "output": "Source-linked dataset"
+    }
+  },
+  "industries": {
+    "title": "How teams use data collection",
+    "rows": [
+      [
+        "Real estate",
+        "Compare asking prices and listing status by parcel."
+      ],
+      [
+        "Retail & ecommerce",
+        "Collect variant-level prices and stock availability."
+      ],
+      [
+        "Manufacturing",
+        "Build supplier profiles by capability and region."
+      ],
+      [
+        "Healthcare",
+        "Compile public provider directories by specialty."
+      ],
+      [
+        "Logistics",
+        "Map carrier coverage and depot locations."
+      ],
+      [
+        "Finance",
+        "Research company ownership from permitted filings."
+      ],
+      [
+        "Business services",
+        "Build regional account lists for sales teams."
+      ],
+      [
+        "AI & machine learning",
+        "Assemble licensed examples by language and topic."
+      ]
+    ]
+  },
+  "process": {
+    "title": "From a sample to a reviewed dataset",
+    "steps": [
+      [
+        "Scope",
+        "Define the target population and exclusions."
+      ],
+      [
+        "Rules",
+        "Test candidate sources against required fields."
+      ],
+      [
+        "Pilot",
+        "Approve sample rows and match rules."
+      ],
+      [
+        "Review",
+        "Collect records and review coverage gaps."
+      ],
+      [
+        "Delivery",
+        "Deliver the dataset and refresh schedule."
+      ]
+    ]
+  },
+  "qualityTitle": "How we check coverage and protect source data",
+  "controls": [
+    {
+      "title": "Quality assurance",
+      "items": [
+        [
+          "Check coverage by segment",
+          "Compare accepted records with the requested regions and categories. Review missing sources separately from missing values."
+        ],
+        [
+          "Define acceptance criteria",
+          "Set a sample size and tolerances for each critical field. Record the cause of failed checks and retest corrected records before release."
+        ]
+      ]
+    },
+    {
+      "title": "Security and compliance",
+      "items": [
+        [
+          "Confirm permission to collect",
+          "Agree which sites, feeds and licensed sources can be used, what may be retained and which personal fields to exclude."
+        ],
+        [
+          "Agree handling requirements",
+          "Computyne uses ISO 27001 information security controls. Before transfer, agree on access roles, confidentiality terms, retention and deletion. Identify any GDPR requirements that apply to your project."
+        ]
+      ]
+    }
+  ],
+  "why": {
+    "title": "What you can expect from our data collection team",
+    "reasons": [
+      [
+        "Source selection you can check",
+        "Review the proposed sources and a sample of excluded records before committing to a full research run."
+      ],
+      [
+        "Researchers for difficult matches",
+        "When two businesses share a trading name, we compare addresses, domains and registration details before linking them."
+      ],
+      [
+        "Updates that preserve history",
+        "Choose a full snapshot or a file of changes with stable identifiers so your team can trace what changed."
+      ]
+    ]
+  },
+  "casesTitle": "Client results from data collection projects",
+  "cases": [
+    {
+      "sector": "US real estate",
+      "title": "Tracking listings across markets",
+      "summary": "A property team replaced repeated listing searches with automated collection and manual checks on high-value records.",
+      "metric": "80%",
+      "outcome": "faster data collection",
+      "url": "/case-studies/real-estate-property-data-collection-and-market-research"
+    },
+    {
+      "sector": "Retail intelligence",
+      "title": "Comparing tire prices across countries",
+      "summary": "A manufacturer needed comparable offers in the US and Europe. Automating competitor price tracking freed analysts to investigate changes.",
+      "metric": "80%",
+      "outcome": "less manual monitoring",
+      "url": "/case-studies/automated-competitor-price-benchmarking-web-research"
+    }
+  ],
+  "pricingTitle": "What affects the cost of data collection?",
+  "pricing": [
+    [
+      "One-time project",
+      "Price a fixed list by target records, source access and research time per company."
+    ],
+    [
+      "Recurring batches",
+      "Set a refresh schedule for each market and agree how changes will be counted."
+    ],
+    [
+      "Dedicated team",
+      "Reserve researchers for new territories, changing criteria and ongoing source checks."
+    ]
+  ],
+  "related": [
+    [
+      "Web Research Services",
+      "/web-research-services"
+    ],
+    [
+      "List Building Services",
+      "/list-building-services"
+    ],
+    [
+      "Data Extraction Services",
+      "/data-extraction-services"
+    ]
+  ],
+  "faqTitle": "What businesses ask about data collection",
+  "faqs": [
+    [
+      "What does a B2B data collection file include?",
+      "A typical company record includes a business name, location, source URL and collection date. You can also request published roles, employee ranges and a parent company ID. We flag unavailable fields so you can distinguish a missing value from a confirmed zero."
+    ],
+    [
+      "How do I choose a data collection company?",
+      "Ask for a sample with source links, exclusion reasons and collection dates. Compare how each provider handles a disputed record and how it measures coverage in each target segment."
+    ],
+    [
+      "What is the difference between collection and extraction?",
+      "Data gathering services find the right sources and records. Extraction takes specific fields from a known source. A supplier research project may need both."
+    ],
+    [
+      "What does human-in-the-loop data collection involve?",
+      "Software gathers repeatable fields and flags exceptions. A researcher checks ambiguous matches, conflicting facts and unusual gaps against the original source."
+    ],
+    [
+      "Can you collect data for AI training?",
+      "Yes. We agree on usage rights, categories, languages and sample counts before sourcing examples. For AI data collection, we also check for duplication and gaps before labeling begins."
+    ],
+    [
+      "What affects data collection outsourcing costs?",
+      "Source access, field count, research time per record and refresh frequency drive the quote. When outsourcing data collection, include a few difficult examples so the estimate covers manual review."
+    ],
+    [
+      "Can you refresh an existing list?",
+      "Yes. Provide a stable record ID and identify the fields to refresh. We can return new, changed and unavailable records separately in Excel, CSV or JSON."
+    ]
+  ],
+  "pilot": {
+    "title": "Which market are you researching?",
+    "description": "Tell us the region, target records and fields you need. We’ll help define a sample."
+  },
+  "solutionsIntro": "Choose a research brief to see the sources, fields and checks behind each dataset."
+}

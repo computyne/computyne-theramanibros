@@ -1,0 +1,52 @@
+[
+  {
+    "title": "What are freight audit services?",
+    "text": "Freight audit services examine carrier invoices against contracted rates, shipment records and agreed billing rules. Computyne reviews base freight, fuel surcharges, accessorial charges and duplicate invoices, identifies exceptions and prepares validated records for approval. The scope may also include recovery follow-up, allocation and spend reporting.",
+    "group": 0
+  },
+  {
+    "title": "Why are freight audit services important for businesses?",
+    "text": "Freight audit helps businesses detect incorrect charges, reduce manual reconciliation and improve visibility into transport costs. Computyne supports structured carrier invoice reviews and exception tracking so finance and logistics teams can make informed approval decisions, identify recurring errors and manage freight spend against agreed commercial terms.",
+    "group": 0
+  },
+  {
+    "title": "What types of freight invoices can be audited?",
+    "text": "Freight audit can cover parcel, less-than-truckload (LTL), full-truckload (FTL), ocean, air and intermodal invoices for domestic and international shipments. Computyne agrees the mode-specific scope, invoice formats, rate rules and shipment evidence required for each engagement. Specialised charges are reviewed against the applicable contractual terms.",
+    "group": 0
+  },
+  {
+    "title": "Who should outsource freight audit services?",
+    "text": "Manufacturers, retailers, distributors, freight forwarders, third-party logistics providers, healthcare organisations and multi-site enterprises can benefit from outsourced freight audit when invoice volumes or rate complexity exceed internal capacity. Computyne tailors the workflow to the client’s transport modes, carrier mix, approval requirements and reporting priorities.",
+    "group": 0
+  },
+  {
+    "title": "How are freight billing discrepancies identified?",
+    "text": "Computyne compares invoice lines with approved rate cards, tariffs, fuel schedules, accessorial rules and shipment evidence. Duplicate checks and automated rules identify repeatable exceptions, while specialists investigate ambiguous or incomplete records. Exceptions are classified and recorded with supporting evidence for authorised resolution and approval.",
+    "group": 1
+  },
+  {
+    "title": "Do freight audit services include freight payment?",
+    "text": "Computyne supports payment preparation, approved invoice processing, cost allocation and settlement tracking within the agreed workflow. The scope specifies who approves and releases funds, manages carrier bank details and reconciles payments. Direct payment execution, if requested, requires explicit commercial authority and agreed financial controls.",
+    "group": 1
+  },
+  {
+    "title": "How is freight invoice data kept secure?",
+    "text": "Computyne agrees confidentiality, access permissions, approved transfer methods, retention requirements and escalation procedures before processing. Freight rates, shipment data and payment records are handled within the defined scope. Clients should confirm applicable contractual and regulatory requirements and approve the processing environment and security controls before production.",
+    "group": 1
+  },
+  {
+    "title": "Can freight audit services integrate with our existing systems?",
+    "text": "Freight audit outputs can be mapped to approved transportation management, ERP, accounting and AP workflows. Computyne reviews available file formats, system access, invoice identifiers and integration requirements during discovery. CSV or spreadsheet exchange may be appropriate, while API or EDI connections require technical validation and testing.",
+    "group": 2
+  },
+  {
+    "title": "How much can freight audit services save?",
+    "text": "Savings depend on the invoice error baseline, carrier agreements, charge complexity and recoverability of disputed amounts. Computyne can distinguish potential discrepancies from confirmed credits or avoided overpayments. A representative sample helps establish the opportunity; no universal percentage or recovery amount can be guaranteed across different operations.",
+    "group": 3
+  },
+  {
+    "title": "How long does freight audit implementation take?",
+    "text": "Implementation depends on carrier count, contract complexity, invoice volume, data quality and the required system connections. Computyne starts by reviewing a representative sample, documenting audit rules and agreeing acceptance measures. A phased rollout can begin once the sample workflow and exception responsibilities are approved.",
+    "group": 3
+  }
+]

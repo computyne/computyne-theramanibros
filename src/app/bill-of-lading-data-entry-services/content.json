@@ -1,0 +1,553 @@
+{
+  "hero": {
+    "title": "Outsourced Bill of Lading Data Entry & BOL Processing Services",
+    "tagline": "Reliable freight documents. Clearer billing references.",
+    "description": "Turn shipping instructions, bills of lading and related freight documents into structured records for transport and billing workflows. Computyne captures shipment parties, cargo details, references and milestones, checks approved supporting documents and flags discrepancies before release. Support recurring domestic and international freight operations without expanding your administrative workload.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Accurate BOL records for shipment coordination and freight billing"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized bill of lading data entry capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where bill of lading data entry supports business operations"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right bill of lading data entry engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your bill of lading data entry workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about bill of lading data entry"
+    ]
+  },
+  "overview": [
+    "Bill of lading (BOL or B/L) data entry services capture and structure information from freight documentation for use in transport, shipment coordination and billing workflows. Depending on the document type and governing law, a bill of lading may evidence receipt of goods, a contract of carriage or document-of-title rights. Computyne provides administrative capture, mapping and review support to carriers, freight forwarders, 3PLs and shippers; issuing or releasing a legally effective document remains with the authorized party.",
+    "Our scope covers shipper and consignee details, carrier references, cargo descriptions, weights, package counts, routing and agreed shipment instructions. Paper documents, scanned PDFs, EDI and authorized carrier messages can be mapped to the appropriate TMS or ERP fields. Electronic bill of lading workflows, including those that use DCSA standards, require the relevant system, version, permissions and validation rules to be agreed. A digitized record of a paper BOL does not automatically become an electronic transferable document.",
+    "A managed BOL processing workflow keeps source references and discrepancies visible. We review required fields against authorized shipping instructions, manifests, purchase orders or delivery evidence, depending on scope. Structured records can support freight reconciliation, shipment tracking and operational reporting. We establish acceptance criteria, processing cutoffs and escalation responsibilities before production; the client or designated carrier, broker and other qualified parties retain responsibility for legally significant documentation, customs declarations and payment approval."
+  ],
+  "challenges": [
+    [
+      "Freight documents use inconsistent formats",
+      "Carriers and shippers provide information as paper documents, scanned PDFs, EDI messages and portal records. Required cargo fields, units and party identifiers can be interpreted differently when each source uses its own layout.",
+      "document"
+    ],
+    [
+      "Missing or conflicting shipment references",
+      "A purchase order, booking reference, BOL number and freight invoice may refer to the same shipment without using the same identifier. Unresolved discrepancies in cargo quantities or consignee details need an explicit review trail.",
+      "review"
+    ],
+    [
+      "Documentation backlogs reduce visibility",
+      "When BOL records and related events are entered late, dispatch and finance teams may not have the documentation required to investigate shipment status or prepare charges for review.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Freight Bill of Lading Data Processing",
+      "short": "Freight Bill of Lading Data Processing",
+      "key": "document",
+      "url": "",
+      "link": "Explore Freight Bill of Lading Data Processing",
+      "description": "A bill of lading records essential shipment information and may have legal significance depending on its type and governing law. We capture the supplied details and prepare drafts for authorized review; the carrier or other designated party retains issuance and release authority.",
+      "example": "Shipping instructions, BOLs and manifests",
+      "output": "Reviewed BOL record or draft",
+      "review": "Shipper, consignee, cargo and routing fields",
+      "bullets": [
+        "Prepare and review BOL fields from authorized shipment instructions",
+        "Apply defined document formats and freight record mappings",
+        "Check critical identifiers, cargo quantities and reference values",
+        "Support domestic and international shipments with applicable client rules"
+      ]
+    },
+    {
+      "title": "Automated Freight BOL Data Capture",
+      "short": "Automated Freight BOL Data Capture",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Automated Freight BOL Data Capture",
+      "description": "Combine automated extraction with specialist review to handle variable freight documents. Low-quality scans and unfamiliar carrier formats need manual attention before captured information enters the TMS or billing workflow.",
+      "example": "Paper, scanned PDF and digital BOL data",
+      "output": "Mapped freight fields with review statuses",
+      "review": "OCR errors, field types and EDI mapping",
+      "bullets": [
+        "Extract BOL fields from readable documents using OCR-assisted capture",
+        "Map approved EDI and structured freight messages to target records",
+        "Use exception-based review to reduce unnecessary manual transcription",
+        "Process repeatable shipment batches under agreed capacity and quality controls"
+      ]
+    },
+    {
+      "title": "Freight Compliance & BOL Validation",
+      "short": "Freight Compliance & BOL Validation",
+      "key": "review",
+      "url": "",
+      "link": "Explore Freight Compliance & BOL Validation",
+      "description": "Document checks support trade and carrier compliance processes, but cannot establish that a shipment satisfies all legal or regulatory obligations. We apply your supplied checks and flag inconsistencies for qualified reviewers, brokers or authorized freight personnel.",
+      "example": "BOL draft and supporting trade documents",
+      "output": "Checklist results and discrepancy report",
+      "review": "Document consistency and approval status",
+      "bullets": [
+        "Review fields against approved freight documentation requirements",
+        "Compare supplied customs, trade and carrier references where authorized",
+        "Flag missing values and exceptions before release",
+        "Maintain traceable documentation and review history"
+      ]
+    },
+    {
+      "title": "Shipment Tracking & BOL Visibility",
+      "short": "Shipment Tracking & BOL Visibility",
+      "key": "truck",
+      "url": "",
+      "link": "Explore Shipment Tracking & BOL Visibility",
+      "description": "Connect each BOL record to shipment events so operations teams can locate evidence and investigate delays. Visibility depends on the available carrier feed and update cadence; a missing event is treated as unknown rather than confirmed.",
+      "example": "BOL references and authorized tracking events",
+      "output": "Shipment status and exception register",
+      "review": "Reference match and timestamp freshness",
+      "bullets": [
+        "Record available shipment status updates and dashboard inputs",
+        "Track exceptions and missing milestones for follow-up",
+        "Prepare stakeholder handover and shipment coordination records",
+        "Maintain clear delivery references and observation timestamps"
+      ]
+    },
+    {
+      "title": "Freight Billing & BOL Reconciliation",
+      "short": "Freight Billing & BOL Reconciliation",
+      "key": "invoice",
+      "url": "/freight-audit-services",
+      "link": "Explore Freight Billing & BOL Reconciliation",
+      "description": "Billing discrepancies often originate in mismatched shipment identifiers, duplicate documents or missing proof of delivery. We organize the underlying data for reconciliation, leaving final freight rates, dispute resolution and payments with authorized owners.",
+      "example": "BOLs, freight invoices and delivery evidence",
+      "output": "Billing reference reconciliation and exception log",
+      "review": "Shipment match, charge references and amounts",
+      "bullets": [
+        "Align BOL shipment references with freight billing records",
+        "Prepare matched data for approved TMS and ERP workflows",
+        "Document discrepancies and evidence for dispute review",
+        "Provide billing-ready records to support timely invoicing and follow-up"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your bill of lading data entry requirements",
+    "Share sanitized BOLs, shipping instructions, required cargo fields, related reference files and destination TMS requirements. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce freight documentation workload",
+      [
+        [
+          "Less administrative effort",
+          "Delegate routine BOL transcription and field mapping."
+        ],
+        [
+          "Predictable processing costs",
+          "Scope workload by document count, layout and review depth."
+        ],
+        [
+          "More capacity during peaks",
+          "Plan additional processing for high-volume shipment periods."
+        ]
+      ]
+    ],
+    [
+      "Improve freight data consistency",
+      [
+        [
+          "Fewer preventable errors",
+          "Review critical cargo and reference values before delivery."
+        ],
+        [
+          "Clearer traceability",
+          "Keep the source document and exception reason associated with each record."
+        ],
+        [
+          "Less reconciliation work",
+          "Use consistent shipment references for downstream billing review."
+        ]
+      ]
+    ],
+    [
+      "Support timely shipment and billing decisions",
+      [
+        [
+          "Better shipment visibility",
+          "Maintain available carrier events and observation times."
+        ],
+        [
+          "Improved billing readiness",
+          "Prepare records and evidence for authorized charge review."
+        ],
+        [
+          "Clear escalation ownership",
+          "Route disputed or missing values to the relevant freight or finance owner."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed document capture and mapping",
+      "We establish a carrier-specific or document-specific field mapping, use OCR-assisted capture where suitable and route unclear values to specialist review. Repeatable batches receive defined processing capacity."
+    ],
+    [
+      "Source-to-record review",
+      "We compare required fields with authorized supporting documents, preserve identifiers and report inconsistencies. The appropriate owner resolves material discrepancies and authorizes any correction or release."
+    ],
+    [
+      "Coordinated reference and exception registers",
+      "We capture available events and prepare matched billing references under agreed schedules. Unavailable documents and unresolved milestones remain separate from verified records."
+    ]
+  ],
+  "industries": [
+    [
+      "Freight Carriers",
+      "Capture BOL, cargo and delivery references for authorized transport and billing records.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Logistics Providers & 3PLs",
+      "Maintain client-specific shipment document queues and matching references across systems.",
+      "",
+      "brief"
+    ],
+    [
+      "Ocean Shipping & Maritime",
+      "Process authorized ocean shipment documents and container or booking references for review.",
+      "",
+      "truck"
+    ],
+    [
+      "Freight Forwarders & Customs Brokers",
+      "Organize shipping instructions and related documentation for qualified clearance and freight personnel.",
+      "",
+      "document"
+    ],
+    [
+      "Road Transport & Trucking",
+      "Enter domestic BOL, shipment, consignee and delivery fields for dispatch and reconciliation.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Manufacturing & Distribution",
+      "Capture outbound shipping and freight references for production and distribution operations.",
+      "",
+      "factory"
+    ],
+    [
+      "E-commerce & Retail",
+      "Match shipment documents with authorized order and distribution records.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Air Cargo Operations",
+      "Support associated shipment and air waybill data workflows where scoped; air waybills are distinct from BOLs.",
+      "",
+      "travel"
+    ]
+  ],
+  "process": [
+    [
+      "Review BOL formats and shipment rules",
+      "Identify applicable document types, carrier requirements, cargo fields, source hierarchy and legal approval boundaries. Agree target systems and processing cutoffs."
+    ],
+    [
+      "Configure document mappings and access",
+      "Document OCR or structured capture methods, EDI mappings and shipment identifiers. Set up authorized TMS or file-delivery access and exception procedures."
+    ],
+    [
+      "Validate a sample freight batch",
+      "Process representative BOLs, including different formats, partial records and reference conflicts. Review captured values and proposed exception statuses with the designated owner."
+    ],
+    [
+      "Capture and reconcile documents",
+      "Process BOL fields and approved related information, review critical cargo and shipment values and identify missing or conflicting documents. Prepare matched records for authorized use."
+    ],
+    [
+      "Deliver and monitor exceptions",
+      "Provide approved files or authorized system updates and reports on completed, pending and rejected records. Review document changes and recurring exceptions with your team."
+    ]
+  ],
+  "quality": [
+    [
+      "Define document and reference requirements",
+      "Agree the BOL type, mandatory fields, permitted source documents and applicable carrier or client rules before production."
+    ],
+    [
+      "Check cargo and party information",
+      "Compare required identifiers, cargo values, units and parties with authorized source evidence. Use documented checks and preserve source references."
+    ],
+    [
+      "Escalate material discrepancies",
+      "Flag conflicting shipment instructions, missing fields and unmatched records. Authorized freight personnel determine corrections, release and regulatory declarations."
+    ]
+  ],
+  "security": [
+    [
+      "Restrict commercial and shipment access",
+      "Limit access to necessary BOLs, shipping instructions, party records and rate information. Use approved accounts and data-sharing permissions."
+    ],
+    [
+      "Control document versions and transfers",
+      "Agree secure storage, retention and transfer procedures. Preserve approved versions and prevent unauthorized access to draft or legally significant documents."
+    ],
+    [
+      "Keep issuance and legal authority separate",
+      "Administrative data capture is not issuance of an original or electronic transferable BOL. Qualified parties retain legal, customs, freight release and payment decisions."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to document volume, carrier formats, cargo fields, reference matching, OCR or EDI requirements, system access and processing cutoffs. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined bill of lading data entry backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing bill of lading data entry work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring bill of lading data entry workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative bill of lading data entry inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on document volume, carrier formats, cargo fields, reference matching, OCR or EDI requirements, system access and processing cutoffs. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages bill of lading data entry, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex bill of lading data entry workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "See how our teams captured foreclosure records for a property business and checked invoices for a logistics provider.",
+  "cases": [
+    [
+      "Logistics | Related AI automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ],
+    [
+      "Real estate · Property data",
+      "Foreclosure data collection and entry for a US real estate company",
+      "A property investment business needed dependable foreclosure information. Computyne combined automated collection, record standardisation and specialist verification to update the client’s CRM.",
+      [
+        [
+          "99%",
+          "data accuracy"
+        ],
+        [
+          "70%",
+          "faster turnaround"
+        ]
+      ],
+      "/case-studies/foreclosure-data-entry-collection-services-usa-real-estate",
+      "house"
+    ]
+  ],
+  "related": [
+    [
+      "Logistics Data Entry Services",
+      "Keep order, stock, shipment and freight records moving across your logistics systems.",
+      "/logistics-data-entry-services",
+      "entry"
+    ],
+    [
+      "Data Entry Services",
+      "Keep your business records complete and available without expanding your internal processing team.",
+      "/data-entry-services",
+      "entry"
+    ],
+    [
+      "Invoice Processing Services",
+      "Capture and reconcile invoice fields for accounts payable review.",
+      "/invoice-processing-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is bill of lading data entry?",
+      "It involves capturing specified shipment information from bills of lading and related documents into structured digital records. Computyne supports field mapping, administrative validation and exception reporting for logistics and freight billing. Issuance or release of a legally effective BOL remains with the authorized party."
+    ],
+    [
+      "Service scope",
+      "What information is captured from a BOL?",
+      "Typical fields include shipper, consignee, carrier, BOL number, cargo description, package count, weight, origin, destination and approved handling instructions. Required attributes depend on the document type and target workflow. Missing or unclear values are flagged for review."
+    ],
+    [
+      "Methods & systems",
+      "Can you process paper, PDF, EDI and electronic BOL records?",
+      "We support approved scanned and digital freight documents and can scope structured EDI or system-based data capture. Electronic BOL workflows require the applicable system, format and permissions to be confirmed. A scanned BOL or structured extract is not automatically an electronic transferable bill of lading."
+    ],
+    [
+      "Methods & systems",
+      "Can you enter BOL data directly into our TMS?",
+      "Yes, where the system and authorized access method are agreed. We first confirm identifier relationships, required fields, status codes and review rules. We can also deliver mapped import files if your team prefers to retain direct system entry and approval."
+    ],
+    [
+      "Quality & controls",
+      "How do you verify bill of lading data?",
+      "We compare agreed critical fields with authorized shipping instructions and relevant supporting documents. Reference checks, cargo quantities and units are reviewed using defined rules. Missing or conflicting information receives an exception status rather than being treated as verified or automatically corrected."
+    ],
+    [
+      "Quality & controls",
+      "Does BOL data validation ensure customs or trade compliance?",
+      "Administrative checks can support compliance review by identifying missing or inconsistent documentation. They do not establish legal compliance or replace a customs broker, carrier or qualified reviewer. The authorized party retains responsibility for declarations, document issuance and applicable legal requirements."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you use BOL data for shipment tracking?",
+      "Yes. We can associate BOL and shipment identifiers with available authorized tracking events and document references. Update frequency depends on source availability and agreed processing schedules. Missing events are reported separately rather than interpreted as proof of delivery."
+    ],
+    [
+      "Delivery & maintenance",
+      "How does BOL processing support freight billing?",
+      "We can match BOL references with freight invoices, shipment records and delivery documentation according to agreed rules. Structured data helps finance teams review charges and resolve discrepancies. Actual rate determination, payment approval and disputed-charge decisions remain with the responsible owner."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does outsourced BOL data entry cost?",
+      "Pricing depends on document volume, carrier formats, required fields, source quality, matching requirements and turnaround windows. Provide representative documents and your destination schema to receive a quotation. A pilot or sample can establish processing effort before a wider commitment."
+    ],
+    [
+      "Quality & controls",
+      "How are freight documents and customer details protected?",
+      "We agree named access, secure transfer and storage, retention rules and permitted use before production. Share sanitized examples during scoping. Sensitive shipment details, commercial terms and documents with legal significance must be handled only within authorized workflows."
+    ]
+  ],
+  "seo": {
+    "title": "Bill of Lading Data Entry Services | Computyne",
+    "description": "Outsource bill of lading data entry and BOL processing for shipment records, OCR capture, freight validation and billing reconciliation with managed QA.",
+    "canonical": "https://www.computyne.com/bill-of-lading-data-entry-services",
+    "alt": "Bill of Lading Data Entry Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Shipping and finance teams spend time manually entering BOL fields and locating related records rather than handling freight exceptions and customer requirements.",
+    "Inconsistent quantities, references and party details can create mismatched TMS records and billing disputes.",
+    "Freight documentation may be available before tracking or delivery evidence arrives, leaving the financial and operational status uncertain."
+  ]
+}

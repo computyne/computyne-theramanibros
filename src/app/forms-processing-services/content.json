@@ -1,0 +1,463 @@
+{
+  "meta": {
+    "title": "Forms Processing Services | OCR & ICR | Computyne",
+    "description": "Outsource forms processing to Computyne for OCR, ICR, field validation and structured data from paper, scanned and online forms. Request a quote.",
+    "url": "https://www.computyne.com/forms-processing-services"
+  },
+  "hero": {
+    "title": "Outsourced Forms Processing Services for Reliable Data Capture",
+    "tagline": "Turn completed forms into usable records",
+    "description": "Computyne extracts and checks entries from paper, scanned and online forms. We use OCR, intelligent character recognition (ICR) and human review to prepare consistent records for your applications, surveys and administrative workflows.",
+    "eyebrow": "Form data capture",
+    "highlights": [
+      [
+        "Mixed formats",
+        "Paper, scans and web forms"
+      ],
+      [
+        "OCR and ICR",
+        "Printed and handwritten fields"
+      ],
+      [
+        "Validation",
+        "Required fields and formats"
+      ],
+      [
+        "Human review",
+        "Unclear entries flagged"
+      ],
+      [
+        "Structured output",
+        "Mapped form records"
+      ]
+    ]
+  },
+  "overview": {
+    "title": "How we check paper and online submissions",
+    "paragraphs": [
+      "An application submitted online may use a dropdown where the paper version has a row of tick boxes. We map both versions to the same fields and agree how to record blank answers, multiple selections and missing identifiers.",
+      "We capture typed and handwritten entries, standardise dates and addresses, and check each record against your rules. Reviewers refer ambiguous handwriting and conflicting answers back to your team.",
+      "The same process supports surveys, insurance forms, orders and payroll records. You receive structured data and a list of exceptions. Your team remains responsible for calculations, approvals and statutory submissions."
+    ],
+    "definitionTitle": "Capture methods and the right level of review",
+    "definitions": [
+      [
+        "OCR",
+        "Recognises suitable printed characters in an image or scanned form; validate uncertain or critical values against the source."
+      ],
+      [
+        "ICR",
+        "Recognises supported handwritten characters; suitability varies by legibility, language and form design. Unclear fields need review."
+      ],
+      [
+        "Digital form data",
+        "Maps submitted records or exports directly to an agreed schema; checks still apply to required fields and duplicates."
+      ],
+      [
+        "Human capture and review",
+        "Handles ambiguous text, layout changes and exceptions, using source comparison and authorised correction rules."
+      ]
+    ],
+    "note": "An extracted value is not automatically an approved value. The customer retains responsibility for regulated decisions, authorisation and downstream transactions."
+  },
+  "services": {
+    "title": "End-to-end form processing and data extraction solutions",
+    "intro": "Choose the form capture, validation and dedicated support you need for your operational workflow.",
+    "items": [
+      {
+        "title": "Automated Form Processing Services",
+        "text": "Convert recurring form submissions into structured data using recognition tools, agreed field mappings and targeted human review.",
+        "bullets": [
+          "Extract printed text and suitable handwritten fields using optical character recognition (OCR) and intelligent character recognition (ICR).",
+          "Apply automated field validation, cross-field rules and source verification to identify inconsistent values.",
+          "Process high-volume batches of forms using agreed templates, priorities and delivery schedules.",
+          "Handle sensitive form data through agreed access, transfer and information protection requirements."
+        ]
+      },
+      {
+        "title": "Document and Forms Digitisation",
+        "text": "Transform paper and image-based forms into digital records that are easier to search, retrieve and use in downstream workflows.",
+        "bullets": [
+          "Convert paper-based forms into digital documents using suitable capture specifications.",
+          "Extract data from scanned forms, PDFs and supplied image files.",
+          "Standardise digital document formats, file names and record identifiers against agreed requirements.",
+          "Prepare searchable, indexed files to support faster document retrieval and authorised access."
+        ],
+        "href": "/document-digitization-services",
+        "link": "Explore Document Digitisation Services"
+      },
+      {
+        "title": "Data Extraction and Validation Services",
+        "text": "Capture the required data from each form and assess its completeness and consistency against your agreed business rules.",
+        "bullets": [
+          "Apply rule-based checks for mandatory fields, formats, ranges and logical relationships.",
+          "Compare selected or critical captured fields with source records using agreed quality assurance procedures.",
+          "Identify duplicate submissions, unusual values and conflicting records for exception review.",
+          "Deliver clean, standardised datasets with unresolved exceptions clearly identified."
+        ],
+        "href": "/data-validation-services",
+        "link": "Explore Data Validation Services"
+      },
+      {
+        "title": "Online and Survey Form Processing",
+        "text": "Prepare questionnaire responses and digital submissions for reporting and analysis while preserving the meaning of the original answers.",
+        "bullets": [
+          "Capture survey form responses, including agreed coded, free-text and multiple-choice fields.",
+          "Process online form submissions and supplied web-form exports into the required record structure.",
+          "Prepare structured, analytics-ready reports and datasets with defined field labels and missing-value conventions.",
+          "Manage recurring and high-volume survey data batches according to agreed scope and acceptance criteria."
+        ]
+      },
+      {
+        "title": "Industry-Specific Form Processing Solutions",
+        "text": "Adapt processing templates, field rules and review requirements to the documents used in each business workflow.",
+        "bullets": [
+          "Capture banking and financial forms, including account, transaction and application records, for authorised review.",
+          "Process healthcare and insurance documentation, subject to confirmed privacy and contractual requirements.",
+          "Prepare government and education form records using agreed identifiers, categories and retention requirements.",
+          "Structure retail and logistics form data for vendor, purchase, shipment and operational workflows."
+        ]
+      },
+      {
+        "title": "Dedicated Support",
+        "text": "Agree a dedicated point of contact, processing priorities, review ownership and reporting cadence. For time-sensitive workloads, confirm coverage hours and escalation procedures before the engagement begins.",
+        "bullets": [],
+        "cta": "Contact Us"
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Business benefits of outsourcing forms processing services",
+    "items": [
+      {
+        "title": "Control processing costs",
+        "text": "Replace repetitive manual keying, sorting and checking with a defined workflow. Agree the pricing basis and compare the total cost, including review and rework, with your internal process."
+      },
+      {
+        "title": "Improve data accuracy and consistency",
+        "text": "Use a common field dictionary and validation rules across form versions. Human review helps address uncertain values, missing fields and other recognition exceptions before delivery."
+      },
+      {
+        "title": "Reduce turnaround delays",
+        "text": "Route incoming forms by type, priority and complexity, and use recognition tools for suitable fields. Deliver accepted batches on an agreed schedule instead of allowing submissions to accumulate."
+      },
+      {
+        "title": "Scale with changing volumes",
+        "text": "Plan capacity around recurring batches, campaigns, seasonal peaks and existing backlogs. Agree service levels and exception handling rather than assuming every form can be processed at the same speed."
+      },
+      {
+        "title": "Strengthen information handling and compliance preparation",
+        "text": "Define authorised access, transfer methods, retention and review records for sensitive documents. These controls support audit preparation; applicable contractual and legal obligations must be confirmed for each project."
+      },
+      {
+        "title": "Free internal teams for core work",
+        "text": "Reduce routine transcription, indexing and data checking so staff can focus on customer service, approvals, investigation and other work requiring business judgement."
+      },
+      {
+        "title": "Improve reporting and system readiness",
+        "text": "Standardise dates, codes and identifiers so form data can be matched across agreed systems. Consistent outputs help analysts compare results without repeatedly cleaning the source information."
+      },
+      {
+        "title": "Make exceptions easier to resolve",
+        "text": "Keep ambiguous, incomplete and conflicting values visible with a source reference and reason. Your designated reviewer can resolve genuine issues without reviewing every accepted field from the beginning."
+      }
+    ],
+    "intro": "From a seasonal backlog to daily submissions, Computyne uses a sample of your forms to agree the output format, field checks and acceptance criteria with you."
+  },
+  "industries": {
+    "title": "Industries that benefit from our forms processing services",
+    "intro": "An application, a delivery record and an insurance form need different checks. We map each form to the fields and review rules your team uses.",
+    "items": [
+      {
+        "title": "Real Estate",
+        "text": "Prepare supplied property applications, tenant forms and property record updates using agreed field definitions and source checks.",
+        "href": "/real-estate",
+        "icon": "home"
+      },
+      {
+        "title": "Logistics & Transportation",
+        "text": "Capture shipment, delivery, compliance and operational forms; match consignment or order references and route incomplete records for freight-team review.",
+        "href": "/logistics-and-transportation",
+        "icon": "truck"
+      },
+      {
+        "title": "eCommerce",
+        "text": "Capture vendor registration, purchase, order and customer forms, normalise product or account references, and prepare records for procurement and service workflows.",
+        "href": "/ecommerce",
+        "icon": "store"
+      },
+      {
+        "title": "ITES",
+        "text": "Capture data from supplied service requests, registration forms and operational submissions into agreed structured records.",
+        "href": "/ites",
+        "icon": "monitor"
+      },
+      {
+        "title": "Finance & Accounting",
+        "text": "Capture account opening, loan application, financial and transaction forms; map supplied fields to customer records for authorised review. Identity verification and credit decisions remain with the responsible institution.",
+        "href": "/finance-and-accounting",
+        "icon": "card"
+      },
+      {
+        "title": "Energy & Utilities",
+        "text": "Prepare supplied service applications, meter-related submissions and operational forms for agreed downstream workflows.",
+        "href": "/energy-and-utilities",
+        "icon": "settings"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Prepare patient registration, administrative, insurance and supplied clinical form data for approved workflows. Confirm protected health information handling, access, data transfers and applicable agreements before processing.",
+        "href": "/healthcare",
+        "icon": "heart"
+      },
+      {
+        "title": "Staffing & Recruitment",
+        "text": "Capture supplied candidate applications, onboarding forms and authorised personnel fields while retaining source references and flagging gaps.",
+        "href": "/staffing-and-recruitment",
+        "icon": "user"
+      }
+    ],
+    "additionalUseCases": [
+      {
+        "title": "Insurance",
+        "text": "Capture policy applications, claims and underwriting form details, link supporting references and flag missing fields. Claims determination and underwriting judgement stay with authorised teams."
+      },
+      {
+        "title": "Government & Public Sector",
+        "text": "Prepare citizen applications, administrative records and survey submissions against the authority’s approved form definitions. Agree residency, accessibility, retention and other public-sector requirements separately."
+      },
+      {
+        "title": "Education",
+        "text": "Process admission, examination and administrative forms into consistent records for authorised staff. Preserve source identifiers and agree handling of student and minor information."
+      },
+      {
+        "title": "Travel & Hospitality",
+        "text": "Structure booking, guest registration, customer feedback and partner submissions; agree field formats and privacy requirements before combining them with operational records."
+      }
+    ]
+  },
+  "delivery": {
+    "title": "Forms processing inputs and expected data deliverables",
+    "intro": "Start with a representative set of submissions and the intended downstream workflow. Agree the following requirements during scoping and sampling.",
+    "fields": [
+      [
+        "Source forms",
+        "Paper forms or approved scans, PDFs, images, online submissions, survey exports, invoices, vouchers, purchase orders and tax or legal forms."
+      ],
+      [
+        "Record identification",
+        "Form type, layout version, unique source reference, date and associated application, account, order or claim identifier."
+      ],
+      [
+        "Form fields",
+        "Agreed names, addresses, dates, amounts, response codes, tick-box responses and free-text values; do not infer missing information."
+      ],
+      [
+        "Structured outputs",
+        "Agreed CSV or spreadsheet columns, mapped database records or authorised system entry. Verify encoding, formats and acceptance."
+      ],
+      [
+        "Digital form files",
+        "Searchable or indexed documents, consistent naming and source links where specified; repository access and storage separately scoped."
+      ],
+      [
+        "Exception register",
+        "Missing, illegible, conflicting or duplicate values, source reference, reason code, review status and authorised correction."
+      ],
+      [
+        "Batch report",
+        "Number received, accepted, pending and rejected; agreed field or record accuracy and completeness measures."
+      ]
+    ],
+    "acceptTitle": "Sample acceptance criteria",
+    "acceptance": [
+      "Batch and record counts reconcile with the intake register.",
+      "Required fields are populated or explicitly flagged; response coding preserves source meaning.",
+      "Field-level and record-level quality measures use agreed denominators and review rules.",
+      "Output opens or imports correctly and source references remain traceable.",
+      "Unresolved items have a named review owner and acceptance status."
+    ]
+  },
+  "workflow": {
+    "title": "How Computyne processes your forms",
+    "steps": [
+      {
+        "title": "Define scope and test a representative sample",
+        "text": "Agree form types, versions, languages, handwritten fields, mandatory values, volumes, output schema, security requirements and measurable acceptance criteria. Include damaged or unusually completed forms in the sample."
+      },
+      {
+        "title": "Receive, classify and prepare submissions",
+        "text": "Reconcile the input batch, assign form and source identifiers, identify layouts and versions, and prepare images or digital exports. Preserve source records and isolate unreadable or unsupported material."
+      },
+      {
+        "title": "Capture and map form fields",
+        "text": "Use OCR for suitable printed text, ICR for suitable handwritten characters and manual entry or review where required. Map fields and response codes to the agreed structure without inventing missing values."
+      },
+      {
+        "title": "Validate and resolve exceptions",
+        "text": "Apply mandatory-field, format, duplicate and cross-field checks. Compare agreed fields with the source; log unclear, conflicting or missing values and escalate items needing authorised decisions."
+      },
+      {
+        "title": "Deliver and review accepted records",
+        "text": "Provide accepted data and exception reports in the agreed format or authorised system. Reconcile batch totals, confirm receiving-system acceptance and review recurring quality issues with the customer."
+      }
+    ]
+  },
+  "security": {
+    "title": "Controlled information handling and dependable delivery",
+    "subtitle": "Quality assurance and data security",
+    "paragraphs": [
+      "Before form processing begins, agree what personal or sensitive information is necessary, who may access it, permitted transfer channels, location of processing, retention and deletion instructions, and escalation responsibilities. Where required, specify encryption, role-based access, audit records and review controls in the engagement. Keep customer records separate and use approved sample data for testing.",
+      "For projects involving financial records, health information or public-sector forms, confirm applicable privacy, security and contractual requirements before sharing production data. Certification and compliance must be evaluated within the relevant delivery scope. Computyne does not replace customer approval, clinical judgement, regulated underwriting or statutory filing responsibilities."
+    ],
+    "qualityTitle": "Quality assurance checkpoints",
+    "checks": [
+      {
+        "title": "Input completeness",
+        "text": "reconcile the batch and form versions."
+      },
+      {
+        "title": "Recognition quality",
+        "text": "review low-confidence or critical fields against approved sources."
+      },
+      {
+        "title": "Rule quality",
+        "text": "confirm format, mandatory fields, allowed values, duplicates and cross-field relationships."
+      },
+      {
+        "title": "Release quality",
+        "text": "reconcile output and exceptions against the agreed schema and acceptance criteria."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Engagement models and pricing for forms processing services",
+    "intro": "Forms processing quotes depend on volumes, fields, layout variation, handwriting, validation, data sensitivity and delivery needs. Confirm batch, per-form, time-based or dedicated-support options where available, with pricing, timelines and support agreed in the proposal.",
+    "acceptTitle": "Evaluate your forms processing workflow with a pilot",
+    "acceptance": "To discuss a forms processing pilot, share representative forms, the required output fields, expected batch volumes and any security requirements with Computyne. We can agree sample acceptance criteria, validation rules and exception reporting before proposing a wider engagement. Pilot eligibility and commercial terms require confirmation."
+  },
+  "cases": {
+    "title": "Related document-processing engagements",
+    "intro": "These projects show how our teams captured information from different layouts and checked it before delivery to finance and recruitment systems.",
+    "items": [
+      {
+        "title": "Global logistics company: invoice processing",
+        "text": "The logistics team received invoices as PDFs, paper scans and electronic records. Computyne extracted the fields and matched them to purchasing records before sending the data to accounts payable.",
+        "metrics": [
+          [
+            "60% faster",
+            "Invoice processing cycle"
+          ],
+          [
+            "95% fewer",
+            "Data entry errors"
+          ]
+        ],
+        "href": "/case-studies/invoice-processing-automation-for-global-logistics-company",
+        "link": "Read the case study"
+      },
+      {
+        "title": "Australian recruitment company: structured resume records",
+        "text": "Recruiters had to retype information from scans and CVs in different layouts. Computyne organised the details in a single template for the agency’s applicant tracking system.",
+        "metrics": [
+          [
+            "30 minutes",
+            "Turnaround per CV"
+          ]
+        ],
+        "href": "/case-studies/transforming-raw-resume-into-structure-resume",
+        "link": "Read the case study"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What are forms processing services?",
+      "answer": "Forms processing services capture and organise data from paper, scanned and digital forms into structured records that businesses can use. Computyne combines suitable recognition technology, field mapping, validation and human review to prepare accepted data for agreed operational systems, reporting or document repositories."
+    },
+    {
+      "question": "What types of forms can Computyne process?",
+      "answer": "Computyne scopes forms processing around invoices, vouchers, purchase orders, survey responses, insurance documents, tax forms, financial and legal records, applications and online submissions. We review representative layouts, languages, handwriting and required fields before confirming the capture method, security requirements and delivery format."
+    },
+    {
+      "question": "How does outsourcing forms processing benefit businesses?",
+      "answer": "Outsourcing forms processing can reduce repetitive transcription, document preparation and validation work. Computyne agrees processing rules and quality measures for your forms so teams can receive consistent records, manage changing workloads and spend more time on customer service, approvals and other higher-value activities."
+    },
+    {
+      "question": "How is data accuracy checked during forms processing?",
+      "answer": "Computyne checks form data using agreed field definitions, source comparisons, format and range rules, duplicate detection and human review of exceptions. Accuracy depends on form quality, layout, language and validation scope, so we agree the measurement method and acceptance threshold before routine processing."
+    },
+    {
+      "question": "Are forms processing services secure and compliant?",
+      "answer": "Computyne agrees form data handling requirements before processing sensitive information, including access permissions, transfer methods, retention and authorised recipients. The applicable privacy obligations, contractual safeguards and certification scope must be assessed for each engagement, particularly when processing healthcare, financial or government form data."
+    },
+    {
+      "question": "Can forms processing services scale with business growth?",
+      "answer": "Computyne can scope forms processing for recurring batches, seasonal demand, one-off projects and backlogs. We review the mix of document types, volumes, complexity and exception rates to agree capacity and delivery schedules. This avoids assuming identical processing times or resource requirements for every submission."
+    },
+    {
+      "question": "What is the difference between OCR and ICR form processing?",
+      "answer": "Optical character recognition extracts machine-readable text from suitable images of printed characters, while intelligent character recognition can help recognise supported handwritten characters. Computyne uses the methods appropriate to the form sample and agreed workflow, routing uncertain or unreadable fields to human review rather than guessing."
+    },
+    {
+      "question": "How do you process online forms and survey responses?",
+      "answer": "Computyne processes supplied online form exports and survey responses against an agreed field dictionary and coding rules. We preserve response meanings, distinguish missing values from valid answers, check for duplicates or inconsistent formats and deliver structured data suitable for the customer’s agreed reporting or analysis."
+    },
+    {
+      "question": "What output formats can you deliver?",
+      "answer": "Computyne prepares forms processing outputs in an agreed record structure, which may include spreadsheets, CSV files, indexed digital documents or authorised system entry. We confirm field names, identifiers, encoding, missing-value conventions and receiving-system requirements during onboarding, then check that the delivered records meet those specifications."
+    },
+    {
+      "question": "How much does outsourced forms processing cost?",
+      "answer": "The cost of outsourced forms processing depends on the number and complexity of forms, page counts, input quality, handwriting, required fields, validation rules, confidentiality and delivery schedules. Computyne reviews a representative sample and your expected volumes before proposing a scoped quotation and suitable engagement model."
+    },
+    {
+      "question": "How long does onboarding and forms processing take?",
+      "answer": "Computyne agrees onboarding and delivery schedules after reviewing form samples, field definitions, expected volumes and system requirements. Initial testing establishes the capture approach, quality checks and exception process. Processing time varies with form complexity, source quality and review requirements, so timings are confirmed in the proposal."
+    },
+    {
+      "question": "How do I start a forms processing pilot?",
+      "answer": "To discuss a forms processing pilot, share representative forms, the required output fields, expected batch volumes and any security requirements with Computyne. We can agree sample acceptance criteria, validation rules and exception reporting before proposing a wider engagement. Pilot eligibility and commercial terms require confirmation."
+    }
+  ],
+  "related": [
+    {
+      "title": "Document Processing Services",
+      "text": "Broader document capture and operational extraction across document types.",
+      "href": "/document-processing-services",
+      "icon": "layers"
+    },
+    {
+      "title": "Image Data Entry Services",
+      "text": "Capture structured information from existing scans, images and handwritten records.",
+      "href": "/image-data-entry-services",
+      "icon": "image"
+    },
+    {
+      "title": "Invoice Processing Services",
+      "text": "Capture and validate supplier invoices for accounts payable workflows.",
+      "href": "/invoice-processing-services",
+      "icon": "invoice"
+    },
+    {
+      "title": "Data Entry Services",
+      "text": "Maintain structured records across agreed systems and operational workflows.",
+      "href": "/data-entry-services",
+      "icon": "entry"
+    },
+    {
+      "title": "Data Management Services",
+      "text": "Maintain consistent business datasets and support ongoing data quality operations.",
+      "href": "/data-management-services",
+      "icon": "database"
+    }
+  ],
+  "closing": {
+    "title": "Make your form data easier to use",
+    "text": "Tell us which forms you receive, how many submissions you process and which fields your teams need. Computyne can review representative samples and agree the processing scope, validation requirements and delivery approach."
+  },
+  "contact": {
+    "intro": "",
+    "privacy": "Please do not send confidential form submissions or sensitive personal information through this public enquiry form. Agree an approved transfer channel first."
+  }
+}

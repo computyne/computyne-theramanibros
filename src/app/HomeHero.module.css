@@ -1,0 +1,164 @@
+/* The artwork has its own mobile crop. Keep all meaningful content in HTML. */
+.hero {
+  --site-intro-size: clamp(19px, 1.24vw, 21px);
+  color: #fff;
+  background: #071b2d;
+}
+.hero, .hero * { box-sizing: border-box; }
+.scene { position: relative; isolation: isolate; overflow: hidden; }
+.art, .art img, .shade {
+  display: block; position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none;
+}
+.art { z-index: -2; }
+.art img { object-fit: cover; object-position: 61% 54%; }
+.shade {
+  z-index: -1;
+  background: linear-gradient(#071b2d66, transparent 118px), linear-gradient(90deg, #071b2df7 0%, #071b2dee 29%, #071b2dcc 51%, #071b2d73 76%, #071b2d52);
+}
+.frame, .trustList { width: var(--site-container); margin-inline: auto; }
+.frame {
+  display: grid;
+  grid-template-columns: minmax(0, 1.21fr) minmax(0, 1fr);
+  align-items: center; gap: clamp(36px, 3.8vw, 68px);
+  padding-block: calc(80px + clamp(40px, 4vw, 76px)) clamp(44px, 4.1vw, 78px);
+}
+.copy { container-type: inline-size; }
+.eyebrow {
+  display: flex; align-items: center; gap: 12px;
+  font-size: clamp(12px, .85vw, 14px); line-height: 1.45; letter-spacing: .09em; font-weight: 700;
+  color: #ffcca2;
+}
+.eyebrow::before { content: ''; width: 26px; height: 2px; background: #f36523; }
+.copy h1 {
+  --site-title: clamp(42px, 9.7cqi, 72px);
+  transition: none;
+  font-variation-settings: "wdth" 92;
+  margin: 21px 0 0; text-wrap: balance; color: #fff;
+}
+.copy h1 span, .copy h1 em { display: block; }
+.copy h1 em { color: #ffd1a8; font-style: normal; }
+.copy [data-home-intro] {
+  --site-copy-leading: 1.56;
+  margin: 22px 0 0; max-width: 57ch; color: #e2e8f0; text-wrap: pretty;
+}
+.copy strong { color: #fff; font-weight: 650; }
+.actions { display: flex; align-items: stretch; gap: 16px; margin-top: 28px; flex-wrap: wrap; }
+.actions :is(a, button) {
+  --stroke: #abbccd;
+  --fill: transparent;
+  --hover: #ffffff15;
+  min-height: 52px; padding: 13px 22px; border-radius: 8px;
+  font-size: clamp(15px, 1vw, 16px); line-height: 1.35; font-weight: 650;
+}
+.actions :is(a, button):first-child { --fill: #f36523; --hover: #ff8c53; --stroke: transparent; --text: #061828; }
+.actions :is(a, button):focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.copy .commitmentNote {
+  --site-copy-size: clamp(15px, .94vw, 16px);
+  --site-copy-leading: 1.5;
+  color: #cbd5e1; margin: 15px 0 0; text-wrap: pretty;
+}
+.credentials { min-width: 0; container-type: inline-size; }
+.credentialGrid {
+  margin: 0; padding: 0; list-style: none;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr; gap: clamp(20px, 4cqi, 24px);
+}
+.credential {
+  display: grid; align-content: start; justify-items: start;
+  grid-template-rows: auto clamp(43px, 9.6cqi, 56px) auto;
+  padding: clamp(20px, 4.8cqi, 30px); border-radius: 16px;
+  background: rgb(10 35 57 / .78); border: 1px solid #d4e9fb4d;
+  box-shadow: 0 6px 18px #04152718; backdrop-filter: blur(5px);
+}
+.credentialIcon {
+  display: grid; place-items: center; width: 40px; height: 40px; margin-bottom: 15px;
+  border: 1px solid #87e4de42; border-radius: 11px; background: #0ea5a41a; color: #8fe7de;
+}
+.credentialValue {
+  align-self: center; font-size: clamp(34px, 8.45cqi, 48px); line-height: 1.1;
+  letter-spacing: -.045em; color: white; font-weight: 700; font-variant-numeric: tabular-nums;
+}
+.credential[data-credential="shield"] .credentialValue { font-size: clamp(17px, 5.08cqi, 31px); letter-spacing: -.035em; }
+.credentialLabel { color: #e2e8f0; margin-top: 6px; font-weight: 550; font-size: clamp(15px, 3.1cqi, 17px); line-height: 1.36; text-wrap: balance; }
+.trust { background: #081e34eb; border-top: 1px solid #c0d9e93b; }
+.trustList {
+  margin-block: 0; padding-block: clamp(22px, 1.8vw, 30px);
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.trustList > div { padding-inline: clamp(17px, 1.7vw, 32px); }
+.trustList > div:first-child { padding-left: 0; }
+.trustList > div:last-child { padding-right: 0; }
+.trustList > div + div { border-left: 1px solid #acc8db47; }
+.trustList dt { color: white; font-size: clamp(17px, 1.15vw, 19px); font-weight: 650; line-height: 1.35; }
+.trustList dt span { display: inline-block; margin-right: 9px; font-size: .83em; color: #85e0d9; font-variant-numeric: tabular-nums; }
+.trustList dd { color: #cbd5e1; font-size: clamp(14px, 1vw, 16px); line-height: 1.48; margin: 6px 0 0; text-wrap: pretty; }
+@media (min-width: 901px) and (max-height: 820px) {
+  .frame { padding-block: 112px 36px; }
+  .copy h1 { margin-top: 15px; }
+  .copy [data-home-intro] { margin-top: 17px; }
+  .actions { margin-top: 22px; }
+  .trustList { padding-block: 20px; }
+}
+@media (min-width: 901px) and (max-width: 1199px) {
+  .frame { gap: 28px; padding-block: 112px 40px; }
+  .hero { --site-intro-size: 17px; }
+  .copy h1 { --site-title: 9.3cqi; }
+  .actions { gap: 10px; }
+  .actions :is(a, button) { padding-inline: 13px; font-size: 14px; gap: 9px; }
+  .credentialGrid { gap: 14px; }
+  .credential { padding: 18px; }
+  .credentialLabel { font-size: 14px; }
+}
+@media (max-width: 1199px) {
+  .trustList { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 22px; }
+  .trustList > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .trustList > div:nth-child(even) { padding-right: 0; }
+}
+@media (max-width: 900px) {
+  .hero { --site-intro-size: 18px; }
+  .frame { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-block: 114px 32px; }
+  .copy h1 { --site-title: clamp(34px, 9.3cqi, 54px); margin-top: 16px; }
+  .copy [data-home-intro] { max-width: none; margin-top: 18px; }
+  .shade { background: linear-gradient(175deg, #071b2df5 8%, #071b2dda 42%, #071b2d66 74%, #071b2db3); }
+  .art img { object-position: 65% 68%; }
+  .actions { margin-top: 23px; }
+  .credential { padding: 20px; grid-template-rows: auto 42px auto; }
+  .credentialIcon { margin-bottom: 10px; }
+  .credentialValue { font-size: clamp(32px, 7.5cqi, 38px); }
+  .credentialLabel { font-size: 16px; }
+}
+@media (max-width: 550px) {
+  .hero { --site-intro-size: 16px; }
+  .frame { padding-block: 94px 24px; gap: 24px; }
+  .eyebrow { font-size: clamp(10px, 2.75vw, 12px); letter-spacing: .052em; gap: 8px; }
+  .eyebrow::before { width: 16px; }
+  .copy h1 { --site-title: clamp(32px, 10.25cqi, 42px); font-variation-settings: "wdth" 88; }
+  .copy [data-home-intro] { margin-top: 16px; }
+  .copy .commitmentNote { --site-copy-size: 14px; margin-top: 12px; }
+  .actions { gap: 10px; margin-top: 20px; }
+  .actions :is(a, button) { width: 100%; min-height: 50px; font-size: 15px; }
+  .credentialGrid { gap: 12px; }
+  .credential {
+    grid-template-rows: auto clamp(34px, 9cqi, 40px) auto;
+    padding: 16px 14px; border-radius: 14px;
+  }
+  .credentialIcon { width: 34px; height: 34px; margin-bottom: 9px; border-radius: 9px; }
+  .credentialIcon svg { width: 20px; height: 20px; }
+  .credentialValue { font-size: clamp(27px, 8.6cqi, 35px); }
+  .credential[data-credential="shield"] .credentialValue { font-size: clamp(15px, 4.9cqi, 22px); }
+  .credentialLabel { font-size: 14px; margin-top: 4px; }
+  .trustList { row-gap: 20px; }
+  .trustList > div { padding-inline: 14px; }
+  .trustList dt { font-size: 16px; text-wrap: balance; }
+  .trustList dt span { display: block; margin: 0 0 4px; }
+  .trustList dd { font-size: 14px; }
+}
+@media (max-width: 370px) {
+  .frame { padding-top: 86px; }
+  .copy h1 { --site-title: 10.85cqi; font-variation-settings: "wdth" 83; }
+  .credentialGrid { gap: 9px; }
+  .credential { padding: 13px 10px; }
+  .credentialLabel { font-size: 13px; }
+  .trustList > div { padding-inline: 10px; }
+  .trustList dt { font-size: 15px; }
+}

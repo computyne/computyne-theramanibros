@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-annotation-services#service",
+      "name": "Data Annotation Services",
+      "serviceType": "Managed data annotation for AI and machine learning",
+      "url": "https://www.computyne.com/data-annotation-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides data annotation services for AI and machine learning teams that need consistent labels across text, images, video and multimodal datasets for training and evaluation. We manage guideline calibration, annotation and human review to deliver structured datasets against your agreed quality criteria."
+    }
+  ]
+}

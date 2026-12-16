@@ -1,0 +1,99 @@
+{
+  "slug": "property-data-collection-services",
+  "label": "Property data capabilities",
+  "breadcrumb": "Property Data Collection Services",
+  "parent": false,
+  "tools": [
+    [
+      "MLS feeds",
+      "IDX rules",
+      "CSV",
+      "JSON"
+    ],
+    [
+      "Licensed portal feeds",
+      "CSV",
+      "JSON"
+    ],
+    [
+      "Public registries",
+      "licensed title data",
+      "Excel"
+    ],
+    [
+      "MLS",
+      "recorded transactions",
+      "Excel"
+    ],
+    [
+      "Licensed rental feeds",
+      "lease records",
+      "CSV"
+    ],
+    [
+      "Authorised feeds",
+      "APIs",
+      "structured exports"
+    ],
+    [
+      "Licensed CRE sources",
+      "public registries",
+      "Excel"
+    ],
+    [
+      "Assessor data",
+      "planning portals",
+      "government records"
+    ],
+    [
+      "GIS",
+      "GeoJSON",
+      "KML",
+      "Shapefile"
+    ]
+  ],
+  "processCta": [
+    "Review your property data collection requirements",
+    "Share markets, property types, source permissions, required fields and update cadence. We will help scope the deliverables.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "events": [
+    "property_data_collection_services_solution_view",
+    "property_data_collection_services_enquiry"
+  ],
+  "whyTitle": "Spend less time reconciling records",
+  "processTitle": "From brief to delivery",
+  "heroSecondaryIntent": "pilot",
+  "marketCoverage": [
+    [
+      "UK",
+      "United Kingdom",
+      "HM Land Registry, planning records and approved feeds from Rightmove, Zoopla and other portals."
+    ],
+    [
+      "US",
+      "United States",
+      "Licensed MLS and IDX feeds, county assessor records and authorised listing portals."
+    ],
+    [
+      "AU",
+      "Australia",
+      "State land records and approved data from Domain, REA Group and CoreLogic."
+    ],
+    [
+      "CA",
+      "Canada",
+      "Provincial land registries, licensed MLS feeds and authorised Realtor.ca listings."
+    ],
+    [
+      "EU",
+      "Europe",
+      "National registers and approved portals such as SeLoger, Idealista and Funda."
+    ]
+  ]
+}

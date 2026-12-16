@@ -1,0 +1,563 @@
+{
+  "hero": {
+    "title": "Image Annotation Services for Computer Vision & AI Training",
+    "tagline": "Accurate geometry. Consistent classes. Reviewed visual datasets.",
+    "description": "Turn raw images into structured supervision for computer vision with Computyne's managed image annotation services. From bounding boxes and semantic segmentation to polygons, 3D cuboids and keypoints, we work to your visual taxonomy and geometry conventions. Get reviewed annotations in the agreed format, with a flexible workflow from calibration to production batches.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Human-in-the-loop",
+      "Managed annotation and review"
+    ],
+    [
+      "Defined acceptance criteria",
+      "Task-specific quality measures"
+    ],
+    [
+      "Flexible capacity",
+      "Pilot and recurring delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Visual training data built around your computer vision task"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized image annotation capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where image annotation supports AI development"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-reviewed training data and controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right image annotation engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed annotation with other delivery options"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary expertise for your AI data workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about image annotation"
+    ]
+  },
+  "overview": [
+    "Image annotation assigns structured labels and geometry to visual data so computer vision models can learn to detect, classify, segment or locate features. Computyne provides managed image labeling for teams that need high-volume visual datasets but want to keep engineering resources focused on model development. The annotation task is defined by the target model: bounding boxes describe object locations, masks identify pixel classes, and keypoints represent specific landmarks.",
+    "Different image types require different levels of detail. For a warehouse detection task, the model may need boxes around packages and equipment; for an inspection model, subtle defects may require polygons or masks; for a pose-estimation task, the required points and their visibility states must be consistent. We agree the class definitions, geometry rules, treatment of small or occluded objects and required output format with your team before scaling. Difficult or low-quality images are flagged according to the approved instructions instead of being treated as complete automatically.",
+    "We manage annotation production and agreed reviewer coverage around a representative pilot. Your team can review sample geometry, confirm export compatibility and refine edge-case instructions before wider delivery. Project outputs may include labeled image records, category maps, mask files, landmark coordinates and a batch-level exception report. Where medical imaging, 3D geometry or other specialized tasks require domain expertise, that expertise and the information-handling requirements are confirmed during scoping. Model safety and deployment performance remain the responsibility of the model owner."
+  ],
+  "challenges": [
+    [
+      "Small boundary differences become training noise",
+      "Annotators may choose the visible extent of an object or estimate its full outline differently. The effect is especially important for segmentation, overlapping objects and small visual features.",
+      "research"
+    ],
+    [
+      "Rare objects and difficult images are overlooked",
+      "Blurry, cropped or unusual examples are harder to label than clear images. If review focuses only on easy cases, rare classes and unusual conditions can be underrepresented.",
+      "flag"
+    ],
+    [
+      "Visual tasks require different export structures",
+      "Boxes, masks, landmarks and cuboids carry different information. If a chosen export cannot preserve the required attributes, the dataset may need to be rebuilt or converted.",
+      "handover"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "2D Bounding Box Image Annotation",
+      "short": "2D Bounding Box Image Annotation",
+      "key": "research",
+      "url": "",
+      "link": "Explore 2D Bounding Box Image Annotation",
+      "description": "Create detection labels that locate the correct objects with consistent box boundaries. A box may describe visible extent or full estimated extent depending on the model specification; we establish that convention during calibration.",
+      "example": "Images and object detection classes",
+      "output": "2D boxes with classes and attributes",
+      "review": "Box fit, missed objects and occlusion rules",
+      "bullets": [
+        "Place axis-aligned or agreed oriented boxes around required objects.",
+        "Assign class and attribute values using the approved object taxonomy.",
+        "Apply rules for partial, cropped, overlapping and small objects.",
+        "Validate coordinate ranges and prepare compatible detection exports."
+      ]
+    },
+    {
+      "title": "Semantic Segmentation Image Annotation",
+      "short": "Semantic Segmentation Image Annotation",
+      "key": "science",
+      "url": "",
+      "link": "Explore Semantic Segmentation Image Annotation",
+      "description": "Pixel-level labels are appropriate when models need scene regions rather than just object locations. We review class boundaries and the treatment of ambiguous pixels, including the background and any ignore class specified by the engineering team.",
+      "example": "Images and pixel class map",
+      "output": "Semantic class masks",
+      "review": "Class boundaries, holes and unassigned pixels",
+      "bullets": [
+        "Trace the required regions and assign semantic classes to pixels.",
+        "Follow boundary, overlap and background-class conventions.",
+        "Apply approved ignore rules to uncertain or out-of-scope regions.",
+        "Review class coverage, mask dimensions and boundary consistency."
+      ]
+    },
+    {
+      "title": "3D Cuboid Image Annotation",
+      "short": "3D Cuboid Image Annotation",
+      "key": "entry",
+      "url": "",
+      "link": "Explore 3D Cuboid Image Annotation",
+      "description": "Support depth-aware perception tasks with cuboid labels where source views and calibration information are sufficient. The workflow distinguishes an estimated 3D extent from a directly observed boundary and makes uncertain geometry reviewable.",
+      "example": "Depth-aware imagery and approved spatial inputs",
+      "output": "3D cuboid labels and attributes",
+      "review": "Orientation, dimensions and projection consistency",
+      "bullets": [
+        "Annotate target objects with 3D cuboid geometry under the supplied conventions.",
+        "Record class, dimensions, orientation and required spatial attributes.",
+        "Maintain correspondence between approved views where metadata permits it.",
+        "Validate geometry and flag cases where depth evidence is insufficient."
+      ]
+    },
+    {
+      "title": "Polygon and Polyline Image Annotation",
+      "short": "Polygon and Polyline Image Annotation",
+      "key": "handover",
+      "url": "",
+      "link": "Explore Polygon and Polyline Image Annotation",
+      "description": "Polygons capture irregular shapes while polylines represent linear features such as lanes or structural edges. We define the required granularity so annotators do not oversimplify critical curves or introduce unnecessary vertices.",
+      "example": "Images with irregular contours or linear features",
+      "output": "Contour polygons and line annotations",
+      "review": "Vertex order, closure and boundary fit",
+      "bullets": [
+        "Trace irregular object outlines using approved polygon granularity.",
+        "Annotate lanes, edges and linear structures as polylines.",
+        "Follow closure, overlap, occlusion and boundary rules for each class.",
+        "Check geometry validity and consistency of critical contours."
+      ]
+    },
+    {
+      "title": "Keypoint and Landmark Image Annotation",
+      "short": "Keypoint and Landmark Image Annotation",
+      "key": "review",
+      "url": "",
+      "link": "Explore Keypoint and Landmark Image Annotation",
+      "description": "Prepare pose and feature-detection examples using stable landmark definitions. Each point has a specific meaning and visibility convention; reviewers check that coordinates belong to the intended instance and are not interchanged.",
+      "example": "Images and landmark schema",
+      "output": "Ordered landmark coordinates",
+      "review": "Landmark identity, visibility and topology",
+      "bullets": [
+        "Mark named anatomical or structural landmarks specified by the project.",
+        "Apply consistent point ordering, skeletal topology and visibility flags.",
+        "Handle occluded or truncated landmarks under the agreed uncertainty rules.",
+        "Review landmark placement and instance correspondence before export."
+      ]
+    }
+  ],
+  "support": [
+    "Plan your image annotation project",
+    "Share redacted images, object classes, required annotation shapes, occlusion rules, target format and approximate objects per image. We can help assess the pilot, reviewer coverage and delivery options.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce internal image-labeling overhead",
+      [
+        [
+          "Less routine coordination",
+          "Delegate agreed task assignment and batch reporting."
+        ],
+        [
+          "More time for computer vision development",
+          "Keep engineers focused on model architecture and evaluation."
+        ],
+        [
+          "Clearer project costs",
+          "Estimate effort using geometry complexity and accepted labels."
+        ]
+      ]
+    ],
+    [
+      "Improve geometry and class consistency",
+      [
+        [
+          "Fewer avoidable corrections",
+          "Review geometry and class mismatches before delivery."
+        ],
+        [
+          "More useful visual supervision",
+          "Align annotations with the model's intended geometry."
+        ],
+        [
+          "Traceable review decisions",
+          "Preserve uncertainty flags and guideline versions."
+        ]
+      ]
+    ],
+    [
+      "Scale image datasets with confidence",
+      [
+        [
+          "Flexible image coverage",
+          "Support agreed new classes and capture conditions."
+        ],
+        [
+          "More predictable dataset delivery",
+          "Schedule accepted batches around experiments."
+        ],
+        [
+          "Reduced integration work",
+          "Check the required export structure during the pilot."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed visual annotation workflow",
+      "We allocate agreed specialist capacity and calibrate reviewers using examples of the required geometry. Production and review are scoped to your annotation unit and delivery schedule."
+    ],
+    [
+      "Geometry-aware quality review",
+      "We define boundary and visibility rules, inspect representative visual labels and validate class and coordinate conventions before export."
+    ],
+    [
+      "Calibrated ongoing delivery",
+      "We assess new image distributions and class rules before widening the workload. Recurring review findings can inform subsequent calibration and relabeling batches."
+    ]
+  ],
+  "industries": [
+    [
+      "Automotive & ADAS",
+      "Label road objects, lanes and visual features for authorized perception datasets.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Healthcare & Medical Imaging",
+      "Prepare authorized image regions and landmarks under client-defined clinical review and privacy requirements.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Retail & E-commerce",
+      "Annotate products, shelves and catalog visuals for visual search and recognition.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Manufacturing & Industrial AI",
+      "Mark components, surface defects and irregularities for visual inspection models.",
+      "",
+      "factory"
+    ],
+    [
+      "Geospatial & Remote Sensing",
+      "Trace land features, roads and building outlines in aerial imagery.",
+      "",
+      "house"
+    ],
+    [
+      "Logistics & Warehousing",
+      "Label packages, pallets and equipment for approved inventory and warehouse vision tasks.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Agriculture & AgriTech",
+      "Identify crop regions, plants and visible defects for agronomic research datasets.",
+      "",
+      "leaf"
+    ],
+    [
+      "Technology & Robotics",
+      "Prepare object geometry and landmarks for computer vision and robotics research.",
+      "/ites",
+      "science"
+    ]
+  ],
+  "process": [
+    [
+      "Scope the annotation task",
+      "Review the model objective, representative inputs and the expected annotation unit. Agree visual classes, shape types, visible extent, background classes, keypoint order and occlusion conventions, including examples that should be rejected or escalated. Define source access, reviewer responsibilities and the final output structure."
+    ],
+    [
+      "Calibrate guidelines and tools",
+      "Prepare instructions and reference examples for detection, segmentation and feature-detection tasks. Confirm the task configuration and whether approved pre-labeling is suitable. Review the treatment of unclear boundaries, missed objects, occluded landmarks and insufficient depth evidence with the client before wider assignment."
+    ],
+    [
+      "Run a representative pilot",
+      "Use images with varied scale, lighting, rare objects, occlusion and complex boundaries to assess annotation effort and compare reviewer decisions. Agree the acceptance method and resolve rule gaps, then test a sample export before setting a realistic production schedule."
+    ],
+    [
+      "Annotate, review and adjudicate",
+      "Assign batches according to the approved specification. Apply geometry overlap or boundary review, missed-object checks, class consistency and reviewer acceptance. Record uncertain cases, correction decisions and changes in instructions rather than silently modifying the taxonomy."
+    ],
+    [
+      "Deliver and support ongoing updates",
+      "Provide reviewed boxes, masks, polygons, cuboids or landmark records with class maps in the agreed format. Reconcile assigned, accepted and pending items. Review recurring defects and plan future batches around new classes, camera changes and difficult visual examples without changing approved labels without authorization."
+    ]
+  ],
+  "quality": [
+    [
+      "Calibrate the expected labels",
+      "Agree visual classes, shape types, visible extent, background classes, keypoint order and occlusion conventions. A reference set or independently reviewed examples can establish how to judge difficult cases. Changes to the labeling specification need a named decision-maker and an effective version."
+    ],
+    [
+      "Measure the right type of quality",
+      "Agree when to measure bounding-box or mask overlap and when to review keypoint placement or class coverage. Check for missed objects as well as annotation fit. A threshold is meaningful only when the reference labels, sampling rules and measurement unit are specified."
+    ],
+    [
+      "Review disagreements and release exceptions",
+      "Use peer or senior review according to the agreed risk and sampling plan. Escalate unclear boundaries, missed objects, occluded landmarks and insufficient depth evidence to the responsible owner. Deliver unresolved items separately from accepted records and document any approved changes to the dataset."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and authorized access",
+      "Confirm data ownership, processing permissions, confidentiality requirements and role-based access before assigning image annotation tasks. Limit access to the information necessary for the agreed work and review any special handling requirements for sensitive media or text."
+    ],
+    [
+      "Approved tooling and retention",
+      "Agree the transfer channel, annotation platform, storage location, permitted pre-labeling tools and retention arrangements. Personal or proprietary training data must not be shared with unapproved third-party models. Specialized isolation or residency controls require feasibility and contract confirmation."
+    ],
+    [
+      "Escalation and responsible use",
+      "Keep identifiable or sensitive information within approved processing boundaries. Agree how to report suspected incidents and remove access at project completion. The client retains responsibility for lawful data sourcing, downstream AI use, regulatory obligations and any specialist approvals."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery arrangement based on annotation geometry, image resolution, objects per image, boundary complexity, class definitions and review coverage. The commercial basis should reflect the effort required to deliver accepted annotations, not just the number of raw files.",
+  "prices": [
+    [
+      "Scoped project",
+      "Custom quote",
+      "Per agreed batch or task",
+      "Complete a defined image annotation dataset or a relabeling assignment against agreed milestones.",
+      [
+        "Defined labeling specification",
+        "Accepted batch deliverables",
+        "Agreed reviewer coverage"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring annotation",
+      "Custom quote",
+      "Per agreed production cycle",
+      "Schedule ongoing batches for new classes, camera changes and difficult visual examples, with consistent reporting and version control.",
+      [
+        "Agreed delivery cadence",
+        "Quality and exception reports",
+        "Versioned instructions"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed annotation team",
+      "Custom quote",
+      "Dedicated capacity",
+      "Allocate managed production and review capacity for ongoing detection, segmentation and feature-detection tasks.",
+      [
+        "Defined team responsibilities",
+        "Capacity matched to task complexity",
+        "Ongoing calibration"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Pilot and calibration",
+      "Scoped pilot",
+      "Terms agreed upfront",
+      "Test images with varied scale, lighting, rare objects, occlusion and complex boundaries before committing to production.",
+      [
+        "Representative sample",
+        "Acceptance and throughput review",
+        "Test export"
+      ],
+      "Discuss a Pilot"
+    ]
+  ],
+  "budgetExample": "For image annotation, we estimate the cost of an accepted image, object, mask, landmark set or accepted geometry using representative samples. Review coverage, tool access and revisions to the labeling specification affect the quotation. Request a scoped proposal after confirming the expected deliverable and acceptance method.",
+  "comparisonIntro": "Compare who manages image annotation production, resolves ambiguous examples and validates the final dataset. Keep model ownership and deployment decisions with your engineering team.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate scoped annotation production, review and reporting under approved guidelines.",
+      "Recurring or complex datasets requiring managed capacity and consistent review."
+    ],
+    [
+      "In-house team",
+      "Your team recruits, trains and supervises annotators and owns tool configuration and acceptance.",
+      "Stable workloads with available internal labeling operations and specialist oversight."
+    ],
+    [
+      "Self-service annotation platform",
+      "Your team configures tasks and automation, then reviews and resolves the output.",
+      "Teams with internal annotation resources and a well-defined task specification."
+    ],
+    [
+      "Independent contractors",
+      "Task assignment, review coverage and escalation depend on the individual agreement.",
+      "Bounded batches with clear guidelines and available internal reviewers."
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "cases": [
+    [
+      "Recruitment · Related data preparation",
+      "Structured candidate data for a recruitment business",
+      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ],
+    [
+      "Logistics · Related document automation",
+      "Automated invoice processing for a global logistics business",
+      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Annotation Services",
+      "Manage multiple annotation types through a coordinated training-data workflow.",
+      "/data-annotation-services",
+      "entry"
+    ],
+    [
+      "Data Labeling Services",
+      "Produce consistent supervised labels and compatible dataset exports.",
+      "/data-labeling-services",
+      "entry"
+    ],
+    [
+      "Video Annotation Services",
+      "Prepare frame-level annotations, object tracks and temporal labels.",
+      "/video-annotation-services",
+      "entry"
+    ],
+    [
+      "Multimodal Annotation Services",
+      "Link image, language, audio and sensor observations into aligned examples.",
+      "/multimodal-annotation-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are image annotation services for computer vision?",
+      "Image annotation services add structured labels to visual data for a defined computer vision task. Examples include bounding boxes for detection, segmentation masks for pixel-level classes and landmarks for feature detection. Computyne manages agreed visual labeling, review and delivery while your team defines the class taxonomy and model requirements."
+    ],
+    [
+      "Service scope",
+      "How should we review an image model’s bounding boxes?",
+      "Define how tightly boxes should fit, how to label partial objects and which objects to exclude. Check missed objects as well as misplaced boxes. Use a small agreed set of labelled images to compare reviewer decisions."
+    ],
+    [
+      "Service scope",
+      "When should I use bounding boxes, masks or keypoints?",
+      "Bounding boxes are useful when a model needs object location and class. Masks provide finer spatial boundaries when pixel-level scene understanding matters. Keypoints represent named landmarks or pose structures. The right choice depends on the model architecture, the required output and the available training budget; a representative pilot helps estimate each task's review effort."
+    ],
+    [
+      "Methods & systems",
+      "Can you work with CVAT, Labelbox or SuperAnnotate?",
+      "Computyne publishes tool-agnostic image annotation support including these platforms. We confirm the client-approved version, task configuration, permissions and output requirements before production. Supported formats depend on the selected tool and geometry type; an agreed export sample helps prevent unexpected loss of labels or attributes."
+    ],
+    [
+      "Methods & systems",
+      "How do you handle occluded objects and medical or 3D images?",
+      "The project defines whether to label visible regions, estimated extents or an uncertainty flag. Specialized medical, thermal and depth-aware image tasks require suitable input evidence, reviewer expertise and access controls. We confirm these requirements before accepting the work; labels for clinical or safety-critical systems are not independently validated medical or safety decisions."
+    ],
+    [
+      "Methods & systems",
+      "Can you annotate segmentation masks for medical imaging and inspection?",
+      "Computyne publishes pixel-level image annotation and specialized medical-imaging support. We confirm the image format, region classes, boundary definitions and reviewer expertise for each project. Inspection or medical masks must reflect the approved task; clinical interpretation and model safety validation remain with the qualified project owner."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure image annotation quality?",
+      "Agree when to measure bounding-box or mask overlap and when to review keypoint placement or class coverage. Check for missed objects as well as annotation fit. A threshold is meaningful only when the reference labels, sampling rules and measurement unit are specified. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+    ],
+    [
+      "Quality & controls",
+      "What happens when annotators disagree?",
+      "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For unclear boundaries, missed objects, occluded landmarks and insufficient depth evidence, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+    ],
+    [
+      "Delivery & security",
+      "How do you protect confidential training data?",
+      "Computyne publishes ISO/IEC 27001-aligned information security practices. For image annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+    ],
+    [
+      "Delivery & security",
+      "What will we receive after a image annotation project?",
+      "Deliverables can include reviewed boxes, masks, polygons, cuboids or landmark records with class maps. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in COCO, YOLO, CVAT-native or other agreed geometry-compatible exports helps your team validate compatibility with its own ingestion and training workflows."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does image annotation outsourcing cost?",
+      "Pricing depends on annotation geometry, image resolution, objects per image, boundary complexity, class definitions and review coverage. We first agree the annotation unit (image, object, mask, landmark set or accepted geometry) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+    ],
+    [
+      "Pricing & engagement",
+      "How do we start a pilot and scale image annotation?",
+      "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate visual classes, shape types, visible extent, background classes, keypoint order and occlusion conventions and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+    ]
+  ],
+  "seo": {
+    "title": "Image Annotation Services for Computer Vision | Computyne",
+    "description": "Outsource image annotation for computer vision: bounding boxes, segmentation, polygons, 3D cuboids and keypoints. Managed labeling and review by Computyne.",
+    "canonical": "https://www.computyne.com/image-annotation-services",
+    "alt": "Image Annotation Services — training data workflow"
+  },
+  "benefitChallenges": [
+    "Model developers spend time assigning visual tasks and correcting routine annotations.",
+    "Inconsistent boundaries, missing objects and incorrect class IDs reduce dataset usefulness.",
+    "New cameras, locations and classes create changing data volumes and difficult examples."
+  ]
+}

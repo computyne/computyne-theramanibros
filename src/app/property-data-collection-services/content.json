@@ -1,0 +1,561 @@
+{
+  "hero": {
+    "title": "Property Data Collection Services",
+    "description": "Match listings to recorded sales and land parcels. Our reviewers check uncertain matches before you receive a single file or a recurring feed.",
+    "actions": [
+      "Get a free quote",
+      "Request a free pilot"
+    ]
+  },
+  "trust": [
+    [
+      "review",
+      "ISO/IEC 27001:2022 certified"
+    ],
+    [
+      "clock",
+      "Data services since 2009"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Inside the dataset",
+      "What goes into a property record?"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Real estate data collection by source and use"
+    ],
+    "industries": [
+      "Industries we support",
+      "How teams use property data"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "How we verify property records and control access"
+    ],
+    "pricing": [
+      "Engagement options",
+      "Pricing & delivery"
+    ],
+    "comparison": [
+      "Compare delivery models",
+      "Who manages the work?"
+    ],
+    "cases": [
+      "Client results",
+      "Property data in practice"
+    ],
+    "related": [
+      "Explore our expertise",
+      "More data services"
+    ],
+    "faq": [
+      "FAQs",
+      "Property data questions"
+    ]
+  },
+  "overview": "We link real estate data from licensed MLS feeds, land registries and approved portals to a consistent property ID.",
+  "challenges": [
+    [
+      "Identity",
+      "Compare unit numbers and parcel IDs."
+    ],
+    [
+      "Status",
+      "Check when the listing last changed."
+    ],
+    [
+      "Sale price",
+      "Check the closing price against the sale record."
+    ],
+    [
+      "Exceptions",
+      "Log the evidence or flag missing details."
+    ]
+  ],
+  "roles": [
+    {
+      "title": "MLS Data Collection Services",
+      "short": "MLS data",
+      "key": "house",
+      "url": "",
+      "link": "",
+      "description": "We map licensed multiple listing service (MLS) feeds to one format. Each record keeps its listing ID, status, source and permitted uses.",
+      "example": "Authorised MLS feeds and field definitions",
+      "output": "Mapped MLS listing dataset",
+      "review": "MLS ID, status and rights",
+      "bullets": [
+        "Capture permitted residential and commercial MLS records by region",
+        "Track active, pending and sold statuses at agreed intervals",
+        "Map price, rooms, area, year, market duration and agent fields",
+        "Apply relevant IDX display and redistribution requirements",
+        "Flag possible duplicate listings across MLS feeds for human review",
+        "Deliver CSV, JSON, XML or an agreed database or API integration"
+      ]
+    },
+    {
+      "title": "Property Listing Data Collection and Extraction",
+      "short": "Property listing data",
+      "key": "entry",
+      "url": "",
+      "link": "",
+      "description": "Extract price, availability and listing history from approved portals, developer websites and property feeds. Each observation keeps its source and date.",
+      "example": "Approved listings and property schema",
+      "output": "Standardised listing records",
+      "review": "Status, units, identity and source",
+      "bullets": [
+        "Capture residential price, type, size, features and agent attributes",
+        "Collect commercial floor area, availability, lease and tenant fields where permitted",
+        "Gather new development and off-plan listing records",
+        "Include authorised auction and owner-listed inventory",
+        "Track asking-price changes, sold-price observations and listing history",
+        "Scope UK portal and Land Registry data sources, including authorised Rightmove and Zoopla feeds",
+        "Scope US listing sources such as authorised Zillow, Redfin and licensed commercial feeds",
+        "Scope Australian portal and licensed market-data sources such as Domain and REA Group"
+      ]
+    },
+    {
+      "title": "Property Ownership and Title Data Collection",
+      "short": "Ownership & title",
+      "key": "document",
+      "url": "/real-estate-property-listing-services",
+      "link": "Explore Property Ownership and Title Data Collection",
+      "description": "We organise ownership and title references from approved registries for due diligence and portfolio research. Your legal team interprets the title records.",
+      "example": "Property identifiers and permitted records",
+      "output": "Title and ownership reference dataset",
+      "review": "Registry dates and identity",
+      "bullets": [
+        "Extract permitted ownership fields from England and Wales land records",
+        "Collect accessible US county assessor and recorder records",
+        "Organise title deeds and recorded encumbrances",
+        "Capture authorised lien, mortgage and charge attributes",
+        "Research documented corporate property holdings and beneficial ownership where lawful",
+        "Compile recorded historical ownership changes",
+        "Research lawfully available property-owner business contacts for approved purposes"
+      ]
+    },
+    {
+      "title": "Property Valuation and Comparable Sales Data",
+      "short": "Valuation & comparables",
+      "key": "science",
+      "url": "/appraisal-data-entry-services",
+      "link": "Explore Property Valuation and Comparable Sales Data",
+      "description": "We match comparable sales to the property type, area and date range you specify. Your appraisal team makes the final valuation.",
+      "example": "Subject property and comparable selection rules",
+      "output": "Comparable sales dataset",
+      "review": "Transaction dates, units and selection criteria",
+      "bullets": [
+        "Collect comparable sale evidence from permitted MLS and public records",
+        "Organise recorded sale dates, consideration and authorised transaction attributes",
+        "Prepare data inputs for automated valuation models",
+        "Collect available commercial NOI, cap rate and yield fields",
+        "Populate appraisal comparable grids and agreed adjustment inputs",
+        "Track historical price observations by area, asset type and time window"
+      ]
+    },
+    {
+      "title": "Rental and Lease Market Data Collection",
+      "short": "Rentals & leases",
+      "key": "brief",
+      "url": "",
+      "link": "",
+      "description": "Combine permitted asking-rent and lease observations into consistent records for rental market and portfolio analysis.",
+      "example": "Rental market and lease field requirements",
+      "output": "Rental and lease dataset",
+      "review": "Rent period, currency and dates",
+      "bullets": [
+        "Gather asking-rent observations from approved UK and US rental sources",
+        "Extract authorised lease terms, break options and renewal dates",
+        "Prepare rent-to-price inputs by postcode or ZIP area",
+        "Collect approved occupancy and tenancy indicators",
+        "Gather authorised short-stay rental market observations",
+        "Track available vacancy indicators by location and asset type"
+      ]
+    },
+    {
+      "title": "Real Estate Web Scraping Services",
+      "short": "Real estate web scraping",
+      "key": "prompt",
+      "url": "/web-scraping-services",
+      "link": "Explore Real Estate Web Scraping Services",
+      "description": "Track listing changes on authorised real estate websites. We flag missing pages and unexpected changes in record counts for investigation.",
+      "example": "Approved portals and schedule",
+      "output": "Property feed with changed records",
+      "review": "Source permissions and coverage",
+      "bullets": [
+        "Scope UK residential and commercial sources such as Rightmove and OnTheMarket subject to access",
+        "Scope US listing sources such as Zillow, Realtor.com and Redfin where authorised",
+        "Use licensed commercial real estate feeds, including CoStar where permitted",
+        "Scope approved Australian listing and market sources",
+        "Review source access limits and arrange lawful extraction methods",
+        "Schedule collection with new and changed record detection",
+        "Provide CSV, JSON or agreed database-ready outputs"
+      ]
+    },
+    {
+      "title": "Commercial Real Estate Data Collection",
+      "short": "Commercial property",
+      "key": "brief",
+      "url": "",
+      "link": "",
+      "description": "Collect commercial asset and lease evidence for investment, portfolio and development teams.",
+      "example": "Asset list and CRE field map",
+      "output": "Commercial real estate dataset",
+      "review": "Lease definitions and asset identity",
+      "bullets": [
+        "Collect office, industrial, retail and mixed-use asset attributes",
+        "Capture approved lease terms, reviews, break dates and tenant information",
+        "Organise permitted occupancy and vacancy records",
+        "Gather licensed transaction evidence and public registry references",
+        "Extract planning application data for development research",
+        "Collect investment comparable inputs for valuation and yield comparison"
+      ]
+    },
+    {
+      "title": "Property Tax and Compliance Data Collection",
+      "short": "Tax & planning",
+      "key": "review",
+      "url": "",
+      "link": "",
+      "description": "Organise government and registry records so teams can examine assessments, land use and constraints before making decisions.",
+      "example": "Jurisdictions and property references",
+      "output": "Tax, zoning and planning register",
+      "review": "Authority, effective date and parcel match",
+      "bullets": [
+        "Collect published property tax assessments and jurisdictional rates",
+        "Match county assessor records to parcel numbers and jurisdictions",
+        "Capture available UK Council Tax bands and business rates",
+        "Map zoning and permitted land-use classifications",
+        "Record planning application status, approvals and conditions",
+        "Collect published environmental designations and flood-risk indicators"
+      ]
+    },
+    {
+      "title": "GIS and Property Parcel Data Collection",
+      "short": "Geospatial data",
+      "key": "research",
+      "url": "",
+      "link": "",
+      "description": "Link property coordinates to parcel boundaries and local amenities. We document the map source, coordinate system and observation date for each GIS layer.",
+      "example": "Property points and catchment criteria",
+      "output": "GIS-compatible property layers",
+      "review": "Coordinate reference and spatial match",
+      "bullets": [
+        "Match property boundaries and nearby amenities to parcel IDs",
+        "Compile census and demographic attributes for defined catchments",
+        "Gather infrastructure and planning constraint records",
+        "Map published flood, geological and environmental indicators",
+        "Compile available accessibility and transport connectivity measures",
+        "Deliver agreed GeoJSON, Shapefile, KML or coordinate CSV files"
+      ]
+    }
+  ],
+  "benefits": [
+    [
+      "Less manual research",
+      "We check listings and registries for you, so analysts can spend time comparing sites."
+    ],
+    [
+      "Comparable sales",
+      "We align units of area and keep asking prices separate from closing prices."
+    ],
+    [
+      "Changes you can trace",
+      "Follow price cuts, new listings and status changes back to a dated source."
+    ]
+  ],
+  "industries": [
+    [
+      "Property management",
+      "Track asking rents and lease terms across a portfolio.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "PropTech & valuation",
+      "Feed comparable sales and price changes into a platform.",
+      "/real-estate",
+      "research"
+    ],
+    [
+      "Mortgage lending",
+      "Check transaction histories for collateral reviews.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Logistics & industrial property",
+      "Compare warehouse sizes, locations and asking rents.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Energy & utilities",
+      "Identify parcels and planning constraints for new sites.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Property insurance",
+      "Check building materials and available hazard records.",
+      "",
+      "review"
+    ],
+    [
+      "Construction & engineering",
+      "Review permits, land use and lot sizes before a site visit.",
+      "",
+      "construction"
+    ],
+    [
+      "Title, escrow & legal services",
+      "Trace deed references and recorded ownership changes.",
+      "",
+      "document"
+    ]
+  ],
+  "process": [
+    [
+      "Define the brief",
+      "Choose markets, property types and fields. We confirm source permissions."
+    ],
+    [
+      "Test a sample",
+      "Check the matches and file format on a sample of your properties."
+    ],
+    [
+      "Review matches",
+      "We check conflicts and list any unresolved records in an exception log."
+    ],
+    [
+      "Deliver the data",
+      "Receive a CSV, JSON file, GIS layer or scheduled feed with source dates."
+    ]
+  ],
+  "quality": [
+    [
+      "Match the right property",
+      "We agree on address formats, units, parcel IDs and rules for selecting comparable sales.",
+      "house"
+    ],
+    [
+      "Trace values to their source",
+      "Reviewers check prices and listing status against approved records and retain the relevant dates.",
+      "research"
+    ],
+    [
+      "Flag unresolved differences",
+      "You receive a log of uncertain matches, ownership gaps and conflicting sale prices.",
+      "list"
+    ]
+  ],
+  "security": [
+    [
+      "Confirm source permissions",
+      "We check access and redistribution rights for MLS feeds, registries and commercial portals.",
+      "review"
+    ],
+    [
+      "Limit the fields collected",
+      "We include only authorised property details and permitted professional contact information.",
+      "lock"
+    ],
+    [
+      "Agree how you can use the file",
+      "We agree on storage, retention and display limits. Your team makes valuation and legal decisions.",
+      "handover"
+    ]
+  ],
+  "pricingIntro": "Your quote depends on coverage, source licences, record volume, fields and update frequency.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "document"
+    ],
+    [
+      "Recurring delivery",
+      "From $500 / month",
+      "clock"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "team"
+    ]
+  ],
+  "comparison": [
+    [
+      "Computyne",
+      "You approve the rules. We collect, match and review records across sources, then deliver updates on your schedule."
+    ],
+    [
+      "In-house team",
+      "For work that needs daily supervision, your team manages staffing, tools and quality checks.",
+      "team"
+    ],
+    [
+      "Self-service software",
+      "For predictable feeds, your technical team sets up matching rules and handles exceptions.",
+      "entry"
+    ],
+    [
+      "Independent contractor",
+      "For a small, defined project, you agree on checks and handover with one specialist.",
+      "brief"
+    ]
+  ],
+  "cases": [
+    {
+      "title": "How a US real estate firm brought listings and market data together",
+      "metrics": [
+        [
+          "80%",
+          "Faster data aggregation"
+        ],
+        [
+          "60%",
+          "Less manual effort"
+        ]
+      ],
+      "url": "/case-studies/real-estate-property-data-collection-and-market-research"
+    },
+    {
+      "title": "How a Canadian real estate platform organised appraisal data",
+      "metrics": [
+        [
+          "35%",
+          "Gain in reported accuracy"
+        ],
+        [
+          "150k+",
+          "Records delivered"
+        ]
+      ],
+      "url": "/case-studies/appraisal-valuation-data-mining-for-canadian-cre-intelligence-company"
+    }
+  ],
+  "related": [
+    [
+      "Data Collection Services",
+      "/data-collection-services",
+      "collection",
+      "Gather company and market data from approved sources."
+    ],
+    [
+      "Data Extraction Services",
+      "/data-extraction-services",
+      "extraction",
+      "Turn deeds, leases and reports into structured fields."
+    ],
+    [
+      "Data Mining Services",
+      "/data-mining-services",
+      "mining",
+      "Find pricing patterns and trends in historical records."
+    ],
+    [
+      "Data Cleansing Services",
+      "/data-cleansing-services",
+      "cleansing",
+      "Remove duplicates and standardise addresses before import."
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is property data collection?",
+      "Property data collection gathers real estate information from approved listings, registries and transaction records. The output can include parcel IDs, ownership references, comparable sales, rents and geospatial data, with a source and date for each observation."
+    ],
+    [
+      "Service scope",
+      "Can you collect MLS and IDX data?",
+      "Yes, where suitable licences and access permissions are available. MLS fields, update cadence, display rules and redistribution restrictions vary by provider and region. We review these conditions before scoping a feed."
+    ],
+    [
+      "Service scope",
+      "Which countries and property sources do you cover?",
+      "We support UK, US, Australian, Canadian and European property sources. Coverage is confirmed per market, source licence and data type. Public registries, licensed feeds and approved portal access can be considered."
+    ],
+    [
+      "Service scope",
+      "Can you provide ownership and title information?",
+      "We can organise lawfully accessible registry and title references for the approved purpose. Availability varies by jurisdiction, and ownership records may have privacy or licence restrictions. The dataset is not a legal title opinion."
+    ],
+    [
+      "Service scope",
+      "Can you collect rental and commercial property data?",
+      "Yes, subject to authorised source availability. Agree the required asking rent, lease, occupancy, property type or commercial transaction fields and the relevant dates and definitions."
+    ],
+    [
+      "Quality & security",
+      "What is human-in-the-loop (HITL) review in property data collection?",
+      "A specialist checks uncertain property matches suggested by software or AI. For example, if an MLS listing and a sale record share a street address but have different unit numbers, the reviewer keeps them separate and records the reason."
+    ],
+    [
+      "Quality & security",
+      "Can you review only the exceptions flagged by our AI model?",
+      "Yes. Share your matching rules and a sample of flagged records. We can check the address, parcel reference, listing status or price against approved evidence and return the original IDs, decision and reason. Your team decides how to handle unresolved cases."
+    ],
+    [
+      "Quality & security",
+      "How do you validate property records?",
+      "We check required fields, dates and units against your rules, then compare listing and parcel identifiers across approved sources. We flag missing unit numbers, conflicting prices and possible duplicates for review."
+    ],
+    [
+      "Quality & security",
+      "Is property data collection legally permitted?",
+      "It depends on the jurisdiction, source permissions, data type and intended use. We review applicable licences and access constraints; public visibility alone does not establish permission for unrestricted collection or redistribution."
+    ],
+    [
+      "Delivery & pricing",
+      "How much does property data collection cost?",
+      "Recurring feeds start from $500 per month, subject to scope and commercial confirmation. Project and dedicated-team quotes depend on market coverage, source rights, record volume, field depth and refresh requirements."
+    ],
+    [
+      "Delivery & pricing",
+      "Can property data be delivered as a recurring feed or GIS file?",
+      "Yes, when the source and intended integration support it. Agree the schedule, record change rules and target format, including CSV, JSON or scoped GIS formats such as GeoJSON or Shapefile."
+    ],
+    [
+      "Getting started",
+      "Can I test a sample before commissioning the dataset?",
+      "Yes. The free pilot covers up to 500 records subject to eligibility and source feasibility. Share representative property types, markets, fields and the expected output so the sample can be evaluated."
+    ],
+    [
+      "Getting started",
+      "Can you prepare comparable sales data for valuation models?",
+      "Yes, within the agreed source and analytical scope. We can organise recorded sales, property characteristics and dates according to your comparable selection criteria. Final appraisals or valuation model decisions remain with qualified client reviewers."
+    ]
+  ],
+  "seo": {
+    "title": "Property Data Collection Services | Computyne",
+    "description": "Outsource property data collection for MLS listings, parcel records, sales, rents and GIS data. Human reviewers check uncertain matches before delivery.",
+    "canonical": "https://www.computyne.com/property-data-collection-services",
+    "alt": "Property Data Collection Services — Computyne managed data workflow"
+  },
+  "review": {
+    "title": "Human review for uncertain matches",
+    "intro": "Two units can share a street address. When AI suggests a match, a human-in-the-loop (HITL) reviewer checks the unit and parcel before linking the sale.",
+    "example": "18 Alder Court",
+    "saleUnit": "3A",
+    "listingUnit": "3B",
+    "verdict": "Keep the records separate",
+    "reason": "The sale price belongs to Unit 3A. Adding it to Unit 3B would distort its sales history."
+  },
+  "fields": [
+    [
+      "Property details",
+      "Street address, unit, parcel ID and floor area."
+    ],
+    [
+      "Price history",
+      "Dated asking prices, recorded sales and rents."
+    ],
+    [
+      "Source references",
+      "The source, date checked and any open questions."
+    ]
+  ]
+}

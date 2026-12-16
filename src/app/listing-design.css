@@ -1,0 +1,234 @@
+/* Only the two index pages. Detail pages and shared quote forms keep their own styles. */
+@media screen {
+  main.cs-page :is(.bl-page, .cs-heroWrap, #cases) {
+    --listing-ink: #133247;
+    --listing-copy: #486172;
+    --listing-navy: #102d3d;
+    --listing-teal: #006269;
+    --listing-line: #cbdfe2;
+  }
+
+  /* Match the Case Studies title column, including its reading width. */
+  main.cs-page .bl-libraryHero > .bl-container {
+    /* The header measures this border immediately after setting its clearance. */
+    transition-property: none;
+  }
+  main.cs-page .bl-page .bl-libraryHero { padding-top: clamp(48px, 5vw, 88px); }
+  main.cs-page .bl-libraryHero .bl-libraryCrumb {
+    color: #dce7f4;
+    font-size: 14px;
+    gap: 11px;
+    margin-bottom: 24px;
+  }
+  main.cs-page .bl-libraryCrumb [aria-current] { color: inherit; font-weight: 700; }
+  main.cs-page .bl-libraryHero .bl-libraryHeroGrid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+    gap: clamp(24px, 5vw, 80px);
+  }
+  main.cs-page .bl-libraryIntro .bl-eyebrow {
+    color: #ffcdab;
+    border-left: 2px solid #ffac74;
+    padding-left: 12px;
+    margin: 0 0 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    letter-spacing: normal;
+    font-weight: 600;
+  }
+  main.cs-page .bl-libraryIntro .bl-eyebrow::before { content: none; }
+  main.cs-page .bl-libraryHero .bl-libraryIntro h1 { max-width: none; margin: 0 0 17px; }
+  main.cs-page .bl-libraryHero .bl-libraryIntro h1 span { color: #ace4d9; }
+  main.cs-page .bl-libraryIntro > p { max-width: 59ch; color: #daeaed; margin: 0 0 16px; }
+  main.cs-page .bl-libraryTopics { margin: 0 0 28px; gap: 8px; }
+  main.cs-page .bl-libraryTopics span {
+    font-size: 14px;
+    padding: 5px 12px;
+    color: #fff;
+    border: 1px solid #ffffff35;
+    background: #ffffff0e;
+  }
+  @media (max-width: 1000px) {
+    main.cs-page .bl-libraryHero .bl-libraryHeroGrid { grid-template-columns: minmax(0, 1fr); }
+    main.cs-page .bl-libraryTiles { justify-self: start; width: min(calc(100% - 12px), 520px); }
+  }
+  @media (max-width: 700px) {
+    main.cs-page .bl-page .bl-libraryHero { padding-top: 40px; }
+    main.cs-page .cs-heroWrap .cs-heroBtns { gap: 10px; }
+  }
+  @media (max-width: 440px) {
+    main.cs-page .bl-libraryHero .bl-libraryIntro h1 { max-width: 16ch; }
+  }
+
+  /* Use the service page heading hierarchy and section colours. */
+  main.cs-page :is(#insight-library, #cases) {
+    padding-block: clamp(32px, 4vw, 64px);
+    background: linear-gradient(110deg, #fff 35%, #f5faf9);
+    color: var(--listing-copy);
+  }
+  #insight-library .bl-libraryHead h2,
+  #insight-library .bl-librarySidebar h3,
+  #cases .cs-listHeading, #cases .cs-cardBody h3, #cases .cs-cardBody h3 a {
+    color: var(--listing-ink);
+  }
+  #insight-library .bl-libraryHead h2 { margin: 0; }
+  #insight-library .bl-kicker {
+    display: block;
+    color: var(--listing-teal);
+    font-size: var(--site-label-size);
+    font-weight: 750;
+    letter-spacing: .12em;
+    line-height: 1.5;
+    margin-bottom: 13px;
+  }
+  #insight-library .bl-kicker::before {
+    content: "";
+    display: inline-block;
+    width: 22px;
+    height: 2px;
+    vertical-align: middle;
+    background: currentColor;
+    margin: 0 10px 3px 0;
+  }
+  #insight-library .bl-libraryHead p, #insight-library .bl-fiveLoad small,
+  #cases .cs-cardBody p, #cases .cs-count { color: var(--listing-copy); }
+
+  /* Service CTAs use orange on dark heroes and navy on light content. */
+  main.cs-page :is(.bl-libraryIntro .bl-libraryButton, .cs-heroWrap .cs-heroBtns > *,
+    #insight-library .bl-fiveLoad button, #insight-library .bl-empty button,
+    #insight-library .bl-sideSearch button, #cases .cs-container > button, #cases .cs-cardBody > span) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    width: fit-content;
+    max-width: 100%;
+    min-height: 48px;
+    box-sizing: border-box;
+    padding: 12px 20px;
+    font: 700 13px/1.5 var(--site-body-font);
+    letter-spacing: normal;
+    text-align: center;
+    border-radius: 7px;
+    border: 1px solid var(--button-border, var(--button-fill, var(--listing-navy)));
+    color: var(--button-text, white);
+    background: var(--button-fill, var(--listing-navy));
+    box-shadow: none;
+    filter: none;
+    cursor: pointer;
+    transition: background .18s, border-color .18s;
+  }
+  main.cs-page :is(.bl-libraryButton, .cs-heroWrap .cs-primary) {
+    --button-fill: #f36523;
+    --button-text: #111e2d;
+  }
+  main.cs-page :is(.bl-libraryButton, .cs-heroWrap .cs-primary):hover {
+    --button-fill: #ffab76;
+    --button-text: #102a38;
+  }
+  main.cs-page .cs-heroWrap .cs-secondary { --button-fill: #112b4660; --button-border: #9db5c9; }
+  main.cs-page .cs-heroWrap .cs-secondary:hover { --button-fill: #ffffff20; --button-border: white; }
+  #cases .cs-card:is(:hover,:focus-within) .cs-cardBody > span,
+  #cases .cs-container > button:hover,
+  #insight-library :is(.bl-fiveLoad, .bl-empty, .bl-sideSearch) button:hover { --button-fill: #1c4252; }
+  #cases .cs-container > button > span, #cases .cs-cardBody > span > span {
+    background: transparent;
+    flex: none;
+    height: auto;
+    font-size: 17px;
+  }
+  @media (max-width: 700px) {
+    main#main-content.cs-listing .cs-heroWrap .cs-heroBtns > * { flex: 1 1 136px; padding-inline: 8px; }
+  }
+
+  /* Align the actions with the left edge of each results grid. */
+  #cases .cs-container > button, #insight-library .bl-fiveLoad { margin: 28px 0 0; }
+  #insight-library .bl-fiveLoad {
+    display: grid;
+    grid-template-columns: max-content max-content;
+    gap: 6px 20px;
+    justify-content: start;
+    text-align: left;
+  }
+  #insight-library .bl-fiveLoad button { grid-area: 1 / 1 / 3 / 2; }
+  #insight-library .bl-fiveLoad:not(:has(button)) { grid-template-columns: max-content; }
+  #insight-library .bl-fiveLoad small { align-self: end; }
+  #insight-library .bl-fiveLoad progress {
+    width: 100%;
+    height: 4px;
+    appearance: none;
+    border: 0;
+    border-radius: 4px;
+    overflow: hidden;
+    background: #dcebea;
+    accent-color: var(--listing-teal);
+  }
+  #insight-library progress::-webkit-progress-bar { background: #dcebea; }
+  #insight-library progress::-webkit-progress-value { background: var(--listing-teal); }
+  #insight-library progress::-moz-progress-bar { background: var(--listing-teal); }
+  @media (max-width: 440px) {
+    #insight-library .bl-fiveLoad { grid-template-columns: max-content; }
+    #insight-library .bl-fiveLoad button { grid-area: 1 / 1; margin-bottom: 6px; }
+  }
+
+  /* Consistent selected, hover and keyboard states for both filter panels. */
+  #cases .cs-filterBar, #insight-library .bl-librarySidebar {
+    border-color: var(--listing-line);
+    box-shadow: 0 8px 28px #102d3d0a;
+    color: var(--listing-ink);
+    scrollbar-color: #aac9cb transparent;
+  }
+  #insight-library .bl-mobileFilters { color: var(--listing-ink); }
+  #insight-library .bl-sidebarBody { container: insight-filters / inline-size; }
+  #insight-library .bl-sideSearch { display: grid; grid-template-columns: minmax(0, 1fr) auto; }
+  #insight-library .bl-sideSearch input { width: 100%; padding-inline: 9px; }
+  #insight-library .bl-sideSearch input::placeholder, #cases .cs-search::placeholder {
+    color: var(--listing-copy);
+    font-size: 13px;
+  }
+  main.cs-page #insight-library .bl-sideSearch button { padding-inline: 13px; }
+  @container insight-filters (max-width: 280px) {
+    #insight-library .bl-sideSearch { grid-template-columns: minmax(0, 1fr); }
+    main.cs-page #insight-library .bl-sideSearch button { width: 100%; }
+  }
+  @media (max-width: 600px) {
+    #cases .cs-search { flex: 1 0 100%; width: 100%; min-width: 0; padding-inline: 10px; }
+    #cases .cs-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #cases .cs-filters button:first-child { grid-column: 1 / -1; }
+    #cases .cs-filters button { padding-inline: 6px; }
+  }
+  @media (max-width: 350px) {
+    #cases .cs-search::placeholder { font-size: 12px; }
+  }
+  #insight-library :is(input, select), #cases .cs-search {
+    background: white;
+    border: 1px solid var(--listing-line);
+    border-radius: 7px;
+    color: var(--listing-ink);
+  }
+  #insight-library .bl-sideCategories button, #cases .cs-filters button {
+    background: #f5f9f9;
+    color: #345267;
+    border: 1px solid #dce9ea;
+    border-radius: 8px;
+    padding: 12px 13px;
+    font: 600 13px/1.5 var(--site-body-font);
+  }
+  #insight-library .bl-sideCategories button:hover, #cases .cs-filters button:hover {
+    background: #e4eeef;
+    border-color: #9abcbe;
+  }
+  #insight-library .bl-sideCategories button[aria-pressed=true], #cases .cs-filters button[aria-pressed=true] {
+    color: #fff;
+    background: var(--listing-navy);
+    border-color: var(--listing-navy);
+  }
+  #insight-library .bl-sideCategories button span:last-child { color: #18595b; background: #e0eeed; }
+  #insight-library .bl-sideCategories button[aria-pressed=true] span:last-child { color: #a7e1dc; background: #214957; }
+  #insight-library .bl-sideSort { border-color: var(--listing-line); }
+  #insight-library .bl-sideResults { background: #eaf5f3; color: #175659; padding: 12px 14px; }
+  #insight-library :is(.bl-sideReset, .bl-showCategories) { color: var(--listing-teal); }
+  :is(#cases, #insight-library) :is(button, input, select):focus-visible {
+    outline: 2px solid var(--listing-teal);
+    outline-offset: 3px;
+  }
+}

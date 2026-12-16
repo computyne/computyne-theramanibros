@@ -37,11 +37,7 @@ const BlogSingle = ({blog, idx}) => {
                         alt={title || ""}
                         width={870}
                         height={450}
-                        style={{
-                            width: "100%",
-                            height: "auto",
-                            objectFit: "cover"
-                        }}
+                        className="bl-legacyThumb"
                     />
                 </Link>
                 <div className="blog-date">

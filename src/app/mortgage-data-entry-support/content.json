@@ -1,0 +1,576 @@
+{
+  "hero": {
+    "title": "Outsourced Mortgage Data Entry & Loan Processing Support",
+    "tagline": "Organized loan files. Controlled administrative delivery.",
+    "description": "Reduce the administrative burden of capturing mortgage applications, income evidence, collateral documents and closing records. Computyne provides managed mortgage data entry and back-office support for authorized lenders and servicing teams, with field mapping, document indexing, review controls and exception reporting. Lending, underwriting and legal decisions remain with your qualified professionals.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Administrative mortgage data support across the loan lifecycle"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized mortgage data entry capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where mortgage data entry supports business operations"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right mortgage data entry engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your mortgage data entry workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about mortgage data entry"
+    ]
+  },
+  "overview": [
+    "Mortgage data entry support captures and organizes information from authorized loan applications, supporting evidence, collateral files and servicing documents. Computyne helps mortgage lenders, brokers and loan operations teams reduce repetitive transcription and file maintenance. The service is administrative: we record supplied information, apply approved validation rules and prepare structured records for the lender's review. Underwriting, creditworthiness assessments, funding and regulatory decisions remain with qualified and authorized professionals.",
+    "Our scope includes borrower application data, Form 1003 or Uniform Residential Loan Application (URLA), supplied income and asset documents, appraisal and title references, closing disclosures, foreclosure records and loan boarding information. Standardized datasets such as ULAD and UCD may apply depending on the loan and destination system. We confirm the required version and lender instructions, preserve loan identifiers and source dates, and keep sensitive values restricted to the approved environment. For example, conflicting reported income values are routed for authorized review rather than resolved through unsupported assumptions.",
+    "A managed mortgage support workflow establishes approved access, field mapping, quality review, document indexing and escalation responsibilities before production. Computyne can support a defined backlog or recurring administrative workload subject to contractual and regulatory requirements. Deliverables may include mapped loan records, indexed document files, calculation-support worksheets and exception registers for qualified review. Use a representative, redacted sample to establish feasibility and acceptance criteria before live borrower information is shared."
+  ],
+  "challenges": [
+    [
+      "Borrower and document information is fragmented",
+      "Applications, income statements, appraisal reports and title documents may use different identifiers or arrive at different times. Without consistent indexing and source references, processors must search repeatedly for the correct document version.",
+      "document"
+    ],
+    [
+      "Critical financial fields require precise transcription",
+      "An incorrectly entered amount, currency, frequency or source date can change the apparent meaning of a financial record. Administrative calculations using inconsistent inputs require qualified review rather than automatic acceptance.",
+      "invoice"
+    ],
+    [
+      "Portfolio changes create large processing queues",
+      "Loan boarding, servicing transfers and closing backlogs can require thousands of fields to be mapped or indexed under tight operating schedules. Inconsistent mappings may break account associations or obscure rejected records.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Mortgage Loan Application Data Entry Services",
+      "short": "Mortgage Loan Application Data Entry Services",
+      "key": "invoice",
+      "url": "",
+      "link": "Explore Mortgage Loan Application Data Entry Services",
+      "description": "Prepare accurate administrative records from borrower applications and supporting documents. The lender sets the required fields and verification procedure, and retains all lending decisions. We capture the information without assessing eligibility, creditworthiness or approval.",
+      "example": "Applications and authorized borrower evidence",
+      "output": "Mapped loan application records",
+      "review": "Borrower identity, source date and required fields",
+      "bullets": [
+        "Enter borrower and co-borrower identity fields from authorized applications",
+        "Record employment details and supplied income-document information",
+        "Capture assets and liabilities from permitted primary documents",
+        "Transcribe credit information and compare approved references",
+        "Map application fields to the lender's loan origination system"
+      ]
+    },
+    {
+      "title": "Mortgage Document Data Entry & Indexing",
+      "short": "Mortgage Document Data Entry & Indexing",
+      "key": "document",
+      "url": "",
+      "link": "Explore Mortgage Document Data Entry & Indexing",
+      "description": "Organize the loan file so authorized processors and reviewers can locate the right document version. We preserve identifiers, source dates and document categories rather than relying on filename conventions alone.",
+      "example": "Appraisal, title, tax and disclosure files",
+      "output": "Indexed loan-document register",
+      "review": "Loan ID, document type and page completeness",
+      "bullets": [
+        "Enter reported appraisal and property valuation fields",
+        "Capture supplied title and insurance document references",
+        "Record property-tax information and disclosure acknowledgments",
+        "Index documents by type, loan identifier and approved storage category",
+        "Maintain an organized file for audit and investor review"
+      ]
+    },
+    {
+      "title": "Mortgage Underwriting & Financial Verification Support",
+      "short": "Mortgage Underwriting & Financial Verification Support",
+      "key": "review",
+      "url": "",
+      "link": "Explore Mortgage Underwriting & Financial Verification Support",
+      "description": "Support underwriting teams with administrative capture and approved calculation checks. We transcribe reported financial information and apply supplied rules for DTI or LTV worksheets, but do not decide whether a loan meets underwriting guidelines or recommend an approval.",
+      "example": "Authorized income, asset and credit evidence",
+      "output": "Financial field register and review exceptions",
+      "review": "Arithmetic, source match and date checks",
+      "bullets": [
+        "Enter income values from supplied pay stubs, W-2s and tax returns",
+        "Capture authorized bank-statement and asset documentation",
+        "Support DTI and LTV worksheets using lender-approved inputs and methods",
+        "Enter credit-report data and documented tradeline information",
+        "Maintain checklist results and flag missing or conflicting evidence"
+      ]
+    },
+    {
+      "title": "Foreclosure Data Entry & Default Management Support",
+      "short": "Foreclosure Data Entry & Default Management Support",
+      "key": "house",
+      "url": "/property-data-collection-services",
+      "link": "Explore Foreclosure Data Entry & Default Management Support",
+      "description": "Default workflows involve sensitive records and legal milestones. We capture supplied or authorized public record information and maintain a clear reference to source filings; legal notices, timelines and foreclosure decisions remain with qualified client owners.",
+      "example": "Default notices and authorized property files",
+      "output": "Indexed default and property records",
+      "review": "Property identifier, filing date and document reference",
+      "bullets": [
+        "Enter default notices and filing information from permitted county sources",
+        "Capture property identifiers, grantor details and legal descriptions",
+        "Record loan type and supporting documentation references",
+        "Structure approved VA, HUD, tax and bank foreclosure records",
+        "Organize REO property details for the authorized servicing workflow"
+      ]
+    },
+    {
+      "title": "Mortgage Back Office & Loan Boarding Support",
+      "short": "Mortgage Back Office & Loan Boarding Support",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Mortgage Back Office & Loan Boarding Support",
+      "description": "Loan boarding requires careful mapping between the originating and receiving systems. We preserve original account identifiers, compare supplied balances and flag rejected or incomplete records for the servicing owner before updates are accepted.",
+      "example": "Portfolio transfer files and historical loan records",
+      "output": "Mapped boarding and servicing records",
+      "review": "Original loan IDs, balances and import totals",
+      "bullets": [
+        "Prepare loan boarding fields for authorized servicing platforms",
+        "Map records for portfolio transfer and database migration",
+        "Standardize and digitize legacy mortgage data using approved formats",
+        "Maintain authorized borrower records and account-history fields",
+        "Apply recurring data cleansing and validation checks within scope"
+      ]
+    },
+    {
+      "title": "Closing & Post-Closing Data Processing Services",
+      "short": "Closing & Post-Closing Data Processing Services",
+      "key": "invoice",
+      "url": "",
+      "link": "Explore Closing & Post-Closing Data Processing Services",
+      "description": "Closing and post-closing teams need the final approved document version, not an earlier draft. We capture settlement fields, preserve the source and compare supplied totals and references for review; funding authorization and legal compliance remain with the lender or settlement owner.",
+      "example": "Closing documents and approved final loan terms",
+      "output": "Indexed closing data and exception summary",
+      "review": "Final terms, escrow and disbursement source comparison",
+      "bullets": [
+        "Record settlement statements and approved final loan figures",
+        "Enter final terms and documented disclosure acknowledgments",
+        "Compare supplied escrow and disbursement values with source records",
+        "Index post-closing documents for approved retention and retrieval",
+        "Prepare traceable records for secondary-market delivery review"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your mortgage data entry requirements",
+    "Share redacted loan-document samples, LOS or servicing fields, approved calculation methods, access requirements and expected volumes. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce administrative effort for loan teams",
+      [
+        [
+          "Less repetitive transcription",
+          "Delegate defined application and document capture tasks."
+        ],
+        [
+          "More time for qualified review",
+          "Prepare organized evidence so reviewers can focus on their responsibilities."
+        ],
+        [
+          "Predictable administrative capacity",
+          "Plan processing according to loan volumes and document complexity."
+        ]
+      ]
+    ],
+    [
+      "Improve reliability of loan-file information",
+      [
+        [
+          "Fewer avoidable transcription errors",
+          "Check critical identifiers and values before release."
+        ],
+        [
+          "Clearer evidence history",
+          "Associate each reviewed record with its source document and date."
+        ],
+        [
+          "More consistent system updates",
+          "Use agreed LOS or servicing field maps and reconciliation checks."
+        ]
+      ]
+    ],
+    [
+      "Handle portfolio and closing workload changes",
+      [
+        [
+          "Faster administrative handovers",
+          "Prepare indexed, mapped records for authorized downstream review."
+        ],
+        [
+          "Flexible backlog capacity",
+          "Schedule additional processing around defined operational peaks."
+        ],
+        [
+          "Better audit visibility",
+          "Retain source references and outstanding review items."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Specialist mortgage document capture",
+      "We map approved source fields and index each file against the lender's loan identifiers, with agreed handling of missing or conflicting information. Regulated decisions remain with qualified client personnel."
+    ],
+    [
+      "Source-based field and identifier checks",
+      "We review required fields, preserve report versions and compare supplied financial values against approved source documents. Flag calculation discrepancies and uncertain fields for authorized decisions."
+    ],
+    [
+      "Managed processing and exception reporting",
+      "We agree processing queues, access restrictions and acceptance criteria. Review sample outputs before production and report unresolved files separately from completed records."
+    ]
+  ],
+  "industries": [
+    [
+      "Mortgage Lenders",
+      "Capture authorized borrower application, collateral and closing records for loan operations.",
+      "",
+      "invoice"
+    ],
+    [
+      "Mortgage Brokers",
+      "Organize approved application and supporting-document fields for submission preparation.",
+      "",
+      "brief"
+    ],
+    [
+      "Banks & Credit Unions",
+      "Maintain structured lending and collateral data subject to approved institutional controls.",
+      "/finance-and-accounting",
+      "brief"
+    ],
+    [
+      "Mortgage Servicing Companies",
+      "Support loan boarding, portfolio migration and authorized account-record maintenance.",
+      "",
+      "entry"
+    ],
+    [
+      "Title & Settlement Services",
+      "Index supplied title, escrow and closing document references for qualified review.",
+      "",
+      "document"
+    ],
+    [
+      "Appraisal Management Companies",
+      "Associate approved collateral report fields with the correct loan or property identifier.",
+      "",
+      "review"
+    ],
+    [
+      "Real Estate & REO Management",
+      "Maintain authorized property and distressed-asset records for operational review.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Mortgage Technology & FinTech",
+      "Prepare mapped loan data and import files for approved platform and migration workflows.",
+      "/ites",
+      "prompt"
+    ]
+  ],
+  "process": [
+    [
+      "Define loan-stage processing requirements",
+      "Identify applicable loan documents, schema version, source hierarchy, required fields and permitted administrative responsibilities. Confirm regulated decisions excluded from the scope."
+    ],
+    [
+      "Establish authorized access and mapping",
+      "Review privacy and contractual requirements before production. Configure approved templates, loan identifiers, role restrictions and documented escalation rules."
+    ],
+    [
+      "Validate a redacted representative sample",
+      "Process sample applications, supporting evidence or boarding files, including missing and conflicting information. Authorized reviewers approve the sample approach and acceptance criteria."
+    ],
+    [
+      "Capture and review administrative records",
+      "Transcribe approved borrower and loan fields, index documents and apply agreed checks or calculation-support rules. Refer discrepancies to the qualified owner."
+    ],
+    [
+      "Deliver and reconcile loan batches",
+      "Provide agreed outputs, batch reconciliation and quality reporting. Review rejected records and unresolved evidence with the designated owner before further changes."
+    ]
+  ],
+  "quality": [
+    [
+      "Confirm loan identity and document version",
+      "Associate records with the correct authorized loan and borrower IDs. Retain source dates, versions and required fields before capture."
+    ],
+    [
+      "Check critical values and approved calculations",
+      "Compare financial figures, units and dates with permitted evidence. Apply lender-defined worksheet rules only; do not infer income or eligibility from incomplete information."
+    ],
+    [
+      "Keep exceptions separate from approvals",
+      "Flag missing documents, conflicting values and unmatched records for the authorized lender owner. Underwriting, risk and funding decisions remain outside administrative processing."
+    ]
+  ],
+  "security": [
+    [
+      "Restrict access to borrower information",
+      "Use named, authorized roles and only the borrower or loan information required for the engagement. Confirm financial privacy, contractual and applicable regulatory requirements."
+    ],
+    [
+      "Protect loan files during transfer and storage",
+      "Agree secure transfer, permitted tools, storage, retention and deletion before processing. Initial scoping should use redacted examples, not live borrower records or credentials."
+    ],
+    [
+      "Maintain decision and incident boundaries",
+      "Lender and qualified professionals retain underwriting, credit, legal and funding authority. Define escalation for suspected data incidents and document discrepancies."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to loan document types, field counts, loan volume, source readability, LOS or servicing system mapping, required safeguards and review depth. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined mortgage data entry backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing mortgage data entry work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring mortgage data entry workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative mortgage data entry inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on loan document types, field counts, loan volume, source readability, LOS or servicing system mapping, required safeguards and review depth. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages mortgage data entry, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex mortgage data entry workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "These projects show how our teams checked property records and organised appraisal data for real estate businesses.",
+  "cases": [
+    [
+      "Real estate · Property data",
+      "Foreclosure data collection and entry for a US real estate company",
+      "A property investment business needed dependable foreclosure information. Computyne combined automated collection, record standardisation and specialist verification to update the client’s CRM.",
+      [
+        [
+          "99%",
+          "data accuracy"
+        ],
+        [
+          "70%",
+          "faster turnaround"
+        ]
+      ],
+      "/case-studies/foreclosure-data-entry-collection-services-usa-real-estate",
+      "house"
+    ],
+    [
+      "REAL ESTATE · ANALYTICS",
+      "Appraisal and valuation data mining for a Canadian CRE intelligence company",
+      "Organised appraisal and valuation information for the client’s commercial real estate intelligence product.",
+      [
+        [
+          "35%",
+          "Increase in reported data accuracy"
+        ],
+        [
+          "150k+",
+          "Records delivered"
+        ]
+      ],
+      "/case-studies/appraisal-valuation-data-mining-for-canadian-cre-intelligence-company",
+      "science"
+    ]
+  ],
+  "related": [
+    [
+      "Appraisal & Valuation Data Entry Services",
+      "Give appraisers, appraisal management companies and lending teams dependable administrative support for valuation records.",
+      "/appraisal-data-entry-services",
+      "entry"
+    ],
+    [
+      "Data Entry Services",
+      "Keep your business records complete and available without expanding your internal processing team.",
+      "/data-entry-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ],
+    [
+      "Data Management Services",
+      "Turn fragmented enterprise data into reliable records your teams can use.",
+      "/data-management-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is mortgage data entry support?",
+      "Mortgage data entry support captures and organizes authorized loan application, supporting-document, collateral, servicing and closing information. Computyne provides administrative processing and quality review for agreed workflows. Qualified lender personnel remain responsible for underwriting, creditworthiness, regulatory decisions and funding."
+    ],
+    [
+      "Service scope",
+      "Can you support Form 1003 and loan application data?",
+      "Yes. We can scope administrative capture from the Uniform Residential Loan Application (URLA/Form 1003) and authorized supporting documents. We confirm the version, destination loan fields, source hierarchy and lender instructions before production. Uncertain or missing information remains flagged for review."
+    ],
+    [
+      "Methods & systems",
+      "Which loan origination and servicing systems can you work with?",
+      "Computyne's published offering includes mortgage platforms such as Encompass and Calyx Point, subject to system version and authorized access. We review your actual loan origination or servicing fields and required permissions, then test a sample. Mapped file delivery is an alternative to direct updates."
+    ],
+    [
+      "Methods & systems",
+      "Do you provide mortgage underwriting or loan approval services?",
+      "The service described here supports administrative underwriting preparation, not independent underwriting or loan approval. We may capture approved income and asset evidence and apply lender-defined worksheet calculations. Qualified lender personnel determine creditworthiness, eligibility, approval and any regulated lending decisions."
+    ],
+    [
+      "Quality & controls",
+      "How do you validate mortgage data entry?",
+      "We agree mandatory fields, document references, loan IDs, permitted calculations and accuracy criteria before processing. Critical figures and source dates are compared with authorized documents. Conflicting or unavailable values are escalated rather than inferred, and accepted records are distinguished from pending reviews."
+    ],
+    [
+      "Quality & controls",
+      "Can you calculate DTI and LTV ratios?",
+      "Administrative worksheet support can be scoped using lender-approved inputs and calculation methods. We preserve the source values and flag missing or inconsistent information. The lender determines whether the calculations satisfy applicable underwriting rules and remains responsible for the lending decision."
+    ],
+    [
+      "Delivery & maintenance",
+      "Do you support foreclosure records and loan boarding?",
+      "Yes, for agreed administrative workflows using authorized records. We can index permitted foreclosure information, prepare mapped boarding files and reconcile supplied loan identifiers and balances. Legal timelines, notices, account changes and final servicing decisions require the designated qualified owner."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you help with closing and post-closing records?",
+      "Yes. We can capture approved settlement information, final loan terms and disclosure references, then index the appropriate document versions. We prepare records for authorized review and delivery. Funding decisions, legal compliance and release of settlement funds remain with qualified client personnel."
+    ],
+    [
+      "Pricing & engagement",
+      "What determines mortgage data entry pricing?",
+      "Pricing depends on document types, loan volume, field counts, review requirements, source quality and the system environment. Additional safeguards and contractual requirements may affect scope and effort. Share sanitized sample files and the desired output to obtain a project or recurring-service quotation."
+    ],
+    [
+      "Quality & controls",
+      "How is borrower information protected during outsourcing?",
+      "Before sharing live files, agree the permitted purpose, role-based access, transfer, storage, retention, deletion and incident reporting. Use redacted documents for initial scoping. Applicable financial privacy and regulatory requirements must be reviewed with the lender before production; a general certification does not replace that assessment."
+    ]
+  ],
+  "seo": {
+    "title": "Mortgage Data Entry Support | Computyne",
+    "description": "Outsource mortgage data entry for Form 1003 applications, loan indexing, underwriting support, loan boarding and closing records with controlled access.",
+    "canonical": "https://www.computyne.com/mortgage-data-entry-support",
+    "alt": "Mortgage Data Entry Support - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Experienced processors and qualified reviewers spend valuable time transcribing fields and organizing documents instead of reviewing loan requirements.",
+    "Incorrect borrower associations, source dates or financial values can create preventable discrepancies in a loan record.",
+    "Transfers, closing periods and servicing updates produce administrative peaks that may not justify permanent staffing."
+  ]
+}

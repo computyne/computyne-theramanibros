@@ -1,0 +1,100 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/staffing-and-recruitment#service",
+      "name": "Recruitment Back Office Outsourcing and Payroll Support",
+      "serviceType": "Staffing and recruitment back-office outsourcing and payroll administration support",
+      "url": "https://www.computyne.com/staffing-and-recruitment",
+      "description": "Computyne provides recruitment back office outsourcing for staffing agencies, recruitment firms and payroll providers managing CV formatting, candidate records, ATS administration, timesheets and contractor payroll workflows. Our managed teams follow agreed procedures and quality checks to reduce administrative effort, improve record accuracy and support reliable client delivery.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Integrated solutions for staffing and recruitment businesses",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Resume & CV Formatting Services",
+              "description": "Create consistent, client-ready candidate documents without changing the candidate’s factual history."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Candidate Sourcing & Research Support",
+              "description": "Support recruiter-led research with authorised sources and agreed role criteria."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ATS & Recruitment CRM Management",
+              "description": "Keep approved candidate and job records consistent across your applicant tracking system (ATS) and recruitment CRM."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Resume Parsing & Data Extraction",
+              "description": "Turn varied application documents into structured information ready for recruiter review."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Recruitment Administration",
+              "description": "Support day-to-day agency workflows so consultants can spend more time on candidate and client relationships."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Onboarding & Compliance Administration",
+              "description": "Prepare evidence and maintain onboarding records for the responsible reviewer."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Payroll & Contractor Administration",
+              "description": "Support staffing agencies, umbrella payroll providers and contractor payment teams with controlled pay-cycle preparation."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Recruitment Reporting & Data Analytics",
+              "description": "Turn approved operational records into useful management information."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI & Recruitment Workflow Automation",
+              "description": "Automate repeatable data movement with testing, permissions and human oversight."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

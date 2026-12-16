@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "description": "Computyne is an India-based provider of business process outsourcing, data management, data collection and document processing services, established in 2009."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/data-management-services#webpage",
+      "url": "https://www.computyne.com/data-management-services",
+      "name": "Outsourced Data Management Services for Data Quality",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/data-management-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-management-services#service",
+      "name": "Data Management Services",
+      "serviceType": "Outsourced data management services",
+      "url": "https://www.computyne.com/data-management-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides outsourced data management services for enterprises, technology providers and business operations teams, combining data cleansing, enrichment, validation and ongoing database maintenance with automated checks and specialist review. Improve the reliability of information across your existing CRM, ERP and analytics systems while reducing repetitive data preparation and correction work."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-cleansing-services#service",
+      "name": "Data Cleansing Services",
+      "serviceType": "Data Cleansing Services",
+      "url": "https://www.computyne.com/data-cleansing-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides data cleansing services for organisations that need to identify duplicate records, correct inaccurate values and resolve inconsistent customer, product and operational data across business systems. We apply agreed validation rules and human review to prepare reliable datasets for reporting, migration and everyday operations."
+    }
+  ]
+}

@@ -1,0 +1,575 @@
+{
+  "hero": {
+    "title": "Video Annotation Services for Object Tracking & Computer Vision",
+    "tagline": "Consistent tracks. Reviewed timelines. Scalable video labeling.",
+    "description": "Create time-consistent training datasets from video footage with Computyne. Our managed video annotation services support bounding boxes, polygons, segmentation, landmarks, 3D sensor-linked labels and object tracking. We establish frame and identity conventions, review difficult sequences and deliver structured annotations aligned with your computer vision requirements.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Human-in-the-loop",
+      "Managed annotation and review"
+    ],
+    [
+      "Defined acceptance criteria",
+      "Task-specific quality measures"
+    ],
+    [
+      "Flexible capacity",
+      "Pilot and recurring delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Train computer vision models with labels that remain consistent over time"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized video annotation capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where video annotation supports AI development"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-reviewed training data and controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right video annotation engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed annotation with other delivery options"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary expertise for your AI data workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about video annotation"
+    ]
+  },
+  "overview": [
+    "Video annotation adds structured labels to frames and sequences so AI models can learn how objects move, interact or change over time. Computyne provides managed video labeling for computer vision teams that need more than independent image annotations. The task may involve locating vehicles, tracking equipment, tracing road boundaries, marking pose landmarks or aligning camera frames with spatial sensor observations. Each project defines the required frame range, sampling rate, geometry and track identity conventions.",
+    "Temporal consistency is a central challenge. An object can move behind another object, disappear briefly, change scale or re-enter the camera view. A model trained with inconsistent track IDs may receive contradictory supervision even when individual bounding boxes look correct. Our workflow distinguishes per-frame accuracy from sequence-level continuity, using calibrated instructions for occlusion, interpolation and track entry or exit. Event intervals and source timestamps are reviewed where the specification requires them.",
+    "We establish representative clips and edge cases before setting the production scope. This lets your team assess how many frames or tracks require manual review, whether existing annotation tools support the intended format, and which unusual sequences need specialist attention. Deliverables can include track IDs, frame-level geometry, class attributes, event intervals and documented exceptions. Computyne manages the agreed labeling and review activities while your team retains ownership of source permissions, safety validation and decisions about model deployment."
+  ],
+  "challenges": [
+    [
+      "Objects change appearance or disappear across frames",
+      "Motion blur, occlusion and changes in camera viewpoint can cause an instance to receive a new track ID or be missed entirely. Independent frame labeling cannot always resolve those transitions.",
+      "clock"
+    ],
+    [
+      "Interpolation does not fit every movement",
+      "Automatically interpolated boxes or polygons may drift away from a fast-moving object or an irregular boundary. Reviewing only the first and last keyframes can conceal errors in between.",
+      "research"
+    ],
+    [
+      "Frame references and event timing can become inconsistent",
+      "Different frame rates, cuts and source timecodes affect which observation a label refers to. An event interval may be shifted even when the action category is correct.",
+      "handover"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "2D Bounding Box Video Annotation",
+      "short": "2D Bounding Box Video Annotation",
+      "key": "research",
+      "url": "",
+      "link": "Explore 2D Bounding Box Video Annotation",
+      "description": "Train video detection models with accurate object locations over the specified frame range. Movement and scale changes mean a box that fits a keyframe may not fit intervening frames; interpolated labels are reviewed against actual footage.",
+      "example": "Footage and detection taxonomy",
+      "output": "Frame-level bounding boxes",
+      "review": "Localization, class consistency and frame coverage",
+      "bullets": [
+        "Annotate vehicles, pedestrians and other approved object classes across frames.",
+        "Adjust box geometry as objects move, change scale or become partially visible.",
+        "Apply defined rules for interpolation, occlusion and entry or exit frames.",
+        "Validate frame references, class labels and box fit before export."
+      ]
+    },
+    {
+      "title": "Polygon and Polyline Video Annotation",
+      "short": "Polygon and Polyline Video Annotation",
+      "key": "handover",
+      "url": "",
+      "link": "Explore Polygon and Polyline Video Annotation",
+      "description": "Create fine-grained labels for features that cannot be represented well by rectangles. Contours may evolve as the camera moves, while road boundaries can be interrupted by occlusion; the annotation should follow the project's spatial and temporal conventions.",
+      "example": "Sequences with irregular shapes or road boundaries",
+      "output": "Time-consistent contours and lines",
+      "review": "Shape continuity, vertex rules and frame references",
+      "bullets": [
+        "Trace irregular object contours and update polygons across the required frames.",
+        "Mark lanes, structural boundaries and other specified linear features.",
+        "Review interpolation and changes in visibility or scene geometry.",
+        "Validate vertex placement and continuity across representative sequences."
+      ]
+    },
+    {
+      "title": "Semantic Segmentation Video Annotation",
+      "short": "Semantic Segmentation Video Annotation",
+      "key": "science",
+      "url": "",
+      "link": "Explore Semantic Segmentation Video Annotation",
+      "description": "Prepare scene-understanding datasets where pixel classes must remain consistent over time. The review includes not only individual masks but also unexplained label flicker and transitions caused by actual movement or lighting changes.",
+      "example": "Video frames and semantic class definitions",
+      "output": "Frame-level semantic masks",
+      "review": "Boundary consistency, flicker and coverage",
+      "bullets": [
+        "Assign semantic class masks to the required video frames.",
+        "Apply class, background, overlap and ignore-region conventions.",
+        "Review object boundaries and class transitions across adjacent frames.",
+        "Check frame coverage, mask dimensions and consistent class mapping."
+      ]
+    },
+    {
+      "title": "Keypoint and Landmark Video Annotation",
+      "short": "Keypoint and Landmark Video Annotation",
+      "key": "review",
+      "url": "",
+      "link": "Explore Keypoint and Landmark Video Annotation",
+      "description": "Capture movement with ordered landmarks rather than unrelated frame coordinates. A sequence can contain occluded joints, motion blur or changing viewpoints; the task defines when a point should be visible, estimated or excluded.",
+      "example": "Motion clips and landmark definitions",
+      "output": "Tracked landmark trajectories",
+      "review": "Point identity, visibility and temporal consistency",
+      "bullets": [
+        "Mark required joints, gestures or structural landmarks frame by frame.",
+        "Maintain landmark identity and agreed skeleton definitions over time.",
+        "Apply visibility rules during motion blur, overlap and occlusion.",
+        "Check trajectory continuity and flag ambiguous landmark positions."
+      ]
+    },
+    {
+      "title": "LiDAR and 3D Point Cloud Video Annotation",
+      "short": "LiDAR and 3D Point Cloud Video Annotation",
+      "key": "science",
+      "url": "",
+      "link": "Explore LiDAR and 3D Point Cloud Video Annotation",
+      "description": "Prepare depth-aware sequence datasets where synchronized spatial observations supplement camera footage. The quality of calibration and timestamp data determines whether matching records can be annotated reliably.",
+      "example": "Time-linked video and 3D sensor observations",
+      "output": "Spatial labels linked to video frames",
+      "review": "Timestamp, coordinate and projection alignment",
+      "bullets": [
+        "Associate approved 3D object labels with the corresponding video frames.",
+        "Apply coordinate-frame, orientation and sensor alignment rules.",
+        "Maintain spatial identities and dimensions under the agreed tracking specification.",
+        "Review missing sensor observations, timing errors and uncertain correspondences."
+      ]
+    },
+    {
+      "title": "Video Object Tracking Annotation",
+      "short": "Video Object Tracking Annotation",
+      "key": "clock",
+      "url": "",
+      "link": "Explore Video Object Tracking Annotation",
+      "description": "Object tracking datasets represent the same instance through time, including temporary occlusion and reappearance. We agree when a track starts, ends or resumes and review segments where similar-looking objects could be confused.",
+      "example": "Continuous clips and target object classes",
+      "output": "Object tracks with stable identifiers",
+      "review": "ID switches, fragmentation and occlusion",
+      "bullets": [
+        "Assign and maintain unique object identifiers across the specified sequence.",
+        "Follow track entry, exit, occlusion and reappearance conventions.",
+        "Review identity switches, fragmented tracks and missed objects.",
+        "Deliver track geometry, frame IDs and relevant event or visibility attributes."
+      ]
+    }
+  ],
+  "support": [
+    "Plan your video annotation project",
+    "Share redacted clips, frame rate and sampling requirements, object classes, track identity and occlusion rules, target format and review depth. We can help assess the pilot, reviewer coverage and delivery options.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce the workload of video data preparation",
+      [
+        [
+          "Less routine frame-labeling administration",
+          "Delegate agreed sequence production and review coordination."
+        ],
+        [
+          "More engineering capacity",
+          "Focus technical resources on model behavior rather than task management."
+        ],
+        [
+          "Clearer cost estimates",
+          "Compare scoped effort by accepted sequence or annotation unit."
+        ]
+      ]
+    ],
+    [
+      "Improve continuity across annotated sequences",
+      [
+        [
+          "Fewer fragmented tracks",
+          "Review identity changes and missing frames before acceptance."
+        ],
+        [
+          "More consistent temporal targets",
+          "Keep event timing and geometry tied to the specified frame range."
+        ],
+        [
+          "Clearer exception handling",
+          "Separate uncertain sequences from approved training inputs."
+        ]
+      ]
+    ],
+    [
+      "Support ongoing video model improvements",
+      [
+        [
+          "Scalable clip coverage",
+          "Adapt to new scenes and approved class requirements."
+        ],
+        [
+          "More predictable data readiness",
+          "Plan reviewed sequence batches around engineering milestones."
+        ],
+        [
+          "Traceable revisions",
+          "Retain clip identifiers and guideline versions for relabeling."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed sequence annotation",
+      "We scope work by frames, tracks, geometry and sequence difficulty. A pilot establishes appropriate keyframe and review conventions before production is scheduled."
+    ],
+    [
+      "Track-level and frame-level review",
+      "We combine agreed per-frame geometry checks with sequence reviews for continuity, reappearance and relevant time references. Ambiguous track transitions are documented for adjudication."
+    ],
+    [
+      "Flexible batch delivery and recalibration",
+      "We evaluate representative new clips, update approved instructions and schedule scoped production around the next data or evaluation milestone."
+    ]
+  ],
+  "industries": [
+    [
+      "Automotive & ADAS",
+      "Annotate authorized road scenes, lanes, object tracks and motion sequences for perception models.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Retail & E-commerce",
+      "Label product interactions and approved store footage for visual analytics and shelf systems.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Healthcare & Medical AI",
+      "Support authorized procedural video and motion annotations under appropriate clinical and privacy review.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Sports & Media",
+      "Track approved player movements, events and scene intervals for analysis and media discovery.",
+      "",
+      "document"
+    ],
+    [
+      "Agriculture & AgriTech",
+      "Label crop, equipment and livestock observations in approved video datasets.",
+      "",
+      "leaf"
+    ],
+    [
+      "Manufacturing & Robotics",
+      "Track components and machine events for inspection and robotics research.",
+      "",
+      "factory"
+    ],
+    [
+      "Logistics & Transportation",
+      "Annotate vehicle, parcel and warehouse movement for authorized operational datasets.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Technology & Computer Vision",
+      "Prepare frame, track and event labels for video understanding and research platforms.",
+      "/ites",
+      "prompt"
+    ]
+  ],
+  "process": [
+    [
+      "Scope the annotation task",
+      "Review the model objective, representative inputs and the expected annotation unit. Agree frame indexing, track identity, visibility, occlusion, interpolation, geometry and event timing, including examples that should be rejected or escalated. Define source access, reviewer responsibilities and the final output structure."
+    ],
+    [
+      "Calibrate guidelines and tools",
+      "Prepare instructions and reference examples for temporal computer vision and sequence understanding. Confirm the task configuration and whether approved pre-labeling is suitable. Review the treatment of fragmented tracks, missing frames, inaccurate interpolation and ambiguous reappearance with the client before wider assignment."
+    ],
+    [
+      "Run a representative pilot",
+      "Use clips with fast motion, occlusion, reappearance, scene changes and irregular boundaries to assess annotation effort and compare reviewer decisions. Agree the acceptance method and resolve rule gaps, then test a sample export before setting a realistic production schedule."
+    ],
+    [
+      "Annotate, review and adjudicate",
+      "Assign batches according to the approved specification. Apply frame-level localization, track continuity, ID-switch review and event timing. Record uncertain cases, correction decisions and changes in instructions rather than silently modifying the taxonomy."
+    ],
+    [
+      "Deliver and support ongoing updates",
+      "Provide frame geometry, stable track IDs, event intervals and sequence review records in the agreed format. Reconcile assigned, accepted and pending items. Review recurring defects and plan future batches around new scenes, rare motion events and corrections to fragmented tracks without changing approved labels without authorization."
+    ]
+  ],
+  "quality": [
+    [
+      "Calibrate the expected labels",
+      "Agree frame indexing, track identity, visibility, occlusion, interpolation, geometry and event timing. A reference set or independently reviewed examples can establish how to judge difficult cases. Changes to the labeling specification need a named decision-maker and an effective version."
+    ],
+    [
+      "Measure the right type of quality",
+      "Review track identity and timing across the clip as well as geometry in individual frames. Inspect key transitions and intervening frames under the agreed sampling policy. A detection label that is correct in one frame can still be part of an incorrect track."
+    ],
+    [
+      "Review disagreements and release exceptions",
+      "Use peer or senior review according to the agreed risk and sampling plan. Escalate fragmented tracks, missing frames, inaccurate interpolation and ambiguous reappearance to the responsible owner. Deliver unresolved items separately from accepted records and document any approved changes to the dataset."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and authorized access",
+      "Confirm data ownership, processing permissions, confidentiality requirements and role-based access before assigning video annotation tasks. Limit access to the information necessary for the agreed work and review any special handling requirements for sensitive media or text."
+    ],
+    [
+      "Approved tooling and retention",
+      "Agree the transfer channel, annotation platform, storage location, permitted pre-labeling tools and retention arrangements. Personal or proprietary training data must not be shared with unapproved third-party models. Specialized isolation or residency controls require feasibility and contract confirmation."
+    ],
+    [
+      "Escalation and responsible use",
+      "Keep identifiable or sensitive information within approved processing boundaries. Agree how to report suspected incidents and remove access at project completion. The client retains responsibility for lawful data sourcing, downstream AI use, regulatory obligations and any specialist approvals."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery arrangement based on clip length, frame sampling, number of tracks, occlusion complexity, required geometry and review coverage. The commercial basis should reflect the effort required to deliver accepted annotations, not just the number of raw files.",
+  "prices": [
+    [
+      "Scoped project",
+      "Custom quote",
+      "Per agreed batch or task",
+      "Complete a defined video annotation dataset or a relabeling assignment against agreed milestones.",
+      [
+        "Defined labeling specification",
+        "Accepted batch deliverables",
+        "Agreed reviewer coverage"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring annotation",
+      "Custom quote",
+      "Per agreed production cycle",
+      "Schedule ongoing batches for new scenes, rare motion events and corrections to fragmented tracks, with consistent reporting and version control.",
+      [
+        "Agreed delivery cadence",
+        "Quality and exception reports",
+        "Versioned instructions"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed annotation team",
+      "Custom quote",
+      "Dedicated capacity",
+      "Allocate managed production and review capacity for ongoing temporal computer vision and sequence understanding.",
+      [
+        "Defined team responsibilities",
+        "Capacity matched to task complexity",
+        "Ongoing calibration"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Pilot and calibration",
+      "Scoped pilot",
+      "Terms agreed upfront",
+      "Test clips with fast motion, occlusion, reappearance, scene changes and irregular boundaries before committing to production.",
+      [
+        "Representative sample",
+        "Acceptance and throughput review",
+        "Test export"
+      ],
+      "Discuss a Pilot"
+    ]
+  ],
+  "budgetExample": "For video annotation, we estimate the cost of an accepted frame, track, event interval or clip using representative samples. Review coverage, tool access and revisions to the labeling specification affect the quotation. Request a scoped proposal after confirming the expected deliverable and acceptance method.",
+  "comparisonIntro": "Compare who manages video annotation production, resolves ambiguous examples and validates the final dataset. Keep model ownership and deployment decisions with your engineering team.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate scoped annotation production, review and reporting under approved guidelines.",
+      "Recurring or complex datasets requiring managed capacity and consistent review."
+    ],
+    [
+      "In-house team",
+      "Your team recruits, trains and supervises annotators and owns tool configuration and acceptance.",
+      "Stable workloads with available internal labeling operations and specialist oversight."
+    ],
+    [
+      "Self-service annotation platform",
+      "Your team configures tasks and automation, then reviews and resolves the output.",
+      "Teams with internal annotation resources and a well-defined task specification."
+    ],
+    [
+      "Independent contractors",
+      "Task assignment, review coverage and escalation depend on the individual agreement.",
+      "Bounded batches with clear guidelines and available internal reviewers."
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "cases": [
+    [
+      "Recruitment · Related data preparation",
+      "Structured candidate data for a recruitment business",
+      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ],
+    [
+      "Logistics · Related document automation",
+      "Automated invoice processing for a global logistics business",
+      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Annotation Services",
+      "Manage multiple annotation types through a coordinated training-data workflow.",
+      "/data-annotation-services",
+      "entry"
+    ],
+    [
+      "Image Annotation Services",
+      "Create bounding boxes, masks, contours and keypoint labels for computer vision.",
+      "/image-annotation-services",
+      "entry"
+    ],
+    [
+      "Data Labeling Services",
+      "Produce consistent supervised labels and compatible dataset exports.",
+      "/data-labeling-services",
+      "entry"
+    ],
+    [
+      "Multimodal Annotation Services",
+      "Link image, language, audio and sensor observations into aligned examples.",
+      "/multimodal-annotation-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is video annotation for machine learning?",
+      "Video annotation labels frames or sequences with object classes, geometry, identities or event intervals. The output helps computer vision models learn spatial features and temporal patterns. Computyne manages agreed video annotation and quality review, while your team specifies which objects, frames and events are required for the model task."
+    ],
+    [
+      "Service scope",
+      "How does video annotation differ from image annotation?",
+      "Image annotation usually treats each image as an independent sample. Video annotation additionally considers continuity, track identity, occlusion and timing across frames. A video project may use similar shapes to image annotation, but it needs sequence rules and exports that preserve frame references and any required track or event information."
+    ],
+    [
+      "Methods & systems",
+      "Can you work with existing video tools and formats?",
+      "Computyne advertises video annotation using client-owned platforms or tools such as CVAT, Labelbox and V7, with standard video inputs such as MP4, AVI and MOV. We confirm codecs, frame metadata, supported track attributes and export compatibility in a representative pilot. Specialized formats or streams require separate feasibility review."
+    ],
+    [
+      "Methods & systems",
+      "How do you manage object reappearance and interpolation?",
+      "We agree when an object retains its original track identity, when a track ends and how to represent occlusion or uncertain visibility. Interpolated geometry is checked according to the chosen review method. Complex motion, scene cuts and ambiguous reappearance are escalated under the approved rules rather than silently creating new identities."
+    ],
+    [
+      "Methods & systems",
+      "Do you annotate every frame or use keyframe interpolation?",
+      "Both approaches can be considered according to the model requirement and the selected annotation platform. Some tasks need every frame; others permit interpolation between carefully reviewed keyframes. We agree the sampling rate, geometry tolerance and manual review of difficult transitions before production. This prevents an apparent throughput gain from concealing sequence errors."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure video annotation quality?",
+      "Review track identity and timing across the clip as well as geometry in individual frames. Inspect key transitions and intervening frames under the agreed sampling policy. A detection label that is correct in one frame can still be part of an incorrect track. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+    ],
+    [
+      "Quality & controls",
+      "What happens when annotators disagree?",
+      "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For fragmented tracks, missing frames, inaccurate interpolation and ambiguous reappearance, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+    ],
+    [
+      "Delivery & security",
+      "How do you protect confidential training data?",
+      "Computyne publishes ISO/IEC 27001-aligned information security practices. For video annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+    ],
+    [
+      "Delivery & security",
+      "What will we receive after a video annotation project?",
+      "Deliverables can include frame geometry, stable track IDs, event intervals and sequence review records. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in CVAT-native tracks, frame-level JSON, masks or another agreed sequence-compatible export helps your team validate compatibility with its own ingestion and training workflows."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does video annotation outsourcing cost?",
+      "Pricing depends on clip length, frame sampling, number of tracks, occlusion complexity, required geometry and review coverage. We first agree the annotation unit (frame, track, event interval or accepted clip) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+    ],
+    [
+      "Pricing & engagement",
+      "How do we start a pilot and scale video annotation?",
+      "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate frame indexing, track identity, visibility, occlusion, interpolation, geometry and event timing and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+    ]
+  ],
+  "seo": {
+    "title": "Video Annotation & Object Tracking Services | Computyne",
+    "description": "Managed video annotation for AI: object tracking, bounding boxes, segmentation, keypoints and LiDAR-linked frames. Temporal review and scoped delivery.",
+    "canonical": "https://www.computyne.com/video-annotation-services",
+    "alt": "Video Annotation Services — training data workflow"
+  },
+  "benefitChallenges": [
+    "Manual video labeling involves repeated decisions across many frames, and internal teams must manage progress and review.",
+    "A sequence can contain correct boxes but incorrect identities, geometry transitions or event timing.",
+    "New camera conditions, rare events and revised object classes create unpredictable demand for labeled footage."
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "slug": "data-solutions-services",
+  "label": "Data solutions",
+  "breadcrumb": "Data Solutions",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Salesforce",
+      "HubSpot",
+      "SAP",
+      "Oracle",
+      "Excel",
+      "Google Sheets"
+    ],
+    [
+      "Shopify",
+      "Magento",
+      "WooCommerce",
+      "Amazon Seller Central",
+      "PIM",
+      "OCR"
+    ],
+    [
+      "SAP TM",
+      "Oracle TMS",
+      "MercuryGate",
+      "CargoWise"
+    ],
+    [
+      "CargoWise",
+      "SAP GTS",
+      "Oracle TMS",
+      "EDI"
+    ],
+    [
+      "TOTAL",
+      "ACI",
+      "Bradford",
+      "DataMaster",
+      "UAD templates"
+    ],
+    [
+      "Encompass",
+      "Calyx Point",
+      "MortgageBot",
+      "Byte",
+      "LOS"
+    ],
+    [
+      "Matrix",
+      "Paragon",
+      "Flexmls",
+      "Zillow",
+      "Rightmove",
+      "Salesforce"
+    ],
+    [
+      "Shopify",
+      "Magento",
+      "Amazon Seller Central",
+      "eBay",
+      "CSV"
+    ],
+    [
+      "Photoshop",
+      "Illustrator",
+      "InDesign",
+      "brand guidelines"
+    ]
+  ],
+  "outputs": [
+    "Scope and workload brief",
+    "Field mapping and SOP",
+    "Reviewed sample batch",
+    "Reviewed production records",
+    "Delivery and improvement report"
+  ],
+  "outputDetails": [
+    "A documented list of source types, destination systems, field requirements, approval owners and expected delivery frequency.",
+    "Input-to-output mappings, escalation rules and an approved access plan for each discipline.",
+    "Sample records, quality observations, exceptions and any agreed changes to the workflow.",
+    "Structured files or authorized system updates with source identifiers and unresolved exceptions.",
+    "Accepted and pending counts, quality findings, exceptions and agreed next actions."
+  ],
+  "processCta": [
+    "Discuss your data solutions requirements",
+    "Share anonymized examples, the destination applications, monthly volumes and the fields you need captured. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed data solutions execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for data solutions before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Data solutions questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_solutions_services_solution_view",
+    "data_solutions_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data solutions",
+  "processTitle": "How we deliver data solutions",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "hub",
+    "title": "Managed data operations",
+    "sources": [
+      [
+        "document",
+        "Forms"
+      ],
+      [
+        "entry",
+        "Industry records"
+      ],
+      [
+        "brief",
+        "Product assets"
+      ]
+    ],
+    "stages": [
+      "Map fields",
+      "Verify & validate",
+      "Prepare delivery"
+    ],
+    "output": "Reviewed business records",
+    "metrics": [
+      "Multi-format intake",
+      "Documented QA",
+      "Controlled release"
+    ],
+    "overview": "Cross-workflow delivery register",
+    "columns": [
+      "Work queue",
+      "Output",
+      "Status"
+    ],
+    "rows": [
+      [
+        "CRM forms",
+        "Mapped records",
+        "Checked"
+      ],
+      [
+        "Freight docs",
+        "Shipment register",
+        "Checked"
+      ],
+      [
+        "Product SKUs",
+        "Missing attribute",
+        "Review"
+      ]
+    ],
+    "note": "Separate acceptance criteria for each work queue."
+  },
+  "whyIntro": "Outsourcing data solutions helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "The cost of data processing is not limited to the time spent entering a record. When records move through multiple teams, the same defect can cause repeat checks, failed imports and delays across operational workflows.",
+  "challengeImpact": [
+    "Rework, slow handovers and inconsistent operational reports.",
+    "Rejected records and delayed review by the teams that rely on them.",
+    "Rising administration costs and less capacity for core business."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data solutions",
+    "items": [
+      "Your operations depend on recurring document-to-system updates.",
+      "Different departments need specialized data processing under common delivery oversight.",
+      "A backlog or seasonal volume increase is affecting routine work."
+    ],
+    "brief": "Share anonymized examples, the destination applications, monthly volumes and the fields you need captured."
+  },
+  "challengeTitle": "Why fragmented data operations create costly bottlenecks"
+}

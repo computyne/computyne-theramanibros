@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/video-annotation-services#webpage",
+      "url": "https://www.computyne.com/video-annotation-services",
+      "name": "Video Annotation & Object Tracking Services | Computyne",
+      "description": "Managed video annotation for AI: object tracking, bounding boxes, segmentation, keypoints and LiDAR-linked frames. Temporal review and scoped delivery.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/video-annotation-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/video-annotation-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is video annotation for machine learning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Video annotation labels frames or sequences with object classes, geometry, identities or event intervals. The output helps computer vision models learn spatial features and temporal patterns. Computyne manages agreed video annotation and quality review, while your team specifies which objects, frames and events are required for the model task."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does video annotation differ from image annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Image annotation usually treats each image as an independent sample. Video annotation additionally considers continuity, track identity, occlusion and timing across frames. A video project may use similar shapes to image annotation, but it needs sequence rules and exports that preserve frame references and any required track or event information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with existing video tools and formats?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne advertises video annotation using client-owned platforms or tools such as CVAT, Labelbox and V7, with standard video inputs such as MP4, AVI and MOV. We confirm codecs, frame metadata, supported track attributes and export compatibility in a representative pilot. Specialized formats or streams require separate feasibility review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage object reappearance and interpolation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree when an object retains its original track identity, when a track ends and how to represent occlusion or uncertain visibility. Interpolated geometry is checked according to the chosen review method. Complex motion, scene cuts and ambiguous reappearance are escalated under the approved rules rather than silently creating new identities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you annotate every frame or use keyframe interpolation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Both approaches can be considered according to the model requirement and the selected annotation platform. Some tasks need every frame; others permit interpolation between carefully reviewed keyframes. We agree the sampling rate, geometry tolerance and manual review of difficult transitions before production. This prevents an apparent throughput gain from concealing sequence errors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure video annotation quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review track identity and timing across the clip as well as geometry in individual frames. Inspect key transitions and intervening frames under the agreed sampling policy. A detection label that is correct in one frame can still be part of an incorrect track. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when annotators disagree?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For fragmented tracks, missing frames, inaccurate interpolation and ambiguous reappearance, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential training data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes ISO/IEC 27001-aligned information security practices. For video annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What will we receive after a video annotation project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deliverables can include frame geometry, stable track IDs, event intervals and sequence review records. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in CVAT-native tracks, frame-level JSON, masks or another agreed sequence-compatible export helps your team validate compatibility with its own ingestion and training workflows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does video annotation outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on clip length, frame sampling, number of tracks, occlusion complexity, required geometry and review coverage. We first agree the annotation unit (frame, track, event interval or accepted clip) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we start a pilot and scale video annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate frame indexing, track identity, visibility, occlusion, interpolation, geometry and event timing and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/video-annotation-services#service",
+      "name": "Video Annotation Services",
+      "url": "https://www.computyne.com/video-annotation-services",
+      "serviceType": "Video Annotation Services",
+      "description": "Create time-consistent training datasets from video footage with Computyne. Our managed video annotation services support bounding boxes, polygons, segmentation, landmarks, 3D sensor-linked labels and object tracking. We establish frame and identity conventions, review difficult sequences and deliver structured annotations aligned with your computer vision requirements.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/video-annotation-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "AI product, machine learning and enterprise data teams"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/video-annotation-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Annotation Services",
+          "item": "https://www.computyne.com/data-annotation-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Video Annotation Services",
+          "item": "https://www.computyne.com/video-annotation-services"
+        }
+      ]
+    }
+  ]
+}

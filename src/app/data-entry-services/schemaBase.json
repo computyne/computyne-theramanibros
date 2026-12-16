@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "description": "Computyne provides outsourced data and business process services from India."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/data-entry-services#webpage",
+      "url": "https://www.computyne.com/data-entry-services",
+      "name": "Outsourced Data Entry Services for Accurate Business Records",
+      "description": "Computyne provides outsourced data entry services for businesses and digital platforms that need to capture, verify and maintain high volumes of information from documents, spreadsheets and approved systems. Reduce repetitive work and receive consistent, validated records for the applications and workflows that drive your operations.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/data-entry-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-entry-services#service",
+      "name": "Data Entry Services",
+      "serviceType": "Data Entry Services",
+      "url": "https://www.computyne.com/data-entry-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides outsourced data entry services for businesses and digital platforms that need to capture, verify and maintain high volumes of information from documents, spreadsheets and approved systems. Reduce repetitive work and receive consistent, validated records for the applications and workflows that drive your operations."
+    }
+  ]
+}

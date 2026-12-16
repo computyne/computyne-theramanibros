@@ -619,7 +619,7 @@
                 "id": 6,
                 "title": "Data Analytics and Reporting",
                 "desc": "Processed documents contain business intelligence. Processed invoices reveal supplier spending patterns. Processed freight bills surface cost leakage. Processed forms reveal operational trends. This service turns those processed documents into the intelligence your leadership can act on.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Custom dashboards built from processed document data"
@@ -648,7 +648,7 @@
                 "id": 1,
                 "title": "Online & Offline Data Entry Services",
                 "desc": "Accurate online and offline data capture with consistent formatting and secure handling across enterprise systems.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Accurate online and offline data capture across systems"
@@ -1005,7 +1005,7 @@
                 "id": 2,
                 "title": "PDF & Document Data Extraction Services",
                 "desc": "Accurate PDF and document data extraction converting unstructured files into searchable, structured, and business-ready datasets.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Extract data from scanned PDFs, invoices, forms, and reports"
@@ -1025,7 +1025,7 @@
                 "id": 3,
                 "title": "Database & Structured Data Extraction Services",
                 "desc": "Securely extract data from structured systems to power your migration, reporting, and seamless integration initiatives.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Extract data from SQL, NoSQL, legacy, ERP, and CRM systems"
@@ -1045,7 +1045,7 @@
                 "id": 4,
                 "title": "Automated & AI-Powered Data Extraction Solutions",
                 "desc": "Automated data extraction solutions designed for speed, consistency, and scalability.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "AI-based, rule-driven, and RPA extraction workflows"
@@ -1065,7 +1065,7 @@
                 "id": 5,
                 "title": "Industry-Specific Data Extraction Services",
                 "desc": "Industry-focused extraction delivers compliant, sector-specific datasets aligned with your operational goals.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Customized extraction for healthcare, finance, retail, logistics, and real estate"
@@ -1085,7 +1085,7 @@
                 "id": 6,
                 "title": "AI & Machine Learning Training Data Extraction",
                 "desc": "Extraction, labeling, and structuring of high-quality datasets required for accurate and scalable AI models.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Collection of structured and unstructured AI training datasets"
@@ -1113,7 +1113,7 @@
                 "id": 1,
                 "title": "Competitor Price Tracking and Monitoring",
                 "desc": "Continuous monitoring of competitor prices and promotions to support fast, profitable pricing decisions across global markets.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Track prices across channels, marketplaces, and regions"
@@ -1133,7 +1133,7 @@
                 "id": 2,
                 "title": "Price Benchmarking and Competitive Positioning",
                 "desc": "Benchmark your prices against competitors to maintain optimal positioning while protecting margins across markets.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Compare prices by SKU, channel, and geography"
@@ -1153,7 +1153,7 @@
                 "id": 3,
                 "title": "Dynamic Pricing Strategy and Analytics",
                 "desc": "Automated, data-driven pricing strategies aligned with demand, competition, and inventory levels.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Define pricing rules, thresholds, and approval workflows"
@@ -1173,7 +1173,7 @@
                 "id": 4,
                 "title": "Assortment and Stock Availability Analysis",
                 "desc": "Monitor competitor assortments and stock levels to improve demand forecasting and inventory performance.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Track availability, stockouts, and replenishment signals"
@@ -1193,7 +1193,7 @@
                 "id": 5,
                 "title": "Promotional Effectiveness and Win-Loss Analysis",
                 "desc": "Evaluate promotional performance and win-loss outcomes to refine pricing offers and increase conversions.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Analyze promotion lift, cannibalization, and ROI"
@@ -1219,7 +1219,7 @@
                 "id": 1,
                 "title": "B2B Contact Data Appending Services",
                 "desc": "Append missing business contact information to expand reach, improve targeting precision, and increase campaign effectiveness.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Verified email address appending"
@@ -1239,7 +1239,7 @@
                 "id": 2,
                 "title": "Email Data Appending Services",
                 "desc": "Complete customer and prospect records with accurate, compliant email data to improve engagement and deliverability.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Permission-based email data sourcing"
@@ -1259,7 +1259,7 @@
                 "id": 3,
                 "title": "Phone Number Data Appending",
                 "desc": "Strengthen outreach performance by appending verified mobile and landline numbers to business databases.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Mobile and landline number appending"
@@ -1279,7 +1279,7 @@
                 "id": 4,
                 "title": "Firmographic Data Appending Services",
                 "desc": "Enhance business profiles with rich firmographic data for advanced segmentation, targeting, and analytics.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Industry classification and SIC code appending"
@@ -1299,7 +1299,7 @@
                 "id": 5,
                 "title": "Demographic Data Appending Services",
                 "desc": "Add accurate demographic attributes to consumer and customer data for deeper audience understanding.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Age and gender indicators"
@@ -1319,7 +1319,7 @@
                 "id": 6,
                 "title": "CRM Data Appending Services",
                 "desc": "Enrich CRM systems with standardized, validated appended data at enterprise scale.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "CRM contact field completion"
@@ -1339,7 +1339,7 @@
                 "id": 7,
                 "title": "Custom Data Appending Solutions",
                 "desc": "Tailored, secure data appending workflows aligned with industry-specific and enterprise requirements.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Custom matching logic design"
@@ -1466,7 +1466,7 @@
                 "id": 5,
                 "title": "Customer Data Cleansing Services",
                 "desc": "Improve the quality of sensitive customer records used in delivery, communication, personalisation, and support workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Duplicate customer record detection and merging across systems"
@@ -1550,7 +1550,7 @@
                 "id": 1,
                 "title": "B2B Data Enrichment Services",
                 "desc": "Enhance B2B databases with verified firmographic, demographic, and decision-maker intelligence to support scalable growth.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Appended verified company and contact attributes"
@@ -1570,7 +1570,7 @@
                 "id": 2,
                 "title": "CRM Data Enrichment Services",
                 "desc": "Strengthen CRM records with accurate, real-time data to improve engagement and conversion outcomes.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Enriched CRM records with verified attributes"
@@ -1590,7 +1590,7 @@
                 "id": 3,
                 "title": "Contact & Email Data Enrichment",
                 "desc": "Append validated contact details to improve outreach effectiveness, deliverability, and response rates.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Appended verified email and phone information"
@@ -1610,7 +1610,7 @@
                 "id": 4,
                 "title": "Firmographic & Demographic Enrichment",
                 "desc": "Add contextual business and audience insights to enhance profiling accuracy and targeting precision.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Appended industry, revenue, size, and location data"
@@ -1630,7 +1630,7 @@
                 "id": 5,
                 "title": "Data Cleansing Services",
                 "desc": "Clean, standardize, and enrich datasets to ensure accuracy, consistency, and operational reliability.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Removal of duplicate and obsolete records"
@@ -1650,7 +1650,7 @@
                 "id": 6,
                 "title": "Sales & Marketing Data Enrichment",
                 "desc": "Equip revenue teams with enriched datasets that support targeted, high-conversion campaigns.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Enhanced lead intelligence for sales teams"
@@ -1676,7 +1676,7 @@
                 "id": 1,
                 "title": "Continuous Data Monitoring and Maintenance",
                 "desc": "Proactive monitoring of enterprise datasets to detect quality issues early and maintain long-term reliability.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Track data changes across systems"
@@ -1696,7 +1696,7 @@
                 "id": 2,
                 "title": "Data Validation and Accuracy Management",
                 "desc": "Rule-based validation to ensure data accuracy, completeness, and compliance across enterprise systems.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Apply rule-based data validation checks"
@@ -1716,7 +1716,7 @@
                 "id": 3,
                 "title": "Duplicate Detection and Data Deduplication",
                 "desc": "Identification and management of duplicate records to maintain clean, trustworthy enterprise datasets.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Detect duplicate records across databases"
@@ -1736,7 +1736,7 @@
                 "id": 4,
                 "title": "Data Standardization and Format Consistency",
                 "desc": "Standardize data formats and naming conventions to ensure consistency across integrated systems.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Standardize formats across enterprise datasets"
@@ -1756,7 +1756,7 @@
                 "id": 5,
                 "title": "Data Governance and Compliance Support",
                 "desc": "Data hygiene aligned with governance frameworks and regulatory requirements to reduce operational risk.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Consistent enforcement of data governance policies"
@@ -1776,7 +1776,7 @@
                 "id": 6,
                 "title": "Ongoing Data Quality Management Services",
                 "desc": "Scalable services that support continuous enterprise data quality improvement.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Continuous data quality performance tracking"
@@ -1802,7 +1802,7 @@
                 "id": 1,
                 "title": "Web Data Mining Services",
                 "desc": "Extract structured intelligence from digital platforms to support analytics, monitoring, and business decisions.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Web data extraction from websites and marketplaces"
@@ -1822,7 +1822,7 @@
                 "id": 2,
                 "title": "Customer Data Mining Solutions",
                 "desc": "Uncover actionable consumer behavior insights to enable personalization, retention, and revenue growth.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Customer segmentation and CRM analytics mining"
@@ -1842,7 +1842,7 @@
                 "id": 3,
                 "title": "Big Data Mining Services",
                 "desc": "Process complex, high-volume enterprise datasets securely to deliver reliable insights at scale.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Scalable mining for high-volume datasets"
@@ -1862,7 +1862,7 @@
                 "id": 4,
                 "title": "Text and Content Data Mining",
                 "desc": "Transform unstructured content into meaningful intelligence for analysis, reporting, and decisions.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Document and unstructured data mining services"
@@ -1882,7 +1882,7 @@
                 "id": 5,
                 "title": "Sales and Marketing Data Mining",
                 "desc": "Optimize revenue performance through predictive analytics and targeted intelligence.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Sales conversion and purchase behavior mining"
@@ -1902,7 +1902,7 @@
                 "id": 6,
                 "title": "Financial Data Mining Services",
                 "desc": "Support risk management, compliance monitoring, fraud detection, and accurate forecasting.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Transaction analytics and financial data mining"
@@ -1922,7 +1922,7 @@
                 "id": 7,
                 "title": "Healthcare Data Mining Solutions",
                 "desc": "Improve clinical outcomes, operational efficiency, and population health decision-making.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Clinical and patient data analytics mining"
@@ -1942,7 +1942,7 @@
                 "id": 8,
                 "title": "Social Media Data Mining",
                 "desc": "Deliver actionable brand intelligence through audience behavior analysis and insights.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Social media analytics and listening mining"
@@ -1962,7 +1962,7 @@
                 "id": 9,
                 "title": "Document and Legacy Data Mining",
                 "desc": "Modernize historical information into analysis-ready digital datasets for modern platforms.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "PDF and scanned document data mining"
@@ -1988,7 +1988,7 @@
                 "id": 1,
                 "title": "Data Format Standardization Services",
                 "desc": "Standardize inconsistent data formats across systems to improve usability, integration, and reporting accuracy.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Normalize dates, currencies, units, and formats"
@@ -2008,7 +2008,7 @@
                 "id": 2,
                 "title": "Data Normalization and Structuring",
                 "desc": "Normalize complex datasets into structured, consistent formats that support scalability, governance, and automation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Convert unstructured data into structured formats"
@@ -2028,7 +2028,7 @@
                 "id": 3,
                 "title": "Master Data Standardization",
                 "desc": "Create unified master records to ensure consistency across customers, products, vendors, and locations.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Establish a single source of truth"
@@ -2048,7 +2048,7 @@
                 "id": 4,
                 "title": "Data Cleansing and Standardization",
                 "desc": "Cleanse, correct, and standardize data to eliminate inaccuracies and inconsistencies across the enterprise.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Remove errors and invalid entries"
@@ -2068,7 +2068,7 @@
                 "id": 5,
                 "title": "Data Matching and Deduplication",
                 "desc": "Identify, match, and merge duplicate records to maintain accurate and consistent datasets.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Detect duplicate records across systems"
@@ -2088,7 +2088,7 @@
                 "id": 6,
                 "title": "Industry and Compliance-Based Standardization",
                 "desc": "Standardize data according to industry regulations, compliance requirements, and governance frameworks.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Align data with regulatory standards"
@@ -2114,7 +2114,7 @@
                 "id": 1,
                 "title": "Contact Data Validation Services",
                 "desc": "Verify emails, phone numbers, and contact records using multi-source validation and direct verification methods.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Email address syntax and deliverability validation"
@@ -2134,7 +2134,7 @@
                 "id": 2,
                 "title": "Company & Firmographic Data Validation",
                 "desc": "Validate company names, locations, revenue, and firmographic attributes for precise B2B targeting and segmentation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Legal entity name and address verification"
@@ -2154,7 +2154,7 @@
                 "id": 3,
                 "title": "Data Deduplication & Standardization Services",
                 "desc": "Eliminate duplicate records and standardize data formats to maintain consistent, enterprise-wide databases.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Duplicate record detection and intelligent merging rules"
@@ -2174,7 +2174,7 @@
                 "id": 4,
                 "title": "Multi-Source Data Verification Services",
                 "desc": "Cross-verify records against trusted sources to ensure accuracy, completeness, and confidence at scale.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Third-party database cross-referencing for accuracy assurance"
@@ -2194,7 +2194,7 @@
                 "id": 5,
                 "title": "Ongoing Data Quality Monitoring & Revalidation",
                 "desc": "Continuously maintain data accuracy through automated rules, alerts, and periodic revalidation cycles.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Automated validation rules and threshold management"
@@ -2220,7 +2220,7 @@
                 "id": 1,
                 "title": "B2B Contacts Mining",
                 "desc": "Verified B2B contact data mining to support precise targeting and scalable lead generation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Extract decision-maker contact details across industries and regions"
@@ -2240,7 +2240,7 @@
                 "id": 2,
                 "title": "B2B Database Creation",
                 "desc": "Structured and customized B2B database creation aligned with lead generation objectives.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "CRM-ready business contact database creation"
@@ -2260,7 +2260,7 @@
                 "id": 3,
                 "title": "LinkedIn Contact Discovery",
                 "desc": "Verified LinkedIn contact discovery supporting targeted B2B list building initiatives.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Decision-maker sourcing through LinkedIn discovery"
@@ -2280,7 +2280,7 @@
                 "id": 4,
                 "title": "Email Address Discovery",
                 "desc": "Professional discovery and validation of business email addresses for effective outreach.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Professional email list building services"
@@ -2300,7 +2300,7 @@
                 "id": 5,
                 "title": "Data Cleansing of Records",
                 "desc": "Cleansing and enrichment of datasets to maintain reliable, up-to-date contact information.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Removal of duplicate and outdated contact records"
@@ -2320,7 +2320,7 @@
                 "id": 6,
                 "title": "CRM and Excel/CSV Data Entry",
                 "desc": "Organized contact data for seamless CRM and spreadsheet integration.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "CRM data entry services with validated records"
@@ -2372,7 +2372,7 @@
                 "id": 2,
                 "title": "Property Listing Data Collection and Extraction",
                 "desc": "Property portal data across Rightmove, Zoopla, Zillow, Realtor.com, Redfin, Domain, REA Group, and hundreds of regional portals. Collected on a scheduled basis, deduplicated, standardised, and delivered ready for your platform.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Residential listing data: asking price, property type, size, features, listing agent"
@@ -2459,7 +2459,7 @@
                 "id": 5,
                 "title": "Rental and Lease Market Data Collection",
                 "desc": "Rental data is fragmented across portals, letting agents, property management platforms, and private landlord listings. Getting a complete picture of rental market conditions in any geography requires collecting from multiple sources simultaneously.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Asking for rent collection across Rightmove Rentals, Zoopla Rentals, Zillow Rentals, and Apartments.com"
@@ -2514,7 +2514,7 @@
                 "id": 7,
                 "title": "Commercial Real Estate Data Collection",
                 "desc": "Commercial real estate data requirements are different from residential. Investors and portfolio managers need lease data, tenant information, occupancy rates, NOI figures, and comparable transaction evidence across office, retail, industrial, and mixed-use assets. Most of this data is not on public portals.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Office, retail, industrial, and mixed-use asset data collection"
@@ -2540,7 +2540,7 @@
                 "id": 8,
                 "title": "Property Tax and Compliance Data Collection",
                 "desc": "Tax assessments, zoning classifications, permitted use data, planning records, and environmental compliance information affect property value, development potential, and legal exposure. Accessing this data at scale from government sources requires structured collection workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Property tax assessment and rate collection by jurisdiction"
@@ -2566,7 +2566,7 @@
                 "id": 9,
                 "title": "Geospatial and Location Intelligence Data",
                 "desc": "Property value, rental demand, and development viability all depend on location context. Geospatial data collection brings together the infrastructure, amenity, demographic, and catchment intelligence that makes location analysis meaningful.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Points of interest data: schools, transport, retail, healthcare by proximity"
@@ -2598,7 +2598,7 @@
                 "id": 1,
                 "title": "ATS-Optimized Resume Formatting",
                 "desc": "Ensure resumes meet applicant tracking system requirements and improve keyword matching for higher recruiter visibility.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "ATS-compliant structure and formatting"
@@ -2618,7 +2618,7 @@
                 "id": 2,
                 "title": "Professional Resume Formatting",
                 "desc": "Deliver clean, polished resumes that clearly highlight achievements and project a strong professional image.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Consistent fonts and visual hierarchy"
@@ -2638,7 +2638,7 @@
                 "id": 3,
                 "title": "Resume Data Capture",
                 "desc": "Convert unstructured resume information into organized, standardized, and recruiter-ready formats.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Structured extraction of resume information"
@@ -2658,7 +2658,7 @@
                 "id": 4,
                 "title": "Industry-Specific Resume Formatting",
                 "desc": "Customize resumes to match industry expectations, terminology, and recruiter preferences for higher relevance.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Industry-aligned resume structure standards"
@@ -2678,7 +2678,7 @@
                 "id": 5,
                 "title": "Bulk Resume Formatting for Enterprises",
                 "desc": "Efficient high-volume resume processing with consistent formatting, accuracy, and professional presentation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "High-volume resume standardization"
@@ -2698,7 +2698,7 @@
                 "id": 6,
                 "title": "Resume Parsing Services",
                 "desc": "Automated extraction and structuring of resume data into searchable formats for faster screening workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Automated extraction of resume data"
@@ -2724,7 +2724,7 @@
                 "id": 1,
                 "title": "Market & Competitive Research",
                 "desc": "Gain a clear understanding of market dynamics, customer demand, and competitive positioning to support planning, launches, and expansion.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Track market trends, growth opportunities, and emerging risks"
@@ -2744,7 +2744,7 @@
                 "id": 2,
                 "title": "Business & Industry Research",
                 "desc": "Access reliable industry research and company intelligence supporting investment, strategy, and risk assessment.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Industry reports and sector-specific insights"
@@ -2764,7 +2764,7 @@
                 "id": 3,
                 "title": "Email & Address Verification Research",
                 "desc": "Maximize campaign ROI and outreach accuracy through our rigorously verified contact and location data research services.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Email accuracy and deliverability validation"
@@ -2784,7 +2784,7 @@
                 "id": 4,
                 "title": "Lead & Prospect Research",
                 "desc": "Enhance your sales pipeline with verified B2B and B2C databases through our compliant lead research services.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Verified lead and prospect database creation"
@@ -2804,7 +2804,7 @@
                 "id": 5,
                 "title": "Web & Database Research",
                 "desc": "Support complex research requirements with deep online investigations and structured database creation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "In-depth internet and database research"
@@ -2824,7 +2824,7 @@
                 "id": 6,
                 "title": "Academic & Educational Research Support",
                 "desc": "Structured research assistance for educational institutions and EdTech platforms.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Curriculum and content research support"
@@ -2844,7 +2844,7 @@
                 "id": 7,
                 "title": "LinkedIn and Social Media Research",
                 "desc": "Identify key influencers and decision-makers with precision through our specialized social media research and monitoring.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Targeted lead generation for outreach"
@@ -2914,7 +2914,7 @@
                 "id": 1,
                 "title": "Web Data Extraction Services",
                 "desc": "Convert unstructured online information into accurate, structured datasets ready for enterprise analysis and reporting.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Structured website data extraction"
@@ -2934,7 +2934,7 @@
                 "id": 2,
                 "title": "eCommerce Web Scraping Services",
                 "desc": "Extract critical eCommerce data to monitor products, pricing, and consumer behavior across marketplaces.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Product catalog data scraping"
@@ -2954,7 +2954,7 @@
                 "id": 3,
                 "title": "Competitor Price & Market Monitoring",
                 "desc": "Real-time competitor insights supporting pricing strategies and market positioning decisions.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Competitor pricing change tracking"
@@ -2994,7 +2994,7 @@
                 "id": 5,
                 "title": "Job Board & Recruitment Data Scraping",
                 "desc": "Recruitment and labor market data collection to analyze hiring trends and workforce demand.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Job postings data collection"
@@ -3014,7 +3014,7 @@
                 "id": 6,
                 "title": "Financial & Business Data Scraping",
                 "desc": "Structured financial and business datasets supporting forecasting, analytics, and intelligence.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Financial reports data extraction"
@@ -3034,7 +3034,7 @@
                 "id": 7,
                 "title": "Social Media & Review Scraping",
                 "desc": "Customer sentiment and engagement data extraction to understand brand perception and behavior.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Customer reviews data extraction"
@@ -3054,7 +3054,7 @@
                 "id": 8,
                 "title": "Custom Web Scraping Solutions",
                 "desc": "Tailored web scraping workflows aligned with unique business goals and data requirements.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Custom scraping logic development"
@@ -3074,7 +3074,7 @@
                 "id": 9,
                 "title": "Enterprise Web Crawling Services",
                 "desc": "Large-scale crawling infrastructure supporting high-volume, secure, and reliable web data scraping.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Large-scale crawler infrastructure"
@@ -3120,7 +3120,7 @@
                 "id": 2,
                 "title": "Valuation Report Data Processing Services",
                 "desc": "Precise valuation report data processing ensures consistency, accuracy, and compliance across appraisal documentation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Property valuation data entry"
@@ -3140,7 +3140,7 @@
                 "id": 3,
                 "title": "Comparable Sales Data Entry Services",
                 "desc": "Detailed comparable sales data entry supports accurate valuation analysis and defensible appraisal outcomes.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Comparable sales data entry"
@@ -3160,7 +3160,7 @@
                 "id": 4,
                 "title": "Mortgage & Lending Appraisal Data Entry",
                 "desc": "Structured mortgage appraisal data entry supports faster underwriting and loan approval workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Mortgage appraisal data entry"
@@ -3180,7 +3180,7 @@
                 "id": 5,
                 "title": "Appraisal Data Validation & Quality Control",
                 "desc": "Multi-level quality control ensures accurate appraisal data and audit-ready valuation datasets.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Quality-controlled appraisal data entry"
@@ -3200,7 +3200,7 @@
                 "id": 6,
                 "title": "Legacy Appraisal Data Digitization Services",
                 "desc": "Appraisal report digitization converts historical valuation records into searchable, structured digital formats.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Appraisal report digitization"
@@ -3226,7 +3226,7 @@
                 "id": 1,
                 "title": "Freight Bill of Lading Data Processing",
                 "desc": "Accurate BOL creation ensures compliant freight documentation, faster processing, reduced disputes, and improved shipment visibility.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "End-to-end BOL document preparation and validation"
@@ -3246,7 +3246,7 @@
                 "id": 2,
                 "title": "Automated Freight BOL Data Capture",
                 "desc": "Automated data capture accelerates Bill of Lading processing accuracy while minimizing manual errors.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "OCR-powered freight document data extraction"
@@ -3266,7 +3266,7 @@
                 "id": 3,
                 "title": "Freight Compliance & BOL Validation",
                 "desc": "Compliance management validates BOLs against regulations, reducing penalties, audits, and cross-border risks.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Regulatory-compliant BOL documentation management"
@@ -3286,7 +3286,7 @@
                 "id": 4,
                 "title": "Shipment Tracking & BOL Visibility",
                 "desc": "Real-time shipment tracking improves BOL visibility, coordination, and proactive issue resolution.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Real-time freight status dashboards"
@@ -3306,7 +3306,7 @@
                 "id": 5,
                 "title": "Freight Billing & BOL Reconciliation",
                 "desc": "Integrated invoicing aligns BOL data with billing systems for accurate freight charge reconciliation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Accurate freight billing alignment"
@@ -3332,28 +3332,28 @@
                 "id": 1,
                 "title": "Image Data Labeling",
                 "desc": "Precision image data labeling for computer vision. Bounding boxes, polygon segmentation, and keypoints deliver consistent, high-accuracy training data across retail, healthcare, and industrial image datasets.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 2,
                 "title": "Video Data Labeling",
                 "desc": "High-accuracy video data labeling with object tracking, event tagging, and frame-level annotation. We maintain temporal consistency across long sequences for autonomous driving, surveillance, and motion-based AI models.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 3,
                 "title": "Text Labeling & NLP Annotation",
                 "desc": "Text data labeling for NLP and Generative AI. Named Entity Recognition (NER), sentiment analysis, and RLHF produce linguistically accurate datasets for chatbots, LLMs, and global language models.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 4,
                 "title": "LiDAR & Sensor Data Labeling",
                 "desc": "LiDAR and sensor data labeling for spatial AI. 3D point cloud annotation and sensor fusion enable reliable depth perception for autonomous driving, robotics, and complex physical environments.",
-                "url": "#",
+                "url": "",
                 "data": []
             }
         ]
@@ -3366,7 +3366,7 @@
                 "id": 1,
                 "title": "Document Scanning & Imaging",
                 "desc": "High-precision document scanning services convert physical records into accurate, searchable digital files at scale.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "High-resolution scanning for all formats"
@@ -3386,7 +3386,7 @@
                 "id": 2,
                 "title": "OCR & Text Recognition",
                 "desc": "Advanced OCR document digitization extracts searchable text from scanned documents with high accuracy.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Multi-language optical character recognition services"
@@ -3406,7 +3406,7 @@
                 "id": 3,
                 "title": "Indexing & Metadata Tagging",
                 "desc": "Indexing and metadata tagging organize digitized records for faster retrieval and improved accessibility.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Custom metadata and indexing rules"
@@ -3426,7 +3426,7 @@
                 "id": 4,
                 "title": "File Conversion & Digital Formatting",
                 "desc": "File conversion services ensure compatibility across platforms, systems, and digital workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "PDF digitization services and PDF/A digitization"
@@ -3446,7 +3446,7 @@
                 "id": 5,
                 "title": "Data Validation & Quality Assurance",
                 "desc": "Data validation for digitized documents ensures accuracy, consistency, and reliability.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Multi-level quality assurance in digitization"
@@ -3466,7 +3466,7 @@
                 "id": 6,
                 "title": "Secure Digital Archiving",
                 "desc": "Digital archiving services support long-term storage, compliance, and secure document access.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Encrypted digital document storage"
@@ -3492,7 +3492,7 @@
                 "id": 1,
                 "title": "Automated Form Processing Services",
                 "desc": "We automate form data capture to improve accuracy, speed, compliance, and operational efficiency.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Intelligent OCR and ICR extraction"
@@ -3512,7 +3512,7 @@
                 "id": 2,
                 "title": "Document and Forms Digitization",
                 "desc": "We convert paper and image-based forms into structured, searchable, and editable digital formats.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Paper to digital form conversion"
@@ -3532,7 +3532,7 @@
                 "id": 3,
                 "title": "Data Extraction and Validation Services",
                 "desc": "We extract critical form data accurately while validating fields to eliminate errors and inconsistencies.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Rule-based data validation checks"
@@ -3552,7 +3552,7 @@
                 "id": 4,
                 "title": "Online and Survey Form Processing",
                 "desc": "We process online and survey forms to deliver clean, analyzed, and actionable business data.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Survey form data entry services"
@@ -3572,7 +3572,7 @@
                 "id": 5,
                 "title": "Industry-Specific Form Processing Solutions",
                 "desc": "We deliver customized form processing solutions aligned with regulatory, operational, and industry-specific requirements.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Banking and financial form processing"
@@ -3598,7 +3598,7 @@
                 "id": 1,
                 "title": "Freight Invoice Auditing",
                 "desc": "We accurately audit freight invoices against contracts, tariffs, and services to eliminate billing discrepancies.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Detect duplicate and incorrect freight charges"
@@ -3618,7 +3618,7 @@
                 "id": 2,
                 "title": "Freight Cost Validation & Rate Verification",
                 "desc": "We validate freight costs using contracted rates, benchmarks, and tariff comparisons for billing accuracy.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Match invoices with negotiated carrier rates"
@@ -3638,7 +3638,7 @@
                 "id": 3,
                 "title": "Carrier Payment Management",
                 "desc": "We manage timely, accurate carrier payments while maintaining compliance with agreed payment terms.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Process approved invoices for carrier payments"
@@ -3658,7 +3658,7 @@
                 "id": 4,
                 "title": "Audit Discrepancy Resolution",
                 "desc": "We identify, investigate, and resolve freight billing discrepancies through structured audit workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Investigate freight invoice discrepancies efficiently"
@@ -3678,7 +3678,7 @@
                 "id": 5,
                 "title": "Freight Cost Allocation & Reporting",
                 "desc": "We allocate freight costs accurately and provide detailed reporting for financial transparency.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Allocate freight costs to cost centers"
@@ -3866,7 +3866,7 @@
                 "id": 1,
                 "title": "CRM Data Entry and Database Management",
                 "desc": "Keep your CRM clean, current, and conversion-ready with dedicated specialists handling data capture, enrichment, and maintenance at scale.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Contact record creation, updating, and deduplication" },
                     { "value": "Lead and opportunity data entry and field mapping" },
@@ -3879,7 +3879,7 @@
                 "id": 2,
                 "title": "Invoice and Accounts Payable Data Entry",
                 "desc": "Accurate, fast invoice processing and AP data entry. Fewer errors, faster approvals, and better cash flow visibility.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Invoice capture from paper, PDF, email, and portal sources" },
                     { "value": "Three-way matching: PO, receipt, and invoice validation" },
@@ -3892,7 +3892,7 @@
                 "id": 3,
                 "title": "eCommerce Product Data Entry and Catalogue Management",
                 "desc": "Accurate, marketplace-ready product listings at scale. Fewer catalogue errors, faster time to shelf across all your selling channels.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Product title, description, attribute, and category entry" },
                     { "value": "SKU creation, enrichment, and standardisation" },
@@ -3905,7 +3905,7 @@
                 "id": 4,
                 "title": "Medical and Healthcare Data Entry",
                 "desc": "HIPAA-aligned medical data entry for providers, payers, and healthcare organisations. Accurate, confidential, and compliance-ready.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Patient record digitisation and EHR data entry" },
                     { "value": "Medical claim data capture and coding support" },
@@ -3918,7 +3918,7 @@
                 "id": 5,
                 "title": "Document Digitisation and Forms Processing",
                 "desc": "Convert paper records, scanned documents, and forms into structured digital data. Accurately, quickly, and securely.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Handwritten and typed document digitisation" },
                     { "value": "Forms processing: insurance, legal, real estate, logistics" },
@@ -3931,7 +3931,7 @@
                 "id": 6,
                 "title": "Real Estate, Legal and Financial Data Entry",
                 "desc": "Specialist data entry across property, legal, and finance functions, structured for compliance, accuracy, and downstream system compatibility.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Property listing data entry: descriptions, prices, attributes, coordinates" },
                     { "value": "Mortgage, appraisal, and title data digitisation" },
@@ -3949,7 +3949,7 @@
                 "id": 1,
                 "title": "Predictive Modelling and Machine Learning",
                 "desc": "Build and deploy production-ready ML models that drive measurable business outcomes, from churn prediction to demand forecasting.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Customer churn prediction models: identify at-risk accounts before they leave" },
                     { "value": "Demand forecasting: improve inventory planning and supply chain efficiency" },
@@ -3962,7 +3962,7 @@
                 "id": 2,
                 "title": "Business Intelligence and Data Visualisation",
                 "desc": "Turn raw data into executive-ready dashboards and reports that support faster, more confident decisions.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Dashboard design and build in Tableau, Power BI, Looker, and Metabase" },
                     { "value": "KPI definition, metric tracking, and reporting automation" },
@@ -3975,7 +3975,7 @@
                 "id": 3,
                 "title": "Natural Language Processing (NLP)",
                 "desc": "Build language AI solutions that extract insight, automate classification, and enable new product capabilities from text data.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Sentiment analysis models for customer feedback, reviews, and social data" },
                     { "value": "Named entity recognition (NER) and document classification" },
@@ -3988,7 +3988,7 @@
                 "id": 4,
                 "title": "Computer Vision",
                 "desc": "Develop image and video AI solutions for quality inspection, object detection, and visual intelligence use cases.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Object detection and image classification model development" },
                     { "value": "Visual quality inspection systems for manufacturing" },
@@ -4001,7 +4001,7 @@
                 "id": 5,
                 "title": "Data Engineering and Analytics Infrastructure",
                 "desc": "Build the data foundations that enable analytics: clean pipelines, structured warehouses, and reliable data flows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "ETL and ELT pipeline design and build (Python, Spark, Airflow, dbt)" },
                     { "value": "Data warehouse and data lake setup (BigQuery, Snowflake, Redshift, Azure)" },
@@ -4020,7 +4020,7 @@
                 "id": 1,
                 "title": "Administrative and Executive Support",
                 "desc": "Free up executive time with a dedicated VA managing the administrative tasks that slow down decision-making.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Email management, inbox triage, and response drafting" },
                     { "value": "Calendar management, meeting scheduling, and travel coordination" },
@@ -4033,7 +4033,7 @@
                 "id": 2,
                 "title": "eCommerce Virtual Assistant",
                 "desc": "Scale your eCommerce operations without scaling your headcount. From product listings to customer queries and marketplace management.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Product listing creation, optimisation, and category management" },
                     { "value": "Order processing, tracking, and returns handling support" },
@@ -4046,7 +4046,7 @@
                 "id": 3,
                 "title": "Research and Lead Generation VA",
                 "desc": "Dedicated research VAs who build verified datasets, track market developments, and deliver actionable intelligence for sales and strategy teams.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "B2B prospect research and contact list building" },
                     { "value": "Market research, competitor tracking, and industry analysis" },
@@ -4059,7 +4059,7 @@
                 "id": 4,
                 "title": "Social Media Virtual Assistant",
                 "desc": "Maintain a consistent, high-quality social presence without pulling your internal team off more important work.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Content scheduling across LinkedIn, Instagram, Twitter/X, Facebook" },
                     { "value": "Community engagement, comment monitoring, and DM handling" },
@@ -4072,7 +4072,7 @@
                 "id": 5,
                 "title": "Customer Support VA",
                 "desc": "Maintain fast, professional customer support without the cost of a full-time in-house team.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Email, chat, and helpdesk ticket management" },
                     { "value": "Order enquiries, returns, and complaint resolution" },
@@ -4085,7 +4085,7 @@
                 "id": 6,
                 "title": "Bookkeeping and Finance VA",
                 "desc": "Delegate bookkeeping, invoicing, and financial record tasks to a dedicated VA, keeping your books current without the cost of a full-time bookkeeper.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Invoice creation, dispatch, and payment chasing" },
                     { "value": "Expense recording and receipt management" },
@@ -4098,7 +4098,7 @@
                 "id": 7,
                 "title": "Real Estate Virtual Assistant",
                 "desc": "Dedicated real estate VA support for agencies, brokers, and investors. Manage listings, research, admin, and CRM so your agents can focus on closing.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Property listing creation, updating, and portal management" },
                     { "value": "MLS data entry and listing synchronisation" },
@@ -4117,7 +4117,7 @@
                 "id": 1,
                 "title": "Market Research and Business Intelligence",
                 "desc": "Accurate market intelligence for informed, data-driven business decisions across new markets, product launches, and growth planning.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Market sizing, trend analysis, and opportunity identification" },
                     { "value": "Industry reports, niche vertical research, and segment mapping" },
@@ -4130,7 +4130,7 @@
                 "id": 2,
                 "title": "Lead Generation and B2B Contact Research",
                 "desc": "Targeted lead research building verified, enriched, CRM-ready prospect databases for sales and outbound teams.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Prospect identification across global industry segments and geographies" },
                     { "value": "Verified contact details: emails, phone numbers, LinkedIn profiles, decision-makers" },
@@ -4143,7 +4143,7 @@
                 "id": 3,
                 "title": "Competitor Research and Competitive Intelligence",
                 "desc": "Comprehensive competitor monitoring so businesses can benchmark pricing, positioning, product changes, and market moves with ongoing accuracy.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Competitor profiling, SWOT analysis, and capability mapping" },
                     { "value": "Pricing, offerings, feature, and positioning comparisons" },
@@ -4156,7 +4156,7 @@
                 "id": 4,
                 "title": "Web Data Collection and Validation",
                 "desc": "Structured web data collection producing consistent, clean, decision-ready datasets from public web, directories, portals, and digital sources.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Accurate data extraction from websites, directories, and online databases" },
                     { "value": "Multi-source validation and cross-referencing for accuracy" },
@@ -4169,7 +4169,7 @@
                 "id": 5,
                 "title": "Industry-Specific Research Support",
                 "desc": "Sector-specific web research tailored to the data requirements and compliance needs of your industry.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Real Estate: property data, ownership records, comparable listings, market trends" },
                     { "value": "Healthcare: provider research, clinical data, medical market analysis" },
@@ -4189,35 +4189,35 @@
                 "id": 1,
                 "title": "2D Bounding Box Image Annotation",
                 "desc": "Bounding box image annotation for object detection and classification. Enables precise localization, occlusion handling, and consistent labeling across large-scale image datasets for computer vision models.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 2,
                 "title": "Semantic Segmentation Image Annotation",
                 "desc": "Pixel-level image annotation using semantic segmentation. Delivers accurate object boundaries and scene understanding for medical imaging, autonomous navigation, and safety-critical computer vision applications.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 3,
                 "title": "3D Cuboid Image Annotation",
                 "desc": "3D cuboid image annotation for depth-aware perception. Labels objects across spatial dimensions to support robotics, autonomous vehicles, and computer vision systems requiring three-dimensional context.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 4,
                 "title": "Polygon and Polyline Image Annotation",
                 "desc": "Polygon and polyline image annotation for complex shapes and irregular objects. Captures fine-grained contours, road edges, and structural boundaries beyond standard bounding boxes.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 5,
                 "title": "Keypoint and Landmark Image Annotation",
                 "desc": "Keypoint and landmark image annotation for pose estimation and feature detection. Identifies skeletal joints, facial landmarks, and structural points for motion analysis and biometric AI models.",
-                "url": "#",
+                "url": "",
                 "data": []
             }
         ]
@@ -4230,7 +4230,7 @@
                 "id": 1,
                 "title": "Image Data Extraction Services",
                 "desc": "Extract structured, accurate data from diverse image formats using OCR technology and expert validation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Automated OCR-based image data extraction services"
@@ -4250,7 +4250,7 @@
                 "id": 2,
                 "title": "Image Data Validation and Cleansing",
                 "desc": "Validate, cleanse, and standardize image-derived data to ensure consistency, accuracy, and enterprise compliance.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Multi-level validation and verification workflows implemented"
@@ -4270,7 +4270,7 @@
                 "id": 3,
                 "title": "Image Data Categorization and Indexing",
                 "desc": "Organize image data through intelligent categorization, tagging, and indexing for faster enterprise retrieval.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Custom taxonomies based on client needs"
@@ -4290,7 +4290,7 @@
                 "id": 4,
                 "title": "Image Data Integration Services",
                 "desc": "Securely integrate image data into client databases, ERP, and content management systems.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Seamless integration with enterprise platforms worldwide"
@@ -4340,7 +4340,7 @@
                 "id": 2,
                 "title": "Invoice Validation Services",
                 "desc": "Invoice validation checks the data before it triggers a payment, preventing financial loss, supplier disputes, and compliance failures.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Three-way matching against purchase order and goods receipt note"
@@ -4418,7 +4418,7 @@
                 "id": 5,
                 "title": "Exception Handling and Discrepancy Resolution",
                 "desc": "Most invoice processing delays are caused by exceptions. A structured exception management process prevents mismatches, missing fields, and pricing errors from delaying payment runs.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Automated exception flagging on price, quantity, tax, and coding mismatches"
@@ -4444,7 +4444,7 @@
                 "id": 6,
                 "title": "AI-Assisted Invoice Processing",
                 "desc": "Automation handles volume and speed, while trained human reviewers handle the exceptions that automation cannot resolve reliably.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "OCR with machine learning to handle variable invoice layouts from multiple suppliers"
@@ -4470,7 +4470,7 @@
                 "id": 7,
                 "title": "Invoice Reporting and Analytics",
                 "desc": "Structured invoice data gives finance leadership visibility into payment cycle performance, supplier spend patterns, and process efficiency.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Invoice processing KPI dashboards: turnaround time, first-pass match rate, exception rate"
@@ -4499,7 +4499,7 @@
                 "id": 1,
                 "title": "Customer Order Data Entry Services",
                 "desc": "Accurate customer order data entry ensures timely fulfillment, standardized records, and error-free processing.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Multi-format order capture across channels"
@@ -4519,7 +4519,7 @@
                 "id": 2,
                 "title": "Inventory Data Entry & Management",
                 "desc": "Real-time inventory data entry improves stock accuracy, visibility, replenishment planning, and warehouse efficiency.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Stock level updates across warehouses"
@@ -4539,7 +4539,7 @@
                 "id": 3,
                 "title": "Shipment & Tracking Data Entry",
                 "desc": "Shipment and tracking data entry enables end-to-end visibility, proactive monitoring, and delivery accuracy.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Carrier, route, and milestone data capture"
@@ -4559,7 +4559,7 @@
                 "id": 4,
                 "title": "Freight Billing & Logistics Documentation",
                 "desc": "Freight billing and document data entry ensures compliance, audit readiness, and cost control.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Freight bill audit and validation support"
@@ -4585,35 +4585,35 @@
                 "id": 1,
                 "title": "Multimodal Image–Text Annotation (Vision–Language)",
                 "desc": "Image annotation aligned with text labeling to train vision-language models. Supports visual grounding, OCR mapping, and instruction tuning for Generative AI and computer vision systems.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 2,
                 "title": "Multimodal Audio–Text Annotation",
                 "desc": "Text and audio annotation synchronized for speech understanding. Includes transcription, sentiment labeling, and multilingual NLP annotation to power voice assistants and conversational AI platforms.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 3,
                 "title": "Multimodal Video–Audio Annotation",
                 "desc": "Video annotation synchronized with audio streams for temporal accuracy. Enables object tracking, event tagging, and behavioral analysis across frames for surveillance, media intelligence, and safety AI.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 4,
                 "title": "Sensor Fusion and 3D Point Cloud Annotation",
                 "desc": "LiDAR and image annotation combined with sensor fusion. Aligns 2D camera data with 3D point clouds for depth perception in autonomous vehicles, robotics, and industrial automation.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 5,
                 "title": "Multimodal Entity and Event Annotation",
                 "desc": "Cross-modal entity annotation linking objects, actions, and events across image, video, text, and audio datasets. Ensures consistent identity resolution for advanced reasoning and AI perception models.",
-                "url": "#",
+                "url": "",
                 "data": []
             }
         ]
@@ -4641,7 +4641,7 @@
                 "id": 2,
                 "title": "IDX Data Entry and Compliance Services",
                 "desc": "IDX allows real estate websites to display MLS listings from the shared feed. For that feed to work, every listing needs to meet IDX data standards: mandatory fields complete, images compliant, status current, participant data accurate. Gaps result in listings that do not display on member sites and buyer-facing portals.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "IDX-compliant listing data entry meeting participant agreement field requirements" },
                     { "value": "Mandatory IDX field completion: listing type, status, price, property details" },
@@ -4654,7 +4654,7 @@
                 "id": 3,
                 "title": "Property Portal Listing Data Entry",
                 "desc": "Each portal has its own field requirements, image specifications, and content standards. Zillow is not Rightmove. Rightmove is not Zoopla. Managing multi-portal listing entry at volume requires a structured workflow, not copying between tabs.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Zillow, Trulia, and Realtor.com listing creation and maintenance for US properties" },
                     { "value": "Rightmove, Zoopla, OnTheMarket, and PrimeLocation data entry for UK listings" },
@@ -4668,7 +4668,7 @@
                 "id": 4,
                 "title": "Listing Description Writing and SEO Optimisation",
                 "desc": "A property description does two things. It helps the listing appear when buyers filter by features. And it gives a buyer who finds it enough information to decide whether to enquire. Most listings underperform on both because descriptions are copied and pasted from old listings or written in a hurry.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "SEO-optimised listing descriptions to your brand voice and style guidelines" },
                     { "value": "Feature-led content: rooms, storage, parking, outdoor space, transport proximity" },
@@ -4681,7 +4681,7 @@
                 "id": 5,
                 "title": "Property Listing Image and Media Data Entry",
                 "desc": "Images drive enquiry rates more than any other listing element. The metadata attached to them (alt text, file names, sequence order, room labels, resolution compliance) is what makes those images findable and portal-compliant.",
-                "url": "#",
+                "url": "",
                 "data": [
                     { "value": "Property image upload, sequencing, and primary image selection" },
                     { "value": "Room labelling: kitchen, living room, master bedroom, garden, exterior front" },
@@ -4740,7 +4740,7 @@
                 "id": 1,
                 "title": "eCommerce Product Listing and Upload Services",
                 "desc": "We capture and structure product information for rapid deployment across global marketplaces and proprietary web stores.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Entry of technical specifications, dimensions, and material details."
@@ -4766,7 +4766,7 @@
                 "id": 2,
                 "title": "Product Description and Content Management",
                 "desc": "Rich, accurate product content is the primary driver of organic traffic and on-page conversions.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Detailed entry of product features and verified benefit statements."
@@ -4792,7 +4792,7 @@
                 "id": 3,
                 "title": "Price and Inventory Data Maintenance",
                 "desc": "Maintaining real-time accuracy in pricing and availability is critical for operational transparency and customer retention.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Continuous monitoring and updating of product prices based on market trends."
@@ -4818,7 +4818,7 @@
                 "id": 4,
                 "title": "Product Categorization and Taxonomy Support",
                 "desc": "Logical product organization ensures a seamless navigation experience, allowing customers to find items quickly.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Systematic classification of products into primary and sub-categories."
@@ -4841,7 +4841,7 @@
                 "id": 4,
                 "title": "Image and Multimedia Data Processing",
                 "desc": "Visual data is a vital component of the product listing that requires structured management and formatting.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Uploading and indexing of high-resolution product imagery."
@@ -4870,7 +4870,7 @@
                 "id": 1,
                 "title": "Mortgage Loan Application Data Entry Services",
                 "desc": "Accurate capture and structuring of borrower information from initial applications and supporting documentation to accelerate the origination process.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Entry of borrower and co-borrower personal identification details"
@@ -4896,7 +4896,7 @@
                 "id": 2,
                 "title": "Mortgage Document Data Entry and Indexing",
                 "desc": "Systematic recording and logical organization of extensive loan file documentation to ensure rapid retrieval and secondary market readiness.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Entry of appraisal reports and property valuation data points"
@@ -4922,7 +4922,7 @@
                 "id": 3,
                 "title": "Mortgage Underwriting and Financial Verification Support",
                 "desc": "Validated financial datasets designed to reduce manual underwriting review time and improve the accuracy of institutional lending decisions.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Detailed entry of pay stubs, W-2 forms, and multi-year tax returns"
@@ -4948,7 +4948,7 @@
                 "id": 4,
                 "title": "Foreclosure Data Entry and Default Management Support",
                 "desc": "Specialized data management solutions for non-performing loans, default notices, and high-pressure foreclosure workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Entry of default notices and legal filings from verified county records"
@@ -4974,7 +4974,7 @@
                 "id": 5,
                 "title": "Mortgage Back Office and Loan Boarding Support",
                 "desc": "Comprehensive back-office data management supporting the full mortgage lifecycle and long-term record integrity.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Loan boarding data entry into core Mortgage Servicing Platforms"
@@ -5000,7 +5000,7 @@
                 "id": 6,
                 "title": "Closing and Post-Closing Data Processing Services",
                 "desc": "High-precision data entry during the closing phase to ensure funding readiness, regulatory alignment, and error-free file transfers.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Entry of settlement statement details and final loan figures"
@@ -5032,35 +5032,35 @@
                 "id": 1,
                 "title": "Text Categorization and Classification",
                 "desc": "Text annotation for document classification and content categorization. Enables topic labeling, hierarchical taxonomies, spam detection, and language identification for scalable NLP and enterprise content systems.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 2,
                 "title": "Named Entity Recognition (NER)",
                 "desc": "NER text annotation for extracting entities such as names, locations, organizations, dates, and domain-specific terms. Structures unstructured text for search, analytics, and intelligent automation.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 3,
                 "title": "Sentiment Analysis Annotation",
                 "desc": "Sentiment annotation to classify emotional tone and opinion in text. Supports polarity detection, emotion tagging, sarcasm handling, and multilingual sentiment analysis for customer intelligence and NLP models.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 4,
                 "title": "Intent Classification Annotation",
                 "desc": "Intent labeling for conversational AI and chatbots. Categorizes user queries into actionable intents, sub-intents, and request types to improve resolution accuracy and NLP-driven automation.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 5,
                 "title": "Semantic Annotation and Entity Linking",
                 "desc": "Semantic text annotation that links concepts, entities, and relationships across documents. Enables knowledge graph construction, semantic search, and advanced reasoning for AI and NLP systems.",
-                "url": "#",
+                "url": "",
                 "data": []
             }
         ]
@@ -5073,42 +5073,42 @@
                 "id": 1,
                 "title": "2D Bounding Box Video Annotation",
                 "desc": "Precise localization of moving objects across frames for object detection and classification models. Accurately localizes vehicles, pedestrians, and assets across frames for scalable computer vision and autonomous systems.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 2,
                 "title": "Polygon and Polyline Video Annotation",
                 "desc": "Fine-grained contouring of irregular shapes and linear structures for high-precision video analysis. Captures lanes, boundaries, and irregular shapes beyond bounding boxes for high-precision video analysis.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 3,
                 "title": "Semantic Segmentation Video Annotation",
                 "desc": "Pixel-level classification of every frame for complete scene understanding and safety-critical AI. Assigns class labels to every frame for scene understanding, navigation, and safety-critical computer vision applications.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 4,
                 "title": "Keypoint and Landmark Video Annotation",
                 "desc": "Skeletal tracking of joints and facial landmarks for precise motion analysis and biometrics. Tracks joints, facial landmarks, and gestures across video frames for AR, sports analytics, and biometrics.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 5,
                 "title": "LiDAR and 3D Point Cloud Video Annotation",
                 "desc": "Synchronization of 3D sensor data with video feeds for depth perception and sensor fusion. Enables depth perception, spatial awareness, and sensor fusion for autonomous driving and robotics.",
-                "url": "#",
+                "url": "",
                 "data": []
             },
             {
                 "id": 6,
                 "title": "Video Object Tracking Annotation",
                 "desc": "maintaining consistent object identities (ID) across frames despite occlusions or camera movement. Supports trajectory analysis, occlusion handling, and temporal continuity for surveillance and traffic intelligence.",
-                "url": "#",
+                "url": "",
                 "data": []
             }
         ]
@@ -5141,7 +5141,7 @@
                 "id": 2,
                 "title": "Order Processing &d Fulfillment Support",
                 "desc": "Our eCommerce order management services streamline back-office order workflows to improve fulfillment accuracy, turnaround times, and customer satisfaction.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Order validation, exception handling, and status management"
@@ -5161,7 +5161,7 @@
                 "id": 3,
                 "title": "Inventory & Pricing Management Services",
                 "desc": "Centralized inventory management outsourcing and pricing controls help prevent stockouts, overselling, and revenue leakage across channels.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Real-time inventory synchronization across platforms"
@@ -5181,7 +5181,7 @@
                 "id": 4,
                 "title": "Customer Support & Experience Management",
                 "desc": "Our eCommerce customer support outsourcing services deliver consistent, multichannel engagement that improves responsiveness and brand trust.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Email, chat, and voice-based customer support operations"
@@ -5201,7 +5201,7 @@
                 "id": 5,
                 "title": "Marketplace Seller Operations Support",
                 "desc": "We provide end-to-end eCommerce marketplace management services to simplify seller operations and ensure account stability.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Seller onboarding and catalog readiness validation"
@@ -5247,7 +5247,7 @@
                 "id": 1,
                 "title": "Meter-to-Cash BPO Services",
                 "desc": "Comprehensive utility billing outsourcing services ensure accurate billing, timely collections, regulatory compliance, and improved utility cash flow through end-to-end revenue management support.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Meter data validation and billing accuracy"
@@ -5267,7 +5267,7 @@
                 "id": 2,
                 "title": "Customer Operations & Utility Support Services",
                 "desc": "Utility-focused customer operations BPO improves service levels, accelerates query resolution, enhances satisfaction, and ensures compliance across customer-facing utility operations.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Utility customer service outsourcing solutions"
@@ -5287,7 +5287,7 @@
                 "id": 3,
                 "title": "Regulatory Compliance & Reporting Services",
                 "desc": "Energy compliance outsourcing ensures audit-ready documentation, timely submissions, reduced regulatory risk, and strong governance alignment across utility operations.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Utility regulatory reporting services"
@@ -5307,7 +5307,7 @@
                 "id": 4,
                 "title": "Asset & Field Data Management Services",
                 "desc": "Accurate energy asset data outsourcing improves maintenance planning, operational visibility, infrastructure reliability, and data-driven decision-making.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Utility asset data management services"
@@ -5333,7 +5333,7 @@
                 "id": 1,
                 "title": "Accounts Payable Outsourcing Services",
                 "desc": "Our accounts payable outsourcing services ensure accurate invoice processing, timely vendor payments, and improved cash flow management through controlled, compliance-ready workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Invoice data capture, validation, and three-way matching"
@@ -5353,7 +5353,7 @@
                 "id": 2,
                 "title": "Accounts Receivable Outsourcing Services",
                 "desc": "Our accounts receivable outsourcing services improve billing accuracy, accelerate collections, and reduce DSO through structured receivables management.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Invoice generation and billing validation"
@@ -5373,7 +5373,7 @@
                 "id": 3,
                 "title": "General Ledger Accounting Services",
                 "desc": "Our general ledger accounting outsourcing ensures accurate financial records, reconciliations, and audit-ready books through disciplined ledger management.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Journal entry posting and review controls"
@@ -5393,7 +5393,7 @@
                 "id": 4,
                 "title": "Payroll Processing Outsourcing",
                 "desc": "Our payroll outsourcing services deliver end-to-end payroll processing with strict confidentiality, accuracy, and statutory compliance.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Payroll calculations and salary processing"
@@ -5413,7 +5413,7 @@
                 "id": 5,
                 "title": "Financial Reporting & Compliance Support",
                 "desc": "Our financial reporting outsourcing and compliance services provide management-ready insights and regulatory alignment across finance operations.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "MIS reporting services and performance dashboards"
@@ -5439,7 +5439,7 @@
                 "id": 1,
                 "title": "Medical Billing & Revenue Cycle Management (RCM)",
                 "desc": "End-to-end revenue cycle management services supporting accurate billing, faster reimbursements, and reduced claim denials through structured workflows and expert oversight.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Charge capture and coding accuracy"
@@ -5459,7 +5459,7 @@
                 "id": 2,
                 "title": "Healthcare Data Management & Medical Records Processing",
                 "desc": "Secure healthcare data management services ensuring accurate, accessible, and compliant handling of sensitive patient and clinical information.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Electronic health records management"
@@ -5479,7 +5479,7 @@
                 "id": 3,
                 "title": "Insurance Claims Processing & Payer Operations",
                 "desc": "Accurate insurance claims processing outsourcing supporting faster adjudication, reduced errors, and improved coordination across payer-provider workflows.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Claims intake and verification"
@@ -5499,7 +5499,7 @@
                 "id": 4,
                 "title": "Provider Credentialing & Enrollment Services",
                 "desc": "Efficient provider credentialing services ensuring compliance, faster onboarding, and uninterrupted care delivery across healthcare networks.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Provider data collection verification"
@@ -5519,7 +5519,7 @@
                 "id": 5,
                 "title": "Healthcare Administrative & Back-Office Support",
                 "desc": "Comprehensive healthcare back-office outsourcing solutions reducing administrative workload while improving operational consistency and service quality.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Patient scheduling outsourcing"
@@ -5539,7 +5539,7 @@
                 "id": 6,
                 "title": "Healthcare Compliance & Quality Reporting Support",
                 "desc": "Compliance-driven services supporting audits, regulatory reporting healthcare, and quality improvement initiatives across healthcare organizations.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Healthcare audit support services"
@@ -5605,7 +5605,7 @@
                 "id": 3,
                 "title": "Data Validation & Quality Assurance",
                 "desc": "Multi-layered data validation frameworks that minimize errors, enhance reliability, and strengthen compliance and client confidence.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Rule-based and manual quality assurance checks"
@@ -5625,7 +5625,7 @@
                 "id": 4,
                 "title": "Reporting & Analytics Support",
                 "desc": "Operational reporting and analytics support that delivers actionable insights, visibility, and performance tracking for ITES leadership teams.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "MIS dashboards and customized operational reports"
@@ -5671,7 +5671,7 @@
                 "id": 1,
                 "title": "Freight Forwarding Support",
                 "desc": "Comprehensive freight management outsourcing and transportation BPO services that ensure efficient coordination, accurate documentation, and on-time global shipments.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Carrier coordination and carrier management outsourcing"
@@ -5691,7 +5691,7 @@
                 "id": 2,
                 "title": "Export and Import Support",
                 "desc": "Accurate import export documentation services designed to improve compliance, accelerate customs movement, and reduce cross-border delays.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Export documentation preparation and validation checks"
@@ -5711,7 +5711,7 @@
                 "id": 3,
                 "title": "Customs Clearance Support",
                 "desc": "Structured customs and trade compliance support services that minimize clearance risks, ensure regulatory adherence, and improve cargo release timelines.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Customs documentation review and accuracy audits"
@@ -5731,7 +5731,7 @@
                 "id": 4,
                 "title": "Analytics and Reporting Assistance",
                 "desc": "Advanced logistics data analytics outsourcing delivering actionable insights, cost transparency, and data-driven decision support for logistics and supply chain leaders.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Logistics KPI reporting support and performance dashboards"
@@ -5751,7 +5751,7 @@
                 "id": 5,
                 "title": "Logistics Document Processing",
                 "desc": "High-volume logistics documentation outsourcing designed for accuracy, faster turnaround, and secure digital record management.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Bill of lading processing and validation support"
@@ -5777,7 +5777,7 @@
                 "id": 1,
                 "title": "Real Estate Data Management Services",
                 "desc": "Centralized property data management ensuring accuracy, accessibility, compliance-ready processes, and seamless real estate operations.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Standardized property records across portfolios globally"
@@ -5797,7 +5797,7 @@
                 "id": 2,
                 "title": "Property Data Entry & Processing",
                 "desc": "Accurate property data entry services reducing errors, accelerating workflows, and improving operational efficiency.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "High-volume listing and record processing support"
@@ -5817,7 +5817,7 @@
                 "id": 3,
                 "title": "Digital Document & Lease Management",
                 "desc": "Digitized property documentation and lease records enabling faster access, compliance, and collaboration across enterprises.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Centralized lease and contract data management"
@@ -5903,7 +5903,7 @@
                 "id": 1,
                 "title": "Custom Prompt Design and Creation",
                 "desc": "Purpose-built prompts designed for your specific use case, tone of voice, output format, and model behaviour requirements.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Task-specific prompt design: content generation, classification, summarisation, extraction"
@@ -5926,7 +5926,7 @@
                 "id": 2,
                 "title": "Prompt Optimisation and Tuning",
                 "desc": "Systematic improvement of existing prompts to reduce hallucination, improve accuracy, and increase output consistency across models.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Prompt testing and iteration against defined quality benchmarks"
@@ -5949,7 +5949,7 @@
                 "id": 3,
                 "title": "Prompt Library Development",
                 "desc": "Build a structured, documented, and reusable prompt library that standardises AI output quality across your entire organisation.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Categorised prompt repositories by use case, department, and output type"
@@ -5972,7 +5972,7 @@
                 "id": 4,
                 "title": "LLM Fine-Tuning Support",
                 "desc": "Hands-on support for fine-tuning and adapting language models to your domain, data, and output requirements.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Training data preparation, cleaning, and formatting"
@@ -5995,7 +5995,7 @@
                 "id": 5,
                 "title": "AI Workflow Integration",
                 "desc": "Embed prompt-driven AI into your existing business workflows, tools, and applications without disruption to current processes.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Prompt integration into CRMs, content platforms, and internal tools"
@@ -6018,7 +6018,7 @@
                 "id": 6,
                 "title": "Bias Detection and Output Quality Assurance",
                 "desc": "Systematic review of prompt outputs to identify bias, inconsistency, and quality issues before they reach end users or production systems.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Bias detection across demographic, tonal, and factual dimensions"
@@ -6041,7 +6041,7 @@
                 "id": 7,
                 "title": "Multi-Turn Conversation and Agent Design",
                 "desc": "Design and engineer multi-turn conversational flows and autonomous agent architectures that work reliably at scale.",
-                "url": "#",
+                "url": "",
                 "data": [
                     {
                         "value": "Conversational flow mapping and prompt sequencing"

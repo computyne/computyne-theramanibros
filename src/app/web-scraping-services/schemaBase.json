@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/web-scraping-services#service",
+      "name": "Web Scraping Services",
+      "serviceType": "Managed web scraping and structured data delivery",
+      "url": "https://www.computyne.com/web-scraping-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides web scraping services for businesses that need recurring or project-based product, pricing, property and market data from approved websites and online sources for operational analysis. We configure automated collection, validate extracted fields and deliver structured datasets with agreed refresh schedules and source references."
+    }
+  ]
+}

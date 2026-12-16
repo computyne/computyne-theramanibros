@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/hire-data-science-specialist#webpage",
+      "name": "Hire Data Science Specialists from India | Computyne",
+      "url": "https://www.computyne.com/hire-data-science-specialist",
+      "description": "Hire dedicated data scientists from India for machine learning, predictive analytics, BI dashboards and data engineering. Flexible, managed specialist support.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/hire-data-science-specialist#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/hire-data-science-specialist#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a data science specialist do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A data scientist uses statistics, programming and machine learning to answer business questions. Typical tasks include preparing datasets, exploring patterns, developing predictive models, evaluating results and communicating findings through reports or dashboards. The exact responsibilities depend on the intended business outcome and technology environment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hire dedicated data scientists from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dedicated data scientists from India can extend your analytics capacity without recruiting a separate in-house team. Computyne coordinates specialist allocation and agreed technical reviews, while your team retains ownership of the business objective, data permissions and production decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between data science and machine learning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data science includes data preparation, statistical analysis, visualisation and interpretation. Machine learning is one part of data science that uses data to train models for predictions, classification or other tasks. A dashboard or statistical analysis may be a better solution than a machine learning model for some business questions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to hire a data scientist from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on specialist expertise, working hours, data complexity, infrastructure and project scope. Computyne offers hourly or fractional arrangements, full-time dedicated specialists, project-based delivery and team augmentation. Share your requirements for a tailored quotation, including any compute or licence costs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a fractional data scientist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A fractional data scientist works for an agreed part of a full-time schedule. This is useful for companies with recurring analytical needs that do not require a full-time role. Hours, responsibilities, availability and deliverables are agreed during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I start with a proof of concept before committing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Computyne offers discovery sessions and scoped proof-of-concept engagements. Agree a representative dataset, a business question, success criteria and deliverables before the work begins. Results help you assess feasibility and plan a longer engagement; scope and fees are confirmed separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you validate machine learning models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree task-specific evaluation criteria and compare candidate models with a baseline. Depending on the problem, validation may include held-out data, time-ordered backtests, precision and recall, error analysis or calibration checks. Results and limitations are documented for review before any production release."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential data in analytics projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes ISO 27001 certification. During scoping, we agree confidentiality, authorised access, approved storage and transfer methods, retention and escalation procedures. Regulated workloads require additional assessment of applicable contracts, safeguards and permissions. Use anonymised samples when sharing initial requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can data scientists work with our existing cloud and BI tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to approved access and specialist suitability. Computyne lists Python, R, SQL, TensorFlow, PyTorch, major cloud and warehouse platforms, and BI tools such as Power BI and Tableau. Confirm the exact stack, versions and access requirements when defining the engagement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can a data science specialist start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The onboarding schedule depends on specialist availability, data readiness, required permissions, security review and technical scope. Once these requirements are understood, we propose a realistic start date and agree initial milestones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you build a standalone machine learning model and hand it over?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A project-based engagement can cover a defined use case such as forecasting, churn prediction or document classification. Agree the training data, evaluation criteria, required artefacts, documentation and deployment responsibilities in advance. Ongoing monitoring or retraining can be scoped separately."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-data-science-specialist#service",
+      "name": "Dedicated data science specialists from India",
+      "serviceType": "Managed offshore data science staffing",
+      "url": "https://www.computyne.com/hire-data-science-specialist",
+      "description": "Extend your analytics team with dedicated data scientists from Computyne. Build predictive models, demand forecasts, BI dashboards and machine learning workflows using your existing data infrastructure. Get specialist capacity for defined projects or ongoing development, with documented experiments, technical review and agreed delivery milestones.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/hire-data-science-specialist#webpage"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses requiring dedicated analytics, machine learning and data engineering support"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/hire-data-science-specialist#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hire Resources",
+          "item": "https://www.computyne.com/hire-resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hire Data Science Specialists",
+          "item": "https://www.computyne.com/hire-data-science-specialist"
+        }
+      ]
+    }
+  ]
+}

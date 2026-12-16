@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/appraisal-data-entry-services#webpage",
+      "url": "https://www.computyne.com/appraisal-data-entry-services",
+      "name": "Outsourced Appraisal Data Entry Services for Valuation Teams",
+      "description": "Computyne provides appraisal data entry services for property appraisers, appraisal management companies (AMCs), lenders and valuation teams that need consistent property records, comparable sales data and structured appraisal reports. We capture, standardise and check supplied information against agreed requirements, reducing administrative work while keeping valuation judgement with the authorised professional.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/appraisal-data-entry-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/appraisal-data-entry-services#service",
+      "name": "Appraisal & Valuation Data Entry Services",
+      "url": "https://www.computyne.com/appraisal-data-entry-services",
+      "serviceType": "Appraisal data entry services",
+      "description": "Computyne provides appraisal data entry services for property appraisers, appraisal management companies (AMCs), lenders and valuation teams that need consistent property records, comparable sales data and structured appraisal reports. We capture, standardise and check supplied information against agreed requirements, reducing administrative work while keeping valuation judgement with the authorised professional.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

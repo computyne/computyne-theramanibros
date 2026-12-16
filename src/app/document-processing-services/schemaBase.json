@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "description": "Computyne provides outsourced business data and document processing services from India."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/document-processing-services#webpage",
+      "url": "https://www.computyne.com/document-processing-services",
+      "name": "Document Processing Services for Efficient Business Workflows",
+      "description": "Computyne provides document processing services to finance, logistics, recruitment and administrative teams, combining intelligent document processing with optical character recognition, structured field capture and specialist verification of business records. Move checked information into your existing workflows and reduce repeated transcription while retaining control of approvals and exceptions.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/document-processing-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/document-processing-services#service",
+      "name": "Document Processing Services",
+      "serviceType": "Document Processing Services",
+      "url": "https://www.computyne.com/document-processing-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides document processing services to finance, logistics, recruitment and administrative teams, combining intelligent document processing with optical character recognition, structured field capture and specialist verification of business records. Move checked information into your existing workflows and reduce repeated transcription while retaining control of approvals and exceptions."
+    }
+  ]
+}

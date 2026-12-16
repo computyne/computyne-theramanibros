@@ -1,0 +1,591 @@
+{
+  "hero": {
+    "title": "AI Agents & Workflow Automation Services",
+    "tagline": "Connected systems. Controlled actions. Less manual work.",
+    "description": "Automate repeatable business processes with custom AI agents, intelligent workflows and secure system integrations. Computyne designs, builds and tests automation around your existing tools, data and approval rules, from document processing and CRM updates to knowledge retrieval and multi-agent workflows.",
+    "actions": [
+      "Book a Free Automation Consultation",
+      "Request a Scoped Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO 27001 Certified",
+      "Information security"
+    ],
+    [
+      "n8n, Make & MCP",
+      "Integration-led development"
+    ],
+    [
+      "Human approval",
+      "Defined decision boundaries"
+    ],
+    [
+      "Pilot-first delivery",
+      "Test before wider rollout"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "What are AI agents and workflow automation?"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Build the automation your operations actually need"
+    ],
+    "industries": [
+      "Industries we support",
+      "AI automation for everyday business operations"
+    ],
+    "quality": [
+      "Quality assurance & data security",
+      "Tested workflows. Controlled access. Clear accountability."
+    ],
+    "pricing": [
+      "Engagement models",
+      "Choose the right automation engagement"
+    ],
+    "comparison": [
+      "Compare your options",
+      "When should you use AI agents, rules or managed support?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Automation projects with reported business results"
+    ],
+    "related": [
+      "Related services",
+      "Build the data and skills behind reliable automation"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "AI agents and workflow automation FAQs"
+    ]
+  },
+  "overview": [
+    "AI agents are software components that use models, context and approved tools to work through defined tasks. Workflow automation connects applications and business rules so information moves from trigger to outcome without repeated manual handoffs. Computyne combines these approaches to build custom automation for enterprises and growing businesses.",
+    "We design single-agent and multi-agent systems, n8n and Make workflows, Model Context Protocol (MCP) integrations, retrieval-augmented generation (RAG) and intelligent document or process automation. These systems can support invoice capture, ticket routing, CRM updates and internal knowledge retrieval within the access and decision limits you approve.",
+    "Drawing on our data solutions and BPO experience since 2009, we begin with your current process, measure its baseline and agree on acceptance criteria. A scoped pilot tests the approach before production investment. Your team retains control of sensitive decisions, system permissions and deployment approval; ongoing monitoring and support are agreed in the project scope."
+  ],
+  "challenges": [
+    [
+      "Disconnected systems",
+      "Teams repeatedly copy information between inboxes, spreadsheets, CRMs and ERPs. Mismatched records and incomplete handoffs create avoidable rework.",
+      "handover"
+    ],
+    [
+      "High-volume manual work",
+      "Routine document capture, ticket classification and reporting consume capacity that could be used for complex cases and customer decisions.",
+      "clock"
+    ],
+    [
+      "Exceptions that break workflows",
+      "Unstructured inputs, missing references and unusual requests need validation and a reliable escalation path rather than an automatic guess.",
+      "flag"
+    ],
+    [
+      "Unclear AI operating costs",
+      "Model usage, retries, integration maintenance and human review can erode savings. Measure actual workload and cost before expanding automation.",
+      "science"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Custom AI agent development",
+      "short": "Custom AI agents",
+      "key": "spark",
+      "description": "Build purpose-specific agents that retrieve context, choose from approved tools and perform defined actions within business rules.",
+      "bullets": [
+        "Task planning, tool selection and structured outputs",
+        "Model selection, context management and scoped memory",
+        "Permission limits, fallbacks and human approval gates",
+        "Agent evaluation, integration and handover"
+      ],
+      "example": "Task brief and approved data",
+      "output": "Tested single-purpose agent",
+      "review": "Task success and action limits",
+      "url": "",
+      "link": ""
+    },
+    {
+      "title": "n8n and Make workflow automation",
+      "short": "n8n & Make workflows",
+      "key": "handover",
+      "description": "Connect recurring processes across applications using reliable triggers, transformations, branching and exception routes.",
+      "bullets": [
+        "API and webhook-triggered workflows",
+        "Conditional routing and data transformations",
+        "Retries, duplicate prevention and failure notifications",
+        "Cloud or self-hosted options subject to platform and security review"
+      ],
+      "example": "Process map and app access",
+      "output": "Configured workflow and runbook",
+      "review": "Retries and duplicate checks",
+      "url": "",
+      "link": ""
+    },
+    {
+      "title": "MCP server development and integration",
+      "short": "MCP integrations",
+      "key": "prompt",
+      "description": "Expose approved tools and data through Model Context Protocol interfaces where the client, server and permissions support the integration.",
+      "bullets": [
+        "Custom MCP servers for internal tools and APIs",
+        "CRM, database and collaboration-system connectors",
+        "Authentication, authorisation and scoped tool access",
+        "Tool schema validation, audit events and integration tests"
+      ],
+      "example": "Approved API and tool definitions",
+      "output": "Tested MCP server or connector",
+      "review": "Access and action boundaries",
+      "url": "",
+      "link": ""
+    },
+    {
+      "title": "Agentic RAG and knowledge systems",
+      "short": "RAG & knowledge AI",
+      "key": "research",
+      "description": "Ground AI responses in authorised internal information using retrieval, evidence selection and documented response rules.",
+      "bullets": [
+        "Document ingestion, indexing and refresh pipelines",
+        "Hybrid keyword and semantic retrieval",
+        "Source-linked answers and relevance evaluation",
+        "Document-level access checks and missing-evidence handling"
+      ],
+      "example": "Approved documents and questions",
+      "output": "Retrieval-backed knowledge assistant",
+      "review": "Evidence and permission tests",
+      "url": "",
+      "link": ""
+    },
+    {
+      "title": "Multi-agent orchestration systems",
+      "short": "Multi-agent systems",
+      "key": "team",
+      "description": "Coordinate specialised agents when a task genuinely benefits from separate responsibilities or parallel work.",
+      "bullets": [
+        "Orchestrator and worker roles with bounded tasks",
+        "Explicit handoffs and shared state",
+        "Reviewer or human checkpoints before consequential actions",
+        "Trace logging, step limits and usage monitoring"
+      ],
+      "example": "Multi-step process and role map",
+      "output": "Coordinated agent workflow",
+      "review": "Handoffs and termination tests",
+      "url": "",
+      "link": ""
+    },
+    {
+      "title": "Intelligent process automation (IPA)",
+      "short": "Intelligent process automation",
+      "key": "document",
+      "description": "Combine document understanding, deterministic rules and approved RPA or API actions to automate legacy and document-intensive processes.",
+      "bullets": [
+        "Invoice, form and document data extraction",
+        "Field validation, reconciliation and exception queues",
+        "Approved UI automation where APIs are unavailable",
+        "Structured data transfer and process monitoring"
+      ],
+      "example": "Sample documents and rules",
+      "output": "Validated records and workflow",
+      "review": "Field accuracy and exception handling",
+      "url": "/invoice-processing-services",
+      "link": "Explore Invoice Processing Services"
+    },
+    {
+      "title": "AI workflow automation by business function",
+      "short": "Business workflow automation",
+      "key": "brief",
+      "description": "Automate repeatable work in sales, customer service, finance, HR and data operations without removing necessary human decisions.",
+      "bullets": [
+        "CRM updates, lead routing and draft follow-ups",
+        "Support ticket triage and response drafts",
+        "Invoice intake, reconciliation support and reporting",
+        "Scheduling, candidate intake and data enrichment"
+      ],
+      "example": "Queue, business rules and owners",
+      "output": "Integrated function-specific workflow",
+      "review": "Approved routing and escalation",
+      "url": "",
+      "link": ""
+    }
+  ],
+  "support": [
+    "Which workflow should you automate first?",
+    "Share a process map, recurring volume and examples of difficult cases. We can assess the right combination of rules, AI and human review before you invest in a build.",
+    "Book a Free Automation Consultation"
+  ],
+  "benefits": [
+    [
+      "Reduce repetitive work",
+      [
+        [
+          "Prioritise the right tasks",
+          "Identify high-volume, repeatable steps where automation has measurable value."
+        ],
+        [
+          "Connect existing tools",
+          "Reduce manual handoffs using approved APIs, MCP or workflow connectors."
+        ],
+        [
+          "Handle exceptions deliberately",
+          "Route unclear cases to people instead of forcing an automated action."
+        ]
+      ]
+    ],
+    [
+      "Improve operational visibility",
+      [
+        [
+          "Trace workflow decisions",
+          "Record appropriate run events, tool calls and failure states."
+        ],
+        [
+          "Keep approvals explicit",
+          "Separate routine actions from decisions requiring authorised review."
+        ],
+        [
+          "Maintain reproducible changes",
+          "Version workflow configuration and test significant changes before release."
+        ]
+      ]
+    ],
+    [
+      "Scale with predictable scope",
+      [
+        [
+          "Validate with a pilot",
+          "Compare output quality and effort against a representative baseline."
+        ],
+        [
+          "Manage running costs",
+          "Track model use, processing volume, retries and hosting needs."
+        ],
+        [
+          "Plan support and ownership",
+          "Agree monitoring, incident response and change responsibilities at handover."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Data and operational expertise",
+      "Our background in data management and business process outsourcing helps connect automation design to real records, quality standards and operational exceptions."
+    ],
+    [
+      "Integration with accountability",
+      "Choose models and connectors based on the process and its constraints. Define acceptance tests, approvals and observability rather than relying on unbounded autonomy."
+    ],
+    [
+      "Pilot-first, maintainable delivery",
+      "Start with one defined process, establish what works and scale in stages. Agree documentation, deployment and ongoing support as part of the project."
+    ]
+  ],
+  "industries": [
+    [
+      "Finance and accounting",
+      "Capture invoice data, prepare matching exceptions and reconcile approved records. Payment decisions stay with authorised finance staff.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Logistics and transportation",
+      "Extract shipment documents, consolidate status events and route exceptions to the right operations team.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "E-commerce and retail",
+      "Synchronise approved product data, flag stock changes and prepare order or customer-service updates.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Technology and ITES",
+      "Triage support tickets, retrieve internal knowledge and prepare engineering updates with scoped access.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Real estate",
+      "Organise listings and document data, refresh authorised records and flag missing property information.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Healthcare administration",
+      "Route authorised forms and prepare administrative summaries under agreed safeguards, without making clinical decisions.",
+      "/healthcare",
+      "health"
+    ]
+  ],
+  "process": [
+    [
+      "Discovery and scoping",
+      "Map your existing process, volumes, system owners, decision points and manual effort. Agree the baseline, acceptance criteria and boundaries."
+    ],
+    [
+      "Architecture and integration design",
+      "Select the appropriate model, rules, orchestration and connectors. Define access, data flow, human approvals and deployment approach."
+    ],
+    [
+      "Build a scoped pilot",
+      "Implement one representative workflow in an approved environment. Test normal and exceptional inputs against agreed criteria."
+    ],
+    [
+      "Develop and validate",
+      "Expand the approved design, integrate systems and test retries, permissions, failure modes and release readiness. Review unresolved risks."
+    ],
+    [
+      "Deploy and monitor",
+      "Release after approval, hand over runbooks and configuration, and establish monitoring and support responsibilities according to the agreement."
+    ]
+  ],
+  "quality": [
+    [
+      "Define measurable acceptance criteria",
+      "Agree task success, field accuracy, response quality, latency, allowable actions and cost targets. Establish a representative test set and baseline."
+    ],
+    [
+      "Test decisions and failure paths",
+      "Evaluate valid, incomplete and adversarial inputs, tool errors, retries and duplicate events. Verify access boundaries, output validation and escalation behaviour."
+    ],
+    [
+      "Review before production release",
+      "Document limitations and unresolved failures, approve significant changes, and establish monitoring, alert thresholds and rollback or manual fallback procedures."
+    ]
+  ],
+  "security": [
+    [
+      "Least-privilege tools and credentials",
+      "Scope identities and permissions to the necessary records and actions. Keep secrets out of prompts, validate tool requests and treat untrusted content as data."
+    ],
+    [
+      "Data boundaries and retention",
+      "Agree model providers, hosting region, storage, log redaction, retention and deletion rules before processing live information. Private deployment options are assessed during scoping."
+    ],
+    [
+      "Human approval and incident escalation",
+      "Require authorised approval for sensitive actions such as payments, destructive changes or consequential communications. Define audit access, escalation and recovery ownership."
+    ]
+  ],
+  "pricingIntro": "Start with a free consultation, validate one use case with a paid pilot, or commission a scoped production build. Prices are in US dollars. We confirm the final cost once we agree the scope.",
+  "prices": [
+    [
+      "Free consultation",
+      "Free",
+      "discovery session",
+      "Assess feasibility and identify the highest-value process to automate.",
+      [
+        "Opportunity mapping",
+        "Review inputs, outputs and risks",
+        "Initial scope and next steps"
+      ],
+      "Book a Free Consultation"
+    ],
+    [
+      "Pilot project",
+      "From $1,500",
+      "per project",
+      "A focused proof of concept for a defined single-agent or workflow use case.",
+      [
+        "Agreed sample tasks",
+        "Working demonstration",
+        "Evaluation and recommendation"
+      ],
+      "Request a Scoped Pilot"
+    ],
+    [
+      "Production build",
+      "Fixed-price",
+      "scoped quotation",
+      "A complete automation system designed, integrated and tested to approved requirements.",
+      [
+        "Defined milestones",
+        "Integration and release testing",
+        "Documentation and handover"
+      ],
+      "Get a Project Quote"
+    ],
+    [
+      "Dedicated automation team",
+      "From $5,000",
+      "per month",
+      "Ongoing engineering capacity for multiple workflows and improvements.",
+      [
+        "Monthly retainer",
+        "Agreed SLA and reporting",
+        "Prioritised development backlog"
+      ],
+      "Discuss a Dedicated Team"
+    ]
+  ],
+  "budgetExample": "The quote depends on workflow complexity, integrations, data preparation, deployment and support. Model usage, hosting, third-party licences and ongoing monitoring costs are scoped separately. The pilot is paid; the initial consultation is free.",
+  "comparisonIntro": "Select the simplest approach that meets the business requirement. Not every process needs an autonomous agent; deterministic rules can be easier to audit for predictable tasks.",
+  "comparison": [
+    [
+      "Computyne custom automation",
+      "Computyne scopes, builds and tests the agreed solution; your team owns permissions and release decisions.",
+      "Processes needing integrations, evaluation, exception handling and documented handover."
+    ],
+    [
+      "Rule-based workflow or RPA",
+      "Your team or provider defines predictable steps and maintains the rules and connectors.",
+      "Stable, structured tasks with clear rules and little ambiguity."
+    ],
+    [
+      "Off-the-shelf AI tool",
+      "You configure the vendor product and manage data access, settings and fit to your process.",
+      "Standard tasks that fit an existing product with minimal customisation."
+    ],
+    [
+      "Manual or managed BPO",
+      "People execute, verify and escalate tasks under agreed operating procedures.",
+      "High-judgement cases, changing requirements or workflows without reliable automation inputs."
+    ]
+  ],
+  "cases": [
+    [
+      "Logistics | Accounts payable automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne captured invoice fields, matched them against purchase orders and sent the checked records to the client’s ERP system.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ],
+    [
+      "Recruitment | Workflow automation",
+      "Automated candidate data collection for a recruitment firm",
+      "Computyne automated resume capture and profile structuring for an applicant tracking workflow.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "related": [
+    [
+      "Data Management Services",
+      "Prepare consistent and reliable records for integrated workflows.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Data Annotation Services",
+      "Build reviewed training and evaluation examples for AI applications.",
+      "/data-annotation-services",
+      "list"
+    ],
+    [
+      "Hire Prompt Engineers",
+      "Extend your team with prompt design, evaluation and integration support.",
+      "/hire-prompt-engineers",
+      "prompt"
+    ],
+    [
+      "Hire Data Science Specialists",
+      "Add technical capacity for analytics, machine learning and data pipelines.",
+      "/hire-data-science-specialist",
+      "science"
+    ]
+  ],
+  "faqs": [
+    [
+      "AI agents & automation",
+      "What are AI agent development services?",
+      "AI agent development services involve designing, integrating and evaluating software that uses models, context and approved tools to carry out defined tasks. Computyne supports custom agents, multi-agent orchestration, MCP integration, knowledge retrieval and intelligent workflow automation, with permissions and human review defined for the use case."
+    ],
+    [
+      "AI agents & automation",
+      "How do we decide which steps need human approval?",
+      "Start with the consequence of an error. An agent can prepare a draft or classify a record, while a person approves a payment, a customer message or a change to master data. Test these boundaries on typical and unusual cases before launch."
+    ],
+    [
+      "AI agents & automation",
+      "How are AI agents different from traditional workflow automation?",
+      "Traditional workflow automation executes predefined rules and branches. AI agents can use model outputs to interpret unstructured inputs or select from approved tools. The two approaches can work together: use deterministic logic where rules are clear and AI where interpretation is useful, with validation and escalation for uncertain outputs."
+    ],
+    [
+      "AI agents & automation",
+      "What is intelligent process automation (IPA)?",
+      "Intelligent process automation combines rule-based automation or robotic process automation (RPA) with AI for tasks such as document extraction, classification and exception identification. Use approved connectors or UI automation for legacy systems, and keep sensitive decisions and unresolved exceptions with the appropriate people."
+    ],
+    [
+      "Platforms & integration",
+      "Which workflow platforms and AI models can Computyne work with?",
+      "Computyne scopes workflows with n8n, Make, Zapier, Microsoft Power Automate and other appropriate tools, and evaluates models from providers such as OpenAI, Anthropic and Google. The choice depends on integration coverage, model performance, cost, access, licensing and deployment requirements. Exact versions and capabilities are confirmed during discovery."
+    ],
+    [
+      "Platforms & integration",
+      "What is MCP and how does it help with integrations?",
+      "Model Context Protocol (MCP) is an open protocol for connecting compatible AI applications with tools and data. It can standardise tool definitions and access patterns, but each connection still requires compatible clients and servers, authentication, permissions and testing. Computyne can scope custom servers or existing connectors for approved systems."
+    ],
+    [
+      "Platforms & integration",
+      "Can AI agents work with our internal documents and systems?",
+      "Yes, where approved access and suitable interfaces are available. Retrieval-augmented generation (RAG) can retrieve relevant internal information to support grounded answers. Integrations can also use APIs, webhooks or MCP to work with authorised records. Access restrictions, evidence checks and update permissions are defined during scoping."
+    ],
+    [
+      "Pricing & delivery",
+      "How much does AI agent development cost?",
+      "Computyne publishes a free initial consultation, scoped pilot projects from $1,500 and dedicated development teams from $5,000 per month. Production builds receive a fixed-price scoped quote. Final terms depend on complexity, integrations, data preparation, deployment and support; third-party usage and hosting costs are scoped separately."
+    ],
+    [
+      "Pricing & delivery",
+      "Is the AI automation pilot free?",
+      "The initial automation consultation is free. A scoped working pilot is a paid proof of concept, with published starting pricing of $1,500 per project. We agree the sample tasks, success criteria, deliverables and final price before work begins."
+    ],
+    [
+      "Pricing & delivery",
+      "How long does it take to deploy a custom AI agent?",
+      "The schedule depends on the task, integration complexity, data readiness, security review and acceptance tests. A focused pilot may be scheduled over a few weeks, while a production rollout needs agreed testing and approval. Computyne provides a project-specific timeline after discovery rather than a universal delivery guarantee."
+    ],
+    [
+      "Quality & security",
+      "Can you deploy AI workflows on-premise or in a private cloud?",
+      "Private cloud or on-premise deployment can be assessed for suitable workflows, models and connectors, including self-hosted orchestration options. The architecture must match data residency, network, licensing and security requirements. Hosting alone does not guarantee regulatory compliance or that every external service remains within your data boundary."
+    ],
+    [
+      "Quality & security",
+      "How do you prevent incorrect or unauthorised agent actions?",
+      "We agree action limits, access scopes, input and output validation and representative tests. Tool calls must be checked by the application rather than trusting model instructions alone. Sensitive changes require authorised approval, and unresolved failures are logged or routed to review according to the agreed workflow."
+    ],
+    [
+      "Quality & security",
+      "What happens after the automation is deployed?",
+      "The agreed handover can include workflow configuration, test evidence, runbooks, known limitations and monitoring responsibilities. For ongoing support, define alert thresholds, incident escalation, model or connector changes and maintenance ownership. Your organisation approves production releases and controls the authorised use of the system."
+    ]
+  ],
+  "seo": {
+    "primary": "AI agents and workflow automation services",
+    "title": "AI Agents & Workflow Automation Services | Computyne",
+    "description": "Build custom AI agents, n8n and Make workflows, MCP integrations and RAG systems with Computyne. Start with a free automation consultation.",
+    "canonical": "https://www.computyne.com/ai-agents-workflow-automation",
+    "alt": "Computyne AI automation control centre with incoming work, orchestration, validation, human approval and connected business systems."
+  }
+}

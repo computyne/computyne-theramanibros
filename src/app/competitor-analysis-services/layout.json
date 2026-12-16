@@ -1,0 +1,178 @@
+{
+  "slug": "competitor-analysis-services",
+  "label": "Competitor Analysis capabilities",
+  "breadcrumb": "Competitor Analysis Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Approved web sources",
+      "APIs",
+      "BI"
+    ],
+    [
+      "SKU matching",
+      "spreadsheets",
+      "BI"
+    ],
+    [
+      "Rules engines",
+      "analytics",
+      "API integrations"
+    ],
+    [
+      "Approved feeds",
+      "SKU taxonomy",
+      "BI"
+    ],
+    [
+      "Dashboards",
+      "CSV",
+      "analytics"
+    ]
+  ],
+  "outputs": [
+    "Monitoring brief",
+    "Comparable SKU register",
+    "Reviewed benchmark sample",
+    "Price history and exception file",
+    "Dashboard-ready observations"
+  ],
+  "outputDetails": [
+    "Competitor and product universe, monitored markets, permitted sources and price-field definitions.",
+    "Comparable-product register including SKU, model, variant and pack rules.",
+    "Reviewed sample showing observed prices, timestamps, promotional conditions and match exceptions.",
+    "Structured observation history and change report with unresolved or unavailable listings.",
+    "Benchmark tables, dashboard-ready data and documented assumptions for independent commercial decisions."
+  ],
+  "processCta": [
+    "Discuss your competitor analysis requirements",
+    "Share your product universe, approved competitor sources, comparable attributes and reporting cadence. We will help define scope and expected outputs.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Comparable price observations with documented review status.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Permitted sources, business rules, access and final approval."
+  ],
+  "qualityIntro": "Agree acceptance criteria and information-handling rules before processing. We separate supported results from issues requiring review.",
+  "faqTitle": "Competitor Analysis questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Comparable products"
+    ],
+    [
+      "research",
+      "Price observations"
+    ],
+    [
+      "review",
+      "Market coverage"
+    ],
+    [
+      "lock",
+      "Pricing approvals"
+    ],
+    [
+      "clock",
+      "Monitoring cadence"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "competitor_analysis_services_solution_view",
+    "competitor_analysis_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing competitor analysis",
+  "processTitle": "How we deliver competitor analysis",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Competitive price intelligence",
+    "kind": "competition",
+    "sources": [
+      [
+        "science",
+        "Product master"
+      ],
+      [
+        "document",
+        "Retail offers"
+      ],
+      [
+        "review",
+        "Approved feeds"
+      ]
+    ],
+    "stages": [
+      "Match SKUs",
+      "Compare offers",
+      "Review gaps"
+    ],
+    "output": "Comparable price observations",
+    "metrics": [
+      "Defined rules",
+      "Exception reporting",
+      "Client approval"
+    ],
+    "overview": "Offer matching and price review",
+    "columns": [
+      "Offer",
+      "Observed price",
+      "Status"
+    ],
+    "rows": [
+      [
+        "SKU A / 1 unit",
+        "$29.90",
+        "Matched"
+      ],
+      [
+        "SKU A / 1 unit (B)",
+        "$31.50",
+        "Matched"
+      ],
+      [
+        "SKU A / 2 pack",
+        "$48.00",
+        "Review"
+      ]
+    ],
+    "note": "Match pack sizes before comparing prices."
+  },
+  "whyIntro": "Outsourcing competitor analysis gives your organization dedicated operational capacity with clear review responsibilities. Here is how Computyne addresses your challenges and what your business gains.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Pricing and merchandising teams need to know which competing offers are actually comparable, where prices have changed and what promotional or availability conditions affect a decision. Raw screenshots and isolated price observations are not enough to support reliable market intelligence.",
+  "challengeImpact": [
+    "Slower responses to market movements and less time for commercial analysis.",
+    "Unnecessary markdowns and poor margin decisions.",
+    "Inconsistent benchmarks and limited insight into trends or promotions."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource competitor analysis",
+    "items": [
+      "Manual price checks consume category or analyst time.",
+      "Comparable products are difficult to match across channels.",
+      "You need recurring price, promotion and assortment visibility."
+    ],
+    "brief": "Share your product universe, monitored markets and reporting cadence."
+  },
+  "challengeTitle": "Why unreliable market comparisons put margins at risk"
+}

@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-labeling-services#service",
+      "name": "Data Labelling Services",
+      "serviceType": "Managed AI training data labelling and quality review",
+      "url": "https://www.computyne.com/data-labeling-services",
+      "description": "Computyne provides data labelling services for AI and machine learning teams that need consistent image, video, text and sensor labels to support training and evaluation workflows. We manage guideline calibration, label production and quality review to deliver structured datasets against agreed acceptance criteria.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

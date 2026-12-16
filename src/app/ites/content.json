@@ -1,0 +1,558 @@
+{
+  "hero": {
+    "title": "ITES BPO Services for IT-Enabled Businesses",
+    "tagline": "Dependable data operations behind your digital services.",
+    "description": "Extend your delivery capacity with managed data processing, document operations, quality assurance, reporting and AI workflow support. Computyne helps IT-enabled service providers handle recurring work behind their client-facing applications, with agreed processing rules, review procedures and measurable operational reporting.",
+    "actions": [
+      "Get a Custom Quote",
+      "Discuss Your Requirements"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "Managed delivery",
+      "Defined scope and accountability"
+    ],
+    [
+      "Quality review",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled access",
+      "Approved systems and permissions"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing support"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Operational delivery support for data-intensive ITES businesses"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized data, document and AI workflow support"
+    ],
+    "industries": [
+      "Industry coverage",
+      "Who we support across IT-enabled services"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-controlled delivery with clear approval ownership"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right support model for IT-enabled services"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Managed outsourcing, internal operations or specialist tools?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Relevant projects and published results"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for IT-enabled services"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about IT-enabled services"
+    ]
+  },
+  "overview": [
+    "ITES BPO services provide additional operational capacity for technology-enabled businesses that need to process large volumes of information, documents or transactions for their customers. Computyne combines data processing, document management, quality review, reporting and selected AI workflow support. We can work with an approved processing queue, structured data exchange or authorized business application according to the client's service-level requirements and data-handling responsibilities.",
+    "For a software platform, the need may involve correcting customer records or preparing structured content for a migration. For a research provider, it may involve reviewing reference sources and maintaining consistent deliverables. For a BPO operator, it may mean clearing a transaction backlog against its own customer's acceptance rules. Our teams define field mappings, review steps and exception statuses with the responsible owner, preserving visibility into original evidence and changes rather than treating every record as automatically accepted.",
+    "Computyne's data and outsourcing experience since 2009 supports an engagement model in which specialized tasks can be assigned to a managed team or defined project. We agree volumes, delivery windows, target formats and security requirements, then test representative examples before production. Client teams retain control of system administration, customer commitments and production releases. The delivery team focuses on the approved work, quality findings and reporting, giving your technical and client-facing staff more room for higher-value priorities."
+  ],
+  "challenges": [
+    [
+      "Unpredictable delivery volumes",
+      "New customer launches, migration projects and changes in transaction volume can overwhelm an existing processing team. Hiring permanent staff for every temporary peak makes capacity difficult to plan.",
+      "team"
+    ],
+    [
+      "Inconsistent outputs across client accounts",
+      "Different clients may require different file schemas, validation rules or reporting formats. Without documented configurations, staff may apply a familiar rule to the wrong customer workflow.",
+      "entry"
+    ],
+    [
+      "Manual reporting and unclear exceptions",
+      "A team may complete the work but lack reliable tracking of pending input, quality failures and approved corrections. Managers then spend time compiling operational reports and reconstructing what happened.",
+      "science"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Data Processing & Management",
+      "short": "Data Processing & Management",
+      "key": "entry",
+      "url": "/data-solutions-services",
+      "link": "Explore related service",
+      "description": "Support defined data operations for IT-enabled businesses through structured processing, documented mappings and agreed delivery schedules. Separate work queues and quality rules by account so client-specific requirements remain clear.",
+      "example": "Source datasets, account instructions and target schema",
+      "output": "Reviewed transaction and data outputs",
+      "review": "Required fields and account rules",
+      "bullets": [
+        "Capture, cleanse, validate and standardize data under agreed rules",
+        "Process high-volume business transactions",
+        "Maintain controlled database updates and change records",
+        "Measure agreed accuracy and turnaround criteria"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Document Management & Digitization",
+      "short": "Document Management & Digitization",
+      "key": "document",
+      "url": "/document-digitization-services",
+      "link": "Explore related service",
+      "description": "Convert document-intensive workflows into searchable, organized information. Preserve source files and document identifiers while extracting approved fields and maintaining access and version controls.",
+      "example": "Scanned files, documents and indexing rules",
+      "output": "Indexed documents and searchable records",
+      "review": "Document identity and completeness",
+      "bullets": [
+        "Apply approved scanning, OCR and indexing workflows",
+        "Organize digital archives and retrieval",
+        "Record versions and audit references",
+        "Follow document access and permission rules"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Data Validation & Quality Assurance",
+      "short": "Data Validation & Quality Assurance",
+      "key": "review",
+      "url": "/data-validation-services",
+      "link": "Explore related service",
+      "description": "Review incoming and processed records against the agreed client specification. Distinguish rule failures, evidence conflicts and missing information so quality results can be interpreted consistently.",
+      "example": "Dataset, client acceptance rules and reference sources",
+      "output": "Validation statuses and quality register",
+      "review": "Evidence coverage and sampling",
+      "bullets": [
+        "Apply rule-based and manual review checks",
+        "Record discrepancies and route unresolved items",
+        "Monitor recurring error categories and report quality findings",
+        "Maintain SLA-aligned definitions and review responsibilities"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Reporting & Analytics Support",
+      "short": "Reporting & Analytics Support",
+      "key": "science",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Prepare operational information that managers can use to understand volumes, backlogs and recurring issues. Reconcile reporting periods, account IDs and measurement definitions before producing dashboards or reports.",
+      "example": "Transaction records and reporting definitions",
+      "output": "Management reports and dashboard inputs",
+      "review": "Metric definitions and period checks",
+      "bullets": [
+        "Prepare agreed MIS dashboards and reports",
+        "Consolidate data and organize trend analysis",
+        "Track performance measures and authorized alerts",
+        "Produce decision-ready reporting for client and operations teams"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "AI Prompt Engineering and Workflow Automation",
+      "short": "AI Prompt Engineering and Workflow Automation",
+      "key": "prompt",
+      "url": "/hire-prompt-engineers",
+      "link": "Explore related service",
+      "description": "Support AI-enabled workflows through documented prompts, representative evaluation examples and approved integrations. Distinguish repeatable rule-based tasks from AI-generated responses that need additional review.",
+      "example": "Prompt requirements, sample inputs and expected outputs",
+      "output": "Tested prompt versions and evaluation notes",
+      "review": "Output criteria and human approval",
+      "bullets": [
+        "Design and refine prompts for defined use cases",
+        "Support scoped LLM workflows using approved model environments",
+        "Document reusable prompt templates and test results",
+        "Support approved workflow integration and exception routing"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    }
+  ],
+  "support": [
+    "Need support for your specific ites workflow?",
+    "Share example work items, client acceptance criteria, permitted systems, estimated volumes and the SLA measurement method.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "More predictable delivery capacity",
+      [
+        [
+          "Less recruitment overhead",
+          ""
+        ],
+        [
+          "More flexible delivery capacity",
+          ""
+        ],
+        [
+          "More focus on client commitments",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Consistent quality across accounts",
+      [
+        [
+          "Fewer avoidable rejected records",
+          ""
+        ],
+        [
+          "Less rework",
+          ""
+        ],
+        [
+          "More transparent client reporting",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Improved operational visibility",
+      [
+        [
+          "Clearer queue ownership",
+          ""
+        ],
+        [
+          "Better SLA measurement",
+          ""
+        ],
+        [
+          "More time for technical priorities",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Scoped managed processing",
+      "We agree queue ownership, volume assumptions and expected outputs, then coordinate resources and reviews within those boundaries."
+    ],
+    [
+      "Account-level workflow configuration",
+      "We document each client's acceptance rules, maintain separate mappings and review exceptions before release."
+    ],
+    [
+      "Structured work and issue reporting",
+      "We maintain processing statuses and exception categories, review representative results and share agreed quality and volume reports."
+    ]
+  ],
+  "industries": [
+    [
+      "BPO & shared-service providers",
+      "Extend capacity for recurring transaction processing, data maintenance and account-specific quality review under defined client instructions.",
+      "",
+      "team"
+    ],
+    [
+      "Software & SaaS companies",
+      "Support data migration preparation, customer records, content updates and structured information entering digital products.",
+      "",
+      "prompt"
+    ],
+    [
+      "IT services & systems integrators",
+      "Prepare mapped datasets, document registers and validation outputs for implementation and integration projects.",
+      "",
+      "handover"
+    ],
+    [
+      "KPO & research organizations",
+      "Maintain research registers, structured findings and evidence references for knowledge-intensive client deliverables.",
+      "",
+      "research"
+    ],
+    [
+      "AI & machine learning teams",
+      "Support approved data preparation, labeling and prompt evaluation workflows with documented acceptance criteria.",
+      "",
+      "spark"
+    ],
+    [
+      "Digital platform operators",
+      "Maintain structured listings, user-approved records and operational quality queues for platform services.",
+      "",
+      "entry"
+    ],
+    [
+      "Business information providers",
+      "Collect and validate company or market information, preserve source dates and maintain recurring data quality checks.",
+      "",
+      "science"
+    ],
+    [
+      "Managed service & outsourcing partners",
+      "Provide scoped processing resources and quality reporting for repeatable client workflows without replacing the partner's customer ownership.",
+      "",
+      "brief"
+    ]
+  ],
+  "process": [
+    [
+      "Define client and workflow boundaries",
+      "Agree the account, task types, target output, access permissions and delivery expectations."
+    ],
+    [
+      "Configure field and quality rules",
+      "Map required fields, source precedence, acceptance conditions and account-specific exceptions."
+    ],
+    [
+      "Calibrate a sample queue",
+      "Process varied examples and compare results with the agreed client standard."
+    ],
+    [
+      "Run managed processing",
+      "Deliver agreed data and document work, recording pending inputs and issues for escalation."
+    ],
+    [
+      "Report and refine performance",
+      "Review measured volumes, errors, turnaround and rule changes with designated stakeholders."
+    ]
+  ],
+  "quality": [
+    [
+      "Confirm the account specification",
+      "Apply the correct client schema, field definitions and delivery rules to every work queue. Record the approved version before processing."
+    ],
+    [
+      "Validate and document findings",
+      "Review required values, source evidence and sample quality. Distinguish processing errors from incomplete inputs or unclear requirements."
+    ],
+    [
+      "Manage exceptions and change requests",
+      "Escalate unsupported records, access issues and ambiguous outputs. Changes to instructions or automation require approval and testing."
+    ]
+  ],
+  "security": [
+    [
+      "Separate client access",
+      "Agree named users, account separation and least-privilege access to systems, files and client information."
+    ],
+    [
+      "Control information handling",
+      "Define approved transfer, storage, retention and deletion. Review any restrictions on subcontractors or external AI tools before use."
+    ],
+    [
+      "Production and client ownership",
+      "Your team approves client commitments, system changes, final releases and decisions outside the documented workflow."
+    ]
+  ],
+  "pricingIntro": "Choose a defined project, recurring processing arrangement or dedicated managed team. Pricing depends on transaction volume, account complexity, target schema, review depth, required tools, coverage hours and delivery commitments. The commercial scope and review responsibilities are agreed before production.",
+  "prices": [
+    [
+      "Defined project",
+      "Custom quote",
+      "Per agreed scope",
+      "Address a backlog or defined ites project with agreed deliverables and acceptance criteria.",
+      [
+        "Defined scope and workload",
+        "Agreed deliverable format",
+        "Review and exception handling"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain recurring work queues for IT-enabled services, with defined priorities, reporting and review procedures.",
+      [
+        "Recurring volume and cadence",
+        "Defined processing cutoffs",
+        "Quality and progress reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Dedicated managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Add managed specialist capacity for ongoing ites requirements across agreed workflows.",
+      [
+        "Matched resources",
+        "Defined access and responsibilities",
+        "Agreed quality and escalation rules"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Scoped sample / pilot",
+      "Terms agreed",
+      "Representative sample",
+      "Evaluate a representative ites workload, including difficult examples, before expanding the engagement.",
+      [
+        "Sample acceptance criteria",
+        "Effort and feasibility review",
+        "Agreed scope and commercial terms"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Your quotation is based on transaction volume, account complexity, target schema, review depth, required tools, coverage hours and delivery commitments. Share example work items, client acceptance criteria, permitted systems, estimated volumes and the SLA measurement method. We confirm the review effort and deliverables before proposing commercial terms.",
+  "comparisonIntro": "The best approach to IT-enabled services depends on the workload, internal expertise and decision boundaries. Compare the ongoing ownership of tools, processing, quality and review rather than price alone.",
+  "comparison": [
+    [
+      "Computyne managed delivery",
+      "Computyne coordinates the agreed processing queue, assigned resources, quality review and reporting. Your authorized team approves scope, rules and sensitive decisions.",
+      "Recurring work or defined projects requiring capacity and documented review."
+    ],
+    [
+      "In-house operations",
+      "Your organization recruits, trains, allocates work and supervises all processing and quality controls.",
+      "Permanent functions requiring close internal coordination or direct decision authority."
+    ],
+    [
+      "Independent contractors",
+      "Your team normally defines assignments and agrees review, access and coverage terms with each contractor.",
+      "Discrete assignments where internal management capacity is available."
+    ],
+    [
+      "Software-only automation",
+      "Your team owns configuration, input quality, output validation and exception handling unless separately contracted.",
+      "Stable repeatable workflows with established internal support and review."
+    ]
+  ],
+  "caseIntro": "These teams needed accurate business listings and customer records they could reconcile across systems.",
+  "cases": [
+    [
+      "RELATED PROJECT · CONSULTING",
+      "Business listing data extraction for a consulting firm",
+      "Prepared and reviewed business listing records to support the client’s research workflow.",
+      [
+        [
+          "100%",
+          "Reported verified accuracy"
+        ],
+        [
+          "50%",
+          "Less manual research time"
+        ]
+      ],
+      "/case-studies/business-listing-data-extraction-services-for-consulting-firm",
+      "research"
+    ],
+    [
+      "RELATED PROJECT · TELECOMMUNICATIONS",
+      "Telecom data cleansing and record reconciliation",
+      "A telecommunications enterprise consolidated fragmented information through an AI-assisted cleansing framework.",
+      [
+        [
+          "7.5M+",
+          "Customer and account records validated"
+        ],
+        [
+          "850k+",
+          "Duplicate or obsolete entries removed"
+        ]
+      ],
+      "/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise",
+      "review"
+    ]
+  ],
+  "related": [
+    [
+      "Data Management Services",
+      "Maintain consistent records, documented transformations and scheduled data-quality review across applications.",
+      "/data-management-services",
+      "management"
+    ],
+    [
+      "Data Annotation Services",
+      "Prepare structured training data using agreed labels, review criteria and documented exceptions.",
+      "/data-annotation-services",
+      "annotation"
+    ],
+    [
+      "AI Agents & Workflow Automation",
+      "Scope controlled workflow integrations, evaluate automation outputs and maintain approval boundaries.",
+      "/ai-agents-workflow-automation",
+      "agentflow"
+    ],
+    [
+      "Data Cleansing Services",
+      "Reconcile inconsistent or duplicate data before migration, delivery or ongoing use.",
+      "/data-cleansing-services",
+      "cleanse"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are BPO services for ITES companies?",
+      "ITES BPO services cover managed back-office and information-processing work for IT-enabled service organizations. Examples include data processing, digitization, validation, reporting and approved AI workflow support. The scope is configured around the provider's client requirements, with agreed acceptance criteria and delivery responsibilities."
+    ],
+    [
+      "Service scope",
+      "How are ITES outsourcing and software development different?",
+      "ITES outsourcing focuses on executing defined, repeatable operational workflows behind technology-enabled services. Software development focuses on building or changing applications. Some engagements combine both, but processing teams should not modify production code or system permissions unless those tasks are separately scoped and authorized."
+    ],
+    [
+      "Methods & systems",
+      "Can you follow different processing rules for each of our clients?",
+      "Yes, we can define separate schemas, instruction sets and quality checks for each account. Client-specific rules are documented and reviewed using sample work. Changes require a named approval owner so a rule from one account is not accidentally applied to another."
+    ],
+    [
+      "Methods & systems",
+      "Can you work inside our applications or use file-based delivery?",
+      "Depending on access and resource suitability, the team can work within approved business applications or receive and deliver structured files. We confirm the required permissions, supported formats, input and output interfaces and any integration work during scoping."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure ITES delivery quality?",
+      "We define measurable acceptance criteria with your team, including which fields or records are reviewed, how errors are counted and how incomplete inputs are treated. Reports can separate processed volume, accepted records, pending issues and corrections. Targets are agreed for the actual workload."
+    ],
+    [
+      "Quality & controls",
+      "How do you protect information belonging to our clients?",
+      "Agree account separation, approved user access, secure file channels, retention and deletion rules before production. Any additional client contractual restrictions, including restrictions on third-party tools or data location, must be confirmed before sharing information."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can the team scale when we onboard new customers?",
+      "We can assess increased volumes and the requirements of a new account, then propose resources and a calibration plan. Scaling depends on workflow complexity, training and access. We agree revised capacity and quality expectations before changing production commitments."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can Computyne assist with AI workflow projects?",
+      "Yes, selected prompt design, evaluation, data preparation and workflow integration tasks can be scoped. We agree representative tests, permitted data, model access and human review responsibilities. AI outputs that require factual validation or business approval are not automatically accepted."
+    ],
+    [
+      "Pricing & engagement",
+      "How is ITES BPO pricing calculated?",
+      "Pricing depends on work volumes, complexity, account variation, quality review requirements, systems and coverage hours. A scoped project or managed team may be appropriate. Provide representative tasks and your acceptance criteria so we can prepare a quotation based on actual effort."
+    ],
+    [
+      "Pricing & engagement",
+      "How can we evaluate the service before committing?",
+      "Start with a representative client queue or document batch. Compare outputs against approved rules and assess review effort, exceptions and turnaround. Agree sample terms and security requirements before sharing production data, then use the findings to decide whether to scale."
+    ]
+  ],
+  "seo": {
+    "title": "ITES, Data Processing & KPO Services | Computyne",
+    "description": "Outsource data processing, research and back-office support for IT-enabled services. Set review rules for automated records and escalate unclear cases.",
+    "canonical": "https://www.computyne.com/ites",
+    "alt": "Computyne ITES managed outsourcing services"
+  },
+  "benefitChallenges": [
+    "Client launches and temporary workload peaks can strain delivery teams without justifying permanent expansion.",
+    "Different client definitions and templates cause avoidable defects when work is processed without clear instructions.",
+    "Managers spend time reconciling spreadsheets and tracking work that is waiting for clarification."
+  ]
+}

@@ -1,0 +1,10 @@
+V2 route-level QA
+Transpiled 8 source modules, no syntax diagnostics. Rendered HTML: 120766 bytes.
+Static checks PASS: final CTA absent; standard full-width FAQ heading; shared quote form retained; one H1; 3 overview paragraphs; six solution panels; four pricing cards; four comparison cards; two case studies; 11 FAQ answers matching JSON-LD; unique IDs; deduplicated related links; all enquiry CTAs use Contact Us; no raster artwork in hero/overview.
+1440 {'width': 1440, 'scroll': 1440, 'hero': 800.671875, 'pricing': '291px 291px 291px 291px', 'offscreen': []}
+1024 {'width': 1024, 'scroll': 1024, 'hero': 779.671875, 'pricing': '427.188px 427.203px', 'offscreen': []}
+768 {'width': 768, 'scroll': 768, 'hero': 1221.046875, 'pricing': '335.594px 335.594px', 'offscreen': []}
+390 {'width': 390, 'scroll': 390, 'hero': 1360.9375, 'pricing': '358px', 'offscreen': []}
+320 {'width': 320, 'scroll': 320, 'hero': 1545.265625, 'pricing': '288px', 'offscreen': []}
+
+Metadata and schema content unchanged from V1. Final CTA removed, shared form preserved. Full Next.js application not supplied; production build, hydration, live form submission and Core Web Vitals require integration tests. Static previews use placeholders for the shared header/footer/form.

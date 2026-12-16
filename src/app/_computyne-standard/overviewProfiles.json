@@ -1,0 +1,1063 @@
+{
+  "ai-agents-workflow-automation": {
+    "source": "Business request",
+    "sourceFields": [
+      "Task",
+      "Approved data",
+      "Trigger"
+    ],
+    "action": "Agent + workflow",
+    "checks": [
+      "Rules",
+      "Tool access",
+      "Human approval"
+    ],
+    "output": "Controlled action",
+    "outputFields": [
+      "Result",
+      "Audit trail",
+      "Exception"
+    ]
+  },
+  "appraisal-data-entry-services": {
+    "source": "Appraisal report",
+    "sourceFields": [
+      "Property ID",
+      "Area",
+      "Valuation date"
+    ],
+    "action": "Capture & check",
+    "checks": [
+      "Units",
+      "Report reference",
+      "Missing fields"
+    ],
+    "output": "Valuation record",
+    "outputFields": [
+      "Mapped fields",
+      "Source reference",
+      "Review status"
+    ]
+  },
+  "bill-of-lading-data-entry-services": {
+    "source": "Bill of lading",
+    "sourceFields": [
+      "BOL number",
+      "Consignee",
+      "Package count"
+    ],
+    "action": "Match shipment",
+    "checks": [
+      "Carrier reference",
+      "Quantity",
+      "Document checks"
+    ],
+    "output": "Shipment record",
+    "outputFields": [
+      "Load ID",
+      "Verified fields",
+      "Exceptions"
+    ]
+  },
+  "competitor-analysis-services": {
+    "source": "Observed offers",
+    "sourceFields": [
+      "Product SKU",
+      "Price",
+      "Availability"
+    ],
+    "action": "Compare like-for-like",
+    "checks": [
+      "Product match",
+      "Observation date",
+      "Unit price"
+    ],
+    "output": "Market comparison",
+    "outputFields": [
+      "Comparable offer",
+      "Source URL",
+      "Price difference"
+    ]
+  },
+  "data-annotation-services": {
+    "source": "Raw training sample",
+    "sourceFields": [
+      "Image",
+      "Text",
+      "Video"
+    ],
+    "action": "Apply label rules",
+    "checks": [
+      "Class",
+      "Boundary",
+      "Ambiguity"
+    ],
+    "output": "Labelled dataset",
+    "outputFields": [
+      "Annotation",
+      "Sample ID",
+      "Review status"
+    ]
+  },
+  "data-appending-services": {
+    "source": "Incomplete CRM record",
+    "sourceFields": [
+      "Company ID",
+      "Missing contact",
+      "Existing fields"
+    ],
+    "action": "Match & append",
+    "checks": [
+      "Identity",
+      "Source",
+      "Conflict"
+    ],
+    "output": "Completed record",
+    "outputFields": [
+      "Appended field",
+      "Evidence",
+      "Unmatched flag"
+    ]
+  },
+  "data-cleansing-services": {
+    "source": "Inconsistent records",
+    "sourceFields": [
+      "Duplicate row",
+      "Format issue",
+      "Missing value"
+    ],
+    "action": "Clean & reconcile",
+    "checks": [
+      "Duplicates",
+      "Approved corrections",
+      "Source checks"
+    ],
+    "output": "Clean dataset",
+    "outputFields": [
+      "Unique ID",
+      "Standard value",
+      "Exceptions"
+    ]
+  },
+  "data-collection-services": {
+    "source": "Approved sources",
+    "sourceFields": [
+      "Web pages",
+      "Directories",
+      "Source files"
+    ],
+    "action": "Collect & validate",
+    "checks": [
+      "Access",
+      "Required fields",
+      "Freshness"
+    ],
+    "output": "Structured dataset",
+    "outputFields": [
+      "Source URL",
+      "Collected fields",
+      "Review status"
+    ]
+  },
+  "data-enrichment-services": {
+    "source": "Existing customer record",
+    "sourceFields": [
+      "Company ID",
+      "Name",
+      "Known attributes"
+    ],
+    "action": "Research & match",
+    "checks": [
+      "Entity match",
+      "Evidence",
+      "Conflict"
+    ],
+    "output": "Enriched record",
+    "outputFields": [
+      "New attributes",
+      "Source date",
+      "Review status"
+    ]
+  },
+  "data-entry-services": {
+    "source": "Business documents",
+    "sourceFields": [
+      "Reference",
+      "Date",
+      "Line details"
+    ],
+    "action": "Capture & review",
+    "checks": [
+      "Field mapping",
+      "Completeness",
+      "Source check"
+    ],
+    "output": "System-ready record",
+    "outputFields": [
+      "Record ID",
+      "Validated fields",
+      "Exception log"
+    ]
+  },
+  "data-extraction-services": {
+    "source": "Varied source files",
+    "sourceFields": [
+      "PDF",
+      "Web page",
+      "Database"
+    ],
+    "action": "Extract & map",
+    "checks": [
+      "Field dictionary",
+      "Source link",
+      "Validation"
+    ],
+    "output": "Structured output",
+    "outputFields": [
+      "Record ID",
+      "CSV or JSON",
+      "Exceptions"
+    ]
+  },
+  "data-hygiene-services": {
+    "source": "Changing records",
+    "sourceFields": [
+      "Old contact",
+      "Duplicate",
+      "Stale field"
+    ],
+    "action": "Scheduled review",
+    "checks": [
+      "Freshness",
+      "Identity",
+      "Conflict"
+    ],
+    "output": "Maintained dataset",
+    "outputFields": [
+      "Updated fields",
+      "Review date",
+      "Exception flag"
+    ]
+  },
+  "data-labeling-services": {
+    "source": "Unlabelled examples",
+    "sourceFields": [
+      "Image",
+      "Text",
+      "Tabular sample"
+    ],
+    "action": "Assign labels",
+    "checks": [
+      "Taxonomy",
+      "Agreement",
+      "Ambiguity"
+    ],
+    "output": "Training dataset",
+    "outputFields": [
+      "Label",
+      "Sample ID",
+      "Review status"
+    ]
+  },
+  "data-management-services": {
+    "source": "Multi-source records",
+    "sourceFields": [
+      "CRM",
+      "Operational files",
+      "Reference data"
+    ],
+    "action": "Govern data",
+    "checks": [
+      "Standards",
+      "Ownership",
+      "Quality checks"
+    ],
+    "output": "Reliable business data",
+    "outputFields": [
+      "Consistent fields",
+      "Source trace",
+      "Review log"
+    ]
+  },
+  "data-mining-services": {
+    "source": "Large datasets",
+    "sourceFields": [
+      "Transactions",
+      "Property records",
+      "Company data"
+    ],
+    "action": "Find useful patterns",
+    "checks": [
+      "Relevant fields",
+      "Duplicates",
+      "Evidence"
+    ],
+    "output": "Research insight",
+    "outputFields": [
+      "Structured result",
+      "Source trail",
+      "Findings"
+    ]
+  },
+  "data-solutions-services": {
+    "source": "Operational documents",
+    "sourceFields": [
+      "Product data",
+      "Shipment record",
+      "Property file"
+    ],
+    "action": "Capture & validate",
+    "checks": [
+      "Required fields",
+      "Source evidence",
+      "Exceptions"
+    ],
+    "output": "Structured records",
+    "outputFields": [
+      "Mapped fields",
+      "Import format",
+      "Review status"
+    ]
+  },
+  "data-standarization-services": {
+    "source": "Inconsistent field values",
+    "sourceFields": [
+      "Date format",
+      "Units",
+      "Category"
+    ],
+    "action": "Map to standard",
+    "checks": [
+      "Field dictionary",
+      "Unit rules",
+      "Invalid values"
+    ],
+    "output": "Standardised dataset",
+    "outputFields": [
+      "Normalised date",
+      "Consistent units",
+      "Source trace"
+    ]
+  },
+  "data-validation-services": {
+    "source": "Submitted record",
+    "sourceFields": [
+      "Identifier",
+      "Address",
+      "Required field"
+    ],
+    "action": "Validate rules",
+    "checks": [
+      "Reference match",
+      "Completeness",
+      "Conflict"
+    ],
+    "output": "Reviewed record",
+    "outputFields": [
+      "Accepted fields",
+      "Reason code",
+      "Exception queue"
+    ]
+  },
+  "document-digitization-services": {
+    "source": "Paper archive",
+    "sourceFields": [
+      "Scanned page",
+      "File reference",
+      "Document type"
+    ],
+    "action": "Scan & index",
+    "checks": [
+      "Readability",
+      "OCR review",
+      "Metadata"
+    ],
+    "output": "Digital archive",
+    "outputFields": [
+      "Searchable file",
+      "Index fields",
+      "Source link"
+    ]
+  },
+  "document-processing-services": {
+    "source": "Incoming documents",
+    "sourceFields": [
+      "Invoice",
+      "Form",
+      "Supporting evidence"
+    ],
+    "action": "Classify & extract",
+    "checks": [
+      "Document type",
+      "Fields",
+      "Exceptions"
+    ],
+    "output": "Usable document data",
+    "outputFields": [
+      "Structured record",
+      "Source link",
+      "Review status"
+    ]
+  },
+  "ecommerce-catalog-management-services": {
+    "source": "Product catalogue",
+    "sourceFields": [
+      "SKU",
+      "Attributes",
+      "Images"
+    ],
+    "action": "Manage catalogue",
+    "checks": [
+      "Taxonomy",
+      "Variant match",
+      "Content checks"
+    ],
+    "output": "Consistent catalogue",
+    "outputFields": [
+      "Product record",
+      "Channel fields",
+      "Change log"
+    ]
+  },
+  "ecommerce-product-data-entry-services": {
+    "source": "Supplier product sheet",
+    "sourceFields": [
+      "SKU",
+      "Description",
+      "Variant"
+    ],
+    "action": "Map product fields",
+    "checks": [
+      "Categories",
+      "Units",
+      "Image link"
+    ],
+    "output": "Listing-ready data",
+    "outputFields": [
+      "Product title",
+      "Attributes",
+      "Variant record"
+    ]
+  },
+  "ecommerce": {
+    "source": "Product and order records",
+    "sourceFields": [
+      "SKU",
+      "Order ID",
+      "Stock"
+    ],
+    "action": "Support operations",
+    "checks": [
+      "Catalogue check",
+      "Order status",
+      "Exceptions"
+    ],
+    "output": "Commerce records",
+    "outputFields": [
+      "Updated listing",
+      "Order data",
+      "Reporting"
+    ]
+  },
+  "energy-and-utilities": {
+    "source": "Utility operations data",
+    "sourceFields": [
+      "Meter record",
+      "Service request",
+      "Invoice"
+    ],
+    "action": "Capture & reconcile",
+    "checks": [
+      "Reference match",
+      "Readings",
+      "Missing data"
+    ],
+    "output": "Reviewed utility data",
+    "outputFields": [
+      "Service record",
+      "Verified fields",
+      "Exceptions"
+    ]
+  },
+  "finance-and-accounting": {
+    "source": "Financial documents",
+    "sourceFields": [
+      "Invoice",
+      "PO",
+      "Receipt"
+    ],
+    "action": "Prepare & reconcile",
+    "checks": [
+      "Vendor match",
+      "Amount",
+      "Approval rule"
+    ],
+    "output": "Finance-ready record",
+    "outputFields": [
+      "Invoice ID",
+      "Reconciliation",
+      "Exception status"
+    ]
+  },
+  "forms-processing-services": {
+    "source": "Submitted form",
+    "sourceFields": [
+      "Applicant ID",
+      "Selections",
+      "Signature field"
+    ],
+    "action": "Capture & validate",
+    "checks": [
+      "Required fields",
+      "Legibility",
+      "Missing values"
+    ],
+    "output": "Structured form data",
+    "outputFields": [
+      "Field values",
+      "Source reference",
+      "Exception queue"
+    ]
+  },
+  "freight-audit-services": {
+    "source": "Carrier invoice",
+    "sourceFields": [
+      "Fuel billed £180",
+      "Base £1",
+      "000",
+      "Rate rule 15%"
+    ],
+    "action": "Audit carrier charges",
+    "checks": [
+      "Expected fuel £150",
+      "Variance £30",
+      "Review evidence"
+    ],
+    "output": "Reviewed freight bill",
+    "outputFields": [
+      "Matched charges",
+      "Flag discrepancy",
+      "Approval owner"
+    ]
+  },
+  "healthcare": {
+    "source": "Healthcare records",
+    "sourceFields": [
+      "Provider ID",
+      "Intake form",
+      "Service record"
+    ],
+    "action": "Prepare & verify",
+    "checks": [
+      "Required fields",
+      "Approved access",
+      "Source match"
+    ],
+    "output": "Reviewed records",
+    "outputFields": [
+      "Structured fields",
+      "Exception log",
+      "Authorised handover"
+    ]
+  },
+  "hire-data-entry-specialists": {
+    "source": "Assigned source queue",
+    "sourceFields": [
+      "Documents",
+      "Spreadsheet",
+      "Field instructions"
+    ],
+    "action": "Dedicated specialist",
+    "checks": [
+      "Capture",
+      "Validate",
+      "Review"
+    ],
+    "output": "Accepted data batch",
+    "outputFields": [
+      "Mapped fields",
+      "Source IDs",
+      "Status"
+    ]
+  },
+  "hire-data-science-specialist": {
+    "source": "Governed dataset",
+    "sourceFields": [
+      "Features",
+      "Target",
+      "Data dictionary"
+    ],
+    "action": "Analyse & evaluate",
+    "checks": [
+      "Data quality",
+      "Model evaluation",
+      "Review"
+    ],
+    "output": "Analytical output",
+    "outputFields": [
+      "Findings",
+      "Model evidence",
+      "Reproducible handover"
+    ]
+  },
+  "hire-graphic-designers": {
+    "source": "Creative brief",
+    "sourceFields": [
+      "Brand guide",
+      "Source artwork",
+      "Dimensions"
+    ],
+    "action": "Design & refine",
+    "checks": [
+      "Layout",
+      "Image treatment",
+      "Preflight"
+    ],
+    "output": "Approved creative asset",
+    "outputFields": [
+      "Editable file",
+      "Export format",
+      "Review status"
+    ]
+  },
+  "hire-prompt-engineers": {
+    "source": "AI task brief",
+    "sourceFields": [
+      "Instructions",
+      "Input context",
+      "Expected output"
+    ],
+    "action": "Test & refine prompt",
+    "checks": [
+      "Test cases",
+      "Response criteria",
+      "Versioning"
+    ],
+    "output": "Reviewed prompt",
+    "outputFields": [
+      "Version",
+      "Evaluation",
+      "Known limits"
+    ]
+  },
+  "hire-resources": {
+    "source": "Business work queue",
+    "sourceFields": [
+      "Research",
+      "Data entry",
+      "Creative tasks"
+    ],
+    "action": "Match specialists",
+    "checks": [
+      "Scope",
+      "Quality review",
+      "Reporting"
+    ],
+    "output": "Managed delivery",
+    "outputFields": [
+      "Accepted tasks",
+      "Status",
+      "Review feedback"
+    ]
+  },
+  "hire-virtual-assistants": {
+    "source": "Business task queue",
+    "sourceFields": [
+      "Calendar",
+      "Inbox",
+      "Assigned records"
+    ],
+    "action": "Coordinate support",
+    "checks": [
+      "Priority",
+      "Approved access",
+      "Task review"
+    ],
+    "output": "Completed tasks",
+    "outputFields": [
+      "Status",
+      "Follow-up",
+      "Handover"
+    ]
+  },
+  "hire-web-researchers": {
+    "source": "Research brief",
+    "sourceFields": [
+      "Target segment",
+      "Required fields",
+      "Approved sources"
+    ],
+    "action": "Research & verify",
+    "checks": [
+      "Cross-check",
+      "Source date",
+      "Missing fields"
+    ],
+    "output": "Verified research dataset",
+    "outputFields": [
+      "Source URLs",
+      "Structured records",
+      "Review status"
+    ]
+  },
+  "image-annotation-services": {
+    "source": "Source image",
+    "sourceFields": [
+      "Object",
+      "Scene",
+      "Sample ID"
+    ],
+    "action": "Label image",
+    "checks": [
+      "Box or mask",
+      "Class",
+      "Review"
+    ],
+    "output": "Annotated image",
+    "outputFields": [
+      "Object labels",
+      "Coordinates",
+      "Quality status"
+    ]
+  },
+  "image-data-entry-services": {
+    "source": "Image-based document",
+    "sourceFields": [
+      "Reference",
+      "Visible fields",
+      "Scan quality"
+    ],
+    "action": "Read & capture",
+    "checks": [
+      "OCR review",
+      "Field mapping",
+      "Unreadable values"
+    ],
+    "output": "Structured image data",
+    "outputFields": [
+      "Captured fields",
+      "Source link",
+      "Review status"
+    ]
+  },
+  "invoice-processing-services": {
+    "source": "Invoice + PO + receipt",
+    "sourceFields": [
+      "Ordered 100",
+      "Received 90",
+      "Billed 100"
+    ],
+    "action": "Three-way match",
+    "checks": [
+      "Quantity difference 10",
+      "Retain original values",
+      "Route for review"
+    ],
+    "output": "Reviewed invoice",
+    "outputFields": [
+      "Matched fields",
+      "Hold exception",
+      "Approval owner"
+    ]
+  },
+  "ites": {
+    "source": "Client work queues",
+    "sourceFields": [
+      "Documents",
+      "Research",
+      "Data records"
+    ],
+    "action": "Managed operations",
+    "checks": [
+      "SOP",
+      "Quality checks",
+      "Escalation"
+    ],
+    "output": "Client-ready delivery",
+    "outputFields": [
+      "Accepted records",
+      "Queue status",
+      "Reporting"
+    ]
+  },
+  "list-building-services": {
+    "source": "Ideal customer profile",
+    "sourceFields": [
+      "Sector",
+      "Location",
+      "Role"
+    ],
+    "action": "Research & qualify",
+    "checks": [
+      "Company match",
+      "Contact evidence",
+      "Exclusions"
+    ],
+    "output": "Qualified prospect list",
+    "outputFields": [
+      "Company",
+      "Contact fields",
+      "Source reference"
+    ]
+  },
+  "logistics-and-transportation": {
+    "source": "Shipment and billing records",
+    "sourceFields": [
+      "BOL",
+      "Carrier invoice",
+      "POD"
+    ],
+    "action": "Process & reconcile",
+    "checks": [
+      "Shipment reference",
+      "Rate rule",
+      "Missing evidence"
+    ],
+    "output": "Reviewed logistics data",
+    "outputFields": [
+      "Shipment record",
+      "Charge record",
+      "Exception"
+    ]
+  },
+  "logistics-data-entry-services": {
+    "source": "Shipment document",
+    "sourceFields": [
+      "Load ID",
+      "Origin",
+      "Destination"
+    ],
+    "action": "Capture & check",
+    "checks": [
+      "Shipment ID",
+      "Route",
+      "Document match"
+    ],
+    "output": "Logistics record",
+    "outputFields": [
+      "TMS fields",
+      "Source link",
+      "Review status"
+    ]
+  },
+  "mortgage-data-entry-support": {
+    "source": "Mortgage file",
+    "sourceFields": [
+      "Application ID",
+      "Property",
+      "Document list"
+    ],
+    "action": "Capture & index",
+    "checks": [
+      "Required fields",
+      "Source evidence",
+      "Missing items"
+    ],
+    "output": "Review-ready loan record",
+    "outputFields": [
+      "Mapped fields",
+      "Document index",
+      "Exceptions"
+    ]
+  },
+  "multimodal-annotation-services": {
+    "source": "Connected samples",
+    "sourceFields": [
+      "Image",
+      "Text",
+      "Audio or video"
+    ],
+    "action": "Align modalities",
+    "checks": [
+      "Sample alignment",
+      "Label rules",
+      "Ambiguity"
+    ],
+    "output": "Multimodal dataset",
+    "outputFields": [
+      "Linked annotations",
+      "Sample IDs",
+      "Review status"
+    ]
+  },
+  "property-data-collection-services": {
+    "source": "Property sources",
+    "sourceFields": [
+      "Address",
+      "Listing",
+      "Property attributes"
+    ],
+    "action": "Research & validate",
+    "checks": [
+      "Property identity",
+      "Source date",
+      "Units"
+    ],
+    "output": "Property dataset",
+    "outputFields": [
+      "Property ID",
+      "Attributes",
+      "Source evidence"
+    ]
+  },
+  "real-estate-property-listing-services": {
+    "source": "Property listing brief",
+    "sourceFields": [
+      "Address",
+      "Features",
+      "Photos"
+    ],
+    "action": "Prepare listing",
+    "checks": [
+      "Required fields",
+      "Portal format",
+      "Source check"
+    ],
+    "output": "Publication-ready listing",
+    "outputFields": [
+      "Listing ID",
+      "Description",
+      "Review status"
+    ]
+  },
+  "real-estate": {
+    "source": "Property records",
+    "sourceFields": [
+      "Listings",
+      "Valuation",
+      "Market sources"
+    ],
+    "action": "Prepare property data",
+    "checks": [
+      "Identity",
+      "Attributes",
+      "Source checks"
+    ],
+    "output": "Portfolio records",
+    "outputFields": [
+      "Structured properties",
+      "Source links",
+      "Exceptions"
+    ]
+  },
+  "resume-formatting-services": {
+    "source": "Candidate source CV",
+    "sourceFields": [
+      "Career dates",
+      "Qualifications",
+      "Skills"
+    ],
+    "action": "Apply approved template",
+    "checks": [
+      "Preserve source facts",
+      "Brand layout",
+      "Flag unclear dates"
+    ],
+    "output": "Submission-ready CV",
+    "outputFields": [
+      "Consistent headings",
+      "Editable file",
+      "Recruiter approval"
+    ]
+  },
+  "staffing-and-recruitment": {
+    "source": "Recruitment records",
+    "sourceFields": [
+      "Candidate CV",
+      "ATS record",
+      "Timesheet"
+    ],
+    "action": "Coordinate back office",
+    "checks": [
+      "Data checks",
+      "Hours review",
+      "Approval rules"
+    ],
+    "output": "Recruitment outputs",
+    "outputFields": [
+      "Branded CV",
+      "ATS update",
+      "Payroll inputs"
+    ]
+  },
+  "text-annotation-services": {
+    "source": "Text sample",
+    "sourceFields": [
+      "Sentence",
+      "Entity",
+      "Intent"
+    ],
+    "action": "Label text",
+    "checks": [
+      "Span boundaries",
+      "Taxonomy",
+      "Ambiguity"
+    ],
+    "output": "NLP training record",
+    "outputFields": [
+      "Entity span",
+      "Class label",
+      "Review status"
+    ]
+  },
+  "video-annotation-services": {
+    "source": "Video sequence",
+    "sourceFields": [
+      "Frame ID",
+      "Object",
+      "Timestamp"
+    ],
+    "action": "Track & annotate",
+    "checks": [
+      "Object continuity",
+      "Class",
+      "Frame review"
+    ],
+    "output": "Labelled video data",
+    "outputFields": [
+      "Track ID",
+      "Frame labels",
+      "Review status"
+    ]
+  },
+  "web-research-services": {
+    "source": "Research question",
+    "sourceFields": [
+      "Target",
+      "Approved sources",
+      "Required fields"
+    ],
+    "action": "Find & cross-check",
+    "checks": [
+      "Evidence",
+      "Source date",
+      "Conflicts"
+    ],
+    "output": "Evidence register",
+    "outputFields": [
+      "Findings",
+      "Source URL",
+      "Review status"
+    ]
+  },
+  "web-scraping-services": {
+    "source": "Permitted web sources",
+    "sourceFields": [
+      "URL",
+      "Product fields",
+      "Update cadence"
+    ],
+    "action": "Extract & validate",
+    "checks": [
+      "Access rules",
+      "Field mapping",
+      "Change detection"
+    ],
+    "output": "Structured web data",
+    "outputFields": [
+      "Records",
+      "Source URLs",
+      "Exception log"
+    ]
+  }
+}

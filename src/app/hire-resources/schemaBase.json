@@ -1,0 +1,80 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-resources#service",
+      "name": "Dedicated Remote Specialists",
+      "serviceType": "Managed offshore staffing and dedicated remote specialist engagements",
+      "description": "Managed dedicated remote specialists from India for web research, data entry, virtual assistance, data science, prompt engineering and graphic design, with role-specific engagement models and agreed quality requirements.",
+      "url": "https://www.computyne.com/hire-resources",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.computyne.com/hire-resources#offer-catalog"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.computyne.com/hire-resources#offer-catalog",
+      "name": "Dedicated specialist roles",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hire Web Researchers",
+            "url": "https://www.computyne.com/hire-web-researchers"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hire Data Entry Specialists",
+            "url": "https://www.computyne.com/hire-data-entry-specialists"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hire Virtual Assistants",
+            "url": "https://www.computyne.com/hire-virtual-assistants"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hire Data Science Specialists",
+            "url": "https://www.computyne.com/hire-data-science-specialist"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hire Prompt Engineers",
+            "url": "https://www.computyne.com/hire-prompt-engineers"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Hire Graphic Designers",
+            "url": "https://www.computyne.com/hire-graphic-designers"
+          }
+        }
+      ]
+    }
+  ]
+}

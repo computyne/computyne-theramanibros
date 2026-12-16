@@ -1,0 +1,180 @@
+{
+  "slug": "web-research-services",
+  "label": "Research capabilities",
+  "breadcrumb": "Web Research Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Public reports",
+      "spreadsheets",
+      "benchmarking"
+    ],
+    [
+      "Company filings",
+      "industry reports",
+      "spreadsheets"
+    ],
+    [
+      "Business directories",
+      "validation",
+      "CRM"
+    ],
+    [
+      "CRM",
+      "business databases",
+      "professional directories"
+    ],
+    [
+      "Search",
+      "databases",
+      "Excel"
+    ],
+    [
+      "Scholarly indexes",
+      "public reports",
+      "spreadsheets"
+    ],
+    [
+      "Approved professional platforms",
+      "social reporting"
+    ],
+    [
+      "APIs",
+      "public datasets",
+      "Excel"
+    ],
+    [
+      "Validation rules",
+      "spreadsheet checks",
+      "CSV"
+    ]
+  ],
+  "outputs": [
+    "Research brief",
+    "Source plan",
+    "Draft research register",
+    "Reviewed findings",
+    "Research deliverable"
+  ],
+  "outputDetails": [
+    "Scope, evidence standard and deliverable format.",
+    "Permitted sources and search criteria.",
+    "Findings with references and observation dates.",
+    "Evidence register and exception notes.",
+    "Structured findings and optional refresh schedule."
+  ],
+  "processCta": [
+    "Review your web research requirements",
+    "Share research questions, target industries or organisations, required evidence and output format. We will help scope the deliverables.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Source-backed research with agreed review checks.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Source permissions, business rules and final acceptance."
+  ],
+  "qualityIntro": "Define acceptance, permitted access and responsibilities before processing. We flag uncertainty and review issues against agreed criteria rather than silently filling gaps.",
+  "faqTitle": "Web Research Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Scope & deliverables"
+    ],
+    [
+      "research",
+      "Sources & methods"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Access & permissions"
+    ],
+    [
+      "clock",
+      "Pricing & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "web_research_services_solution_view",
+    "web_research_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing web research",
+  "processTitle": "From research brief to evidence-backed findings",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Research intelligence desk",
+    "kind": "research",
+    "sources": [
+      [
+        "research",
+        "Market reports"
+      ],
+      [
+        "brief",
+        "Company records"
+      ],
+      [
+        "message",
+        "Public signals"
+      ]
+    ],
+    "stages": [
+      "Define questions",
+      "Check evidence",
+      "Organise findings"
+    ],
+    "output": "Source-backed research",
+    "metrics": [
+      "Source dates",
+      "Cross-checks",
+      "Evidence notes"
+    ],
+    "overview": "Competitor evidence register",
+    "columns": [
+      "Observation",
+      "Evidence",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Company segment",
+        "Official site",
+        "Matched"
+      ],
+      [
+        "Published offer",
+        "Product page",
+        "Matched"
+      ],
+      [
+        "Market share",
+        "Not disclosed",
+        "Review"
+      ]
+    ],
+    "note": "Unpublished figures stay unresolved until supported."
+  },
+  "whyIntro": "Outsourcing web research gives your team access to focused research capacity and evidence-led findings without adding a full internal research function. Computyne aligns research briefs, source checks and delivery formats to the business questions you need answered.",
+  "benefitIcons": [
+    "clock",
+    "research",
+    "science"
+  ]
+}

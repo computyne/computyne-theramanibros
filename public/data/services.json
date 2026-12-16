@@ -29,10 +29,10 @@
 	},
 	{
 		"id": 5,
-		"title": "Data Entry",
-		"img": "/images/service/Data Entry.webp",
-		"link": "/data-entry-services",
-		"desc": "Accurate, scalable data entry services that eliminate manual workload, reduce processing time, and let your teams focus on strategic growth and customer success."
+		"title": "Data Solutions",
+		"img": "/images/service/Data Solution.webp",
+		"link": "/data-solutions-services",
+		"desc": "Verify records against source documents, validate fields and resolve discrepancies with specialist reviewers."
 	},
 	{
 		"id": 6,

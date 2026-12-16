@@ -1,0 +1,177 @@
+{
+  "slug": "image-data-entry-services",
+  "label": "Image Data Entry Services capabilities",
+  "breadcrumb": "Image Data Entry Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "OCR",
+      "PDF",
+      "image preprocessing",
+      "Excel"
+    ],
+    [
+      "Validation rules",
+      "OCR confidence",
+      "CSV"
+    ],
+    [
+      "Document taxonomies",
+      "metadata",
+      "search indexes"
+    ],
+    [
+      "ERP",
+      "CRM",
+      "CMS",
+      "CSV",
+      "JSON",
+      "XML"
+    ]
+  ],
+  "outputs": [
+    "Image-processing specification",
+    "Capture and review SOP",
+    "Reviewed extraction sample",
+    "Structured image-derived dataset",
+    "Conversion and quality report"
+  ],
+  "outputDetails": [
+    "Source inventory, required fields, output schema and readability criteria.",
+    "Template mappings, processing methods, access controls and exception definitions.",
+    "Structured sample output, source references and quality findings.",
+    "Reviewed records, searchable text or metadata index with exception statuses.",
+    "Input and output totals, unresolved images, quality measures and recommendations for subsequent batches."
+  ],
+  "processCta": [
+    "Discuss your image data entry requirements",
+    "Share representative images, required fields, expected file format and examples of difficult or unreadable sources. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed image data entry execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for image data entry before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Image Data Entry Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "image_data_entry_services_solution_view",
+    "image_data_entry_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing image data entry",
+  "processTitle": "How we deliver image data entry",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "imagecapture",
+    "title": "Image-to-data capture workspace",
+    "sources": [
+      [
+        "document",
+        "Scanned forms"
+      ],
+      [
+        "entry",
+        "Photo assets"
+      ],
+      [
+        "brief",
+        "PDF tables"
+      ]
+    ],
+    "stages": [
+      "Read image",
+      "Map fields",
+      "Review text"
+    ],
+    "output": "Searchable structured records",
+    "metrics": [
+      "OCR + human review",
+      "Source references",
+      "Exception flags"
+    ],
+    "overview": "Image field review",
+    "columns": [
+      "Field",
+      "Captured value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Reference",
+        "DOC-201",
+        "Checked"
+      ],
+      [
+        "Total",
+        "125.00",
+        "Checked"
+      ],
+      [
+        "Signature text",
+        "Unreadable",
+        "Review"
+      ]
+    ],
+    "note": "No guessing when the source is illegible."
+  },
+  "whyIntro": "Outsourcing image data entry helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "An image can preserve information without making it searchable or importable. Converting it into operational data requires accurate reading, consistent field mapping and a clear method for handling uncertain content.",
+  "challengeImpact": [
+    "Incorrect records and repeated manual source review.",
+    "Misaligned rows, rejected imports and incomplete datasets.",
+    "Slow information retrieval, duplicate processing and poor audit visibility."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource image data entry",
+    "items": [
+      "You have scanned forms, photos or image-based PDFs that need searchable records.",
+      "OCR output requires manual validation or table reconstruction.",
+      "Image archives need metadata, categories or structured destination fields."
+    ],
+    "brief": "Share representative images, required fields, expected file format and examples of difficult or unreadable sources."
+  },
+  "challengeTitle": "Why image-based information is difficult to use at scale"
+}

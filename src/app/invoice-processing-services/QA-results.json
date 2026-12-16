@@ -1,0 +1,352 @@
+{
+  "page": "Computyne — Invoice Processing Services",
+  "reviewedOn": "2026-12-09",
+  "status": "PASS",
+  "build": {
+    "framework": "Next.js",
+    "version": "16.5.1",
+    "command": "next build --webpack",
+    "status": "passed after final focus CSS adjustment",
+    "rendering": "Static prerender completed"
+  },
+  "contentPreservation": {
+    "sourceFile": "flagshipContent.json",
+    "byteIdentical": true,
+    "sourceSha256": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314",
+    "originalPrimaryStrings": 530,
+    "preservedPrimaryStrings": 530,
+    "matchedSourceValues": 705,
+    "missingPrimaryStrings": [],
+    "missingOriginalHeadings": [],
+    "missingOriginalDestinations": [],
+    "sharedQuoteConfigurationUnchanged": true,
+    "counts": {
+      "h1": 1,
+      "localSections": 20,
+      "trustHighlights": 5,
+      "overviewChallenges": 4,
+      "solutionAreas": 11,
+      "solutionBullets": 57,
+      "solutionFlowSteps": 44,
+      "priorityApplications": 3,
+      "benefitGroups": 3,
+      "benefits": 12,
+      "industries": 12,
+      "linkedIndustries": 8,
+      "unlinkedIndustries": 4,
+      "deliverableCards": 8,
+      "processSteps": 5,
+      "qualityControls": 6,
+      "performanceMeasures": 8,
+      "securityControls": 6,
+      "whyComputyneReasons": 6,
+      "technologySystemCategories": 5,
+      "deliveryCompatibilityCategories": 3,
+      "engagementModels": 4,
+      "commercialCards": 6,
+      "caseStudies": 2,
+      "relatedServices": 5,
+      "faqQuestions": 19,
+      "faqGroups": 4,
+      "sharedFormIntegrations": 1
+    }
+  },
+  "headerFooter": {
+    "importsAndPropsUnchanged": true,
+    "originalHeaderStyleRulesPreserved": 9,
+    "headerStyleComparison": "PostCSS AST comparison after identical Prettier formatting normalisation",
+    "sharedSourceFilesIncludedOrModified": false
+  },
+  "metadata": {
+    "titlePreserved": true,
+    "descriptionPreserved": true,
+    "openGraphTitlePreserved": true,
+    "openGraphDescriptionPreserved": true,
+    "canonicalPreserved": true,
+    "socialImage": {
+      "url": "https://www.computyne.com/service-images/invoice-processing-services-social.png",
+      "width": 1200,
+      "height": 630,
+      "type": "image/png",
+      "alt": "Invoice documents, purchase orders and receipts connected to reviewed finance-ready data records."
+    },
+    "titleLength": 56,
+    "descriptionLength": 151
+  },
+  "structuredData": {
+    "jsonLdScriptCount": 1,
+    "topLevelSchemaTypes": [
+      "Organization",
+      "Service",
+      "OfferCatalog",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "faqPairs": 19,
+    "faqSchemaParity": true,
+    "capabilityOffers": 11,
+    "capabilitySchemaParity": true,
+    "uniqueEntityDefinitions": 28,
+    "duplicateEntityDefinitions": {},
+    "graphReferences": 43,
+    "unresolvedGraphReferences": []
+  },
+  "semanticChecks": {
+    "h1Count": 1,
+    "duplicateIds": {},
+    "brokenAriaIdReferences": [],
+    "missingCssClasses": []
+  },
+  "browserChecks": {
+    "viewports": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "checks": [
+      {
+        "name": "flagshipContent.json remains byte-identical",
+        "passed": true,
+        "detail": {
+          "sha256": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314"
+        }
+      },
+      {
+        "name": "Actual production HTML/chunks load and hydrate",
+        "passed": true
+      },
+      {
+        "name": "One main landmark and the original H1",
+        "passed": true
+      },
+      {
+        "name": "Title, description, canonical and social-image metadata",
+        "passed": true,
+        "detail": {
+          "title": "Invoice Processing Services & AP Outsourcing | Computyne",
+          "description": "Outsource invoice processing, data entry, PO matching and receipt validation. Get human-reviewed, ERP-ready records for AP teams and finance platforms."
+        }
+      },
+      {
+        "name": "All 19 FAQ structured answers exactly match visible source copy",
+        "passed": true
+      },
+      {
+        "name": "All 11 solutions, 57 service bullets and 19 FAQs included in DOM",
+        "passed": true
+      },
+      {
+        "name": "Every hero, solution, bullet, workflow label and FAQ text value preserved",
+        "passed": true,
+        "detail": {
+          "values": 164
+        }
+      },
+      {
+        "name": "Automated route accessibility audit completed",
+        "passed": true,
+        "detail": {
+          "violations": 0
+        }
+      },
+      {
+        "name": "All service/FAQ tabs, disclosures, keyboard and no overflow at 1440px",
+        "passed": true
+      },
+      {
+        "name": "All service/FAQ tabs, disclosures, keyboard and no overflow at 768px",
+        "passed": true
+      },
+      {
+        "name": "All service/FAQ tabs, disclosures, keyboard and no overflow at 390px",
+        "passed": true
+      },
+      {
+        "name": "All service/FAQ tabs, disclosures, keyboard and no overflow at 320px",
+        "passed": true
+      },
+      {
+        "name": "Quote, pilot and consultation props reach shared-form fixture correctly",
+        "passed": true
+      },
+      {
+        "name": "No route browser runtime errors",
+        "passed": true
+      },
+      {
+        "name": "Without JavaScript all services/categories remain visible and native FAQ controls work",
+        "passed": true
+      },
+      {
+        "name": "Desktop service and FAQ End-to-Home focus clears sticky header",
+        "passed": true
+      },
+      {
+        "name": "Actual keyboard focus reveals skip link; unfocused link remains offscreen",
+        "passed": true
+      }
+    ],
+    "runtimeErrors": [],
+    "keyboardFocus": {
+      "viewport": {
+        "width": 1440,
+        "height": 1000
+      },
+      "skipLink": {
+        "initial": {
+          "top": -76.19999694824219,
+          "bottom": -27.199996948242188,
+          "height": 49,
+          "activeElement": false,
+          "matchesFocus": false,
+          "matchesFocusVisible": false,
+          "documentHasFocus": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+          "transitionProperty": "all",
+          "transitionDuration": "0.3s",
+          "transitionTimingFunction": "ease-in-out"
+        },
+        "immediatelyAfterKeyboardTab": {
+          "top": -71.2655258178711,
+          "bottom": -22.265525817871094,
+          "height": 49,
+          "activeElement": true,
+          "matchesFocus": true,
+          "matchesFocusVisible": true,
+          "documentHasFocus": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -83.2655)",
+          "transitionProperty": "all",
+          "transitionDuration": "0.3s",
+          "transitionTimingFunction": "ease-in-out"
+        },
+        "keyboardFocusedSettled": {
+          "top": 12,
+          "bottom": 61,
+          "height": 49,
+          "activeElement": true,
+          "matchesFocus": true,
+          "matchesFocusVisible": true,
+          "documentHasFocus": true,
+          "transform": "matrix(1, 0, 0, 1, 0, 0)",
+          "transitionProperty": "all",
+          "transitionDuration": "0.3s",
+          "transitionTimingFunction": "ease-in-out"
+        },
+        "unfocusedAgain": {
+          "top": -76.19999694824219,
+          "bottom": -27.199996948242188,
+          "height": 49,
+          "activeElement": false,
+          "matchesFocus": false,
+          "matchesFocusVisible": false,
+          "documentHasFocus": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+          "transitionProperty": "all",
+          "transitionDuration": "0.3s",
+          "transitionTimingFunction": "ease-in-out"
+        },
+        "afterServiceNavigation": {
+          "top": -76.19999694824219,
+          "bottom": -27.199996948242188,
+          "height": 49,
+          "activeElement": false,
+          "matchesFocus": false,
+          "matchesFocusVisible": false,
+          "documentHasFocus": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+          "transitionProperty": "all",
+          "transitionDuration": "0.3s",
+          "transitionTimingFunction": "ease-in-out"
+        },
+        "afterFaqNavigation": {
+          "top": -76.19999694824219,
+          "bottom": -27.199996948242188,
+          "height": 49,
+          "activeElement": false,
+          "matchesFocus": false,
+          "matchesFocusVisible": false,
+          "documentHasFocus": true,
+          "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+          "transitionProperty": "all",
+          "transitionDuration": "0.3s",
+          "transitionTimingFunction": "ease-in-out"
+        }
+      },
+      "serviceHome": {
+        "scrollY": 2209,
+        "tabTop": 260.859375,
+        "tabBottom": 318.859375,
+        "headerBottom": 90,
+        "headers": [
+          {
+            "top": 0,
+            "bottom": 90,
+            "visibility": "visible"
+          }
+        ],
+        "focused": true,
+        "matchesFocus": true,
+        "selected": "true",
+        "scrollMarginTop": "124px"
+      },
+      "faqHome": {
+        "scrollY": 20139,
+        "tabTop": 540.09375,
+        "tabBottom": 583.09375,
+        "headerBottom": 90,
+        "headers": [
+          {
+            "top": 0,
+            "bottom": 90,
+            "visibility": "visible"
+          }
+        ],
+        "focused": true,
+        "matchesFocus": true,
+        "selected": "true",
+        "scrollMarginTop": "124px"
+      },
+      "skipLinkDiagnostic": "Measured after inherited transitions settled: unfocused skip link remains above the viewport; actual keyboard focus reveals it inside the viewport.",
+      "passed": true
+    }
+  },
+  "accessibility": {
+    "tool": "axe-core",
+    "rules": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21aa"
+    ],
+    "scope": "Redesigned route main; shared diagnostic components excluded",
+    "violations": [],
+    "noJavaScript": "All 11 services and all four FAQ categories visible; native disclosures operate."
+  },
+  "visualReview": {
+    "productionHtmlAndCssCaptures": 30,
+    "captureWidths": [
+      1440,
+      390
+    ],
+    "fonts": "Captured existing site theme fonts loaded locally for review",
+    "findings": "No clipping, overlaps or material alignment defects found in inspected desktop/mobile sections.",
+    "scope": "Production server HTML/CSS with local fixture assets. Deterministic captures are separate from hydrated interaction checks."
+  },
+  "delivery": {
+    "newProductionDependencies": 0,
+    "socialImageDimensions": [
+      1200,
+      630
+    ],
+    "unusedLegacyModulesAndBuildOutputOmitted": true
+  },
+  "limitations": [
+    "Shared Header/Footer use exact static live markup and locally captured fonts/theme. Their actual React behaviour was not included in the uploaded route.",
+    "QuoteButton and ServiceQuoteForm fixtures exercise supplied intent/configuration only; actual shared component implementation and backend delivery are not validated.",
+    "Automated accessibility auditing covers route main and excludes shared fixtures. It is not a full manual certification.",
+    "Internal production URL availability is not inferred from local fixture responses.",
+    "The complete original application was not provided. This is an isolated Next.js route build, not a build of the full production repository.",
+    "Production crawler access, real URL redirects, Search Console status, live form delivery and real-world Core Web Vitals were not measured."
+  ]
+}

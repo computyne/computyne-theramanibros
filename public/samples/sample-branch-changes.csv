@@ -1,0 +1,5 @@
+﻿record_id,change,field,previous_value,new_value,primary_source,checked_on,example_only
+BR-015,Updated,weekday_close,17:30,18:00,https://example.org/branches/015,2026-12-08,Fictional branch
+BR-018,Added,branch,,Riverside,https://example.org/branches/018,2026-12-08,Fictional branch
+BR-018,Added,weekday_open,,09:00,https://example.org/branches/018,2026-12-08,Fictional branch
+BR-018,Added,weekday_close,,17:00,https://example.org/branches/018,2026-12-08,Fictional branch

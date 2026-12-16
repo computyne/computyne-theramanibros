@@ -8,7 +8,6 @@ import initSmoothScroller from "@/libs/initSmoothScroller";
 import onePageNavAnim from "@/libs/onePageNavAnim";
 import progressBar from "@/libs/progressBar";
 import sidebarSticky from "@/libs/sidebarSticky";
-import smoothScrollToTop from "@/libs/smoothScrollToTop";
 import textReavealAnim from "@/libs/textReavealAnim";
 import titleAnim from "@/libs/titleAnim";
 import titleAnim2 from "@/libs/titleAnim2";
@@ -30,7 +29,6 @@ const ClientWrapper = () => {
         import("wow.js").then(({default: WOW}) => {
             new WOW().init();
         });
-        smoothScrollToTop();
         const cleanup = tjMagicCursorAnimation();
         return () => {
             if (cleanup) cleanup();
@@ -43,7 +41,7 @@ const ClientWrapper = () => {
             titleAnim3();
         };
 
-        initSmoothScroller();
+        const detachSectionScroll = initSmoothScroller();
         tjRightSwipeAnimation();
         tjLeftSwipeAnimation();
         if (typeof document !== "undefined" && document.fonts?.ready) {
@@ -68,6 +66,7 @@ const ClientWrapper = () => {
         tjProgressAnimation();
         tjZoomInScroll();
         tjStackAnimation3();
+        return detachSectionScroll;
     });
     return null;
 };

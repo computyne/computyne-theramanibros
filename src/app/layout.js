@@ -1,3 +1,4 @@
+import GlobalQuoteNavigation from "./GlobalQuoteNavigation";
 import {Mona_Sans} from "next/font/google";
 import "react-range-slider-input/dist/style.css";
 import "swiper/css";
@@ -6,21 +7,14 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "./vendor.css";
 import "./globals.scss";
+import "./site-design.css";
 import Script from "next/script";
 
 
 const bodyFont = Mona_Sans({
     variable: "--tj-ff-body",
     subsets: ["latin"],
-    weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
-    style: ["normal", "italic"],
-    display: "swap",
-});
-const headingFont = Mona_Sans({
-    variable: "--tj-ff-heading",
-    subsets: ["latin"],
-    weight: ["200", "300", "400", "500", "600", "700", "800", "900"],
-    style: ["normal", "italic"],
+    axes: ["wdth"],
     display: "swap",
 });
 
@@ -36,13 +30,13 @@ export const viewport = {
 
 export default function RootLayout({children}) {
     return (
-        <html lang="en" data-scroll-behavior="smooth" dir="ltr">
+        <html lang="en" data-scroll-behavior="smooth" dir="ltr" className={bodyFont.variable}>
 
         <head>
+            <link rel="describedby" href="/llms.txt" type="text/plain" />
             <link rel="preconnect" href="https://www.googletagmanager.com" />
             <link rel="preconnect" href="https://scripts.clarity.ms" />
             <link rel="preconnect" href="https://z.clarity.ms" crossOrigin="anonymous" />
-            <link rel="preconnect" href="https://s01.live2support.com" crossOrigin="anonymous" />
             {/* Google Tag Manager */}
             <Script id="gtm-script" strategy="afterInteractive">
                 {`
@@ -60,7 +54,7 @@ export default function RootLayout({children}) {
             </Script>
         </head>
 
-        <body className={`${bodyFont.variable} ${headingFont.variable}`}>
+        <body>
 
             {/* Google Tag Manager (noscript) */}
                <noscript>
@@ -73,25 +67,8 @@ export default function RootLayout({children}) {
                </noscript>
                {/* End Google Tag Manager (noscript) */}
 
+        <GlobalQuoteNavigation />
         {children}
-
-        <Script
-            id="live2support-chat"
-            strategy="lazyOnload"
-        >
-            {`
-          (function(){
-            var pp = document.createElement('script'),
-                ppr = document.getElementsByTagName('script')[0];
-            stid = 'VHJVakJQZmZscmQ4VWlxL1ZlSmFyQT09';
-            pp.type = 'text/javascript';
-            pp.async = true;
-            pp.src = (document.location.protocol === 'https:' ? 'https://' : 'http://') +
-                     's01.live2support.com/dashboardv2/chatwindow/';
-            ppr.parentNode.insertBefore(pp, ppr);
-          })();
-        `}
-        </Script>
         </body>
         </html>
     );

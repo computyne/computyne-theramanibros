@@ -1,0 +1,179 @@
+{
+  "slug": "bill-of-lading-data-entry-services",
+  "label": "Bill of Lading Data Entry Services capabilities",
+  "breadcrumb": "Bill of Lading Data Entry Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "BOL templates",
+      "CargoWise",
+      "TMS"
+    ],
+    [
+      "OCR",
+      "EDI",
+      "structured imports",
+      "PDF"
+    ],
+    [
+      "Carrier rules",
+      "DCSA references",
+      "client checklists"
+    ],
+    [
+      "TMS",
+      "carrier portals",
+      "shipment registers"
+    ],
+    [
+      "TMS",
+      "ERP",
+      "freight invoice templates"
+    ]
+  ],
+  "outputs": [
+    "BOL capture specification",
+    "Document-processing SOP",
+    "Reviewed BOL sample",
+    "Structured freight records",
+    "Freight processing report"
+  ],
+  "outputDetails": [
+    "Field requirements, carrier-format inventory, permitted source documents and acceptance rules.",
+    "Capture templates, reference matching rules, authorized permissions and review ownership.",
+    "Structured sample records, source references, quality observations and agreed changes.",
+    "Reviewed BOL data or drafts, shipment associations and a documented discrepancy queue.",
+    "Batch totals, review statuses, quality measures and unresolved shipment or billing references."
+  ],
+  "processCta": [
+    "Discuss your bill of lading data entry requirements",
+    "Share sanitized BOLs, shipping instructions, required cargo fields, related reference files and destination TMS requirements. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed bill of lading data entry execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for bill of lading data entry before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Bill of Lading Data Entry Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "bill_of_lading_data_entry_services_solution_view",
+    "bill_of_lading_data_entry_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing bill of lading data entry",
+  "processTitle": "How we deliver bill of lading data entry",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "bol",
+    "title": "BOL processing workspace",
+    "sources": [
+      [
+        "document",
+        "Shipping instructions"
+      ],
+      [
+        "entry",
+        "Bill of lading"
+      ],
+      [
+        "brief",
+        "Freight references"
+      ]
+    ],
+    "stages": [
+      "Capture fields",
+      "Match cargo",
+      "Flag exceptions"
+    ],
+    "output": "Reviewed freight document records",
+    "metrics": [
+      "Party check",
+      "Cargo reference",
+      "Approval queue"
+    ],
+    "overview": "BOL field review",
+    "columns": [
+      "Field",
+      "Source value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "BOL number",
+        "BOL-2041",
+        "Checked"
+      ],
+      [
+        "Packages",
+        "24 cartons",
+        "Checked"
+      ],
+      [
+        "Consignee",
+        "Conflict flagged",
+        "Review"
+      ]
+    ],
+    "note": "The carrier or designated owner authorizes release."
+  },
+  "whyIntro": "Outsourcing bill of lading data entry helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "A bill of lading links the physical movement of goods with operational records and commercial documentation. Incorrect identifiers, cargo fields or party details can affect several downstream processes even if the document appears complete.",
+  "challengeImpact": [
+    "Repeated transcription, mismatched records and preventable documentation rework.",
+    "Delayed reconciliation, approval queues and avoidable freight disputes.",
+    "Less timely operational information and slower billing readiness."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource bill of lading data entry",
+    "items": [
+      "You receive recurring BOL batches in multiple carrier or document formats.",
+      "Your TMS or billing system needs consistent cargo and shipment references.",
+      "Missing documents or unmatched freight records delay reconciliation."
+    ],
+    "brief": "Share sanitized BOLs, shipping instructions, required cargo fields, related reference files and destination TMS requirements."
+  },
+  "challengeTitle": "How BOL data errors disrupt freight operations"
+}

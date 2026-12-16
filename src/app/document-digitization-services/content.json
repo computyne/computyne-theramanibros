@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "title": "Document Digitisation Services & OCR | Computyne",
+    "description": "Convert paper records into searchable digital files with Computyne’s document digitisation services, OCR, indexing and quality checks. Request a quote.",
+    "url": "https://www.computyne.com/document-digitization-services"
+  },
+  "hero": {
+    "title": "Outsourced Document Digitisation Services for Searchable Records",
+    "tagline": "Find the record you need",
+    "description": "Computyne converts paper files and existing scans into searchable, indexed documents. We combine scanning, optical character recognition (OCR) and human checks so your team can retrieve records by name, reference or date.",
+    "eyebrow": "Digital archives",
+    "highlights": [
+      [
+        "Paper and scans",
+        "Mixed document collections"
+      ],
+      [
+        "OCR",
+        "Searchable text"
+      ],
+      [
+        "Indexing",
+        "Metadata and file names"
+      ],
+      [
+        "Quality checks",
+        "Page order and legibility"
+      ],
+      [
+        "Archive delivery",
+        "Repository-ready files"
+      ]
+    ]
+  },
+  "overview": {
+    "title": "Turn paper archives into searchable digital records",
+    "paragraphs": [
+      "A box of files may contain bound registers, loose pages and faded copies. We inspect a sample of each type, agree how to handle the originals and choose capture settings that preserve the details your team needs.",
+      "We scan paper collections or work from existing images. OCR makes the text searchable, and reviewers check page order, legibility and key references. For critical fields, two operators can enter values independently and compare the results.",
+      "We name and index the files for your chosen repository. You receive the documents, the associated metadata and a record of missing or unreadable pages. We agree archiving and access requirements separately."
+    ],
+    "definitionTitle": "Scanning, OCR and digitisation: what is the difference?",
+    "definitions": [
+      [
+        "Document scanning / imaging",
+        "A digital image of a physical page. Capture resolution, colour, size and file type are selected for the intended use."
+      ],
+      [
+        "Optical character recognition (OCR)",
+        "Machine-readable text from suitable images; recognition errors require appropriate review."
+      ],
+      [
+        "Document digitisation",
+        "The wider conversion process: intake, imaging, recognition, metadata, quality checks and delivery."
+      ],
+      [
+        "Document processing",
+        "Extraction and validation of operational fields for transactional workflows, beyond archive conversion."
+      ]
+    ],
+    "note": "A searchable file is not automatically a compliant archive. Original-record retention, legal admissibility and repository requirements depend on applicable rules and the records owner’s policy."
+  },
+  "services": {
+    "title": "Document digitisation solutions for paperless operations",
+    "intro": "Connect scanning, OCR, indexing, file conversion, quality assurance and archive delivery around your document collection.",
+    "items": [
+      {
+        "title": "Document Scanning & Imaging",
+        "text": "Convert physical records into consistent digital images, with capture settings and handling arrangements agreed for the document collection.",
+        "bullets": [
+          "High-resolution scanning tailored to document size, condition and format.",
+          "Bulk document scanning and large-volume digitisation with batch-level tracking.",
+          "Image enhancement, orientation checks and quality correction where appropriate.",
+          "Controlled handling of physical records under agreed collection, custody and return procedures."
+        ]
+      },
+      {
+        "title": "OCR & Text Recognition",
+        "text": "Apply optical character recognition to suitable document images and validate extracted text against the original where required.",
+        "bullets": [
+          "Multilingual OCR for agreed languages, subject to sample recognition testing.",
+          "Text and field extraction from structured and unstructured documents.",
+          "OCR data extraction with human validation of uncertain or critical fields.",
+          "Searchable PDF creation with a checked text layer."
+        ]
+      },
+      {
+        "title": "Indexing & Metadata Tagging",
+        "text": "Organise digitised documents using agreed descriptive information and indexing rules so users can locate the correct record.",
+        "bullets": [
+          "Custom metadata fields and indexing rules aligned with your retrieval needs.",
+          "Logical document classification by record type, identifier and date.",
+          "Indexed document search and retrieval using consistent reference fields.",
+          "Consistent metadata across collections to support organisation-wide discoverability."
+        ]
+      },
+      {
+        "title": "File Conversion & Digital Formatting",
+        "text": "Convert captured records into the file formats and naming structures required by the receiving repository or workflow.",
+        "bullets": [
+          "PDF and agreed PDF/A conversion for document access and preservation requirements.",
+          "TIFF-to-PDF conversion and structured XML output where specified.",
+          "Output formatting against agreed system and records-management requirements.",
+          "Standardised filenames, document identifiers and folder structures."
+        ]
+      },
+      {
+        "title": "Data Validation & Quality Assurance",
+        "text": "Check file integrity, page completeness, indexing and extracted values against defined project acceptance criteria.",
+        "bullets": [
+          "Multi-stage quality assurance for imaging, OCR, indexing and delivered files.",
+          "Double key entry validation for agreed critical fields when required.",
+          "Error detection, correction and documented exception review.",
+          "Measured accuracy and completeness against agreed sampling and acceptance rules."
+        ],
+        "href": "/data-validation-services",
+        "link": "Explore Data Validation Services"
+      },
+      {
+        "title": "Secure Digital Archiving",
+        "text": "Prepare indexed files for the agreed digital archive, with storage, permissions, retention and delivery requirements defined before processing.",
+        "bullets": [
+          "Encrypted digital storage where included in the agreed engagement.",
+          "Role-based access permissions aligned with approved user and administrator responsibilities.",
+          "Traceable document references, metadata and review records to support audit preparation.",
+          "Scalable archive organisation and batch delivery to agreed repositories."
+        ]
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Business benefits of outsourcing document digitisation services",
+    "items": [
+      {
+        "title": "Control operational costs",
+        "text": "Replace recurring manual filing, searching and rekeying with a defined conversion workflow. Compare per-page or batch costs against internal handling, equipment and review costs."
+      },
+      {
+        "title": "Reduce document processing delays",
+        "text": "Prioritise frequently requested or time-sensitive records and plan batches around operational demand. Searchable files reduce the need to locate physical copies repeatedly."
+      },
+      {
+        "title": "Improve data quality and consistency",
+        "text": "Agree image capture settings, OCR review rules and metadata definitions before processing. Check document completeness and flag exceptions before release."
+      },
+      {
+        "title": "Support information security and audit preparation",
+        "text": "Organise authorised access, document references and review records to make retrieval and accountability easier. Specific data protection and regulatory controls depend on the engagement."
+      },
+      {
+        "title": "Scale conversion around changing volumes",
+        "text": "Use an agreed delivery schedule for large backlogs and recurring batches. Prioritise document types by business value, condition and urgency rather than treating every file identically."
+      },
+      {
+        "title": "Free teams to focus on core work",
+        "text": "Reduce routine scanning, document preparation and manual indexing tasks so records, operations and finance teams can concentrate on review and decisions."
+      },
+      {
+        "title": "Improve document discoverability",
+        "text": "Search by approved identifiers, dates, document types or recognised text. Consistent indexing helps staff retrieve the correct file rather than relying on folder names alone."
+      },
+      {
+        "title": "Support continuity and preservation",
+        "text": "Create checked digital copies and organise them for the agreed repository. Retention, preservation format, backup and disposal decisions remain governed by the records owner."
+      }
+    ],
+    "intro": "Choose a priority collection, a backlog of existing scans or a recurring intake. Computyne combines scanning, indexing and checks on hard-to-read pages in one service."
+  },
+  "industries": {
+    "title": "Document digitisation across diverse industries",
+    "intro": "Digitisation workflows can be scoped for different record types, retrieval needs and information handling requirements.",
+    "items": [
+      {
+        "title": "Real Estate",
+        "text": "Digitise property files, leases, valuation reports and supporting records for authorised retrieval and property workflows.",
+        "href": "/real-estate",
+        "icon": "home"
+      },
+      {
+        "title": "Logistics & Transportation",
+        "text": "Convert production records, shipping documents, inventory files and engineering documentation into organised digital records. Confirm handling and capture requirements for oversized drawings.",
+        "href": "/logistics-and-transportation",
+        "icon": "truck"
+      },
+      {
+        "title": "eCommerce",
+        "text": "Organise supplier documents, product records, invoices and order evidence for searchable operational archives.",
+        "href": "/ecommerce",
+        "icon": "store"
+      },
+      {
+        "title": "ITES",
+        "text": "Convert supplied business records and scanned documents into indexed files for agreed data-processing workflows.",
+        "href": "/ites",
+        "icon": "monitor"
+      },
+      {
+        "title": "Finance & Accounting",
+        "text": "Digitise account documentation, loan records, financial statements and correspondence for authorised retrieval, case review and audit preparation.",
+        "href": "/finance-and-accounting",
+        "icon": "card"
+      },
+      {
+        "title": "Energy & Utilities",
+        "text": "Prepare supplied meter records, service forms, asset documentation and billing records for controlled digital retrieval.",
+        "href": "/energy-and-utilities",
+        "icon": "settings"
+      },
+      {
+        "title": "Healthcare",
+        "text": "Organise supplied clinical and administrative records for authorised access, retention and retrieval. Agree privacy, transfer, hosting and applicable healthcare requirements before any protected information is shared.",
+        "href": "/healthcare",
+        "icon": "verify"
+      },
+      {
+        "title": "Staffing & Recruitment",
+        "text": "Convert supplied CVs, application documents and recruitment records into searchable files, subject to agreed candidate-data controls.",
+        "href": "/staffing-and-recruitment",
+        "icon": "user"
+      }
+    ],
+    "additionalUseCases": [
+      {
+        "title": "Insurance",
+        "text": "Scan and index policy files, claims documentation and supporting evidence by claim or policy reference to support review and document retrieval."
+      },
+      {
+        "title": "Legal & Compliance",
+        "text": "Digitise contracts, case files, correspondence and supporting documents with agreed indexing, access and original-record retention requirements. Preserve document order and flag missing pages."
+      },
+      {
+        "title": "Government & Public Sector",
+        "text": "Prepare public and administrative records for controlled retrieval and preservation in accordance with the relevant authority’s specifications. Confirm statutory retention and transfer requirements separately."
+      },
+      {
+        "title": "Education & Research",
+        "text": "Digitise books, newspapers, periodicals, academic records and research collections using agreed imaging, indexing and rights-handling requirements. Assess fragile or bound materials before scanning."
+      }
+    ]
+  },
+  "delivery": {
+    "title": "What you provide and what you receive",
+    "intro": "Define the collection, intended use, source authority and required output before conversion. The examples below are subject to sample testing, agreed formats and permissions.",
+    "fields": [
+      [
+        "Paper and existing scans",
+        "Loose pages, contracts, invoices, business files, records, photographs and supplied scans; review page order and condition."
+      ],
+      [
+        "Specialist material",
+        "Bound books, newspapers, periodicals, engineering drawings, fragile pages and larger formats; confirm equipment and handling before accepting."
+      ],
+      [
+        "Digital image files",
+        "TIFF, JPEG or agreed PDF image files; specify resolution, colour mode, compression and naming."
+      ],
+      [
+        "Searchable documents",
+        "PDF with a checked OCR text layer; specify languages and handling of unreadable text."
+      ],
+      [
+        "Preservation files",
+        "Agreed PDF/A version and conformance level; verify with appropriate validation tools. A preservation format is not necessarily searchable."
+      ],
+      [
+        "Structured data and metadata",
+        "Agreed XML or CSV fields, document identifier, type, date, page count, source reference and review status."
+      ],
+      [
+        "Archive delivery",
+        "Agreed folder hierarchy, manifest, access permissions, file transfer or repository ingestion requirements."
+      ]
+    ],
+    "acceptTitle": "Define the acceptance criteria",
+    "acceptance": [
+      "Document and page counts reconcile with the source inventory.",
+      "Files open correctly, are legible and follow naming and format specifications.",
+      "Sampled text and indexed fields meet agreed accuracy and completeness rules.",
+      "Exceptions, amendments and approved corrections are documented.",
+      "The records owner accepts delivery and authorises the handling of originals."
+    ]
+  },
+  "workflow": {
+    "title": "How Computyne digitises your documents",
+    "steps": [
+      {
+        "title": "Scope and representative sample",
+        "text": "Agree the document inventory, media, condition, sizes, languages, intended use, capture specifications, indexing fields, delivery format and security requirements. Review a sample that includes difficult pages."
+      },
+      {
+        "title": "Intake and document preparation",
+        "text": "Confirm custody and transfer arrangements. Reconcile batches against the inventory, preserve page order, assess document condition and prepare material for the agreed capture method."
+      },
+      {
+        "title": "Scanning, OCR and metadata capture",
+        "text": "Capture images using approved settings or receive existing scans. Apply suitable OCR, correct orientation where permitted and record descriptive or technical metadata against the agreed field list."
+      },
+      {
+        "title": "Quality assurance and exception review",
+        "text": "Compare files and selected values to the source, check page counts, readability, file integrity, naming and metadata. Review unclear content, record corrections and hold unresolved items for the designated owner."
+      },
+      {
+        "title": "Delivery, acceptance and archive handover",
+        "text": "Provide agreed files, metadata and batch reports. Validate receiving-repository acceptance, resolve exceptions, and confirm original-document return, retention and disposal instructions with the records owner."
+      }
+    ]
+  },
+  "security": {
+    "title": "Control how information is captured, reviewed and delivered",
+    "subtitle": "Information handling and compliance preparation",
+    "paragraphs": [
+      "Digitisation can involve confidential commercial records, personal information and sensitive collections. Before transfer, define custody arrangements, authorised users, permitted transfer methods, access restrictions, storage location, retention, incident escalation and the return or disposition of source records. For digital archives, agree responsibility for storage, backups, encryption and access management.",
+      "Computyne’s company profile reports ISO/IEC 27001:2022 certification. Discuss certificate validity, scope and the controls required for your engagement during procurement. GDPR, healthcare privacy and public-sector records requirements must be evaluated for the specific project; digitisation does not itself establish regulatory compliance."
+    ],
+    "qualityTitle": "Quality checkpoints",
+    "checks": [
+      {
+        "title": "Capture quality",
+        "text": "inspect resolution, cropping, orientation, focus and readability against sample specifications."
+      },
+      {
+        "title": "File completeness",
+        "text": "reconcile page counts, sequence and identifiers; flag unreadable or missing pages."
+      },
+      {
+        "title": "OCR and metadata",
+        "text": "sample text and fields separately; define metric denominators and critical-field review."
+      },
+      {
+        "title": "Delivery",
+        "text": "validate format, file opening, manifest, access and receiving-system acceptance."
+      }
+    ]
+  },
+  "pricing": {
+    "title": "Pricing and engagement",
+    "intro": "Document digitisation quotations depend on volumes, source condition, capture settings, OCR, validation, metadata and delivery requirements. Confirm per-page or document-set pricing, scope, exclusions, custody, storage, timelines and minimum-volume conditions in the proposal.",
+    "acceptTitle": "Evaluate conversion with a representative sample",
+    "acceptance": "Start by sharing a document inventory, representative samples, intended output formats and key retrieval requirements with Computyne. We assess the conversion approach, define acceptance checks and agree the sample deliverables before a wider document digitisation engagement. Free pilot availability, eligibility and terms are confirmed during consultation."
+  },
+  "cases": {
+    "title": "Related document conversion and processing experience",
+    "intro": "These two projects involved extracting information from scans and converting mixed file formats. The results apply to the invoice and recruitment work described below.",
+    "items": [
+      {
+        "title": "Global logistics enterprise — invoice processing automation",
+        "text": "The logistics team received invoices as PDFs, paper scans and electronic records. Computyne extracted the fields and matched them to purchasing records before sending the data to accounts payable.",
+        "metrics": [
+          [
+            "60% faster",
+            "Invoice processing cycle"
+          ],
+          [
+            "95% fewer",
+            "Data entry errors"
+          ]
+        ],
+        "href": "/case-studies/invoice-processing-automation-for-global-logistics-company",
+        "link": "Read the case study"
+      },
+      {
+        "title": "UK staffing and recruitment company — resume formatting",
+        "text": "The recruitment team received Word files, PDFs, scans and plain text. Computyne converted them into consistent CVs and checked the finished files against the originals.",
+        "metrics": [
+          [
+            "60% faster",
+            "Resume-formatting turnaround"
+          ],
+          [
+            "99.5% accuracy",
+            "CV formatting accuracy"
+          ]
+        ],
+        "href": "/case-studies/resume-formatting-services-staffing-recruitment",
+        "link": "Read the case study"
+      }
+    ]
+  },
+  "faq": [
+    {
+      "question": "What are document digitisation services?",
+      "answer": "Document digitisation services convert physical records and existing scans into organised digital files that can be searched, retrieved and managed. Computyne combines document imaging, optical character recognition, indexing and quality review to prepare records for the agreed business workflow or digital repository."
+    },
+    {
+      "question": "Which document types can be digitised?",
+      "answer": "Computyne scopes document digitisation around business records, contracts, invoices, books, newspapers, periodicals, medical and legal files, and technical drawings. Document size, condition, binding, language and confidentiality affect the capture approach. Specialist materials should be assessed using representative samples before the processing method is agreed."
+    },
+    {
+      "question": "How accurate is OCR-based document digitisation?",
+      "answer": "OCR accuracy varies with image quality, layout, language, typography and handwriting. Computyne uses suitable recognition tools and human review within the agreed document digitisation workflow. We define how to measure text or field accuracy, what requires validation and how uncertain values will be handled during scoping."
+    },
+    {
+      "question": "How is sensitive information protected during digitisation?",
+      "answer": "Computyne agrees information handling requirements before document digitisation begins, including authorised access, transfer methods, custody, storage and retention. Encryption, role-based permissions and review records should be specified for the engagement. Applicable privacy and security obligations, including any required agreements, must be confirmed before sensitive records are transferred."
+    },
+    {
+      "question": "What digital output formats are available?",
+      "answer": "Computyne prepares digitised documents in the agreed formats, which may include PDF, searchable PDF, PDF/A, TIFF or JPEG, with XML or CSV metadata or extracted fields where specified. We confirm the format, naming conventions, preservation profile and compatibility with your receiving repository during the sample review."
+    },
+    {
+      "question": "Can document digitisation support compliance and audits?",
+      "answer": "Document digitisation can support audit preparation by making records easier to locate and by preserving source references, metadata and review information. Computyne aligns the conversion workflow with agreed requirements. Regulatory compliance, admissibility, retention and permission to dispose of original documents remain decisions for the responsible records owner."
+    },
+    {
+      "question": "How long does a document digitisation project take?",
+      "answer": "Document digitisation timelines depend on the number of pages, document condition, capture method, languages, indexing complexity and quality requirements. Computyne reviews a representative sample and your priority batches to agree a processing schedule. Fragile, oversized or difficult-to-read materials may require additional handling and review time."
+    },
+    {
+      "question": "Can you digitise large document backlogs?",
+      "answer": "Computyne scopes bulk document digitisation for existing archives and recurring document batches using agreed volumes, priorities, quality checks and delivery schedules. We assess representative records before confirming capacity. Staged delivery can help your team begin using accepted records while the remaining documents progress through conversion and review."
+    },
+    {
+      "question": "How much do document digitisation services cost?",
+      "answer": "Document digitisation pricing depends on page volumes, preparation and handling, scanning requirements, OCR review, indexing fields, file formats and any agreed storage or transfer arrangements. Computyne reviews the collection and sample output requirements before providing a scoped quotation, allowing you to compare the proposed cost with internal processing."
+    },
+    {
+      "question": "How do you start a document digitisation pilot?",
+      "answer": "Start by sharing a document inventory, representative samples, intended output formats and key retrieval requirements with Computyne. We assess the conversion approach, define acceptance checks and agree the sample deliverables before a wider document digitisation engagement. Free pilot availability, eligibility and terms are confirmed during consultation."
+    },
+    {
+      "question": "Is a searchable PDF the same as PDF/A?",
+      "answer": "A searchable PDF contains text that can be searched, often through an OCR text layer. PDF/A is a family of preservation-oriented PDF standards and does not automatically guarantee searchable text. Computyne can discuss both requirements when specifying document digitisation outputs, including the relevant PDF/A profile and validation checks."
+    },
+    {
+      "question": "What happens to original paper documents after digitisation?",
+      "answer": "Original paper documents should be returned, retained or otherwise handled according to authorised instructions and applicable records requirements. Computyne agrees physical custody and handover arrangements as part of the document digitisation scope. A digital copy alone does not establish permission to destroy the original or replace legal preservation obligations."
+    }
+  ],
+  "related": [
+    {
+      "title": "Document Processing Services",
+      "text": "Extract and validate operational data from invoices, forms and other business documents.",
+      "href": "/document-processing-services",
+      "icon": "layers"
+    },
+    {
+      "title": "Image Data Entry Services",
+      "text": "Convert information from existing scans, photographs and image-based records into structured data.",
+      "href": "/image-data-entry-services",
+      "icon": "image"
+    },
+    {
+      "title": "Forms Processing Services",
+      "text": "Capture and validate fields from recurring application and business forms.",
+      "href": "/forms-processing-services",
+      "icon": "po"
+    },
+    {
+      "title": "Data Entry Services",
+      "text": "Maintain structured records across agreed systems and operational workflows.",
+      "href": "/data-entry-services",
+      "icon": "entry"
+    },
+    {
+      "title": "Data Management Services",
+      "text": "Maintain and organise structured records for ongoing business workflows.",
+      "href": "/data-management-services",
+      "icon": "database"
+    }
+  ],
+  "closing": {
+    "title": "Make your document archive easier to use",
+    "text": "Tell us which records you need to digitise, how many pages you expect to process and how your teams need to find or use the files. We can assess the conversion requirements and agree a representative sample and acceptance checks."
+  },
+  "contact": {
+    "intro": "",
+    "privacy": "Please do not send confidential records or sensitive sample documents through this public enquiry form. Agree custody and an approved transfer channel first."
+  }
+}

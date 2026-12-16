@@ -1,0 +1,558 @@
+{
+  "hero": {
+    "title": "Multimodal Annotation Services for Vision-Language & Generative AI",
+    "tagline": "Aligned modalities. Grounded examples. Controlled delivery.",
+    "description": "Prepare training data that connects what AI models see, hear and read. Computyne's managed multimodal annotation services align image-text pairs, audio transcripts, video events and sensor observations around your task specification. Get a coordinated production and review workflow for vision-language, generative AI and spatial perception projects without managing separate labeling teams for every modality.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Human-in-the-loop",
+      "Managed annotation and review"
+    ],
+    [
+      "Defined acceptance criteria",
+      "Task-specific quality measures"
+    ],
+    [
+      "Flexible capacity",
+      "Pilot and recurring delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Connect visual, language and sensor evidence in a single dataset"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized multimodal annotation capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where multimodal annotation supports AI development"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-reviewed training data and controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right multimodal annotation engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed annotation with other delivery options"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary expertise for your AI data workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about multimodal annotation"
+    ]
+  },
+  "overview": [
+    "Multimodal annotation links information from two or more data types so AI models can learn relationships between them. Unlike labeling independent images or text documents, it requires the correct pairing, timing and identity of observations across streams. Computyne provides managed annotation support for vision-language training examples, synchronized speech and text, video and audio events, and camera-linked spatial datasets. We establish the expected relationship between inputs before applying labels at scale.",
+    "For a vision-language model, a phrase such as the package on the left must point to the correct image region. A video-language example may need an action interval associated with a transcript, while a sensor fusion project may require camera frames and point-cloud observations to share a reliable timestamp and coordinate convention. We review source associations and identify cases where a modality is absent or the alignment evidence is inadequate. Depending on the project, deliverables can include region-text pairs, timestamped segments, linked entity records or instruction and preference examples.",
+    "Our delivery model brings the annotation units, team responsibilities and cross-modal quality checks together under one specification. A pilot helps establish tolerances, reviewer expertise and the treatment of uncertain associations before production. Where your project involves DICOM images, regulated data or other sensitive media, information-handling and specialist review requirements are agreed before access. Your team retains ownership of source calibration, model design, data rights and deployment validation while Computyne manages the contracted data preparation work."
+  ],
+  "challenges": [
+    [
+      "Source streams do not align reliably",
+      "Timestamps, frame rates and recording offsets can differ between camera, audio and sensor inputs. Aligning streams by file order alone may associate observations that did not occur together.",
+      "clock"
+    ],
+    [
+      "Descriptions are not grounded in the correct region",
+      "An image may contain several similar objects, while a caption or instruction refers to only one. A valid sentence can still be incorrect for the selected visual region.",
+      "research"
+    ],
+    [
+      "Different teams apply incompatible identifiers",
+      "Independent labeling workflows may assign conflicting object IDs or event names to the same entity. Without shared conventions, cross-modal datasets become difficult to reconcile.",
+      "handover"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Multimodal Image–Text Annotation (Vision–Language)",
+      "short": "Multimodal Image–Text Annotation (Vision–Language)",
+      "key": "research",
+      "url": "",
+      "link": "Explore Multimodal Image–Text Annotation (Vision–Language)",
+      "description": "Prepare examples that teach a vision-language model which parts of an image a phrase refers to. An image caption alone is insufficient for spatial grounding; the referenced region, object and instruction must remain aligned in the final record.",
+      "example": "Images with captions, instructions or OCR text",
+      "output": "Grounded region-text pairs and examples",
+      "review": "Region alignment, factual correspondence and completeness",
+      "bullets": [
+        "Associate text descriptions with the corresponding image regions and objects.",
+        "Map OCR text to approved regions and reading-order rules.",
+        "Prepare image-text instruction examples and grounded responses.",
+        "Review inconsistent descriptions, missing referents and ambiguous visual evidence."
+      ]
+    },
+    {
+      "title": "Multimodal Audio–Text Annotation",
+      "short": "Multimodal Audio–Text Annotation",
+      "key": "prompt",
+      "url": "",
+      "link": "Explore Multimodal Audio–Text Annotation",
+      "description": "Speech datasets need language labels and timing that reflect the same utterance. We keep speaker turns, transcript spans and agreed language or sentiment categories synchronized, with unclear audio handled as an exception rather than invented speech.",
+      "example": "Audio clips and approved text transcripts",
+      "output": "Time-aligned utterances and text labels",
+      "review": "Timestamp alignment and transcription review",
+      "bullets": [
+        "Transcribe and align utterances to agreed timestamps and speaker boundaries.",
+        "Assign approved sentiment, intent or language labels to transcript spans.",
+        "Apply multilingual guidelines and mark unintelligible or overlapping speech.",
+        "Deliver aligned audio-text segments with review status and source references."
+      ]
+    },
+    {
+      "title": "Multimodal Video–Audio Annotation",
+      "short": "Multimodal Video–Audio Annotation",
+      "key": "clock",
+      "url": "",
+      "link": "Explore Multimodal Video–Audio Annotation",
+      "description": "Create examples in which visual actions and audio events are interpreted together. A machine may learn the wrong relationship if a sound is assigned to a neighboring frame or if asynchronous source media is treated as synchronized.",
+      "example": "Synchronized footage and audio tracks",
+      "output": "Linked visual and audio events",
+      "review": "Timing tolerance, missing streams and event consistency",
+      "bullets": [
+        "Track relevant objects or actions within the specified video frames.",
+        "Mark audio events and their approved start and end times.",
+        "Associate events across streams within the agreed temporal tolerance.",
+        "Flag gaps, uncertain associations and mismatched source timestamps."
+      ]
+    },
+    {
+      "title": "Sensor Fusion and 3D Point Cloud Annotation",
+      "short": "Sensor Fusion and 3D Point Cloud Annotation",
+      "key": "science",
+      "url": "",
+      "link": "Explore Sensor Fusion and 3D Point Cloud Annotation",
+      "description": "Cross-sensor labels need a shared coordinate convention and reliable source calibration. Our scoped workflow links camera observations to spatial objects and checks that the projected regions refer to the same object, not merely nearby points.",
+      "example": "Camera frames, point clouds and calibration metadata",
+      "output": "Aligned 2D and 3D object records",
+      "review": "Projection, orientation and object correspondence",
+      "bullets": [
+        "Label agreed 3D objects and associate them with corresponding camera regions.",
+        "Apply client-supplied coordinate frames and calibration conventions.",
+        "Maintain identifiers and spatial attributes across synchronized observations.",
+        "Flag missing calibration, uncertain projection or unmatched sensor records."
+      ]
+    },
+    {
+      "title": "Multimodal Entity and Event Annotation",
+      "short": "Multimodal Entity and Event Annotation",
+      "key": "handover",
+      "url": "",
+      "link": "Explore Multimodal Entity and Event Annotation",
+      "description": "Support reasoning datasets by linking the same object or event across different media. The task must define whether an entity remains the same after a scene change, and what evidence establishes an event rather than an inferred relationship.",
+      "example": "Linked text, images, video and audio",
+      "output": "Cross-modal entity and event relationships",
+      "review": "Identity, evidence references and temporal consistency",
+      "bullets": [
+        "Assign consistent entity identifiers across approved modalities.",
+        "Label actions and events with source references and time intervals.",
+        "Record relationships between visual, spoken and textual references.",
+        "Review conflicting identities, unsupported links and unresolved events."
+      ]
+    }
+  ],
+  "support": [
+    "Plan your multimodal annotation project",
+    "Share redacted paired examples, the source IDs and alignment metadata, target relationship schema, timing tolerances and required export. We can help assess the pilot, reviewer coverage and delivery options.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce the coordination burden of multiple modalities",
+      [
+        [
+          "Less reconciliation work",
+          "Use common identifiers across the relevant records."
+        ],
+        [
+          "Fewer repeated setup activities",
+          "Document shared alignment conventions early."
+        ],
+        [
+          "More engineering focus",
+          "Keep model teams focused on architecture and evaluation."
+        ]
+      ]
+    ],
+    [
+      "Create more reliable grounded examples",
+      [
+        [
+          "Fewer unsupported associations",
+          "Flag source pairs that cannot be confidently aligned."
+        ],
+        [
+          "Clearer review decisions",
+          "Document why a linked example requires correction."
+        ],
+        [
+          "More dependable training inputs",
+          "Reduce avoidable mismatch errors before model ingestion."
+        ]
+      ]
+    ],
+    [
+      "Support changing multimodal model requirements",
+      [
+        [
+          "Expandable dataset coverage",
+          "Add approved relationships and modalities in scoped batches."
+        ],
+        [
+          "Versioned training data",
+          "Retain the agreed schema and source identifiers."
+        ],
+        [
+          "Predictable planning",
+          "Estimate workload by alignment complexity rather than file count alone."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "One cross-modal delivery specification",
+      "We agree source associations, task boundaries and ownership in a representative pilot, then coordinate production across the approved input types."
+    ],
+    [
+      "Cross-modal review",
+      "We check region-text associations, time alignment and entity links against the original evidence and agreed tolerance. Unresolved pairs remain visible in the review register."
+    ],
+    [
+      "Flexible specialist allocation",
+      "We assess each new modality or relationship type, calibrate the updated task and agree the appropriate review depth before scaling."
+    ]
+  ],
+  "industries": [
+    [
+      "Generative AI & Technology",
+      "Prepare grounded image-text, instruction and human-feedback examples for vision-language models.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Automotive & Autonomous Systems",
+      "Align authorized camera and LiDAR records for spatial perception research.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Healthcare & Medical AI",
+      "Connect approved medical images with relevant report text under appropriate clinical and privacy controls.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Retail & E-commerce",
+      "Link product imagery, descriptions and review text for visual search and discovery.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Manufacturing & Robotics",
+      "Align visual inspections with sensor observations and machine events for research datasets.",
+      "",
+      "factory"
+    ],
+    [
+      "Media & Entertainment",
+      "Associate video scenes, audio intervals and descriptive text for media understanding.",
+      "",
+      "document"
+    ],
+    [
+      "Logistics & Transportation",
+      "Link warehouse imagery, equipment observations and event logs for operational AI.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Geospatial & Remote Sensing",
+      "Associate aerial observations, map features and approved spatial metadata for geospatial models.",
+      "",
+      "house"
+    ]
+  ],
+  "process": [
+    [
+      "Scope the annotation task",
+      "Review the model objective, representative inputs and the expected annotation unit. Agree source IDs, cross-modal relationships, time and spatial tolerances, grounding and uncertainty rules, including examples that should be rejected or escalated. Define source access, reviewer responsibilities and the final output structure."
+    ],
+    [
+      "Calibrate guidelines and tools",
+      "Prepare instructions and reference examples for vision-language, speech-text and synchronized sensor workflows. Confirm the task configuration and whether approved pre-labeling is suitable. Review the treatment of missing source modalities, mismatched timestamps, unresolved entities and unsupported associations with the client before wider assignment."
+    ],
+    [
+      "Run a representative pilot",
+      "Use paired image-text, audio-text, video-audio and camera-sensor examples with known difficult alignments to assess annotation effort and compare reviewer decisions. Agree the acceptance method and resolve rule gaps, then test a sample export before setting a realistic production schedule."
+    ],
+    [
+      "Annotate, review and adjudicate",
+      "Assign batches according to the approved specification. Apply pairing accuracy, timestamp tolerance, grounding agreement and reviewer acceptance. Record uncertain cases, correction decisions and changes in instructions rather than silently modifying the taxonomy."
+    ],
+    [
+      "Deliver and support ongoing updates",
+      "Provide aligned pairs, timestamped segments, relationship records and source references in the agreed format. Reconcile assigned, accepted and pending items. Review recurring defects and plan future batches around new modality pairs, revised grounding instructions and alignment corrections without changing approved labels without authorization."
+    ]
+  ],
+  "quality": [
+    [
+      "Calibrate the expected labels",
+      "Agree source IDs, cross-modal relationships, time and spatial tolerances, grounding and uncertainty rules. A reference set or independently reviewed examples can establish how to judge difficult cases. Changes to the labeling specification need a named decision-maker and an effective version."
+    ],
+    [
+      "Measure the right type of quality",
+      "Review the association itself, not just the individual label. A correct transcript linked to the wrong audio interval is a failed cross-modal example. Use the agreed temporal and spatial tolerance and document unmatched observations before release."
+    ],
+    [
+      "Review disagreements and release exceptions",
+      "Use peer or senior review according to the agreed risk and sampling plan. Escalate missing source modalities, mismatched timestamps, unresolved entities and unsupported associations to the responsible owner. Deliver unresolved items separately from accepted records and document any approved changes to the dataset."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and authorized access",
+      "Confirm data ownership, processing permissions, confidentiality requirements and role-based access before assigning multimodal annotation tasks. Limit access to the information necessary for the agreed work and review any special handling requirements for sensitive media or text."
+    ],
+    [
+      "Approved tooling and retention",
+      "Agree the transfer channel, annotation platform, storage location, permitted pre-labeling tools and retention arrangements. Personal or proprietary training data must not be shared with unapproved third-party models. Specialized isolation or residency controls require feasibility and contract confirmation."
+    ],
+    [
+      "Escalation and responsible use",
+      "Keep identifiable or sensitive information within approved processing boundaries. Agree how to report suspected incidents and remove access at project completion. The client retains responsibility for lawful data sourcing, downstream AI use, regulatory obligations and any specialist approvals."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery arrangement based on number of modalities, source synchronization, alignment tolerances, relationship complexity, domain expertise and review requirements. The commercial basis should reflect the effort required to deliver accepted annotations, not just the number of raw files.",
+  "prices": [
+    [
+      "Scoped project",
+      "Custom quote",
+      "Per agreed batch or task",
+      "Complete a defined multimodal annotation dataset or a relabeling assignment against agreed milestones.",
+      [
+        "Defined labeling specification",
+        "Accepted batch deliverables",
+        "Agreed reviewer coverage"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring annotation",
+      "Custom quote",
+      "Per agreed production cycle",
+      "Schedule ongoing batches for new modality pairs, revised grounding instructions and alignment corrections, with consistent reporting and version control.",
+      [
+        "Agreed delivery cadence",
+        "Quality and exception reports",
+        "Versioned instructions"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed annotation team",
+      "Custom quote",
+      "Dedicated capacity",
+      "Allocate managed production and review capacity for ongoing vision-language, speech-text and synchronized sensor workflows.",
+      [
+        "Defined team responsibilities",
+        "Capacity matched to task complexity",
+        "Ongoing calibration"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Pilot and calibration",
+      "Scoped pilot",
+      "Terms agreed upfront",
+      "Test paired image-text, audio-text, video-audio and camera-sensor examples with known difficult alignments before committing to production.",
+      [
+        "Representative sample",
+        "Acceptance and throughput review",
+        "Test export"
+      ],
+      "Discuss a Pilot"
+    ]
+  ],
+  "budgetExample": "For multimodal annotation, we estimate the cost of an accepted linked pair, aligned segment, entity relationship or scoped sample using representative samples. Review coverage, tool access and revisions to the labeling specification affect the quotation. Request a scoped proposal after confirming the expected deliverable and acceptance method.",
+  "comparisonIntro": "Compare who manages multimodal annotation production, resolves ambiguous examples and validates the final dataset. Keep model ownership and deployment decisions with your engineering team.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate scoped annotation production, review and reporting under approved guidelines.",
+      "Recurring or complex datasets requiring managed capacity and consistent review."
+    ],
+    [
+      "In-house team",
+      "Your team recruits, trains and supervises annotators and owns tool configuration and acceptance.",
+      "Stable workloads with available internal labeling operations and specialist oversight."
+    ],
+    [
+      "Self-service annotation platform",
+      "Your team configures tasks and automation, then reviews and resolves the output.",
+      "Teams with internal annotation resources and a well-defined task specification."
+    ],
+    [
+      "Independent contractors",
+      "Task assignment, review coverage and escalation depend on the individual agreement.",
+      "Bounded batches with clear guidelines and available internal reviewers."
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "cases": [
+    [
+      "Recruitment · Related data preparation",
+      "Structured candidate data for a recruitment business",
+      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ],
+    [
+      "Logistics · Related document automation",
+      "Automated invoice processing for a global logistics business",
+      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Annotation Services",
+      "Manage multiple annotation types through a coordinated training-data workflow.",
+      "/data-annotation-services",
+      "entry"
+    ],
+    [
+      "Image Annotation Services",
+      "Create bounding boxes, masks, contours and keypoint labels for computer vision.",
+      "/image-annotation-services",
+      "entry"
+    ],
+    [
+      "Video Annotation Services",
+      "Prepare frame-level annotations, object tracks and temporal labels.",
+      "/video-annotation-services",
+      "entry"
+    ],
+    [
+      "Text Annotation Services",
+      "Label entities, sentiment, intent and semantic relationships for NLP.",
+      "/text-annotation-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is multimodal annotation?",
+      "Multimodal annotation connects labels across multiple input types, such as an image region and a text phrase or an audio segment and a transcript. It produces structured examples with explicit relationships that models can use for training or evaluation. The required alignment, identity and time conventions depend on the intended task."
+    ],
+    [
+      "Service scope",
+      "Do you provide image-text instruction data and human feedback?",
+      "Computyne advertises vision-language instruction-tuning and multimodal human-feedback capabilities. We can scope grounded instruction-response examples or preference comparisons using an approved rubric and suitable source material. Human feedback is training data, not a guarantee of model alignment; the engineering team is responsible for model optimization and deployment evaluation."
+    ],
+    [
+      "Methods & systems",
+      "How are audio, video and sensor streams synchronized?",
+      "We first review the recording identifiers, timecodes, frame metadata and supplied calibration information. The client defines acceptable timing and spatial tolerances. Annotation associates observations using these conventions, while mismatches or missing metadata are recorded for review. We do not assume that different recordings are synchronized simply because they share a file name."
+    ],
+    [
+      "Methods & systems",
+      "Can you annotate medical images linked to reports?",
+      "Computyne publishes support for DICOM and clinical-text combinations. Such projects require confirmed permissions, appropriate specialist review, secure access and a defined annotation scope. We can prepare image-report relationships for the agreed task; diagnosis, clinical judgment and regulatory validation remain with qualified client-appointed professionals."
+    ],
+    [
+      "Methods & systems",
+      "What is visual grounding, and how is it different from captioning?",
+      "Captioning describes an image or region in language. Visual grounding establishes a more explicit connection between a phrase and the corresponding visual object or location, such as a region identifier or box. The expected relationship and acceptable spatial tolerance are agreed so that a caption is not mistakenly accepted as an accurate region link."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure multimodal annotation quality?",
+      "Review the association itself, not just the individual label. A correct transcript linked to the wrong audio interval is a failed cross-modal example. Use the agreed temporal and spatial tolerance and document unmatched observations before release. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+    ],
+    [
+      "Quality & controls",
+      "What happens when annotators disagree?",
+      "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For missing source modalities, mismatched timestamps, unresolved entities and unsupported associations, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+    ],
+    [
+      "Delivery & security",
+      "How do you protect confidential training data?",
+      "Computyne publishes ISO/IEC 27001-aligned information security practices. For multimodal annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+    ],
+    [
+      "Delivery & security",
+      "What will we receive after a multimodal annotation project?",
+      "Deliverables can include aligned pairs, timestamped segments, relationship records and source references. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in paired JSONL records, timestamps, region IDs or task-specific sensor formats helps your team validate compatibility with its own ingestion and training workflows."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does multimodal annotation outsourcing cost?",
+      "Pricing depends on number of modalities, source synchronization, alignment tolerances, relationship complexity, domain expertise and review requirements. We first agree the annotation unit (linked pair, aligned segment, entity relationship or scoped sample) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+    ],
+    [
+      "Pricing & engagement",
+      "How do we start a pilot and scale multimodal annotation?",
+      "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate source IDs, cross-modal relationships, time and spatial tolerances, grounding and uncertainty rules and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+    ]
+  ],
+  "seo": {
+    "title": "Multimodal Annotation & Vision-Language Data | Computyne",
+    "description": "Multimodal annotation for vision-language and generative AI: image-text pairs, audio-text alignment, video events and sensor fusion. Managed review and delivery.",
+    "canonical": "https://www.computyne.com/multimodal-annotation-services",
+    "alt": "Multimodal Annotation Services — training data workflow"
+  },
+  "benefitChallenges": [
+    "Separate teams and platforms create repeated handovers and incompatible assumptions about inputs.",
+    "A text label may be correct alone but refer to the wrong image region or timestamp.",
+    "New data combinations and instruction types increase labeling and reviewer complexity."
+  ]
+}

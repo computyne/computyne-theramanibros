@@ -1,0 +1,17 @@
+import c from "./content.json";
+const site="https://www.computyne.com";
+const {title,description,canonical}=c.seo;
+const organization=site+"/#organization", website=site+"/#website";
+const image={url:"/service-images/hire-graphic-designers-og.png",width:1200,height:630,alt:c.seo.alt};
+export const metadata={metadataBase:new URL(site),title:{absolute:title},description,
+ alternates:{canonical},robots:{index:true,follow:true,googleBot:{index:true,follow:true,"max-image-preview":"large","max-snippet":-1,"max-video-preview":-1}},
+ openGraph:{type:"website",siteName:"Computyne",title,description,url:canonical,locale:"en_GB",images:[image]},
+ twitter:{card:"summary_large_image",title,description,images:[image.url]}};
+export const structuredData={"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":organization,name:"Computyne",url:site+"/"},
+ {"@type":"WebSite","@id":website,name:"Computyne",url:site+"/",publisher:{"@id":organization}},
+ {"@type":["WebPage","FAQPage"],"@id":canonical+"#webpage",name:title,url:canonical,description,inLanguage:"en",isPartOf:{"@id":website},publisher:{"@id":organization},about:{"@id":canonical+"#service"},breadcrumb:{"@id":canonical+"#breadcrumb"},mainEntity:c.faqs.map(([,name,text])=>({"@type":"Question",name,acceptedAnswer:{"@type":"Answer",text}}))},
+ {"@type":"Service","@id":canonical+"#service",name:"Dedicated graphic designers and image editors from India",serviceType:"Managed offshore creative staffing",url:canonical,description:c.hero.description,provider:{"@id":organization},mainEntityOfPage:{"@id":canonical+"#webpage"},audience:{"@type":"BusinessAudience",audienceType:"Businesses requiring dedicated graphic design and image editing support"}},
+ {"@type":"BreadcrumbList","@id":canonical+"#breadcrumb",itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:site+"/"},{"@type":"ListItem",position:2,name:"Hire Resources",item:site+"/hire-resources"},{"@type":"ListItem",position:3,name:"Hire Graphic Designers",item:canonical}]}
+]};
+export const quoteConfig={service:"Hire Graphic Designers",sourcePage:"/hire-graphic-designers",eyebrow:"Get in touch",title:"Tell us what you need to design",intro:"Share your brand guidelines, creative workload and required deliverables. We will help match the right designer or image editor to your needs.",intents:[{value:"quote",label:"Request a Quote",description:"Price your creative workload and schedule"},{value:"pilot",label:"Request a Free 5-Hour Pilot",description:"Evaluate a sample brief, subject to eligibility"},{value:"consult",label:"Discuss Requirements",description:"Define your creative scope and review process"}],defaultIntent:"quote",intentSubmitLabels:{quote:"Request my quote",pilot:"Request my pilot",consult:"Request a consultation"},conversionEvents:{quote:"hire_graphic_designer_quote_request",pilot:"hire_graphic_designer_pilot_request",consult:"hire_graphic_designer_consultation_request"},nextSteps:[{title:"Share your creative brief",description:"Tell us about asset types, brand standards, volumes and deadlines."},{title:"Review engagement options",description:"Define specialist skills, capacity, software and approval workflow."},{title:"Get started",description:"Confirm terms, onboarding and an eligible pilot."}],contactPhone:"+1 402-513-7304",contactTel:"tel:+14025137304",messagePlaceholder:"Describe your design or image editing requirements, asset formats, volume and delivery expectations.",privacy:"Use an anonymised example. Do not include confidential or unpublished brand assets."};

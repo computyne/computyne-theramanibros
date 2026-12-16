@@ -1,0 +1,133 @@
+{
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "outputs": [
+    "Business objective, baseline and metrics",
+    "Matched technical specialist",
+    "Prepared datasets and reproducible features",
+    "Model assets and validation evidence",
+    "Documentation and monitoring plan"
+  ],
+  "tools": [
+    [
+      "Python",
+      "R",
+      "Scikit-learn",
+      "XGBoost",
+      "LightGBM",
+      "MLflow"
+    ],
+    [
+      "Python",
+      "R",
+      "Julia",
+      "SQL",
+      "Matplotlib",
+      "Plotly"
+    ],
+    [
+      "Power BI",
+      "Tableau",
+      "Looker",
+      "Metabase",
+      "Grafana",
+      "SQL"
+    ],
+    [
+      "Hugging Face",
+      "spaCy",
+      "NLTK",
+      "PyTorch",
+      "TensorFlow"
+    ],
+    [
+      "PyTorch",
+      "TensorFlow",
+      "Keras",
+      "DVC",
+      "Weights & Biases"
+    ],
+    [
+      "Spark",
+      "Airflow",
+      "dbt",
+      "Kafka",
+      "Luigi",
+      "Scala",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "Snowflake",
+      "BigQuery",
+      "Redshift",
+      "AWS",
+      "Google Cloud",
+      "Azure",
+      "Git"
+    ]
+  ],
+  "label": "Explore data science",
+  "slug": "hire-data-science-specialist",
+  "parent": false,
+  "breadcrumb": "Hire Data Science Specialists",
+  "heroSecondaryIntent": "consult",
+  "qualityHeadings": [
+    "How we validate data and models",
+    "How we govern data and access"
+  ],
+  "qualityOutcomes": [
+    "Validated results and documented limitations",
+    "Agreed access, handling and escalation rules"
+  ],
+  "ownership": [
+    "Manages specialist coordination, analytical development, technical review and documentation.",
+    "Controls data access, business assumptions, intended use and production approvals."
+  ],
+  "faqTitle": "Your data science questions",
+  "faqLabels": [
+    [
+      "science",
+      "Dedicated data scientists"
+    ],
+    [
+      "clock",
+      "Flexible engagement"
+    ],
+    [
+      "review",
+      "Model validation"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "entry",
+      "Analytics tools & delivery"
+    ]
+  ],
+  "qualityIntro": "Agree validation criteria, approved data access and release responsibilities before analytical development begins.",
+  "processCta": [
+    "Start with a defined business question",
+    "Discuss your dataset, business objective and evaluation criteria before committing to an engagement.",
+    "consult",
+    "Request a Discovery Call"
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "hire_data_science_workflow_view",
+    "hire_data_science_enquiry_intent"
+  ],
+  "whyTitle": "Specialist analytics capacity backed by managed delivery",
+  "processTitle": "From a business question to validated analytics",
+  "outputDetails": [
+    "Intended decision, usable data and agreed evaluation criteria.",
+    "",
+    "",
+    "Scoped model artefacts, notebooks or source code, dashboards, baseline comparisons and held-out metrics.",
+    "Dependencies, version information, known limitations and agreed release or monitoring responsibilities."
+  ]
+}

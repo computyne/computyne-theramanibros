@@ -1,0 +1,201 @@
+{
+  "slug": "healthcare",
+  "label": "Healthcare solutions",
+  "breadcrumb": "Healthcare",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Practice management",
+      "billing systems",
+      "approved payer portals"
+    ],
+    [
+      "EHR access where approved",
+      "OCR",
+      "document systems"
+    ],
+    [
+      "Claims systems",
+      "payer portals",
+      "secure files"
+    ],
+    [
+      "Credentialing platforms",
+      "CAQH where authorized",
+      "trackers"
+    ],
+    [
+      "Scheduling systems",
+      "EHR",
+      "approved communication tools"
+    ],
+    [
+      "Report templates",
+      "secure repositories",
+      "approved dashboards"
+    ]
+  ],
+  "outputs": [
+    "Healthcare scope and responsibility map",
+    "Approved processing and security rules",
+    "Reviewed sample and quality findings",
+    "Reviewed records and exception register",
+    "Operational and quality summary"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your healthcare requirements",
+    "Share anonymized example records, the intended administrative workflow, target systems, permitted fields, jurisdiction and required privacy agreements.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For healthcare administration, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "Healthcare outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "healthcare_solution_view",
+    "healthcare_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing healthcare administration",
+  "processTitle": "How we deliver managed support for healthcare administration",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "Healthcare administrative workspace",
+    "kind": "healthcare",
+    "sources": [
+      [
+        "health",
+        "Patient admin records"
+      ],
+      [
+        "invoice",
+        "Claim documents"
+      ],
+      [
+        "brief",
+        "Provider records"
+      ]
+    ],
+    "stages": [
+      "Check identity",
+      "Prepare records",
+      "Route review"
+    ],
+    "output": "Reviewed administrative records",
+    "metrics": [
+      "Permitted access",
+      "Evidence checks",
+      "Qualified approvals"
+    ],
+    "overview": "Claims preparation review",
+    "columns": [
+      "Record",
+      "Evidence",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Encounter ID",
+        "Approved record",
+        "Checked"
+      ],
+      [
+        "Provider ID",
+        "Source match",
+        "Checked"
+      ],
+      [
+        "Coverage",
+        "Decision pending",
+        "Review"
+      ]
+    ],
+    "note": "Coverage and clinical decisions remain with authorized professionals."
+  },
+  "whyIntro": "The value of outsourcing healthcare administration is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Healthcare administration relies on timely, accurate and appropriately protected information. Incomplete records or unclear responsibilities can create rework for clinical, billing and payer teams, while increasing the importance of privacy and escalation controls.",
+  "challengeImpact": [
+    "Delayed administrative processing, additional queries and repeat review effort.",
+    "Mismatched administrative records and longer resolution times.",
+    "Greater information-handling risk and avoidable delays in review."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "Administrative work is taking time away from patient-facing teams",
+      "Claims or credentialing files need consistent review preparation",
+      "Medical records need controlled indexing or data maintenance"
+    ],
+    "brief": "Share anonymized example records, the intended administrative workflow, target systems, permitted fields, jurisdiction and required privacy agreements."
+  },
+  "challengeTitle": "Operational challenges in healthcare administration",
+  "coverageIntro": "Our administrative workflows are designed around the operational and information needs of healthcare providers, payers and healthcare service partners, with responsibilities defined for each care and insurance setting.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/healthcare-desktop.webp",
+      "width": 1600,
+      "height": 900
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/healthcare-medium.webp",
+      "width": 1000,
+      "height": 562
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/healthcare-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

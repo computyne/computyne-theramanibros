@@ -1,0 +1,118 @@
+{
+  "whyMap": [
+    1,
+    0,
+    2
+  ],
+  "outputs": [
+    "Approved creative brief",
+    "Matched designer or editor",
+    "Concept or sample artwork",
+    "Channel-ready approved exports",
+    "Editable files and revision history"
+  ],
+  "tools": [
+    [
+      "Adobe Illustrator",
+      "Figma",
+      "Sketch",
+      "Adobe XD",
+      "Canva Pro"
+    ],
+    [
+      "Adobe Photoshop",
+      "After Effects",
+      "Premiere Pro",
+      "Canva Pro"
+    ],
+    [
+      "Adobe Photoshop",
+      "Lightroom",
+      "Amazon Seller Central",
+      "Shopify",
+      "WooCommerce",
+      "eBay"
+    ],
+    [
+      "Adobe InDesign",
+      "Illustrator",
+      "Figma",
+      "Canva Pro"
+    ],
+    [
+      "Adobe Photoshop",
+      "Lightroom",
+      "Google Drive"
+    ],
+    [
+      "Adobe InDesign",
+      "Acrobat",
+      "CorelDRAW (basic)",
+      "Blender",
+      "Adobe Dimension",
+      "Cinema 4D (basic)"
+    ]
+  ],
+  "label": "Explore creative services",
+  "slug": "hire-graphic-designers",
+  "parent": false,
+  "breadcrumb": "Hire Graphic Designers",
+  "heroSecondaryIntent": "pilot",
+  "qualityHeadings": [
+    "How we review creative work",
+    "How we protect your brand assets"
+  ],
+  "qualityOutcomes": [
+    "Brand-aligned, reviewed creative assets",
+    "Agreed access, handling and escalation rules"
+  ],
+  "ownership": [
+    "Manages specialist coordination, production reviews, revisions and delivery.",
+    "Controls brand direction, asset permissions, marketing claims and final approvals."
+  ],
+  "faqTitle": "Your creative questions",
+  "faqLabels": [
+    [
+      "design",
+      "Dedicated designers"
+    ],
+    [
+      "clock",
+      "Flexible engagement"
+    ],
+    [
+      "review",
+      "Brand quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "entry",
+      "Creative tools"
+    ]
+  ],
+  "qualityIntro": "Agree brand standards, review criteria and asset handling before creative production begins.",
+  "processCta": [
+    "Try your first creative brief",
+    "Use the free five-hour pilot to review a representative design or image-editing assignment.",
+    "pilot",
+    null
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "hire_graphic_designer_workflow_view",
+    "hire_graphic_designer_enquiry_intent"
+  ],
+  "whyTitle": "Dedicated designers backed by managed delivery",
+  "processTitle": "From your brand brief to approved artwork",
+  "outputDetails": [
+    "Brand guidelines, asset requirements, dimensions and acceptance criteria.",
+    "",
+    "",
+    "Approved PNG, JPEG, SVG or PDF files with agreed resolution and colour profiles.",
+    "AI, PSD, INDD or Figma files where scoped; linked resources, licensing notes, named versions and approval status."
+  ],
+  "collaborationNote": "Agree delivery access through Google Drive, Slack, Notion, Asana, monday.com or Trello where relevant."
+}

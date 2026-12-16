@@ -1,0 +1,626 @@
+{
+  "hero": {
+    "title": "Outsourced Data Mining Services",
+    "tagline": "Find the patterns that matter.",
+    "description": "Move beyond raw datasets to evidence that supports commercial decisions. Computyne helps teams prepare, mine and analyse web, customer, financial and document records to identify patterns, segments and opportunities. Define your business question, and receive structured findings with methods, assumptions and limitations made clear.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001:2022",
+      "Information security certification"
+    ],
+    [
+      "Custom scope",
+      "Source and field requirements"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Data mining for practical business intelligence"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Find relevant patterns in your business data"
+    ],
+    "industries": [
+      "Industries we support",
+      "How data mining supports different industries"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data mining model"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for your data operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data mining"
+    ]
+  },
+  "overview": [
+    "Data mining identifies meaningful patterns, relationships and anomalies within large or complex datasets. Computyne provides outsourced data mining services for organisations that need more than a raw data extract but do not want to build every preparation and analysis workflow internally. We define the business question and assess the quality and coverage of the available records before selecting an approach.",
+    "Our work spans web and customer datasets, sales and marketing records, financial information, documents, text and approved healthcare or social data. Depending on the assignment, relevant methods may include segmentation, statistical analysis, pattern detection and natural language processing. The deliverable can be an analysis-ready dataset, a structured findings register or a report explaining the observed patterns.",
+    "Drawing on our data operations experience since 2009, we combine data preparation with analytical review. We agree the measures, assumptions, output format and acceptance criteria so that your team can evaluate the findings and decide how to act on them."
+  ],
+  "challenges": [
+    [
+      "Inconsistent raw data",
+      "Missing attributes and duplicate records distort patterns before analysis begins.",
+      "entry"
+    ],
+    [
+      "Hidden relationships",
+      "Large datasets are difficult to inspect manually for meaningful groups or anomalies.",
+      "science"
+    ],
+    [
+      "Misleading correlations",
+      "A pattern may reflect sampling, seasonality or an incomplete observation window.",
+      "flag"
+    ],
+    [
+      "Unusable findings",
+      "Reports without definitions and source context are difficult to reproduce or act on.",
+      "document"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Web Data Mining Services",
+      "short": "Web data mining",
+      "key": "research",
+      "url": "/web-scraping-services",
+      "link": "Explore Web Data Mining Services",
+      "description": "Analyse collected web records for commercial signals rather than handing over an unexamined extract.",
+      "example": "Permitted online dataset",
+      "output": "Market observations and patterns",
+      "review": "Coverage and comparable fields",
+      "bullets": [
+        "Gather relevant records from approved websites and marketplaces",
+        "Analyse competitor pricing and product patterns",
+        "Use authorised automated collection for larger research samples",
+        "Prepare validated data for analysis tools"
+      ]
+    },
+    {
+      "title": "Customer Data Mining Solutions",
+      "short": "Customer mining",
+      "key": "team",
+      "url": "",
+      "link": "",
+      "description": "Identify useful groups and behaviours in your authorised customer and transaction data.",
+      "example": "Customer dataset and business question",
+      "output": "Segment and behaviour analysis",
+      "review": "Sample bias and attribute validity",
+      "bullets": [
+        "Group customer records using relevant CRM attributes",
+        "Investigate behaviour patterns for appropriate personalisation",
+        "Explore marketing and lead patterns for predictive analysis",
+        "Analyse sales history for retention opportunities"
+      ]
+    },
+    {
+      "title": "Big Data Mining Services",
+      "short": "Large datasets",
+      "key": "entry",
+      "url": "",
+      "link": "",
+      "description": "Find meaningful structure in datasets too large or complex for ordinary manual inspection.",
+      "example": "Large enterprise datasets",
+      "output": "Analysis-ready tables and findings",
+      "review": "Completeness and repeatability",
+      "bullets": [
+        "Process high-volume datasets to an agreed scope",
+        "Apply suitable AI or statistical pattern detection",
+        "Use approved cloud infrastructure for larger workloads",
+        "Summarise findings for enterprise decision-makers"
+      ]
+    },
+    {
+      "title": "Text and Content Data Mining",
+      "short": "Text & content",
+      "key": "document",
+      "url": "",
+      "link": "",
+      "description": "Turn unstructured text into measurable topics and evidence that teams can examine.",
+      "example": "Documents, reviews and text corpus",
+      "output": "Themes and structured text attributes",
+      "review": "Label and sampling checks",
+      "bullets": [
+        "Extract useful information from documents and unstructured text",
+        "Identify themes and sentiment with suitable NLP techniques",
+        "Analyse review, feedback and content patterns",
+        "Prepare text analytics findings and source references"
+      ]
+    },
+    {
+      "title": "Sales and Marketing Data Mining",
+      "short": "Sales & marketing",
+      "key": "science",
+      "url": "",
+      "link": "",
+      "description": "Find commercial patterns in sales records and campaign results while retaining relevant attribution limits.",
+      "example": "Sales history and campaign data",
+      "output": "Performance and opportunity analysis",
+      "review": "Time window and attribution",
+      "bullets": [
+        "Analyse conversions and purchase patterns",
+        "Explore campaign performance and predictive indicators",
+        "Identify relevant lead and account patterns",
+        "Present evidence for sales and marketing optimisation"
+      ]
+    },
+    {
+      "title": "Financial Data Mining Services",
+      "short": "Financial mining",
+      "key": "invoice",
+      "url": "",
+      "link": "",
+      "description": "Support finance teams with repeatable analysis of transactions and risk indicators, leaving regulated decisions with authorised professionals.",
+      "example": "Approved financial records",
+      "output": "Anomaly and risk indicator report",
+      "review": "Reconciliation and false positives",
+      "bullets": [
+        "Analyse authorised transaction datasets",
+        "Flag anomalous records for fraud investigation",
+        "Organise data relevant to compliance monitoring",
+        "Explore risk indicators for financial planning"
+      ]
+    },
+    {
+      "title": "Healthcare Data Mining Solutions",
+      "short": "Healthcare mining",
+      "key": "health",
+      "url": "",
+      "link": "",
+      "description": "Prepare governed healthcare data analysis within an approved purpose and access framework.",
+      "example": "Authorised or de-identified health dataset",
+      "output": "Aggregate analytical findings",
+      "review": "Access, bias and data completeness",
+      "bullets": [
+        "Analyse permitted clinical and patient-related data",
+        "Investigate operational and medical performance indicators",
+        "Support population health analysis with suitable data",
+        "Apply contractual safeguards to healthcare dataset processing"
+      ]
+    },
+    {
+      "title": "Social Media Data Mining",
+      "short": "Social mining",
+      "key": "message",
+      "url": "",
+      "link": "",
+      "description": "Analyse allowed social and review data to identify aggregate audience and brand patterns.",
+      "example": "Permitted social observations",
+      "output": "Theme and engagement analysis",
+      "review": "Source rights and sampling",
+      "bullets": [
+        "Analyse authorised social engagement indicators",
+        "Investigate brand sentiment and audience themes",
+        "Compare public influencer and aggregate interaction data",
+        "Deliver structured findings with coverage limitations"
+      ]
+    },
+    {
+      "title": "Document and Legacy Data Mining",
+      "short": "Document & legacy",
+      "key": "document",
+      "url": "",
+      "link": "",
+      "description": "Recover usable historical records and organise them for comparison with current information.",
+      "example": "Archives and legacy exports",
+      "output": "Historical analytical dataset",
+      "review": "Date, identifiers and extraction checks",
+      "bullets": [
+        "Extract relevant fields from PDFs and scanned documents",
+        "Digitise archival material using OCR and review",
+        "Recover authorised information from legacy systems",
+        "Structure historical records for modern reporting platforms"
+      ]
+    }
+  ],
+  "support": [
+    "Have a specific data mining requirement?",
+    "Share business question, sample datasets, data dictionary and intended analytical output. We can assess feasibility, define deliverables and propose a suitable engagement.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Improve the reliability of insights",
+      [
+        [
+          "Less misleading analysis",
+          "Reduce avoidable distortions from inconsistent source data."
+        ],
+        [
+          "More defensible findings",
+          "Understand the evidence and limitations behind observed patterns."
+        ],
+        [
+          "Less analytical rework",
+          "Address data quality problems before they affect reporting."
+        ]
+      ]
+    ],
+    [
+      "Reduce analytical workload and overhead",
+      [
+        [
+          "More focused internal teams",
+          "Reduce time spent on repetitive data preparation and exploration."
+        ],
+        [
+          "Flexible specialist capacity",
+          "Access analytical support without staffing every capability internally."
+        ],
+        [
+          "Scalable analysis",
+          "Assess larger or additional datasets as business needs change."
+        ]
+      ]
+    ],
+    [
+      "Make patterns useful for business decisions",
+      [
+        [
+          "Clearer business opportunities",
+          "Identify patterns worth further investigation in customer or operational data."
+        ],
+        [
+          "Better prioritisation",
+          "Use evidence to focus review on meaningful segments or anomalies."
+        ],
+        [
+          "Reviewable decision support",
+          "Share findings that stakeholders can assess before taking action."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Data preparation and analytical validation",
+      "We profile the data, assess missingness and coverage, select methods appropriate to the question and review assumptions or limitations before interpreting the findings."
+    ],
+    [
+      "Scoped analytical expertise",
+      "We define the business question, prepare the relevant dataset and apply suitable segmentation, statistical or text analysis methods within the agreed scope."
+    ],
+    [
+      "Documented business-ready findings",
+      "We explain observed relationships, anomalies and relevant limitations in a structured dataset, findings register or report aligned with the decision being supported."
+    ]
+  ],
+  "industries": [
+    [
+      "E-commerce & retail",
+      "Identify demand patterns, price sensitivity, purchase relationships and customer segments from approved transactional and catalogue datasets.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Healthcare & life sciences",
+      "Investigate de-identified or otherwise authorised operational and clinical datasets for utilisation patterns, service gaps and research hypotheses.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Banking & financial services",
+      "Explore transaction anomalies, customer segments and risk indicators in authorised records for analyst review, not automated financial decisions.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Technology, SaaS & ITES",
+      "Examine product usage, support records, adoption and retention patterns to identify opportunities for product and operational improvements.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Logistics & supply chain",
+      "Analyse shipment, route, cost and delivery records to uncover recurring delays, demand patterns and operational bottlenecks.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Real estate",
+      "Explore comparable transactions, price movements, rental yields and property attributes to support portfolio and market analysis.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Energy & utilities",
+      "Explore approved consumption, billing, work-order and asset records to identify anomalies, demand patterns and maintenance-planning signals.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Manufacturing",
+      "Investigate process readings, inspection data and maintenance history to surface quality patterns and potential equipment reliability indicators.",
+      "",
+      "factory"
+    ]
+  ],
+  "process": [
+    [
+      "Define the business question",
+      "Identify the decision, dataset, measures, timeframe and relevant constraints."
+    ],
+    [
+      "Profile and prepare data",
+      "Examine missing values, duplicates, outliers, access and representativeness."
+    ],
+    [
+      "Select and apply methods",
+      "Choose suitable segmentation, statistical or text analysis methods and execute the scoped work."
+    ],
+    [
+      "Validate findings",
+      "Check assumptions, compare samples and review sensitivity or limitations where relevant."
+    ],
+    [
+      "Deliver and discuss",
+      "Supply the dataset, report and agreed analytical outputs for business review."
+    ]
+  ],
+  "quality": [
+    [
+      "Define analytical measures",
+      "Agree the question, populations, time window, methods and meaningful success criteria."
+    ],
+    [
+      "Check analytical reliability",
+      "Review data quality, sampling and the consistency of calculated findings."
+    ],
+    [
+      "Document limitations",
+      "Distinguish observed associations from causal claims and route anomalies for review."
+    ]
+  ],
+  "security": [
+    [
+      "Authorised datasets",
+      "Confirm access, licences and purpose for each source and analytical use."
+    ],
+    [
+      "Sensitive data controls",
+      "Apply agreed permissions and de-identification or aggregation where appropriate."
+    ],
+    [
+      "Controlled use and handover",
+      "Define retention and approved outputs; regulated decisions remain with authorised professionals."
+    ]
+  ],
+  "pricingIntro": "Choose an engagement around dataset size and quality, analytical complexity, number of sources, methods, reporting depth and refresh requirements. Confirm acceptance criteria and commercial terms before work begins.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Commission a defined data mining assignment with agreed outputs.",
+      [
+        "Defined input and acceptance criteria",
+        "Agreed delivery schedule",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed delivery schedule",
+      "Maintain a repeatable flow of data mining deliverables.",
+      [
+        "Agreed source coverage and cadence",
+        "Change and exception reporting",
+        "Delivery format agreed upfront"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing service agreement",
+      "Assign ongoing capacity to data mining requirements as volume or scope changes.",
+      [
+        "Agreed roles and responsibilities",
+        "Capacity matched to workload",
+        "Review and reporting cadence"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Scope and terms agreed upfront",
+      "Evaluate a representative sample before committing to production.",
+      [
+        "Representative inputs",
+        "Agreed sample checks",
+        "Review of feasibility and next steps"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on dataset size and quality, analytical complexity, number of sources, methods, reporting depth and refresh requirements. Share representative inputs and the required output (Excel, CSV, structured analytical tables or agreed reports) to receive a tailored proposal.",
+  "comparisonIntro": "Compare the cost and responsibility of running data mining internally, using a tool or commissioning a managed service. The best option depends on your data and operational requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate the agreed workflow, capacity and quality review. Your team approves scope, access and acceptance.",
+      "Recurring or complex data mining with defined outputs."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, methods and review.",
+      "Work requiring close internal control or permanent specialist capacity."
+    ],
+    [
+      "Self-service software",
+      "Your team configures tools, monitors outputs and resolves exceptions.",
+      "Repeatable inputs and existing technical capacity."
+    ],
+    [
+      "Independent contractor",
+      "Management and quality responsibilities vary by contract.",
+      "Small, well-defined assignments with internal review available."
+    ]
+  ],
+  "caseIntro": "See how our teams organised Canadian property valuations and built a database of US physicians from multiple sources.",
+  "cases": [
+    [
+      "REAL ESTATE · ANALYTICS",
+      "Appraisal and valuation data mining for a Canadian CRE intelligence company",
+      "Organised appraisal and valuation information for the client’s commercial real estate intelligence product.",
+      [
+        [
+          "35%",
+          "Increase in reported data accuracy"
+        ],
+        [
+          "150k+",
+          "Records delivered"
+        ]
+      ],
+      "/case-studies/appraisal-valuation-data-mining-for-canadian-cre-intelligence-company",
+      "science"
+    ],
+    [
+      "HEALTHCARE · DATA MINING",
+      "Building a US physicians database through data mining",
+      "Developed a structured professional database for the client’s approved business research and outreach.",
+      [
+        [
+          "25k+",
+          "Physician records"
+        ],
+        [
+          "45%",
+          "Higher email deliverability"
+        ]
+      ],
+      "/case-studies/how-data-mining-helped-build-us-physicians-database",
+      "team"
+    ]
+  ],
+  "related": [
+    [
+      "Data Collection Services",
+      "Gather and organise approved source information for a defined business dataset.",
+      "/data-collection-services",
+      "entry"
+    ],
+    [
+      "Data Cleansing Services",
+      "Correct inconsistencies, remove duplicates and prepare reliable data.",
+      "/data-cleansing-services",
+      "review"
+    ],
+    [
+      "Data Extraction Services",
+      "Convert documents, systems and digital sources into structured records.",
+      "/data-extraction-services",
+      "document"
+    ],
+    [
+      "Hire Data Science Specialists",
+      "Extend your analytical team with dedicated technical expertise.",
+      "/hire-data-science-specialist",
+      "science"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are data mining services?",
+      "Data mining services identify useful patterns, segments and anomalies in datasets using appropriate analytical methods. Computyne supports the preparation and review of web, customer, sales, text and other authorised business records."
+    ],
+    [
+      "Service scope",
+      "How is data mining different from data extraction?",
+      "Extraction retrieves fields from a source. Mining examines collected records for relationships or patterns that answer an analytical question. Reliable mining often depends on good extraction, cleansing and consistent definitions first."
+    ],
+    [
+      "Service scope",
+      "Which data mining techniques can you use?",
+      "Depending on the question and dataset, techniques may include clustering, regression, association analysis, anomaly detection or natural language processing. Method selection and evaluation are agreed during scoping rather than assuming one model fits every problem."
+    ],
+    [
+      "Service scope",
+      "Can you analyse unstructured documents and feedback?",
+      "Yes, where appropriate. Documents may first need OCR or field extraction. Text analysis can organise themes, attributes or sentiment indicators, with review methods suited to the corpus."
+    ],
+    [
+      "Quality & security",
+      "How do you validate data mining findings?",
+      "We check relevant data quality, definitions and analytical assumptions, and agree a review method for the output. Sampling and uncertainty are documented; observed correlations should not be treated as proof of causation."
+    ],
+    [
+      "Quality & security",
+      "Can sensitive customer or healthcare data be analysed?",
+      "Only within the approved access and purpose boundaries and appropriate contractual safeguards. We review whether aggregation, de-identification or other controls are required before production analysis."
+    ],
+    [
+      "Delivery & pricing",
+      "How much does outsourced data mining cost?",
+      "Pricing depends on dataset size, source quality, method complexity, preparation effort and reporting requirements. A sample and clearly defined business question help establish a scoped quotation."
+    ],
+    [
+      "Delivery & pricing",
+      "Do you provide reports or raw analytical data?",
+      "The agreed output may include prepared datasets, analytical tables, findings reports or visual summaries. We specify what methods, definitions and source information will accompany the delivery."
+    ],
+    [
+      "Getting started",
+      "Can you support ongoing analysis?",
+      "Yes, for suitable projects. Agree the data refresh cadence, definitions, monitoring checks and recurring deliverables so findings are comparable across periods."
+    ],
+    [
+      "Getting started",
+      "What do we need to start a mining project?",
+      "Share the decision or question, sample data, relevant definitions and intended output. We assess feasibility, limitations and the right scope before proposing a project."
+    ]
+  ],
+  "seo": {
+    "title": "Data Mining Services | Computyne",
+    "description": "Outsource data mining for customer, web, financial and text data. Computyne prepares datasets, identifies patterns and delivers documented business insights.",
+    "canonical": "https://www.computyne.com/data-mining-services",
+    "alt": "Data Mining Services — Computyne managed data workflow"
+  },
+  "benefitChallenges": [
+    "Duplicate records, missing values and uneven coverage can distort patterns before analysis even begins.",
+    "Internal teams may lack the time or specialist capacity to prepare and explore complex datasets.",
+    "A list of correlations or a complex report has limited value without clear context and a usable output."
+  ]
+}

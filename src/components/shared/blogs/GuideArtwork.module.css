@@ -1,0 +1,5 @@
+.photo[data-guide-art="sop"] { object-position: 88% 50%; }
+.photo[data-guide-art="assistant"] { object-position: 81% 50%; }
+@media (max-width: 760px) {
+  .photo[data-guide-art] { object-position: center; }
+}

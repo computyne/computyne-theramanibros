@@ -1,0 +1,6 @@
+Static checks PASS: final CTA absent; standard full-width FAQ heading; shared quote form retained; one H1; 3 overview paragraphs; six solution panels; four pricing cards; four comparison cards; two case studies; 11 FAQ answers matching JSON-LD; unique IDs; deduplicated related links; all enquiry CTAs use Contact Us; no raster artwork in hero/overview.
+1440 {'width': 1440, 'scroll': 1440, 'hero': 885.90625, 'pricing': '291px 291px 291px 291px', 'offscreen': []}
+1024 {'width': 1024, 'scroll': 1024, 'hero': 832.25, 'pricing': '427.188px 427.203px', 'offscreen': []}
+768 {'width': 768, 'scroll': 768, 'hero': 1328.84375, 'pricing': '335.594px 335.594px', 'offscreen': []}
+390 {'width': 390, 'scroll': 390, 'hero': 1403.15625, 'pricing': '358px', 'offscreen': []}
+320 {'width': 320, 'scroll': 320, 'hero': 1537.671875, 'pricing': '288px', 'offscreen': []}

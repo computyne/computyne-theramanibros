@@ -16,7 +16,7 @@ const HeaderTop = ({type}) => {
 									<span>
 										<i className="tji-location"></i>
 									</span>
-                                    <Link href="#">Find a Location!</Link>
+                                    <span>Find a Location!</span>
                                 </div>
                                 <div className="info-item">
 									<span>

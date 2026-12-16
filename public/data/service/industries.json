@@ -48,7 +48,7 @@
                 "desc": "We extract production data, inventory records, supplier details, and quality reports to enable operational insights, forecasting, and process optimization.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -56,7 +56,7 @@
                 "desc": "We extract structured and unstructured data from platforms, APIs, and documents to support analytics, customer insights, product optimization, and system integration.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -64,7 +64,7 @@
                 "desc": "We extract student records, academic content, assessments, and administrative data to support reporting, digital transformation, and learning analytics.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -72,7 +72,7 @@
                 "desc": "We collect large-scale datasets from online sources, publications, and reports to support research, sentiment analysis, competitive intelligence, and trend forecasting.",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -80,7 +80,7 @@
                 "desc": "We extract data from public records, forms, reports, and legacy systems to support transparency, digitization initiatives, analytics, and informed policy decisions.",
                 "img": "/images/industries-services/government.webp",
                 "alt": "Government BPO services featuring secure citizen record digitization, public sector data management, and compliant back-office support for municipal and federal agencies",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -101,7 +101,7 @@
                 "desc": "We analyze competitor pricing and product assortments to enhance margins, improve demand forecasting, and strengthen overall market competitiveness.",
                 "img": "/images/industries-services/ecommerce.webp",
                 "alt": "eCommerce BPO services featuring automated product catalog management, SKU optimization, and multi-platform inventory synchronization for digital marketplaces",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -114,7 +114,7 @@
                 "desc": "We support lead database appending and prospect data enrichment to improve targeting accuracy, engagement, and conversion rates.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -122,7 +122,7 @@
                 "desc": "We enrich account and prospect data with job roles, company size, and technographics to drive account-based marketing (ABM) success.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -162,7 +162,7 @@
                 "desc": "We append supplier, distributor, and buyer data to improve sourcing intelligence and partner communication.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -170,7 +170,7 @@
                 "desc": "We enhance client and prospect profiles to strengthen relationship management, pipeline visibility, and lead generation.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -178,7 +178,7 @@
                 "desc": "We append institutional and student-related data to support outreach programs, enrollment initiatives, and engagement strategies.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -186,7 +186,7 @@
                 "desc": "We enrich audience and advertiser datasets to improve segmentation, targeting accuracy, and campaign performance.",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -207,7 +207,7 @@
                 "desc": "Managing complex technical catalogs with deep attribute requirements, ensuring data integrity, version control, and seamless system integrations.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -254,7 +254,7 @@
                 "desc": "Accurate entry of technical specifications, compatibility matrices, warranty details, variant SKUs, regulatory attributes, and frequent model refresh updates at scale.",
                 "img": "/images/industries-services/electronics-and-tech.webp",
                 "alt": "Electronics and technology product data entry for technical specifications and variant SKUs",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -301,7 +301,7 @@
                 "desc": "Structured application processing and indexing designed to accelerate approvals.",
                 "img": "/images/industries-services/electronics-and-tech.webp",
                 "alt": "",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -340,7 +340,7 @@
                 "desc": "We cleanse application, user, and operational data to improve analytics accuracy, data integrity, and overall system performance.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -372,7 +372,7 @@
                 "desc": "We standardize and cleanse supplier, production, and inventory data to improve planning accuracy and operational efficiency.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -388,7 +388,7 @@
                 "desc": "We clean CRM, audience, and campaign datasets to improve targeting precision, conversions, and performance measurement.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -396,7 +396,7 @@
                 "desc": "We ensure accurate academic, enrollment, and institutional data for reporting, planning, and compliance needs.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -412,7 +412,7 @@
                 "desc": "We clean client, project, and resource data to improve reporting accuracy, utilization tracking, and business insights.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -425,7 +425,7 @@
                 "desc": "AI training data collection services delivering clean, labeled, and high-accuracy datasets for model training, validation, and optimization.",
                 "img": "/images/industries-services/ai-and-ml.webp",
                 "alt": "AI and Machine Learning data services featuring high-precision image annotation, text labeling, and structured dataset preparation for training autonomous models",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -449,7 +449,7 @@
                 "desc": "Large-scale enterprise data sourcing, B2B list building, business intelligence datasets, and actionable lead insights.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -473,7 +473,7 @@
                 "desc": "Hotel rate monitoring, OTA review collection, pricing intelligence, and travel platform analytics.",
                 "img": "/images/industries-services/food-and-beverage.webp",
                 "alt": "Food and Beverage BPO services showing SKU-level inventory management, food safety compliance documentation, and multi-channel supply chain data processing",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -486,7 +486,7 @@
                 "desc": "Enriched datasets support lead intelligence, account profiling, market expansion initiatives, and sales acceleration strategies.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -526,7 +526,7 @@
                 "desc": "Data enrichment enables precise audience segmentation, personalization, campaign optimization, and ROI measurement.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -534,7 +534,7 @@
                 "desc": "Improved supplier and customer data supports demand forecasting, sourcing decisions, and operational planning.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -542,7 +542,7 @@
                 "desc": "Enriched candidate and employer data accelerates placements, improves matching accuracy, and outreach effectiveness.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -550,7 +550,7 @@
                 "desc": "Accurate firmographic enrichment supports client profiling, opportunity identification, and business development.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -558,7 +558,7 @@
                 "desc": "Enhanced data improves student segmentation, institutional research, outreach effectiveness, and enrollment planning.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -611,7 +611,7 @@
                 "desc": "Supplier records, inventory data, and production data management to support planning accuracy and operational efficiency.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -619,7 +619,7 @@
                 "desc": "Student records management, admissions data entry, and academic document digitization for reporting and institutional planning.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -627,7 +627,7 @@
                 "desc": "Case files, contracts, legal documentation, and professional records data entry with accuracy and confidentiality.",
                 "img": "/images/industries-services/legal-and-compliance.webp",
                 "alt": "Legal and compliance BPO services featuring secure document coding, litigation support data entry, and regulatory compliance monitoring for law firms and corporate legal departments",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -640,7 +640,7 @@
                 "desc": "We maintain enterprise data hygiene to ensure accuracy, seamless integration, strong governance, scalability, and long-term data reliability.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -680,7 +680,7 @@
                 "desc": "We maintain supplier, inventory, and logistics data hygiene to improve planning accuracy and operational visibility.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -688,7 +688,7 @@
                 "desc": "We deliver marketing data hygiene solutions that enable accurate attribution, performance measurement, and ROI tracking.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -696,7 +696,7 @@
                 "desc": "We maintain education data hygiene to support reporting consistency, data integrity, and actionable analytics insights.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -749,7 +749,7 @@
                 "desc": "Primary Data Challenges: Parts data inconsistency, supplier database fragmentation, production record gaps. What We Manage: Parts catalogues, supplier databases, production records, quality data.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -757,7 +757,7 @@
                 "desc": "Primary Data Challenges: Candidate database decay, duplicate applicant records, outdated contact data. What We Manage: Candidate profiles, client databases, placement records, contact data.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -765,7 +765,7 @@
                 "desc": "Primary Data Challenges: Subscriber data quality, usage record accuracy, service data fragmentation. What We Manage: Subscriber records, usage data, billing data, product catalogues.",
                 "img": "/images/industries-services/telecommunications.webp",
                 "alt": "Telecommunications BPO services featuring automated billing mediation, network asset data management, and customer churn analytics for mobile and broadband service providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -773,7 +773,7 @@
                 "desc": "Primary Data Challenges: Rate data inconsistency, review aggregation, property record management. What We Manage: Rate data, availability records, review datasets, property profiles.",
                 "img": "/images/industries-services/food-and-beverage.webp",
                 "alt": "Food and Beverage BPO services showing SKU-level inventory management, food safety compliance documentation, and multi-channel supply chain data processing",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -781,7 +781,7 @@
                 "desc": "Primary Data Challenges: Source data quality, research dataset validation, cross-source reconciliation. What We Manage: Research datasets, survey data, market intelligence records.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -818,7 +818,7 @@
                 "desc": "Marketing data mining solutions optimize audience targeting, conversion rates, campaign performance, and revenue growth.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -826,7 +826,7 @@
                 "desc": "Technology data mining improves product usage analysis, customer retention strategies, churn prediction, and growth planning.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -842,7 +842,7 @@
                 "desc": "Manufacturing data mining supports predictive maintenance, quality control, process optimization, and operational efficiency.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -858,7 +858,7 @@
                 "desc": "Audience and content data mining guides engagement strategies, monetization planning, and programming decisions.",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -866,7 +866,7 @@
                 "desc": "Education data mining analytics improve learner engagement, performance tracking, outcome prediction, and academic planning.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -927,7 +927,7 @@
                 "desc": "Primary Use Cases: Candidate database population, CV data entry, placement record maintenance. Key Sub-Services: Data Entry Services, Image Data Entry.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -935,7 +935,7 @@
                 "desc": "Primary Use Cases: BOM data entry, supplier records, production data, inventory management. Key Sub-Services: Data Entry Services, Logistics Data Entry.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -943,7 +943,7 @@
                 "desc": "Primary Use Cases: User data population, product catalogue entry, support ticket data management. Key Sub-Services: Data Entry Services, eCommerce Product Data Entry.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -951,7 +951,7 @@
                 "desc": "Primary Use Cases: Survey data entry, research dataset population, market data structuring. Key Sub-Services: Data Entry Services, Image Data Entry.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -964,7 +964,7 @@
                 "desc": "We standardize multi-source technical data to enable accurate analytics, seamless system integration, strong governance, and digital transformation.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -1004,7 +1004,7 @@
                 "desc": "We standardize supplier, inventory, and logistics data to improve visibility, planning accuracy, and supply chain performance.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -1012,7 +1012,7 @@
                 "desc": "We standardize marketing data to enable reliable attribution, accurate personalization, and measurable ROI tracking.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1020,7 +1020,7 @@
                 "desc": "We standardize student, academic, and performance data to support reporting consistency and analytics-driven insights.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1065,7 +1065,7 @@
                 "desc": "We validate dealer, inventory, pricing, and customer data to enhance sales performance and strengthen market intelligence.",
                 "img": "/images/industries-services/automotive.webp",
                 "alt": "Automotive BPO services featuring electronic parts catalog management, supply chain data synchronization, and warranty claims processing for OEMs and dealerships",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1081,7 +1081,7 @@
                 "desc": "We validate CRM, lead, and subscription data to support accurate growth analytics, forecasting, and revenue planning.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1089,7 +1089,7 @@
                 "desc": "We ensure supplier, logistics, and inventory data accuracy to streamline operations and improve demand planning.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -1097,7 +1097,7 @@
                 "desc": "We validate student, institutional, and enrollment data to enable analytics-driven academic and administrative decisions.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -1105,7 +1105,7 @@
                 "desc": "We ensure accurate audience, campaign, and performance data to support optimized targeting and measurable ROI.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1166,7 +1166,7 @@
                 "desc": "Document Types Processed: Purchase orders, quality inspection reports, supplier documents, EHS records. Primary Use Cases: Supply chain documentation, compliance, supplier onboarding.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1174,7 +1174,7 @@
                 "desc": "Document Types Processed: Contracts, SLAs, onboarding documents, procurement records. Primary Use Cases: Contract management, vendor records, compliance documentation.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -1182,7 +1182,7 @@
                 "desc": "Document Types Processed: Enrolment forms, academic records, financial aid applications, certificates. Primary Use Cases: Records accessibility, application processing, reporting accuracy.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -1190,7 +1190,7 @@
                 "desc": "Document Types Processed: Candidate CVs, offer letters, compliance documents, timesheets. Primary Use Cases: ATS-ready CV formatting, compliance records, contractor documentation.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1203,7 +1203,7 @@
                 "desc": "Targeted B2B contact lists for CIOs, CTOs, and IT leaders to support account-based marketing (ABM) and enterprise sales initiatives.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -1211,7 +1211,7 @@
                 "desc": "Segmented prospect lists based on tech stack, company size, and job roles to drive product demos, trials, and subscriptions.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -1227,7 +1227,7 @@
                 "desc": "Industry-specific prospect lists of procurement, operations, and supply chain leaders to accelerate B2B growth.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -1251,7 +1251,7 @@
                 "desc": "Segmented decision-maker contact lists to support new business development, pitching, and client acquisition.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1267,7 +1267,7 @@
                 "desc": "Custom B2B contact lists for consulting, legal, HR, and outsourcing firms to support pipeline generation and growth.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -1275,7 +1275,7 @@
                 "desc": "Verified contact lists supporting admissions campaigns, partnerships, institutional outreach, and enrollment initiatives.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1320,7 +1320,7 @@
                 "desc": "Primary Data Needs: High-volume listing feeds, market data APIs, and historical price data. Key Services Used: MLS data, web scraping, recurring data feeds.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1336,7 +1336,7 @@
                 "desc": "Primary Data Needs: Comparable sales, transaction evidence, rental data, market trends. Key Services Used: Comp sales data, valuation datasets, rental records.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1344,7 +1344,7 @@
                 "desc": "Primary Data Needs: Tenant data, lease records, rental market benchmarks, vacancy rates. Key Services Used: Rental data collection, tenancy records, market data.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -1352,7 +1352,7 @@
                 "desc": "Primary Data Needs: Land ownership records, planning data, zoning classifications, EPC data. Key Services Used: Regulatory data collection, planning records, and the Land Registry.",
                 "img": "/images/industries-services/government.webp",
                 "alt": "Government BPO services featuring secure citizen record digitization, public sector data management, and compliant back-office support for municipal and federal agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -1360,7 +1360,7 @@
                 "desc": "Primary Data Needs: Transaction trends, price indices, development pipeline, demand signals. Key Services Used: Market intelligence data, historical records, portal data.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1373,7 +1373,7 @@
                 "desc": "We deliver ATS-optimized, branded resume formatting that accelerates candidate submissions, reduces recruiter workload, and increases successful placements with consistent, professional CV presentation.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -1381,7 +1381,7 @@
                 "desc": "We streamline high-volume resume formatting to enable faster talent onboarding, reduce manual editing, and provide scalable support for bulk hiring, contract staffing, and temporary workforce deployment.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -1389,7 +1389,7 @@
                 "desc": "We polish internal candidate resumes into clean, branded formats to improve HR screening efficiency, interview readiness, and faster hiring decisions across departments.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 4,
@@ -1397,7 +1397,7 @@
                 "desc": "We convert unstructured resumes into standardized, keyword-optimized CVs to improve applicant matching, boost job-seeker visibility, and enable premium resume services.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -1405,7 +1405,7 @@
                 "desc": "We transform student resumes into industry-ready formats that highlight academic achievements, skills, and internships to enhance graduate placements and employer engagement.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1413,7 +1413,7 @@
                 "desc": "We redesign personal resumes with modern formatting, ATS keywords, and clear achievements to improve hiring visibility, interview conversions, and job search outcomes.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -1421,7 +1421,7 @@
                 "desc": "We format resumes that emphasize expertise, measurable results, and client impact to help professionals present credibility, win projects, and secure new business opportunities.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1429,7 +1429,7 @@
                 "desc": "We convert learner resumes into structured, professional templates that support employability, skills visibility, and improved placement rates for educational platforms and institutions.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1442,7 +1442,7 @@
                 "desc": "We research technology trends, competitor landscapes, pricing models, buyer intent signals, and high-quality qualified leads to support growth and strategic planning.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -1474,7 +1474,7 @@
                 "desc": "We support curriculum research, education market analysis, learner needs assessment, technology adoption trends, and competitive positioning.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1490,7 +1490,7 @@
                 "desc": "We analyze target audiences, competitor strategies, digital trends, campaign performance data, and growth opportunities.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1498,7 +1498,7 @@
                 "desc": "We research suppliers, demand patterns, sourcing insights, cost structures, capacity planning data, and supply chain risks.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1535,7 +1535,7 @@
                 "desc": "We scrape competitor data, feature comparisons, and market trends to guide product strategy and positioning.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -1551,7 +1551,7 @@
                 "desc": "We collect job postings, hiring trends, and skills demand data to support workforce planning and talent strategy.",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -1559,7 +1559,7 @@
                 "desc": "We gather audience data, competitor intelligence, and campaign insights to improve targeting and performance measurement.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1567,7 +1567,7 @@
                 "desc": "We extract pricing, availability, and customer review data to support revenue optimization and market analysis.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -1575,7 +1575,7 @@
                 "desc": "We collect supplier, product, and market data to optimize sourcing strategies and supply chain visibility.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 10,
@@ -1583,7 +1583,7 @@
                 "desc": "We deliver structured web data to support research initiatives, reporting accuracy, and content analysis.",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1604,7 +1604,7 @@
                 "desc": "We support mortgage appraisal data entry for quicker underwriting and streamlined loan approval workflows.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -1620,7 +1620,7 @@
                 "desc": "We deliver structured valuation data that supports accurate asset tracking and portfolio-level analysis.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -1628,7 +1628,7 @@
                 "desc": "We manage high-volume valuation data efficiently, enabling analysts to focus on higher-value advisory insights.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1636,7 +1636,7 @@
                 "desc": "We organize and maintain property valuation records to support reporting, compliance, and asset management needs.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -1657,7 +1657,7 @@
                 "desc": "Ensure accurate and compliant Bill of Lading data entry to support billing accuracy, shipment tracking, dispute reduction, and faster settlement cycles.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -1673,7 +1673,7 @@
                 "desc": "Manage complex Bill of Lading data entry while ensuring regulatory compliance, cargo accuracy, and seamless port coordination.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 4,
@@ -1681,7 +1681,7 @@
                 "desc": "Support time-sensitive Bill of Lading data entry to enable faster processing, strict compliance adherence, and reduced operational errors.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -1689,7 +1689,7 @@
                 "desc": "Handle daily Bill of Lading data entry to improve dispatch accuracy, billing precision, and overall operational efficiency.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1697,7 +1697,7 @@
                 "desc": "Convert shipment paperwork into accurate Bill of Lading data to enable compliance, shipment traceability, and faster invoicing cycles.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1710,7 +1710,7 @@
                 "desc": "High-precision labeled data for perception systems, LiDAR navigation, and object detection to ensure safe and reliable autonomous driving.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -1742,7 +1742,7 @@
                 "desc": "Metadata tagging, content moderation, and video intelligence services to streamline digital asset management and personalized content delivery.",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1750,7 +1750,7 @@
                 "desc": "Visual data annotation for defect detection and predictive maintenance, minimizing downtime and ensuring consistent production quality.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -1766,7 +1766,7 @@
                 "desc": "Satellite imagery segmentation and mapping data to support urban planning, environmental monitoring, and advanced location intelligence.",
                 "img": "/images/industries-services/geospatial.webp",
                 "alt": "Geospatial data services featuring GIS mapping, LiDAR data processing, satellite imagery annotation, and CAD conversion for urban planning and utility management",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -1795,7 +1795,7 @@
                 "desc": "Accurate 2D and 3D labeling for traffic signs, lanes, vehicles, and obstacles to train advanced perception and navigation systems.",
                 "img": "/images/industries-services/automotive.webp",
                 "alt": "Automotive BPO services featuring electronic parts catalog management, supply chain data synchronization, and warranty claims processing for OEMs and dealerships",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -1819,7 +1819,7 @@
                 "desc": "Aerial and satellite imagery annotation for crop health monitoring, weed detection, yield analysis, and precision field mapping.",
                 "img": "/images/industries-services/agritech.webp",
                 "alt": "AgriTech data services featuring precision farming data management, satellite crop monitoring analytics, and automated soil health data processing for smart agriculture",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1827,7 +1827,7 @@
                 "desc": "Event timestamping and object tracking in video streams to enable real-time anomaly detection and threat analysis.",
                 "img": "/images/industries-services/security-and-surveillance.webp",
                 "alt": "Security BPO services featuring 24/7 remote CCTV monitoring, AI-powered threat detection alerts, and integrated cyber-physical security data management for enterprise facilities",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -1835,7 +1835,7 @@
                 "desc": "High-quality training data for enterprise platforms, recommendation engines, and intelligent automation systems.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1872,7 +1872,7 @@
                 "desc": "Legal document digitization enables secure document retrieval, litigation support, contract management, and audit readiness.",
                 "img": "/images/industries-services/legal-and-compliance.webp",
                 "alt": "Legal and compliance BPO services featuring secure document coding, litigation support data entry, and regulatory compliance monitoring for law firms and corporate legal departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -1888,7 +1888,7 @@
                 "desc": "Government record digitization improves transparency, citizen access, compliance, and long-term preservation of public records.",
                 "img": "/images/industries-services/government.webp",
                 "alt": "Government BPO services featuring secure citizen record digitization, public sector data management, and compliant back-office support for municipal and federal agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -1896,7 +1896,7 @@
                 "desc": "Education document digitization supports content preservation, digital accessibility, research continuity, and knowledge sharing.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -1933,7 +1933,7 @@
                 "desc": "Enable efficient citizen form processing through secure digitization, compliance adherence, and transparent data management.",
                 "img": "/images/industries-services/government.webp",
                 "alt": "Government BPO services featuring secure citizen record digitization, public sector data management, and compliant back-office support for municipal and federal agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -1941,7 +1941,7 @@
                 "desc": "Convert admission, examination, and administrative forms into structured digital records to support faster and more efficient operations.",
                 "img": "/images/industries-services/education.webp",
                 "alt": "Education BPO services showcasing student record digitization, academic data management, and automated enrollment processing for universities and e-learning platforms",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -1957,7 +1957,7 @@
                 "desc": "Process booking, customer, and partner forms efficiently to support faster service delivery and improved data accessibility.",
                 "img": "/images/industries-services/food-and-beverage.webp",
                 "alt": "Food and Beverage BPO services showing SKU-level inventory management, food safety compliance documentation, and multi-channel supply chain data processing",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -1986,7 +1986,7 @@
                 "desc": "We audit freight invoices to verify contracted rates, eliminate overcharges, improve cost accuracy, and ensure carrier and contract compliance.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -1994,7 +1994,7 @@
                 "desc": "We audit freight invoices to prevent billing errors, control temperature-sensitive logistics costs, and maintain compliance across supply chains.",
                 "img": "/images/industries-services/food-and-beverage.webp",
                 "alt": "Food and Beverage BPO services showing SKU-level inventory management, food safety compliance documentation, and multi-channel supply chain data processing",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 4,
@@ -2063,7 +2063,7 @@
                 "desc": "Early-stage teams gain flexibility through managed data support services, remote data assistants, CRM updates, and research-driven execution.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -2071,7 +2071,7 @@
                 "desc": "Complex enterprise environments rely on managed data services, enterprise data entry support, analytics reporting, and secure remote assistants.",
                 "img": "/images/industries-services/startups.webp",
                 "alt": "BPO services for startups featuring rapid scaling support, outcome-based back-office operations, and automated customer experience management for high-growth tech and e-commerce companies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -2079,7 +2079,7 @@
                 "desc": "Client engagements remain efficient through web research, data analysis and reporting, data enrichment, and virtual assistant coordination.",
                 "img": "/images/industries-services/consulting.webp",
                 "alt": "Consulting BPO services featuring secondary market research, data visualization support, and professional back-office operations for management consulting firms",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2140,7 +2140,7 @@
                 "desc": "Standardized production, inventory, and quality data enhances operational planning, forecasting, and performance tracking.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -2148,7 +2148,7 @@
                 "desc": "Clean subscriber, usage, and billing data improves reporting accuracy and end-to-end customer lifecycle management.",
                 "img": "/images/industries-services/telecommunications.webp",
                 "alt": "Telecommunications BPO services featuring automated billing mediation, network asset data management, and customer churn analytics for mobile and broadband service providers",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2177,7 +2177,7 @@
                 "desc": "Supporting retail data science initiatives for demand forecasting, customer personalization, pricing optimization, and inventory intelligence.",
                 "img": "/images/industries-services/ecommerce.webp",
                 "alt": "eCommerce BPO services featuring automated product catalog management, SKU optimization, and multi-platform inventory synchronization for digital marketplaces",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 4,
@@ -2193,7 +2193,7 @@
                 "desc": "Enabling predictive analytics for maintenance optimization, quality control, throughput improvement, and operational efficiency across manufacturing environments.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -2201,7 +2201,7 @@
                 "desc": "Delivering telecom data science solutions for churn prediction, network optimization, usage analytics, and customer segmentation.",
                 "img": "/images/industries-services/telecommunications.webp",
                 "alt": "Telecommunications BPO services featuring automated billing mediation, network asset data management, and customer churn analytics for mobile and broadband service providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -2209,7 +2209,7 @@
                 "desc": "Enhancing product analytics, user behavior modeling, experimentation frameworks, and AI-driven insights to support scalable growth.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -2217,7 +2217,7 @@
                 "desc": "Optimizing marketing performance through attribution modeling, audience segmentation, campaign analytics, and ROI measurement.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 9,
@@ -2278,7 +2278,7 @@
                 "desc": "Virtual assistants support campaign execution, reporting, research, content scheduling, and coordination to enable scalable marketing operations.",
                 "img": "/images/industries-services/marketing.webp",
                 "alt": "Marketing BPO services featuring automated lead management, campaign data analytics, and customer sentiment data processing for advertising agencies and brands",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2331,7 +2331,7 @@
                 "desc": "We support technology firms with market sizing, competitor tracking, prospect research, and product intelligence to enable sales execution, market entry, and scalable growth.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2344,7 +2344,7 @@
                 "desc": "High-precision data annotation for object detection, lane recognition, and scene understanding to support advanced driver assistance and autonomous systems.",
                 "img": "/images/industries-services/automotive.webp",
                 "alt": "Automotive BPO services featuring electronic parts catalog management, supply chain data synchronization, and warranty claims processing for OEMs and dealerships",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -2368,7 +2368,7 @@
                 "desc": "Detailed annotation for land use analysis, mapping, urban planning, and environmental monitoring using aerial and satellite imagery.",
                 "img": "/images/industries-services/geospatial.webp",
                 "alt": "Geospatial data services featuring GIS mapping, LiDAR data processing, satellite imagery annotation, and CAD conversion for urban planning and utility management",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -2376,7 +2376,7 @@
                 "desc": "Visual data labeling for defect detection, quality inspection, and predictive maintenance to ensure production efficiency and quality control.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -2384,7 +2384,7 @@
                 "desc": "Reliable annotation for object tracking, facial recognition, and activity detection to support intelligent security and monitoring systems.",
                 "img": "/images/industries-services/security-and-surveillance.webp",
                 "alt": "Security BPO services featuring 24/7 remote CCTV monitoring, AI-powered threat detection alerts, and integrated cyber-physical security data management for enterprise facilities",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2437,7 +2437,7 @@
                 "desc": "Image digitization and data entry transform books, manuscripts, archives, photographs, and artwork into searchable digital assets for preservation and reuse.",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -2445,7 +2445,7 @@
                 "desc": "Manufacturing image data entry processes engineering drawings, quality inspection reports, and production records to support traceability and process optimization.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -2453,7 +2453,7 @@
                 "desc": "Secure image data entry enables digitization of citizen records, legal documents, permits, and administrative forms while ensuring compliance and long-term accessibility.",
                 "img": "/images/industries-services/government.webp",
                 "alt": "Government BPO services featuring secure citizen record digitization, public sector data management, and compliant back-office support for municipal and federal agencies",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2466,7 +2466,7 @@
                 "desc": "Invoice types processed: supplier invoices, raw material POs, tooling and equipment invoices. Key requirements: three-way matching, high volume, multi-currency.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -2514,7 +2514,7 @@
                 "desc": "Invoice types processed: software licence invoices, cloud service bills, contractor invoices. Key requirements: subscription validation, usage-based billing checks, and entity coding.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT technology services showing software, SaaS, cloud, and operational data workflows for enterprise teams",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -2522,7 +2522,7 @@
                 "desc": "Invoice types processed: carrier invoices, network equipment bills, service contracts. Key requirements: usage reconciliation, rate structure validation, and contract compliance.",
                 "img": "/images/industries-services/telecommunications.webp",
                 "alt": "Telecommunications BPO services featuring automated billing mediation, network asset data management, and customer churn analytics for mobile and broadband service providers",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2551,7 +2551,7 @@
                 "desc": "We standardize procurement, inventory, and shipment data to support production planning, materials management, and on-time delivery.",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 4,
@@ -2567,7 +2567,7 @@
                 "desc": "We maintain accurate inbound, outbound, and inventory records to optimize warehouse operations and improve space utilization.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -2575,7 +2575,7 @@
                 "desc": "We capture freight, compliance, and shipping documentation accurately to support smooth cargo movement and regulatory adherence.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -2583,7 +2583,7 @@
                 "desc": "We create centralized, standardized logistics databases to improve system integration, reporting accuracy, and supply chain transparency.",
                 "img": "/images/industries-services/logistics-&-supply-chain.webp",
                 "alt": "Logistics BPO services featuring automated freight bill processing, bill of lading data entry, and real-time shipment tracking support for 3PL and 4PL providers",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2596,7 +2596,7 @@
                 "desc": "Sensor fusion combining LiDAR and camera data to support path planning, obstacle detection, and safe autonomous navigation.",
                 "img": "/images/industries-services/ai-and-ml.webp",
                 "alt": "AI and Machine Learning data services featuring high-precision image annotation, text labeling, and structured dataset preparation for training autonomous models",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -2620,7 +2620,7 @@
                 "desc": "Correlating video anomalies with audio triggers to enable real-time threat detection and intelligent monitoring systems.",
                 "img": "/images/industries-services/security-and-surveillance.webp",
                 "alt": "Security BPO services featuring 24/7 remote CCTV monitoring, AI-powered threat detection alerts, and integrated cyber-physical security data management for enterprise facilities",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -2628,7 +2628,7 @@
                 "desc": "Creating large-scale image-text instruction datasets required to train foundation models and advanced generative AI systems.",
                 "img": "/images/industries-services/ai-and-ml.webp",
                 "alt": "AI and Machine Learning data services featuring high-precision image annotation, text labeling, and structured dataset preparation for training autonomous models",
-               "url": "#"
+               "url": ""
             }
         ]
     },
@@ -2649,7 +2649,7 @@
                 "desc": "Complex data fields, investor-facing requirements, and LoopNet or CoStar compliance. We handle CRE listing entry, lease data, and investment metrics.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 3,
@@ -2665,7 +2665,7 @@
                 "desc": "Rental listing creation, availability updates, and tenancy accuracy. We support rental portal entry, availability tracking, and tenancy data updates.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -2689,7 +2689,7 @@
                 "desc": "Member listing compliance, field completeness, and board submission accuracy. We support MLS compliance entry and member listing validation.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -2697,7 +2697,7 @@
                 "desc": "High-volume listing feeds, API-ready data, and consistent field structure. We produce structured entry that is ready for platform ingestion.",
                 "img": "/images/industries-services/real-estate.webp",
                 "alt": "Real estate data outsourcing services showing property listing management, automated lease abstraction, and MLS database synchronization for real estate developers and agencies",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2726,7 +2726,7 @@
                 "desc": "Classifying contracts, case law, and discovery documents to automate legal review, compliance monitoring, and case analysis workflows.",
                 "img": "/images/industries-services/legal-and-compliance.webp",
                 "alt": "Legal and compliance BPO services featuring secure document coding, litigation support data entry, and regulatory compliance monitoring for law firms and corporate legal departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 4,
@@ -2742,7 +2742,7 @@
                 "desc": "Preparing high-quality training data for search algorithms, coding assistants, conversational AI, and voice-activated software systems.",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2755,7 +2755,7 @@
                 "desc": "Training data for lane detection, object recognition, pedestrian tracking, and driver behavior modeling to support advanced perception and autonomy.",
                 "img": "/images/industries-services/automotive.webp",
                 "alt": "Automotive BPO services featuring electronic parts catalog management, supply chain data synchronization, and warranty claims processing for OEMs and dealerships",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 2,
@@ -2779,7 +2779,7 @@
                 "desc": "Crowd management, intrusion detection, anomaly recognition, and continuous monitoring to enhance situational awareness and safety.",
                 "img": "/images/industries-services/security-and-surveillance.webp",
                 "alt": "Security BPO services featuring 24/7 remote CCTV monitoring, AI-powered threat detection alerts, and integrated cyber-physical security data management for enterprise facilities",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 5,
@@ -2787,7 +2787,7 @@
                 "desc": "Player performance tracking, automated highlight generation, broadcast analytics, and audience engagement insights using video data.",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -2795,7 +2795,7 @@
                 "desc": "Crop health monitoring, automated harvesting workflows, livestock tracking, and precision agriculture powered by video and sensor data.",
                 "img": "/images/industries-services/agritech.webp",
                 "alt": "AgriTech data services featuring precision farming data management, satellite crop monitoring analytics, and automated soil health data processing for smart agriculture",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2840,7 +2840,7 @@
                 "desc": "Supplier data monitoring, order processing, shipment tracking, exception handling. Key Agent Types: Data agents, operations agents, IPA bots",
                 "img": "/images/industries-services/manufacturing.webp",
                 "alt": "Manufacturing BPO services showing automated inventory data management, supply chain documentation, and procurement support for industrial and lean manufacturing operations",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 6,
@@ -2848,7 +2848,7 @@
                 "desc": "Sales pipeline automation, CRM enrichment, lead qualification, onboarding workflows. Key Agent Types: Sales agents, CRM agents, workflow agents",
                 "img": "/images/industries-services/it-technology.webp",
                 "alt": "IT and technology BPO services featuring technical data processing, software documentation support, and mission-critical back-office automation for tech enterprises",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 7,
@@ -2856,7 +2856,7 @@
                 "desc": "CV screening, interview scheduling, candidate communication, onboarding task management. Key Agent Types: Screening agents, comms agents, workflow agents",
                 "img": "/images/industries-services/recruitment.webp",
                 "alt": "Recruitment BPO services featuring automated resume parsing, candidate data indexing, and background verification support for global staffing agencies and HR departments",
-                "url": "#"
+                "url": ""
             },
             {
                 "id": 8,
@@ -2864,7 +2864,7 @@
                 "desc": "Content research, brief generation, SEO data collection, publishing workflow management. Key Agent Types: Research agents, content agents, data agents",
                 "img": "/images/industries-services/media.webp",
                 "alt": "Media and entertainment BPO services featuring digital asset metadata tagging, content rights management, and automated media data processing for streaming platforms and agencies",
-                "url": "#"
+                "url": ""
             }
         ]
     },
@@ -2917,7 +2917,7 @@
                 "desc": "Ghost mannequin, lookbook design, campaign creatives. Key output types: product images, social content, packaging.",
                 "img": "/images/industries-services/apparel-and-fashion.webp",
                 "alt": "Apparel and fashion outsourcing services for product image editing, lookbook design, campaign creatives, and packaging support",
-                "url": "#"
+                "url": ""
             }
         ]
     },

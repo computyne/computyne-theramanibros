@@ -1,0 +1,5 @@
+﻿record_id,branch,region,weekday_open,weekday_close,primary_source,checked_on,example_only
+BR-014,West Park,North,09:00,17:00,https://example.org/branches/014,2026-12-01,Fictional branch
+BR-015,Station Road,North,08:30,17:30,https://example.org/branches/015,2026-12-01,Fictional branch
+BR-016,Market Square,North,09:00,18:00,https://example.org/branches/016,2026-12-01,Fictional branch
+BR-017,Hill Street,North,10:00,17:30,https://example.org/branches/017,2026-12-01,Fictional branch

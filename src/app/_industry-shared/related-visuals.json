@@ -1,0 +1,157 @@
+{
+  "/data-management-services": {
+    "kind": "management",
+    "kicker": "DATA LIFECYCLE",
+    "caption": "Connected master records"
+  },
+  "/data-enrichment-services": {
+    "kind": "enrichment",
+    "kicker": "PROFILE ENRICHMENT",
+    "caption": "Account context added"
+  },
+  "/data-appending-services": {
+    "kind": "append",
+    "kicker": "MISSING FIELD COMPLETION",
+    "caption": "Supported values appended"
+  },
+  "/data-validation-services": {
+    "kind": "validate",
+    "kicker": "EVIDENCE & RULE CHECKS",
+    "caption": "Verified or flagged records"
+  },
+  "/data-cleansing-services": {
+    "kind": "cleanse",
+    "kicker": "CORRECTION & DEDUPLICATION",
+    "caption": "Clean, reconciled dataset"
+  },
+  "/data-hygiene-services": {
+    "kind": "hygiene",
+    "kicker": "RECURRING DATA QUALITY",
+    "caption": "Scheduled health checks"
+  },
+  "/data-collection-services": {
+    "kind": "pipeline",
+    "kicker": "MULTI-SOURCE COLLECTION",
+    "caption": "Structured source records"
+  },
+  "/data-extraction-services": {
+    "kind": "document",
+    "kicker": "DOCUMENT TO DATA",
+    "caption": "Extracted structured fields"
+  },
+  "/data-mining-services": {
+    "kind": "mining",
+    "kicker": "PATTERNS & ANALYTICS",
+    "caption": "Actionable data insights"
+  },
+  "/data-entry-services": {
+    "kind": "dataentry",
+    "kicker": "STRUCTURED RECORD ENTRY",
+    "caption": "Import-ready records"
+  },
+  "/web-research-services": {
+    "kind": "research",
+    "kicker": "RESEARCH & EVIDENCE",
+    "caption": "Documented findings"
+  },
+  "/web-scraping-services": {
+    "kind": "web",
+    "kicker": "SCHEDULED WEB CAPTURE",
+    "caption": "Refreshable data feeds"
+  },
+  "/list-building-services": {
+    "kind": "list",
+    "kicker": "TARGET ACCOUNT RESEARCH",
+    "caption": "Qualified prospect list"
+  },
+  "/ecommerce-product-data-entry-services": {
+    "kind": "productentry",
+    "kicker": "PRODUCT LISTING PREPARATION STUDIO",
+    "caption": "Channel-ready product records"
+  },
+  "/competitor-analysis-services": {
+    "kind": "competition",
+    "kicker": "PRICE & MARKET INTELLIGENCE",
+    "caption": "Comparable offer history"
+  },
+  "/data-solutions-services": {
+    "kind": "hub",
+    "kicker": "MANAGED DATA OPERATIONS",
+    "caption": "Reviewed business records"
+  },
+  "/logistics-data-entry-services": {
+    "kind": "logistics",
+    "kicker": "ORDER-TO-DELIVERY WORKSPACE",
+    "caption": "Reconciled shipment register"
+  },
+  "/appraisal-data-entry-services": {
+    "kind": "appraisal",
+    "kicker": "APPRAISAL RECORD PREPARATION",
+    "caption": "Reviewed appraisal records"
+  },
+  "/real-estate-property-listing-services": {
+    "kind": "listing",
+    "kicker": "PROPERTY LISTING CONTROL PANEL",
+    "caption": "MLS and portal-ready listings"
+  },
+  "/image-data-entry-services": {
+    "kind": "imagecapture",
+    "kicker": "IMAGE-TO-DATA CAPTURE WORKSPACE",
+    "caption": "Searchable structured records"
+  },
+  "/bill-of-lading-data-entry-services": {
+    "kind": "bol",
+    "kicker": "BOL PROCESSING WORKSPACE",
+    "caption": "Reviewed freight document records"
+  },
+  "/mortgage-data-entry-support": {
+    "kind": "mortgage",
+    "kicker": "LOAN DOCUMENT CAPTURE WORKSPACE",
+    "caption": "Indexed loan-file records"
+  },
+  "/invoice-processing-services": {
+    "kind": "invoice",
+    "kicker": "INVOICE CAPTURE",
+    "caption": "Reviewed invoice fields"
+  },
+  "/document-digitization-services": {
+    "kind": "digitize",
+    "kicker": "DOCUMENT DIGITIZATION",
+    "caption": "Indexed searchable files"
+  },
+  "/hire-data-entry-specialists": {
+    "kind": "staffentry",
+    "kicker": "DEDICATED SPECIALISTS",
+    "caption": "Managed record processing"
+  },
+  "/ecommerce-catalog-management-services": {
+    "kind": "catalog",
+    "kicker": "CATALOG MANAGEMENT",
+    "caption": "Consistent product master"
+  },
+  "/freight-audit-services": {
+    "kind": "freightaudit",
+    "kicker": "FREIGHT CHARGE RECONCILIATION",
+    "caption": "Rate and invoice comparison"
+  },
+  "/hire-virtual-assistants": {
+    "kind": "virtualassist",
+    "kicker": "DELEGATED TASK SUPPORT",
+    "caption": "Organized work queues"
+  },
+  "/data-annotation-services": {
+    "kind": "annotation",
+    "kicker": "TRAINING DATA REVIEW",
+    "caption": "Labeled example and class map"
+  },
+  "/ai-agents-workflow-automation": {
+    "kind": "agentflow",
+    "kicker": "CONTROLLED AUTOMATION",
+    "caption": "Workflow and approval routing"
+  },
+  "/forms-processing-services": {
+    "kind": "forms",
+    "kicker": "FORM FIELD CAPTURE",
+    "caption": "Structured intake records"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "logistics-and-transportation",
+  "label": "Logistics & Transportation solutions",
+  "breadcrumb": "Logistics & Transportation",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "TMS",
+      "carrier portals",
+      "EDI"
+    ],
+    [
+      "Trade document templates",
+      "ERP",
+      "broker portals"
+    ],
+    [
+      "Customs portals where authorized",
+      "trade registers",
+      "spreadsheets"
+    ],
+    [
+      "Excel",
+      "BI tools",
+      "TMS reports"
+    ],
+    [
+      "OCR",
+      "EDI",
+      "document management"
+    ]
+  ],
+  "outputs": [
+    "Shipment workflow specification",
+    "Field and exception map",
+    "Sample records and quality findings",
+    "Updated shipment records and open issues",
+    "Operational report and documented handover"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your logistics & transportation requirements",
+    "Share sample BOLs, shipment and invoice references, lane coverage, processing cutoffs, access permissions and escalation rules.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For logistics operations, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "Logistics & Transportation outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "logistics_and_transportation_solution_view",
+    "logistics_and_transportation_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing logistics operations",
+  "processTitle": "How we deliver managed support for logistics operations",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "Freight operations control centre",
+    "kind": "logistics",
+    "sources": [
+      [
+        "truck",
+        "Shipment bookings"
+      ],
+      [
+        "document",
+        "BOL & POD files"
+      ],
+      [
+        "invoice",
+        "Carrier invoices"
+      ]
+    ],
+    "stages": [
+      "Match shipment",
+      "Track events",
+      "Review charges"
+    ],
+    "output": "Reconciled freight operations register",
+    "metrics": [
+      "Milestone status",
+      "Document checks",
+      "Escalation queue"
+    ],
+    "overview": "Shipment exception register",
+    "columns": [
+      "Shipment field",
+      "Source",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Booking ID",
+        "TMS record",
+        "Checked"
+      ],
+      [
+        "Delivery",
+        "POD file",
+        "Checked"
+      ],
+      [
+        "Accessorial fee",
+        "Rate unclear",
+        "Review"
+      ]
+    ],
+    "note": "Disputed charges require authorized finance review."
+  },
+  "whyIntro": "The value of outsourcing logistics operations is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Logistics operations are time-sensitive and interconnected. A delay in documentation, milestone updates or reconciliation can create avoidable work across multiple departments even when the physical shipment is moving as planned.",
+  "challengeImpact": [
+    "Missing shipment visibility, repeated searches and reconciliation delays.",
+    "Delayed handoffs, correction requests and possible clearance disruptions.",
+    "Unnecessary investigation effort and delayed accounts payable review."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "Shipment records need regular reconciliation",
+      "Carrier invoices or POD documents are accumulating",
+      "Your team needs additional TMS or freight documentation capacity"
+    ],
+    "brief": "Share sample BOLs, shipment and invoice references, lane coverage, processing cutoffs, access permissions and escalation rules."
+  },
+  "challengeTitle": "Operational challenges in logistics operations",
+  "coverageIntro": "We support the administrative and data workflows behind freight movement, distribution and supply chain operations, adapting to each provider’s transportation modes, systems and service commitments.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/logistics-and-transportation-desktop.webp",
+      "width": 1535,
+      "height": 960
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/logistics-and-transportation-medium.webp",
+      "width": 999,
+      "height": 625
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/logistics-and-transportation-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

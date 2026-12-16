@@ -1,0 +1,536 @@
+{
+  "hero": {
+    "title": "Outsourced Logistics Data Entry Services for Supply Chain Operations",
+    "tagline": "Clear shipment records. Faster operational handovers.",
+    "description": "Keep order, stock, shipment and freight records moving across your logistics systems. Computyne supports carriers, 3PLs, manufacturers and retailers with managed logistics data entry, shipment milestone updates and freight document capture. Reduce routine administration and provide operations and finance teams with structured, quality-checked records and visible exceptions.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Reliable data from order intake through freight reconciliation"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized logistics data entry capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where logistics data entry supports business operations"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right logistics data entry engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your logistics data entry workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about logistics data entry"
+    ]
+  },
+  "overview": [
+    "Logistics data entry services capture and maintain the information that connects orders, inventory, freight movements and delivery records. Computyne supports transportation businesses, third-party logistics providers, manufacturers and distribution teams that need dependable administrative processing across their supply chain. We enter authorized data into agreed systems or deliver mapped files so operational staff can work with consistent shipment and inventory references rather than repeatedly rekeying source documents.",
+    "Our logistics processing covers purchase orders and customer orders, SKU and stock data, carrier references, shipment milestones, bills of lading, freight invoices and proof of delivery. TMS, WMS and ERP environments each use different identifiers and field structures. For example, a delivery document may include a carrier tracking number rather than the internal order number; matching the references is essential before recording a delivery or preparing a billing record. We review defined reference relationships and route uncertain matches to the owner.",
+    "Outsource recurring records or a defined backlog through a managed workflow with agreed field requirements, access controls, quality checks and reporting. We plan processing schedules around available source data and your operational cutoffs. The client remains responsible for actual dispatch, stock adjustments, freight-rate approvals and payment decisions. The result is structured information that supports coordinated logistics operations, with unresolved discrepancies visible instead of hidden in spreadsheets."
+  ],
+  "challenges": [
+    [
+      "Order and inventory records fall out of alignment",
+      "Customer orders, SKU masters, warehouse movements and stock counts may use different item or location references. Without a consistent mapping and reconciliation process, an order can be linked to the wrong item or inventory location.",
+      "cart"
+    ],
+    [
+      "Shipment milestones arrive in fragmented sources",
+      "Carrier portals, tracking messages and delivery documents do not always identify the shipment in the same way. Operations staff spend time searching across files to determine which event belongs to each order.",
+      "truck"
+    ],
+    [
+      "Freight billing lacks supporting evidence",
+      "Freight invoices may arrive before the correct BOL or proof of delivery is attached. Inconsistent shipment references, duplicate documents and missing rate fields make finance teams investigate each charge manually.",
+      "invoice"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Customer Order Data Entry Services",
+      "short": "Customer Order Data Entry Services",
+      "key": "cart",
+      "url": "",
+      "link": "Explore Customer Order Data Entry Services",
+      "description": "Order entry is the start of a reliable fulfillment workflow. We transcribe approved order instructions, map customer and SKU identifiers and identify missing quantities, prices or delivery requirements before the order moves to the next team.",
+      "example": "Customer purchase orders and order files",
+      "output": "Validated order records",
+      "review": "Quantity, price, customer and PO reference",
+      "bullets": [
+        "Capture customer orders from approved documents and digital channels",
+        "Compare quantities, unit prices and identifiers with authorized reference data",
+        "Map records for ERP and CRM entry or structured imports",
+        "Restrict access to commercial terms and customer information"
+      ]
+    },
+    {
+      "title": "Inventory Data Entry & Management",
+      "short": "Inventory Data Entry & Management",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Inventory Data Entry & Management",
+      "description": "Inventory records should reflect the warehouse evidence, not just the last spreadsheet update. We enter approved movements and count adjustments, preserve location references and flag discrepancies between counted and recorded stock for the inventory owner.",
+      "example": "Stock counts, receiving records and SKU files",
+      "output": "Updated inventory and reconciliation records",
+      "review": "SKU, location, quantity and stock date",
+      "bullets": [
+        "Record stock balances and movements by warehouse and location",
+        "Standardize SKU master records and unit-of-measure fields",
+        "Reconcile cycle count records and report exceptions",
+        "Prepare WMS or ERP updates with approved mapping rules"
+      ]
+    },
+    {
+      "title": "Shipment & Tracking Data Entry",
+      "short": "Shipment & Tracking Data Entry",
+      "key": "truck",
+      "url": "",
+      "link": "Explore Shipment & Tracking Data Entry",
+      "description": "Capture shipment milestones without treating missing events as confirmed deliveries. We preserve tracking identifiers, event sources and observation times so dispatchers can investigate delays or incomplete records using the right references.",
+      "example": "Carrier events, shipment references and tracking feeds",
+      "output": "Shipment milestone register",
+      "review": "Tracking number and event timestamp",
+      "bullets": [
+        "Record carrier, route and shipment milestone information",
+        "Validate tracking-number structure and match it to shipment references",
+        "Update in-transit status and report missing or conflicting events",
+        "Prepare records for authorized TMS and visibility workflows"
+      ]
+    },
+    {
+      "title": "Freight Billing & Logistics Documentation",
+      "short": "Freight Billing & Logistics Documentation",
+      "key": "invoice",
+      "url": "/freight-audit-services",
+      "link": "Explore Freight Billing & Logistics Documentation",
+      "description": "Finance teams need to match freight charges to the correct shipment evidence. We capture freight documentation and compare defined references, leaving rate approvals, disputed charges and payment authorization with the appropriate business owner.",
+      "example": "Freight invoices, BOLs and PODs",
+      "output": "Reconciled reference records and exception register",
+      "review": "Invoice, shipment and delivery reference matching",
+      "bullets": [
+        "Capture freight invoice fields for audit and validation support",
+        "Enter bill-of-lading shipment and cargo references",
+        "Index proof-of-delivery documents against the appropriate shipment",
+        "Record discrepancies and route unresolved issues for review"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your logistics data entry requirements",
+    "Share sample orders, shipment IDs, stock records, BOLs or PODs, destination fields and required processing windows. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce logistics administration costs",
+      [
+        [
+          "Less routine rekeying",
+          "Free dispatch and warehouse staff to manage actual operations."
+        ],
+        [
+          "More predictable processing effort",
+          "Match capacity and review requirements to the shipment volumes."
+        ],
+        [
+          "Reduced duplicate work",
+          "Use consistent references between agreed operational records."
+        ]
+      ]
+    ],
+    [
+      "Improve supply chain data reliability",
+      [
+        [
+          "Fewer avoidable fulfillment exceptions",
+          "Catch mismatched order or SKU information before approved updates."
+        ],
+        [
+          "Clearer inventory and shipment records",
+          "Maintain consistent locations, quantities and timestamps."
+        ],
+        [
+          "Less reconciliation effort",
+          "Make it easier to match source records and investigate differences."
+        ]
+      ]
+    ],
+    [
+      "Make freight data available when teams need it",
+      [
+        [
+          "Timelier operational updates",
+          "Keep authorized shipment records current to the agreed cadence."
+        ],
+        [
+          "Better billing readiness",
+          "Prepare linked freight and delivery information for finance review."
+        ],
+        [
+          "Flexible surge capacity",
+          "Plan extra processing for peak workloads without compromising documented checks."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed logistics work queues",
+      "We organize processing by source type and destination system, map the required identifiers and allocate defined capacity for recurring order and shipment updates. Status reports help your team see pending work."
+    ],
+    [
+      "Reference-led field validation",
+      "We compare required fields and agreed reference relationships, reconcile source totals and flag inconsistent quantities, identifiers or events. Approval remains with the operations owner."
+    ],
+    [
+      "Scheduled capture and escalation",
+      "We agree processing windows and maintain a review queue for missing milestones, BOLs and POD references. Delivery reporting distinguishes records ready for use from exceptions awaiting source evidence."
+    ]
+  ],
+  "industries": [
+    [
+      "Logistics Providers & 3PLs",
+      "Maintain order, shipment, warehouse and client-account records across logistics systems.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Freight Carriers & Forwarders",
+      "Capture carrier references, consignment details and freight documentation for dispatch and billing.",
+      "",
+      "truck"
+    ],
+    [
+      "Manufacturing",
+      "Enter purchase orders, supplier shipments and inventory movements for production planning.",
+      "",
+      "factory"
+    ],
+    [
+      "E-commerce & Retail",
+      "Update order, inventory and delivery records to coordinate fulfillment and customer support.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Wholesale & Distribution",
+      "Record warehouse transfers, order quantities and delivery confirmations for distribution networks.",
+      "",
+      "entry"
+    ],
+    [
+      "Automotive Supply Chain",
+      "Maintain parts identifiers, inbound shipment references and supplier delivery information.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Food & Beverage Logistics",
+      "Capture authorized batch, quantity, movement and delivery references for distribution traceability.",
+      "",
+      "leaf"
+    ],
+    [
+      "Energy & Utilities",
+      "Organize equipment and material shipment records for site and maintenance supply operations.",
+      "/energy-and-utilities",
+      "energy"
+    ]
+  ],
+  "process": [
+    [
+      "Review the logistics data flows",
+      "Map the source documents, order and shipment identifiers, target TMS/WMS/ERP fields and required update cadence. Clarify which source controls each event or value."
+    ],
+    [
+      "Configure capture and reference rules",
+      "Set up authorized access and document matching instructions. Establish permitted units, event status mappings, source priority and duplicate handling."
+    ],
+    [
+      "Test representative shipments",
+      "Process a sample with ordinary and exceptional shipments, including partial deliveries or missing reference data. Review record matches and unresolved differences with the client."
+    ],
+    [
+      "Process operational batches",
+      "Enter authorized orders, inventory and shipment information. Compare required references, preserve observation times and route missing documents or conflicting events for review."
+    ],
+    [
+      "Report and refine",
+      "Report processed volumes, pending events and quality findings at the agreed cadence. Adjust instructions when a carrier format, stock process or target system changes."
+    ]
+  ],
+  "quality": [
+    [
+      "Match the correct operational record",
+      "Use authorized order, shipment and carrier references to associate each document. Validate unit conversions and status fields against agreed rules."
+    ],
+    [
+      "Review movement and billing evidence",
+      "Compare quantities, event dates, freight references and delivery documents as required. Preserve both source and captured value where an inconsistency needs review."
+    ],
+    [
+      "Keep exceptions actionable",
+      "Separate missing milestones, duplicate candidates and conflicting charges. Route each issue to the designated dispatch, inventory or finance owner before approval."
+    ]
+  ],
+  "security": [
+    [
+      "Restrict access to shipment information",
+      "Agree authorized TMS, WMS and ERP accounts. Limit access to necessary shipment, consignee, supplier and rate fields."
+    ],
+    [
+      "Protect commercial documents",
+      "Agree secure handling, storage and retention for orders, freight invoices, shipment instructions and delivery documents. Use anonymized samples for scoping."
+    ],
+    [
+      "Retain operational authority",
+      "Dispatch decisions, stock adjustments, rates, claims, customs declarations and payment approvals remain with the designated client or qualified owner."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to shipment and order volumes, number of fields, carrier document formats, reference matching, system access and processing cutoffs. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined logistics data entry backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing logistics data entry work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring logistics data entry workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative logistics data entry inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on shipment and order volumes, number of fields, carrier document formats, reference matching, system access and processing cutoffs. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages logistics data entry, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex logistics data entry workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "See how our teams captured foreclosure records for a property business and checked invoices for a logistics provider.",
+  "cases": [
+    [
+      "Logistics | Related AI automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ],
+    [
+      "Real estate · Property data",
+      "Foreclosure data collection and entry for a US real estate company",
+      "A property investment business needed dependable foreclosure information. Computyne combined automated collection, record standardisation and specialist verification to update the client’s CRM.",
+      [
+        [
+          "99%",
+          "data accuracy"
+        ],
+        [
+          "70%",
+          "faster turnaround"
+        ]
+      ],
+      "/case-studies/foreclosure-data-entry-collection-services-usa-real-estate",
+      "house"
+    ]
+  ],
+  "related": [
+    [
+      "Bill of Lading Data Entry Services",
+      "Turn shipping instructions, bills of lading and related freight documents into structured records for transport and billing workflows.",
+      "/bill-of-lading-data-entry-services",
+      "entry"
+    ],
+    [
+      "Data Entry Services",
+      "Keep your business records complete and available without expanding your internal processing team.",
+      "/data-entry-services",
+      "entry"
+    ],
+    [
+      "Invoice Processing Services",
+      "Capture and reconcile invoice fields for accounts payable review.",
+      "/invoice-processing-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is logistics data entry outsourcing?",
+      "Logistics data entry outsourcing captures and maintains order, inventory, shipment and freight documentation in agreed digital systems. Computyne manages the administrative processing, field validation and exception reporting so transport, warehouse and finance teams can use structured records for their own operational decisions."
+    ],
+    [
+      "Service scope",
+      "Which logistics documents can you process?",
+      "We support customer purchase orders, inventory and stock records, shipment instructions, bills of lading, freight invoices, tracking records and proof of delivery. The specific fields and source documents are agreed during scoping. Unavailable evidence or unclear fields remain flagged."
+    ],
+    [
+      "Methods & systems",
+      "Can you work with a TMS, WMS or ERP?",
+      "Yes, subject to the platform, authorized access and agreed workflow. We can prepare mapped files or support approved system entry. During a sample we review shipment identifiers, stock locations, status codes and destination fields to identify potential integration or mapping issues."
+    ],
+    [
+      "Methods & systems",
+      "How do you manage shipment tracking updates?",
+      "We capture available events from approved carrier sources, preserving the reference, event date and observation time. Missing or conflicting milestones are reported separately. The frequency and completeness of updates depend on the source feeds and agreed processing cadence; we do not infer unconfirmed deliveries."
+    ],
+    [
+      "Quality & controls",
+      "How do you check inventory data accuracy?",
+      "We compare authorized stock records, SKU identifiers, locations, unit-of-measure fields and supplied counts using agreed reconciliation rules. Differences are documented for the inventory owner. We do not independently approve stock adjustments or assume physical inventory values are correct without the relevant evidence."
+    ],
+    [
+      "Quality & controls",
+      "Can logistics data entry support freight billing?",
+      "Yes. We can capture shipment references, BOL fields, proof of delivery and freight invoice details for reconciliation. Matching those records helps finance teams identify missing evidence or discrepancies. Freight audit, approval of rates and payment authorization are separately scoped responsibilities."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you handle daily shipment batches and seasonal peaks?",
+      "We can scope recurring delivery and additional batch capacity based on record volume, document complexity and operating windows. A sample and expected volume forecast help establish achievable turnaround. Exceptions and changes in carrier formats are tracked so the workflow can be adjusted."
+    ],
+    [
+      "Delivery & maintenance",
+      "What do we receive after each processing batch?",
+      "The agreed output may be an updated TMS, WMS or ERP record, a structured file or a reconciliation register. Reports can distinguish completed, rejected and unresolved records and include relevant source references. This supports follow-up by dispatch, inventory and finance owners."
+    ],
+    [
+      "Pricing & engagement",
+      "How is logistics data entry priced?",
+      "Pricing depends on order and shipment volumes, number of source formats, matching requirements, system access and processing schedules. We review a representative sample and propose a project or recurring engagement aligned with the required scope. No universal per-shipment rate applies to every workflow."
+    ],
+    [
+      "Quality & controls",
+      "Who is responsible for freight and regulatory approvals?",
+      "Computyne supports administrative processing and checks using approved instructions. The carrier, shipper, broker or designated client owner remains responsible for freight release, regulated declarations, rate approvals and final decisions. Define escalation paths for uncertain values and documentation gaps before production."
+    ]
+  ],
+  "seo": {
+    "title": "Logistics Data Entry Services | Computyne",
+    "description": "Outsource logistics data entry to Computyne for orders, inventory, shipment tracking and freight documentation. TMS, WMS and ERP-ready records.",
+    "canonical": "https://www.computyne.com/logistics-data-entry-services",
+    "alt": "Logistics Data Entry Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Dispatch, warehouse and customer service teams repeatedly enter the same shipment or order information while trying to manage time-sensitive operations.",
+    "Incorrect quantities, item codes and carrier references can prevent information from matching across order, inventory and transport systems.",
+    "Delayed document entry and missing status records limit visibility for customer service and finance, especially during peak shipment periods."
+  ]
+}

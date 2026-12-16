@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-hygiene-services#webpage",
+      "url": "https://www.computyne.com/data-hygiene-services",
+      "name": "Data Hygiene Services | Computyne",
+      "description": "Maintain CRM and enterprise data quality with Computyne data hygiene services. Scheduled monitoring, revalidation, deduplication and quality reporting.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-hygiene-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-hygiene-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are data hygiene services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data hygiene services maintain data quality over time through scheduled validation, duplicate checks, normalization, approved refreshes and issue reporting. They address recurring problems rather than only performing an initial cleanup. The aim is to prevent a return to the same defects after the initial cleanup, not simply to run another one-off repair."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does data hygiene differ from data cleansing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cleansing corrects existing defects. Hygiene maintains quality as new records enter and existing information changes, using recurring checks and documented maintenance cycles. Cleansing fixes current problems; hygiene establishes checks, refresh cycles and responsibilities that keep them from recurring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should a data hygiene program measure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common measures include completeness, duplicate rates, validity, consistency and freshness. The definitions and sampling method should match your business requirements and be agreed before reporting begins. Useful measures include duplicate candidates, required-field completeness, evidence freshness and unresolved exception age."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you maintain multiple systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can scope approved CRM, ERP and database environments. Your team defines source ownership, update permissions and conflict resolution rules across systems. Define the authoritative system, field ownership and update direction before maintaining linked records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often should maintenance cycles run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Frequency depends on data change rates, risk and business needs. Daily, weekly, monthly or other schedules can be assessed, subject to source availability and the agreed workload. A high-turnover contact database may need different review intervals from a relatively stable equipment register."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you stop duplicates from returning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can apply agreed matching checks to new and changed records and report candidates for review. Your system owner should also address upstream creation rules and integration issues. Check incoming data before import and review matching rules for recurring patterns; some ambiguity will still need human approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can your team support audit requirements?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can document approved rules, source references, reviewed changes and exceptions. Specific regulatory requirements and audit evidence must be agreed with your data and compliance owners. Maintain change logs and exception statuses according to the agreed governance requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is ongoing data hygiene priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on database size, change volumes, review frequency, source access and the quality reporting required. Recurring maintenance can be scoped after an initial baseline assessment. Record turnover, number of systems, field coverage, required review cadence and reporting effort affect monthly scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample before outsourcing data hygiene?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share database sample, change feeds, quality baseline, governance policies and preferred review cadence. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Run a representative maintenance cycle to test the baseline, review workload and exception handoff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is our information protected during data hygiene?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Review access permissions periodically and agree which updates, exports and evidence may be retained."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-hygiene-services#service",
+      "name": "Data Hygiene Services",
+      "url": "https://www.computyne.com/data-hygiene-services",
+      "serviceType": "Data Hygiene Services",
+      "description": "Maintain CRM and enterprise data quality with Computyne data hygiene services. Scheduled monitoring, revalidation, deduplication and quality reporting.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-hygiene-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Hygiene Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Continuous Data Monitoring & Maintenance",
+              "description": "Identify new quality issues as records enter or change in your systems."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Validation & Accuracy Management",
+              "description": "Maintain validity and completeness against agreed standards.",
+              "url": "https://www.computyne.com/data-validation-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Duplicate Detection & Data Deduplication",
+              "description": "Prevent repeated records from accumulating across systems.",
+              "url": "https://www.computyne.com/data-cleansing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Standardization & Format Consistency",
+              "description": "Maintain consistent field formats as systems and integrations change.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Governance & Compliance Support",
+              "description": "Apply agreed governance policies to ongoing data maintenance."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Management",
+              "description": "Maintain visibility into recurring data quality work and unresolved issues."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-hygiene-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Hygiene Services",
+          "item": "https://www.computyne.com/data-hygiene-services"
+        }
+      ]
+    }
+  ]
+}

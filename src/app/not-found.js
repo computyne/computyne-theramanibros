@@ -5,7 +5,6 @@ import ErrorPrimary from "@/components/sections/error/ErrorPrimary";
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
-import CallSchedule from "@/components/layout/footer/subFooter";
 import HeroInnerMod from "@/components/sections/hero/HeroInnerMod";
 
 export default function NotFound() {
@@ -20,7 +19,6 @@ export default function NotFound() {
                         <HeaderSpace/>
                         <HeroInnerMod title={"Error 404"} text={"Error 404"}/>
                         <ErrorPrimary/>
-                        <CallSchedule/>
                     </main>
                     <Footer/>
                 </div>

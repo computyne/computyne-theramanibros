@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/mortgage-data-entry-support#webpage",
+      "url": "https://www.computyne.com/mortgage-data-entry-support",
+      "name": "Mortgage Data Entry Support | Computyne",
+      "description": "Outsource mortgage data entry for Form 1003 applications, loan indexing, underwriting support, loan boarding and closing records with controlled access.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/mortgage-data-entry-support#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/mortgage-data-entry-support#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is mortgage data entry support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Mortgage data entry support captures and organizes authorized loan application, supporting-document, collateral, servicing and closing information. Computyne provides administrative processing and quality review for agreed workflows. Qualified lender personnel remain responsible for underwriting, creditworthiness, regulatory decisions and funding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support Form 1003 and loan application data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can scope administrative capture from the Uniform Residential Loan Application (URLA/Form 1003) and authorized supporting documents. We confirm the version, destination loan fields, source hierarchy and lender instructions before production. Uncertain or missing information remains flagged for review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which loan origination and servicing systems can you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne's published offering includes mortgage platforms such as Encompass and Calyx Point, subject to system version and authorized access. We review your actual loan origination or servicing fields and required permissions, then test a sample. Mapped file delivery is an alternative to direct updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide mortgage underwriting or loan approval services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The service described here supports administrative underwriting preparation, not independent underwriting or loan approval. We may capture approved income and asset evidence and apply lender-defined worksheet calculations. Qualified lender personnel determine creditworthiness, eligibility, approval and any regulated lending decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you validate mortgage data entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree mandatory fields, document references, loan IDs, permitted calculations and accuracy criteria before processing. Critical figures and source dates are compared with authorized documents. Conflicting or unavailable values are escalated rather than inferred, and accepted records are distinguished from pending reviews."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you calculate DTI and LTV ratios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Administrative worksheet support can be scoped using lender-approved inputs and calculation methods. We preserve the source values and flag missing or inconsistent information. The lender determines whether the calculations satisfy applicable underwriting rules and remains responsible for the lending decision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you support foreclosure records and loan boarding?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for agreed administrative workflows using authorized records. We can index permitted foreclosure information, prepare mapped boarding files and reconcile supplied loan identifiers and balances. Legal timelines, notices, account changes and final servicing decisions require the designated qualified owner."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help with closing and post-closing records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can capture approved settlement information, final loan terms and disclosure references, then index the appropriate document versions. We prepare records for authorized review and delivery. Funding decisions, legal compliance and release of settlement funds remain with qualified client personnel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What determines mortgage data entry pricing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on document types, loan volume, field counts, review requirements, source quality and the system environment. Additional safeguards and contractual requirements may affect scope and effort. Share sanitized sample files and the desired output to obtain a project or recurring-service quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is borrower information protected during outsourcing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Before sharing live files, agree the permitted purpose, role-based access, transfer, storage, retention, deletion and incident reporting. Use redacted documents for initial scoping. Applicable financial privacy and regulatory requirements must be reviewed with the lender before production; a general certification does not replace that assessment."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/mortgage-data-entry-support#service",
+      "name": "Mortgage Data Entry Support",
+      "url": "https://www.computyne.com/mortgage-data-entry-support",
+      "serviceType": "Mortgage Data Entry Support",
+      "description": "Reduce the administrative burden of capturing mortgage applications, income evidence, collateral documents and closing records. Computyne provides managed mortgage data entry and back-office support for authorized lenders and servicing teams, with field mapping, document indexing, review controls and exception reporting. Lending, underwriting and legal decisions remain with your qualified professionals.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/mortgage-data-entry-support#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/mortgage-data-entry-support#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions Services",
+          "item": "https://www.computyne.com/data-solutions-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Mortgage Data Entry Support",
+          "item": "https://www.computyne.com/mortgage-data-entry-support"
+        }
+      ]
+    }
+  ]
+}

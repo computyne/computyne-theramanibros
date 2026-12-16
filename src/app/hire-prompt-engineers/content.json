@@ -1,0 +1,610 @@
+{
+  "hero": {
+    "title": "Hire Dedicated Prompt Engineers from India",
+    "tagline": "Better instructions. Tested outputs. Reliable workflows.",
+    "description": "Hire dedicated prompt engineers to improve how large language models perform in your business. Computyne specialists design and evaluate prompts, build reusable libraries, support fine-tuning and integrate AI into approved workflows. Get ongoing technical capacity to turn inconsistent AI responses into documented, measurable improvements.",
+    "actions": [
+      "Hire a Prompt Engineer",
+      "Start a Free Consultation"
+    ]
+  },
+  "trust": [
+    [
+      "From $12/hr",
+      "Published hourly engagement"
+    ],
+    [
+      "ISO 27001 Certified",
+      "Information security"
+    ],
+    [
+      "Multi-model support",
+      "GPT, Claude, Gemini, Llama"
+    ],
+    [
+      "Evaluation-led delivery",
+      "Test cases and version control"
+    ],
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Dedicated prompt engineering for business AI"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Prompt engineering across your AI workflow"
+    ],
+    "impact": [
+      "Business benefits",
+      "Make AI output easier to trust, reuse and maintain"
+    ],
+    "industries": [
+      "Industries we support",
+      "Prompt engineering for industry-specific workflows"
+    ],
+    "delivery": [
+      "Service deliverables",
+      "What your prompt engineering engagement produces"
+    ],
+    "process": [
+      "Our process",
+      "From a representative task to a tested prompt"
+    ],
+    "quality": [
+      "Quality assurance & data security",
+      "Tested prompts. Controlled data. Accountable release."
+    ],
+    "why": [
+      "Why Computyne",
+      "Specialist AI support backed by managed delivery"
+    ],
+    "technology": [
+      "AI models and tools",
+      "Work within your existing AI technology stack"
+    ],
+    "pricing": [
+      "Flexible engagement models",
+      "Hire prompt engineers on terms that fit your roadmap"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Which prompt engineering model fits your business?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Related automation and data processing outcomes"
+    ],
+    "related": [
+      "Related services",
+      "Complementary expertise for your AI initiatives"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about hiring prompt engineers"
+    ]
+  },
+  "overview": [
+    "Computyne provides dedicated prompt engineers from India for businesses using large language models (LLMs) in products, internal tools and recurring operations. Prompt engineering involves designing instructions, examples, context and output constraints so an AI model performs a defined task more consistently. Our specialists work with your team to translate business requirements into testable AI workflows.",
+    "Our engineers design system prompts, refine existing instructions, build versioned prompt libraries and test outputs for accuracy, format and consistency. They also support multi-turn conversations, tool-based workflows, API integration and the preparation of training and evaluation data for fine-tuning. Work is scoped around your model, application, data permissions and intended output.",
+    "With data solutions and outsourcing experience since 2009, Computyne brings structured delivery and quality oversight to dedicated AI staffing. Choose hourly, part-time, full-time or project-based support. We document changes and evaluation findings for your team, while you retain control over data access, business decisions and production approval."
+  ],
+  "challenges": [
+    [
+      "Inconsistent AI responses",
+      "Small variations in inputs or instructions can change the format, tone or factual accuracy of an answer. Without representative tests, teams cannot judge whether a change actually improves results.",
+      "message"
+    ],
+    [
+      "Manual correction and review",
+      "When AI-generated content or extracted fields routinely need editing, staff spend time repairing outputs instead of using them for business tasks.",
+      "clock"
+    ],
+    [
+      "Untracked prompt changes",
+      "Prompts stored in chats and personal documents are difficult to reproduce, compare or update when a model or business requirement changes.",
+      "document"
+    ],
+    [
+      "Integration and safety gaps",
+      "Model outputs may be malformed, omit required context or request unauthorised actions. Workflows need clear output contracts, permission boundaries and escalation paths.",
+      "review"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Custom prompt design and optimisation",
+      "short": "Prompt design & tuning",
+      "key": "prompt",
+      "url": "",
+      "description": "Create or refine task-specific instructions to produce more useful responses within your model and application constraints.",
+      "bullets": [
+        "System instructions, reusable templates and few-shot examples",
+        "Prompts for summarisation, classification, extraction and content",
+        "Structured output constraints and response format testing",
+        "Compare variants for quality, token use and latency"
+      ],
+      "example": "Task brief and sample inputs",
+      "output": "Tested prompt variants",
+      "review": "Task accuracy and format adherence"
+    },
+    {
+      "title": "Prompt library development and governance",
+      "short": "Prompt libraries",
+      "key": "document",
+      "url": "",
+      "description": "Build a documented, reusable collection of prompts that your teams can review, adapt and maintain.",
+      "bullets": [
+        "Categorise prompts by task, department and model",
+        "Maintain version history, examples and change notes",
+        "Define approval, access and rollback procedures",
+        "Document dependencies and reuse conditions"
+      ],
+      "example": "Existing prompts and use cases",
+      "output": "Versioned prompt repository",
+      "review": "Reproducibility and approval status"
+    },
+    {
+      "title": "LLM evaluation and output quality assurance",
+      "short": "Evaluation & QA",
+      "key": "review",
+      "url": "",
+      "description": "Measure outputs against defined success criteria and make limitations visible before a prompt is released.",
+      "bullets": [
+        "Build representative test cases and scoring rubrics",
+        "Compare baseline and candidate prompts",
+        "Review hallucinations, biased responses and edge cases",
+        "Report regressions and recommended improvements"
+      ],
+      "example": "Test inputs and expected outcomes",
+      "output": "Evaluation report and failure log",
+      "review": "Accuracy, consistency and safety criteria"
+    },
+    {
+      "title": "LLM fine-tuning and training data support",
+      "short": "Fine-tuning support",
+      "key": "science",
+      "url": "/text-annotation-services",
+      "description": "Prepare suitable training examples and assist your model team with scoped fine-tuning workflows when prompting alone is insufficient.",
+      "bullets": [
+        "Clean, format and review training examples",
+        "Prepare preference data for human-feedback workflows",
+        "Separate training and evaluation examples",
+        "Coordinate supported tuning runs and document results"
+      ],
+      "example": "Approved training and evaluation data",
+      "output": "Prepared dataset and tuning notes",
+      "review": "Data quality and held-out evaluation"
+    },
+    {
+      "title": "AI workflow integration and orchestration",
+      "short": "AI workflow integration",
+      "key": "handover",
+      "url": "",
+      "description": "Connect prompt-driven tasks to approved applications, APIs and automation pipelines with your technical team.",
+      "bullets": [
+        "Integrate prompts with CRM, content and internal tools",
+        "Structure context, retrieval inputs and response schemas",
+        "Support prompt chaining and API orchestration",
+        "Define failure handling and human review points"
+      ],
+      "example": "Existing workflow and API requirements",
+      "output": "Integrated prompt workflow",
+      "review": "Output schema and exception handling"
+    },
+    {
+      "title": "Multi-turn conversations and AI agent design",
+      "short": "Conversation & agents",
+      "key": "message",
+      "url": "",
+      "description": "Design conversational instructions and bounded tool-use flows that respond appropriately across multiple steps.",
+      "bullets": [
+        "Map conversation states and context requirements",
+        "Define tool permissions and action constraints",
+        "Build fallback and escalation instructions",
+        "Test multi-turn scenarios and unexpected inputs"
+      ],
+      "example": "Conversation map and allowed tools",
+      "output": "Tested dialogue and tool-use prompts",
+      "review": "State, permissions and fallback tests"
+    }
+  ],
+  "support": [
+    "Need help improving an existing AI workflow?",
+    "Share a representative task, anonymised sample inputs and the output you expect. We will help define the specialist skills, evaluation criteria and engagement scope.",
+    "Discuss Your AI Requirements"
+  ],
+  "benefits": [
+    [
+      "Improve usable output",
+      [
+        [
+          "Reduce avoidable rework",
+          "Test instructions and examples against the actual tasks your teams perform."
+        ],
+        [
+          "Make responses more consistent",
+          "Define response format, business terminology and expected behaviour."
+        ],
+        [
+          "Identify unreliable answers",
+          "Flag unsupported claims and uncertain cases for review."
+        ]
+      ]
+    ],
+    [
+      "Build reusable AI assets",
+      [
+        [
+          "Maintain prompt versions",
+          "Record model settings, test results and changes for future use."
+        ],
+        [
+          "Support multiple teams",
+          "Create reusable templates with documented variables and constraints."
+        ],
+        [
+          "Simplify model changes",
+          "Retest prompts when the model or application requirements evolve."
+        ]
+      ]
+    ],
+    [
+      "Manage AI delivery costs",
+      [
+        [
+          "Measure before optimising",
+          "Compare variants for quality, response time and token consumption."
+        ],
+        [
+          "Focus internal expertise",
+          "Delegate prompt iteration and test preparation while your team owns architecture and decisions."
+        ],
+        [
+          "Choose flexible specialist capacity",
+          "Scale the engagement to your backlog and release schedule."
+        ]
+      ]
+    ]
+  ],
+  "industries": [
+    [
+      "Technology and SaaS",
+      "Support in-product assistants, knowledge retrieval, ticket classification and structured responses from approved sources.",
+      "/ites",
+      "science"
+    ],
+    [
+      "E-commerce and retail",
+      "Develop prompts for product descriptions, catalogue attribute extraction and customer query drafts with approval rules.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance and accounting",
+      "Support document field extraction, report summaries and exception descriptions; financial decisions remain with authorised staff.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Healthcare and life sciences",
+      "Prepare prompts for approved administrative summaries and information workflows, with sensitive-data restrictions and human review.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Logistics and transportation",
+      "Structure shipment-document extraction, status summaries and operational exception handling from supplied records.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Legal and professional services",
+      "Draft prompts for document classification, research summarisation and information extraction without replacing professional judgement.",
+      "",
+      "document"
+    ]
+  ],
+  "delivery": [
+    [
+      "Documented prompt assets",
+      "Receive agreed prompt templates, system instructions, examples, model settings and version notes with clear intended-use boundaries."
+    ],
+    [
+      "Evaluation and improvement records",
+      "Receive representative test cases, scoring criteria, baseline comparisons, known failure modes and recommended changes."
+    ],
+    [
+      "Workflow and handover documentation",
+      "Receive agreed integration specifications, output schemas, review points and handover instructions for your technical team."
+    ]
+  ],
+  "process": [
+    [
+      "Define the use case",
+      "Share the task, model, sample inputs, intended audience, required response and restrictions. Agree success criteria and the existing baseline."
+    ],
+    [
+      "Match the specialist",
+      "Select prompt engineering expertise based on model platforms, workflow complexity, evaluation needs and agreed availability."
+    ],
+    [
+      "Build and test",
+      "Create prompt variants and run representative examples, including ambiguous inputs and edge cases. Record quality, format and operational trade-offs."
+    ],
+    [
+      "Review and integrate",
+      "Refine the selected version, review safety and permission boundaries, and support integration in your approved test environment."
+    ],
+    [
+      "Document and improve",
+      "Hand over approved assets, test results and known limitations. Retest against changing inputs, model versions and business requirements as scoped."
+    ]
+  ],
+  "quality": [
+    [
+      "Define success before writing",
+      "Agree expected answers, acceptable variation, output schema, grounding requirements and failure conditions. Establish a representative baseline."
+    ],
+    [
+      "Evaluate realistic and edge cases",
+      "Test candidate prompts against representative and held-out examples where available. Compare factual support, format, tone, consistency, latency and token use as relevant."
+    ],
+    [
+      "Record failures and review changes",
+      "Document incorrect answers, regressions and unresolved safety issues. Escalate failures, retest changes and seek approval before production use."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and model access",
+      "Agree confidentiality terms, named users, approved model endpoints and workspace permissions. Use least-privilege access for tools and integrations."
+    ],
+    [
+      "Data handling and model retention",
+      "Agree which inputs can be sent to each model, applicable provider retention settings, storage and deletion arrangements. Use anonymised samples for initial scoping."
+    ],
+    [
+      "Approval and escalation",
+      "Treat prompts as one layer of control, not a security boundary. Validate outputs and tool actions in the application; route sensitive decisions and release approval to authorised owners."
+    ]
+  ],
+  "why": [
+    [
+      "Data and AI workflow expertise",
+      "Computyne combines its data processing and annotation background with prompt design and testing support, connecting instructions to the underlying quality of business information."
+    ],
+    [
+      "Managed technical capacity",
+      "Work with a dedicated specialist within agreed priorities, review checkpoints and reporting. Keep technical documentation available to your team rather than relying on informal prompt experiments."
+    ],
+    [
+      "Flexible, documented handover",
+      "Start with a defined audit, expand to ongoing support or scope a prompt-library build. Agree deliverables, ownership, versioning and maintenance responsibilities at the outset."
+    ]
+  ],
+  "technology": [
+    [
+      "Large language models",
+      "OpenAI GPT, Anthropic Claude, Google Gemini, Meta Llama, Mistral and Cohere; confirm the model version, endpoint and access arrangement during scoping."
+    ],
+    [
+      "Orchestration and agents",
+      "LangChain, LlamaIndex, AutoGen, CrewAI and Haystack for scoped prompt chains, retrieval context and conversation workflows."
+    ],
+    [
+      "AI platforms and integration",
+      "OpenAI API, Anthropic API, Google AI Studio, Azure OpenAI, AWS Bedrock, REST APIs, Python, Zapier and Make, subject to approved system access."
+    ],
+    [
+      "Evaluation and fine-tuning",
+      "Promptfoo, LangSmith, Weights & Biases, benchmark scripts, supported fine-tuning APIs and Hugging Face Transformers for testing and training-data workflows."
+    ]
+  ],
+  "pricingIntro": "Choose the commitment that suits your prompt backlog, model complexity and integration requirements. Published indicative rates are in USD; final commercial terms are agreed during scoping.",
+  "prices": [
+    [
+      "Hourly or on-demand",
+      "$12–$20",
+      "per hour",
+      "For a focused prompt audit, optimisation task or short technical assignment.",
+      [
+        "No minimum commitment",
+        "Defined tasks and review criteria",
+        "Flexible specialist allocation"
+      ],
+      "Get an Hourly Quote"
+    ],
+    [
+      "Part-time engineer",
+      "$800–$1,400",
+      "per month",
+      "For ongoing prompt development alongside your internal AI team.",
+      [
+        "20 hours per week",
+        "Minimum one-month commitment",
+        "Agreed backlog and review schedule"
+      ],
+      "Get a Part-Time Quote"
+    ],
+    [
+      "Full-time dedicated engineer",
+      "$1,600–$2,500",
+      "per month",
+      "For recurring prompt infrastructure, evaluation and integration support.",
+      [
+        "Minimum one-month commitment",
+        "Dedicated specialist capacity",
+        "Agreed reporting and collaboration"
+      ],
+      "Hire a Full-Time Engineer"
+    ],
+    [
+      "Project-based",
+      "Custom quote",
+      "per scoped deliverable",
+      "For a prompt library, workflow integration or defined improvement project.",
+      [
+        "Deliverables and milestones agreed",
+        "Acceptance criteria defined",
+        "Documentation and handover"
+      ],
+      "Request a Project Quote"
+    ]
+  ],
+  "budgetExample": "Pricing depends on model platforms, prompt complexity, the size of the evaluation set, integration scope and required support. Model/API usage, hosting and third-party licence costs are scoped separately. Request a consultation to agree the right engagement.",
+  "comparisonIntro": "Compare who owns prompt development, evaluation, integration and ongoing maintenance before deciding how to extend your AI team.",
+  "comparison": [
+    [
+      "Computyne managed engineers",
+      "Computyne coordinates specialist capacity, agreed prompt reviews and documentation. Your technical team owns production decisions and access.",
+      "Ongoing prompt engineering and evaluation with defined oversight."
+    ],
+    [
+      "Independent freelancers",
+      "You and the contractor agree availability, test criteria, documentation, maintenance and handover.",
+      "A narrowly scoped assignment with internal technical supervision."
+    ],
+    [
+      "AI development agency",
+      "The provider contract defines implementation scope, integration, testing and post-launch support.",
+      "A broader application build or project needing multiple engineering roles."
+    ],
+    [
+      "In-house AI engineering team",
+      "Your business recruits, trains and manages engineering capacity, evaluation and deployment.",
+      "Core product development needing close internal ownership."
+    ]
+  ],
+  "cases": [
+    [
+      "Logistics | Related AI automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ],
+    [
+      "Recruitment | Related workflow automation",
+      "Automated resume data collection for a recruitment firm",
+      "Computyne automated candidate-data capture and structured profiles for the client’s applicant tracking workflow.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "related": [
+    [
+      "Data Annotation Services",
+      "Prepare reviewed datasets for model development, training and evaluation.",
+      "/data-annotation-services",
+      "science"
+    ],
+    [
+      "Data Labeling Services",
+      "Create structured labels and attributes under agreed annotation guidelines.",
+      "/data-labeling-services",
+      "list"
+    ],
+    [
+      "Multimodal Annotation Services",
+      "Support labelled text, image, audio and video data for multimodal AI development.",
+      "/multimodal-annotation-services",
+      "spark"
+    ],
+    [
+      "Hire Data Science Specialists",
+      "Extend your technical team for broader analytics, model development and machine learning.",
+      "/hire-data-science-specialist",
+      "team"
+    ]
+  ],
+  "faqs": [
+    [
+      "Hiring",
+      "What does a prompt engineer do?",
+      "A prompt engineer designs, tests and maintains instructions, examples and context for AI models. The role may include system prompts, structured outputs, evaluation datasets, prompt libraries and workflow integration. The goal is to improve performance on defined business tasks, not guarantee that every model response is correct."
+    ],
+    [
+      "Hiring",
+      "Why hire dedicated prompt engineers from India?",
+      "Dedicated prompt engineers from India provide specialist capacity without requiring you to recruit and manage an entire additional team. Computyne coordinates the engagement, agreed evaluation work and documentation, while your technical team retains authority over model selection, data access and production deployment."
+    ],
+    [
+      "Hiring",
+      "What is the difference between prompt engineering and fine-tuning?",
+      "Prompt engineering changes the instructions, context and examples supplied to an existing model. Fine-tuning adjusts model parameters using training data. Start by measuring prompt performance; when prompting alone does not meet your requirements, assess whether fine-tuning, retrieval or application changes are justified."
+    ],
+    [
+      "Pricing & terms",
+      "How much does it cost to hire a prompt engineer from India?",
+      "Indicative hourly rates are $12 to $20, part-time rates are $800 to $1,400 per month, and full-time rates are $1,600 to $2,500 per month. Defined projects are quoted separately. Final USD pricing depends on your scope, specialist availability and agreed commercial terms."
+    ],
+    [
+      "Pricing & terms",
+      "Can I hire a prompt engineer for a one-off project?",
+      "Yes. Project-based engagements can be scoped for a prompt audit, prompt library, evaluation assignment or AI workflow integration. Agree the required inputs, expected deliverables, milestones and acceptance criteria before work begins."
+    ],
+    [
+      "Pricing & terms",
+      "How quickly can a prompt engineer start?",
+      "We confirm an onboarding schedule once we understand your AI stack, required skills and scope. Specialist availability, confidentiality arrangements, test data and authorised system access determine when work can begin. Share your requirements during a consultation so we can propose a realistic start date."
+    ],
+    [
+      "Quality & security",
+      "How do you measure prompt quality and reduce hallucinations?",
+      "We agree success criteria, build representative test cases and compare candidate prompts with the baseline. Checks can cover grounded claims, correct fields, format, tone and unsafe or inconsistent responses. Grounding and validation can reduce some errors but cannot eliminate hallucinations; high-risk outputs require human review."
+    ],
+    [
+      "Quality & security",
+      "How do you protect confidential information when using AI models?",
+      "We scope information handling under Computyne’s published ISO 27001 framework, including confidentiality and authorised access. Before sharing production data, agree approved model endpoints, provider settings, retention and tool permissions. Application-level controls and human approvals remain necessary; prompts alone cannot guarantee security or regulatory compliance."
+    ],
+    [
+      "Systems & delivery",
+      "Which AI models and platforms can your prompt engineers work with?",
+      "Our specialists can be matched to GPT, Claude, Gemini, Llama, Mistral and Cohere, alongside orchestration tools such as LangChain and LlamaIndex. We confirm the exact model versions, API access, platform requirements and specialist experience before assigning the work."
+    ],
+    [
+      "Systems & delivery",
+      "Can your prompt engineers integrate AI into our business workflows?",
+      "Yes, within the agreed technical scope. We support prompt-driven tasks in approved business tools and API-based applications, including multi-turn conversations and tool-use flows. Integration depends on system access, engineering requirements, output validation and your team’s release process."
+    ],
+    [
+      "Systems & delivery",
+      "Can you also prepare training and evaluation data for LLMs?",
+      "Yes. Computyne offers data annotation, labelling and preparation of human-feedback examples alongside prompt engineering. We can scope training and evaluation examples to your task definitions, formatting requirements and quality criteria. Keep representative held-out evaluation data separate from training data when assessing model performance."
+    ]
+  ],
+  "seo": {
+    "primary": "hire prompt engineers",
+    "title": "Hire Prompt Engineers from India | Computyne",
+    "description": "Hire dedicated prompt engineers from India for LLM prompt design, evaluation, fine-tuning support and AI workflows. Flexible engagement from $12/hour.",
+    "canonical": "https://www.computyne.com/hire-prompt-engineers",
+    "alt": "Computyne prompt engineering workspace showing task instructions, model output, evaluation and release review."
+  }
+}

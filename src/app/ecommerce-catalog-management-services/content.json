@@ -1,0 +1,600 @@
+{
+  "hero": {
+    "eyebrow": "Manual setup & AI listing review",
+    "title": "Ecommerce Catalog",
+    "accent": "Management Services",
+    "description": "Computyne specialists build listings from supplier files or check AI drafts against the originals. We verify sizes, pack quantities and images before you publish.",
+    "actions": [
+      "Request a Sample Listing",
+      "Request a Quote"
+    ],
+    "note": "Start with one SKU or an AI draft."
+  },
+  "headings": {
+    "overview": [
+      "How we work",
+      "Where does your catalog need help?"
+    ],
+    "solutions": [
+      "Catalog services",
+      "What can you outsource to Computyne?"
+    ],
+    "industries": [
+      "Product categories",
+      "The details that matter in your product range"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Who checks changes and approves publication?"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "What does catalog outsourcing cost?"
+    ],
+    "comparison": [
+      "Service comparison",
+      "Which tasks should stay with your team?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Results from retail and pricing projects"
+    ],
+    "related": [
+      "Related services",
+      "Support for the rest of your product data"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Ecommerce catalog management FAQs"
+    ]
+  },
+  "overview": "Retailers, brands and distributors can outsource an entire product catalog, a new supplier range or just the listings their automation flags.",
+  "roles": [
+    {
+      "title": "Product data entry and new SKU setup",
+      "short": "New product listings",
+      "key": "entry",
+      "url": "/ecommerce-product-data-entry-services",
+      "link": "Product data entry",
+      "description": "Our specialists enter products by hand from supplier spreadsheets, PDFs and approved photos. We can work directly in your store or prepare a file for import.",
+      "detail": "We keep supplier part numbers alongside your own SKUs so future price and stock files match the right item.",
+      "bullets": [
+        "Capture product names, identifiers, sizes and pack quantities.",
+        "Map each supplier column to a field in your store or PIM.",
+        "List missing specifications for your buyer to confirm."
+      ],
+      "example": "Supplier price list",
+      "output": "New product records",
+      "review": "Reconcile SKU counts"
+    },
+    {
+      "title": "Human review of AI-generated product listings",
+      "short": "AI content verification",
+      "key": "review",
+      "description": "Human-in-the-loop (HITL) review gives a catalog specialist the final check on AI output. We compare titles, descriptions and extracted attributes with the approved product sheet.",
+      "detail": "Choose full review, a quality sample or exceptions only. We keep the original draft alongside each proposed change.",
+      "bullets": [
+        "Check materials, measurements, quantities and included accessories.",
+        "Remove claims the evidence cannot support.",
+        "Group repeated errors so your team can refine the AI workflow."
+      ],
+      "example": "AI drafts and specifications",
+      "output": "Corrected fields and reasons",
+      "review": "Escalate missing evidence"
+    },
+    {
+      "title": "Product taxonomy and search filters",
+      "short": "Categories & filters",
+      "key": "list",
+      "description": "We organise products around how customers browse and compare them. Each category gets a set of required attributes and allowed values.",
+      "detail": "For example, a bedding range might need fabric, dimensions and bed size as separate filters.",
+      "bullets": [
+        "Build category paths or map products to your existing hierarchy.",
+        "Match categories to marketplace requirements.",
+        "Group spelling variations under the correct filter value."
+      ],
+      "example": "Category tree and SKUs",
+      "output": "Mapped products and filters",
+      "review": "Find misclassified items"
+    },
+    {
+      "title": "Product attributes and variant mapping",
+      "short": "Attributes & variants",
+      "key": "cart",
+      "url": "/data-enrichment-services",
+      "link": "Data enrichment",
+      "description": "We fill gaps from approved references and standardise product attributes. Each sellable size, colour or finish keeps its own SKU, image and stock reference.",
+      "detail": "When a supplier provides the dimensions of a shipping carton, we keep them separate from the dimensions of the product.",
+      "bullets": [
+        "Group child SKUs under the right parent product.",
+        "Standardise units and preserve the original measurement.",
+        "Check variant combinations for duplicates and missing values."
+      ],
+      "example": "Style and size matrix",
+      "output": "Parent and variant records",
+      "review": "Verify selectable options"
+    },
+    {
+      "title": "Product copy, SEO and localisation",
+      "short": "Copy & localisation",
+      "key": "design",
+      "description": "Our editors write product titles, descriptions and metadata using the terms shoppers search for. They check product claims and channel limits against your instructions.",
+      "detail": "We can work from English and Arabic versions for Gulf stores and apply each market’s approved terms, units and currency fields.",
+      "bullets": [
+        "Lead with the product type and key buying details.",
+        "Clarify fit, compatibility, pack size and exclusions.",
+        "Adapt product copy to the target market and selling channel."
+      ],
+      "example": "Approved product facts",
+      "output": "Channel-specific copy",
+      "review": "Check claims and wording"
+    },
+    {
+      "title": "Product image preparation and matching",
+      "short": "Images & media",
+      "key": "document",
+      "description": "We prepare authorised images and videos for your store or marketplace. Each file stays linked to the right colour, finish, model and view.",
+      "detail": "If two finishes look similar, we use the supplier reference to match the asset. We flag uncertain matches before upload.",
+      "bullets": [
+        "Resize, crop and clean up backgrounds to your brief.",
+        "Apply filenames, alternative text and image order.",
+        "Report missing images and broken asset links."
+      ],
+      "example": "Approved image folder",
+      "output": "SKU-to-asset map",
+      "review": "Check every variant view"
+    },
+    {
+      "title": "Marketplace feeds and ongoing updates",
+      "short": "Prices, stock & feeds",
+      "key": "clock",
+      "description": "We apply approved price, availability, promotional and range changes using the product master you designate. Each channel gets the fields and format it requires.",
+      "detail": "If a marketplace rejects a row, we check the error against its template and identify what needs to change.",
+      "bullets": [
+        "Use the approved currency, price list and effective date.",
+        "Update active, discontinued and out-of-stock items.",
+        "Reconcile accepted rows and report outstanding issues."
+      ],
+      "example": "Price and stock changes",
+      "output": "Channel update files",
+      "review": "Investigate rejected SKUs"
+    },
+    {
+      "title": "Catalog migration and PIM support",
+      "short": "Migration & PIM",
+      "key": "handover",
+      "description": "We map your existing catalog to the structure of a new PIM, ecommerce platform or marketplace. A test import helps catch missing fields and broken links before the full move.",
+      "detail": "Your platform owner controls access and decides when the new records can go live.",
+      "bullets": [
+        "Map old identifiers and categories to the destination fields.",
+        "Preserve relationships between products, variants and assets.",
+        "Reconcile source counts with the import results."
+      ],
+      "example": "Legacy catalog export",
+      "output": "Mapped migration files",
+      "review": "Compare test import results"
+    }
+  ],
+  "benefits": [
+    [
+      "Prepare seasonal launches",
+      [
+        [
+          "A repeatable import template",
+          ""
+        ],
+        [
+          "A list of missing supplier details",
+          ""
+        ],
+        [
+          "A clear view of launch blockers",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Keep variants accurate",
+      [
+        [
+          "Consistent filter values",
+          ""
+        ],
+        [
+          "Images matched to options",
+          ""
+        ],
+        [
+          "Duplicate SKUs flagged early",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Catch repeat AI errors",
+      [
+        [
+          "Unsupported claims identified",
+          ""
+        ],
+        [
+          "Examples for improving prompts",
+          ""
+        ],
+        [
+          "Fewer drafts to check in-house",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Map each supplier once",
+      "We create a reusable field map and check the first products before processing the rest."
+    ],
+    [
+      "Verify the variant links",
+      "We compare the style, colour code, image and child SKU with the supplier matrix."
+    ],
+    [
+      "Trace the error to its source",
+      "Reviewers record the original wording, the specification and the reason for each correction."
+    ]
+  ],
+  "industries": [
+    [
+      "Home textiles",
+      "Check fabric, dimensions, pattern and set contents. Keep covers, inserts and complete bedding sets distinct.",
+      "",
+      "house"
+    ],
+    [
+      "Wholesale & distribution",
+      "Distinguish units from inner packs and outer cases. Match supplier codes to the correct order quantity.",
+      "",
+      "truck"
+    ],
+    [
+      "Retail & marketplaces",
+      "Map one product to each channel’s categories, required fields, image order and local price list.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Fashion & accessories",
+      "Group sizes and colours by style, match swatches to photos and apply the approved size chart.",
+      "",
+      "design"
+    ],
+    [
+      "Furniture & interiors",
+      "Separate assembled dimensions from carton sizes and check which finishes each model offers.",
+      "",
+      "list"
+    ],
+    [
+      "Manufacturing & parts",
+      "Match manufacturer part numbers, technical specifications, units and compatible models.",
+      "",
+      "factory"
+    ],
+    [
+      "Consumer electronics",
+      "Verify model suffixes, connectors, regional versions and accessories included in the box.",
+      "",
+      "prompt"
+    ],
+    [
+      "Automotive products",
+      "Compare fitment references, model years and part variants with manufacturer data.",
+      "",
+      "vehicle"
+    ]
+  ],
+  "process": [
+    [
+      "Review the source files",
+      "We compare your product master, supplier material and channel templates to find missing or conflicting fields."
+    ],
+    [
+      "Define the catalog rules",
+      "We agree on categories, units, required attributes and which source takes priority for each field."
+    ],
+    [
+      "Prepare sample listings",
+      "You review a mix of straightforward products and complex variants. We refine the rules using your feedback."
+    ],
+    [
+      "Process the full range",
+      "Specialists build listings manually or check AI drafts, match images and prepare each channel’s required columns."
+    ],
+    [
+      "Reconcile the handover",
+      "We check record counts and links, then reconcile any available import errors. Your team decides what goes live."
+    ]
+  ],
+  "quality": [
+    [
+      "Check product facts",
+      "Reviewers compare materials, quantities, dimensions and product claims with authorised sources."
+    ],
+    [
+      "Test the shopping options",
+      "We match each variant to its parent, image and price reference, then check required channel fields."
+    ],
+    [
+      "Separate unresolved items",
+      "A missing specification or conflicting price stays on the exception list until an authorised owner confirms it."
+    ]
+  ],
+  "security": [
+    [
+      "Limit access",
+      "Agree on roles and permissions for supplier costs, unreleased ranges and store administration."
+    ],
+    [
+      "Protect product files",
+      "Set the transfer method, storage location and retention period for source files and images."
+    ],
+    [
+      "Control publication",
+      "Specify who can approve pricing, resolve exceptions and publish products. We only make live changes you authorise."
+    ]
+  ],
+  "pricingIntro": "We quote based on SKU and variant counts, missing data, image work, languages and channels. A sample helps us estimate the time each listing will take.",
+  "prices": [
+    [
+      "Sample listing",
+      "Review one product",
+      "Describe a representative SKU and where you sell it. We agree on the fields to check, timing and any fee upfront.",
+      "A sample listing with corrections and open questions.",
+      "research"
+    ],
+    [
+      "Catalog project",
+      "Launch or migrate a range",
+      "Share your SKU count, source files, channels and launch date for a project quote.",
+      "A mapped product file, asset references and exception report.",
+      "entry"
+    ],
+    [
+      "Ongoing support",
+      "Manage recurring updates",
+      "Tell us how often prices, stock or listings change and how much review you need each week.",
+      "An agreed review schedule, change files and status reports.",
+      "clock"
+    ]
+  ],
+  "comparison": [
+    [
+      "Your team",
+      "Choose products, set prices, approve brand language and decide what goes live."
+    ],
+    [
+      "Computyne specialists",
+      "Build listings, verify product facts, link assets and investigate unclear or conflicting fields."
+    ],
+    [
+      "Your automation",
+      "Apply repeatable rules, produce drafts and flag missing values for people to investigate."
+    ]
+  ],
+  "caseIntro": "See how a Gulf retailer coordinated bilingual product launches and how a tyre manufacturer compared prices across sales channels.",
+  "cases": [
+    [
+      "GULF RETAIL · CATALOG",
+      "One catalog for six Gulf markets",
+      "We prepared English and Arabic product listings, matched images to SKUs and maintained separate price fields for six currencies.",
+      [
+        [
+          "55%",
+          "Less time to launch products"
+        ],
+        [
+          "40%",
+          "Increase in organic visibility"
+        ]
+      ],
+      "/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing",
+      "entry"
+    ],
+    [
+      "MANUFACTURING · PRICING",
+      "Comparing tyre prices across channels",
+      "A manufacturer moved from manual price checks to an automated dashboard that compared products by SKU, channel and region.",
+      [
+        [
+          "80%",
+          "Less manual effort"
+        ],
+        [
+          "2.5%",
+          "Increase in gross margin"
+        ]
+      ],
+      "/case-studies/automated-competitor-price-benchmarking-web-research",
+      "cart"
+    ]
+  ],
+  "related": [
+    [
+      "Data Validation Services",
+      "Have specialists verify extracted records against the sources you approve.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "Data Cleansing Services",
+      "Find duplicate records, reconcile conflicting values and standardise existing files.",
+      "/data-cleansing-services",
+      "entry"
+    ],
+    [
+      "Data Management Services",
+      "Coordinate data entry, enrichment and maintenance across business systems.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Competitor Analysis Services",
+      "Compare matching products, prices and promotions across competing stores.",
+      "/competitor-analysis-services",
+      "research"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are ecommerce catalog management services?",
+      "Ecommerce catalog management services organise, enrich and maintain the product information customers see in online stores and marketplaces. Computyne handles categories, product descriptions, attributes, variants, images and approved price and stock updates."
+    ],
+    [
+      "Service scope",
+      "How does catalog management differ from product data entry?",
+      "Product data entry captures and uploads information. Catalog management also defines how products relate to each other, what shoppers can filter by, how listings vary by channel and how updates are checked over time."
+    ],
+    [
+      "Service scope",
+      "Can you build a product taxonomy from scratch?",
+      "Yes. We group products into categories, define attributes and filters, then map representative SKUs to the proposed structure. Your merchandising team reviews the sample before the rest of the range is mapped."
+    ],
+    [
+      "AI & manual work",
+      "Can we outsource catalog work without using generative AI?",
+      "Yes. Our specialists can enter product data manually, write copy from approved specifications and check images and variants without using generative AI. We agree on the permitted tools before work begins."
+    ],
+    [
+      "AI & manual work",
+      "How does human-in-the-loop review work for AI product listings?",
+      "A reviewer compares AI-generated copy and attributes with supplier specifications or your product master. They correct unsupported details, explain the change and flag questions the source cannot answer. You can request full review, a sample or exceptions only."
+    ],
+    [
+      "AI & manual work",
+      "What if supplier data is incomplete or contradictory?",
+      "We check the references you authorise and use the agreed source priority for that field. If the answer is still unclear, we keep the field open and give you the SKU, competing values and question to resolve."
+    ],
+    [
+      "Platforms & markets",
+      "Which platforms and systems can you work with?",
+      "We can prepare files for Shopify, Amazon, WooCommerce and Magento, or work in your approved PIM or ERP environment. We confirm the template, permissions and import process for each channel before starting."
+    ],
+    [
+      "Platforms & markets",
+      "Can you manage one catalog across different countries?",
+      "Yes. We adapt one product record to the units, currencies, size charts and pricing rules of each store. A UK catalogue might list dimensions in centimetres while the US store uses inches. We confirm local requirements across Europe, Australia, Singapore and the Gulf before preparing each feed."
+    ],
+    [
+      "Platforms & markets",
+      "Can you prepare English and Arabic listings for Gulf countries?",
+      "Yes. Our Gulf retail project covered the UAE, Saudi Arabia, Qatar, Kuwait, Oman and Bahrain. We prepared English and Arabic content and mapped separate pricing and shipping fields for each market."
+    ],
+    [
+      "Platforms & markets",
+      "Can you migrate an existing product catalog?",
+      "Yes. We map old fields to the new template, run a test import where authorised and reconcile SKU counts, categories, parent and child links and product images before the full migration."
+    ],
+    [
+      "Listing quality",
+      "Can you optimise product titles and descriptions for search?",
+      "Yes. We use natural shopping terms, product names and verified attributes in titles, descriptions and metadata. We follow your brand guidelines and the character limits of each channel."
+    ],
+    [
+      "Listing quality",
+      "Do you prepare product images and match them to variants?",
+      "Yes. We can resize and crop approved images, clean up backgrounds, prepare filenames and alt text, and link each image to the correct colour, size or model. We report missing or ambiguous assets."
+    ],
+    [
+      "Listing quality",
+      "Who controls access to supplier prices and live listings?",
+      "You set account permissions, file handling rules and publishing authority. We can deliver an import file for your team to publish or make updates directly within the access and approvals you grant."
+    ],
+    [
+      "Pricing & samples",
+      "How much does outsourced catalog management cost?",
+      "The quote depends on product and variant counts, attribute depth, source quality, image work, languages, selling channels and update frequency. A representative SKU helps us estimate the work per listing."
+    ],
+    [
+      "Pricing & samples",
+      "Can I see a sample listing before committing to a project?",
+      "Yes. Describe a product, your source material and the channel you sell on. We will confirm what the sample covers, the expected timing and any cost before we begin."
+    ]
+  ],
+  "seo": {
+    "title": "Ecommerce Catalog Management Services | Computyne",
+    "description": "Outsource product listings, SKU enrichment and marketplace updates to Computyne. Choose manual catalog management or human review of AI-generated content.",
+    "canonical": "https://www.computyne.com/ecommerce-catalog-management-services",
+    "alt": "Computyne ecommerce catalog workflow from supplier data to channel listings"
+  },
+  "benefitChallenges": [
+    "A new supplier sends hundreds of products across several spreadsheets and image folders.",
+    "The store shows the right design, but selecting a different colour brings up the wrong photo.",
+    "An AI tool repeats the same unsupported claim across a whole range."
+  ],
+  "workflows": [
+    {
+      "title": "Build listings by hand",
+      "icon": "entry",
+      "text": "We turn supplier PDFs, spreadsheets and image folders into product pages with searchable titles, categories and specifications."
+    },
+    {
+      "title": "Verify AI-generated listings",
+      "icon": "review",
+      "text": "A specialist checks each selected field against your source, corrects unsupported claims and flags missing information."
+    },
+    {
+      "title": "Keep channels in sync",
+      "icon": "handover",
+      "text": "We apply approved price, stock and assortment changes across your store, marketplaces and product information management (PIM) system."
+    }
+  ],
+  "sample": {
+    "id": "CC-45-BL-2",
+    "eyebrow": "Human-in-the-loop review",
+    "title": "Two cushions or two covers?",
+    "intro": "The AI draft promises two filled cushions. The supplier sells only the covers. Compare the source, draft and final listing to see what a human reviewer changes.",
+    "steps": [
+      {
+        "label": "Supplier file",
+        "title": "CC-45-BL-2 · CVR × 2",
+        "note": "The supplier lists two covers and excludes the inserts. We use that specification to check the draft."
+      },
+      {
+        "label": "AI draft",
+        "title": "Pair of blue cotton cushions with inserts",
+        "note": "The draft adds inserts and names the product incorrectly. Both errors would change what the shopper expects to receive."
+      },
+      {
+        "label": "Reviewed listing",
+        "title": "Blue cotton cushion covers, 45 × 45 cm, pack of 2",
+        "note": "We changed the product name to “cushion covers” and removed the claim that inserts are included. The listing now matches the supplier file."
+      }
+    ],
+    "fields": [
+      [
+        "Product",
+        "Blue cushion cover",
+        "Blue cushion",
+        "Blue cushion cover"
+      ],
+      [
+        "Pack contents",
+        "2 covers only",
+        "2 filled cushions",
+        "2 covers, no inserts"
+      ],
+      [
+        "Size",
+        "45 × 45 cm",
+        "45 × 45 cm",
+        "45 × 45 cm"
+      ],
+      [
+        "Material",
+        "Cotton",
+        "Cotton",
+        "Cotton"
+      ]
+    ]
+  }
+}

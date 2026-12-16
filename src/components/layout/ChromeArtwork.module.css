@@ -1,0 +1,96 @@
+/* Decorative geometry inherits its size from the surrounding layout. */
+.pilotArt {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  width: 100%;
+  height: clamp(96px, 8vw, 138px);
+  flex: none;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 52% 66%, #206d7473, transparent 64%),
+    radial-gradient(#b0dad92c .8px, transparent 1px) 0 0 / 12px 12px,
+    #0a2434;
+}
+.stack {
+  position: absolute;
+  left: 50%;
+  top: 63%;
+  width: min(38%, 132px);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%) rotateX(59deg) rotateZ(-42deg);
+  transform-style: preserve-3d;
+}
+.stack > i {
+  position: absolute;
+  inset: 0;
+  border: 1px solid #82cbc6;
+  border-radius: 13%;
+  background: linear-gradient(145deg, #377579e8, #123b49ed 70%);
+  box-shadow: -2px 3px #163e4c, -4px 5px #739f9d85;
+}
+.stack > i:nth-child(2) { transform: translateZ(12px); }
+.stack > i:last-child {
+  display: grid;
+  place-items: center;
+  transform: translateZ(24px);
+  border-color: #abe4d9;
+  background:
+    linear-gradient(90deg, #b5e3d52a 1px, transparent 1px) center / 24% 24%,
+    linear-gradient(#b5e3d52a 1px, transparent 1px) center / 24% 24%,
+    linear-gradient(130deg, #437f80, #1b4957);
+}
+.stack > i:last-child::after {
+  content: '';
+  width: 24%;
+  aspect-ratio: 1;
+  border: 1px solid #ffd4ab;
+  border-radius: 20%;
+  background: linear-gradient(145deg, #ffcf99, #ec8654);
+  box-shadow: 0 0 0 5px #ffc7902e, 0 0 18px #fab88380;
+}
+
+.atlas {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.globe {
+  position: absolute;
+  left: 57%;
+  top: 12%;
+  width: clamp(270px, 24vw, 390px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border: 1px solid #759e9e80;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 30% 18%, #4a8d8b44, transparent 68%);
+  rotate: -20deg;
+}
+.globe i, .globe b {
+  position: absolute;
+  left: 50%;
+  height: 100%;
+  border: 1px solid #83b4b44d;
+  border-radius: 50%;
+  translate: -50% 0;
+}
+.globe b { width: 112%; height: 24%; }
+.globe span {
+  position: absolute;
+  left: 32%;
+  top: 27%;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ffbc8a;
+  box-shadow: 0 0 0 5px #ffbc8a28, 68px 36px 0 -1px #ffbc8a, -41px 51px 0 -1px #b1dbd1;
+}
+@media (max-width: 900px) {
+  .atlas .globe { left: 49%; opacity: .75 !important; }
+}
+@media (max-width: 600px) {
+  .atlas .globe { left: 68%; top: 10%; width: 240px; opacity: .5 !important; }
+}

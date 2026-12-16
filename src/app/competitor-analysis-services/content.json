@@ -1,0 +1,558 @@
+{
+  "hero": {
+    "title": "Competitor Analysis & Pricing Intelligence Services",
+    "tagline": "Comparable offers. Timely insights. Informed pricing.",
+    "description": "Understand how competitors price, position and promote comparable products. Computyne collects approved market observations, matches offers across channels and organizes pricing, availability and assortment intelligence for your commercial teams. Make independent decisions using documented evidence, not scattered screenshots or inconsistent comparisons.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Competitive intelligence that supports independent pricing decisions"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Competitor price monitoring, benchmarking and market intelligence"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where competitor analysis adds business value"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks with controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right competitor analysis engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Extend your competitive intelligence"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about competitor analysis"
+    ]
+  },
+  "overview": [
+    "Competitor analysis services help businesses monitor comparable offers, market positioning and changes in product availability. Computyne focuses on competitor price intelligence, combining approved online observations with structured product matching and reporting so commercial teams can review the market without repeatedly collecting information by hand. The service is particularly relevant to retailers, brands and distributors that need recurring competitor observations across hundreds or thousands of product listings. A defined product universe makes the research more useful than an unstructured collection of market prices.",
+    "Price alone is rarely enough for a meaningful comparison. Product variants, pack sizes, delivery terms, promotions, currency and observation dates can change the interpretation of an offer. We define comparable product sets, capture relevant context and flag unmatched or incomplete listings instead of presenting them as equivalent. For example, a marketplace listing for a two-pack should not be benchmarked directly against a single unit; shipping charges, promotional eligibility and seller conditions may also affect the comparison. A clear matching policy allows your team to distinguish genuine pricing gaps from product or offer differences.",
+    "A one-time benchmark can support a category review, while recurring monitoring provides a documented view of market changes. Where pricing analytics or repricing integrations are in scope, your team retains control over pricing policies, thresholds, margin targets and final approvals. We do not coordinate prices with competitors. Deliverables may include matched SKU registers, observed price histories, availability and promotion fields, and reports ready for your own pricing or BI systems. Each engagement defines the update schedule, monitored sources and treatment of missing observations."
+  ],
+  "challenges": [
+    [
+      "Manual competitor monitoring misses changes",
+      "Analysts must revisit different stores, marketplaces and seller pages to check new prices, stock status and promotions. As SKU count, markets and channels increase, collecting the same information repeatedly becomes costly and important changes may be missed.",
+      "entry"
+    ],
+    [
+      "Unlike products create misleading price gaps",
+      "A lower advertised price may apply to a smaller pack, different variant, membership discount or another fulfilment arrangement. Comparing it directly with your own offer can suggest a competitive disadvantage that does not exist.",
+      "review"
+    ],
+    [
+      "Scattered observations lack useful history",
+      "Without a consistent timestamp, currency, seller context and comparison key, teams cannot reliably track how prices, stock availability and assortment have changed. Marketing and category teams may base decisions on different versions of the data.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Competitor Price Tracking & Monitoring",
+      "short": "Competitor Price Tracking & Monitoring",
+      "key": "science",
+      "url": "",
+      "link": "Explore Competitor Price Tracking & Monitoring",
+      "description": "Observe comparable offers and market movements across agreed sources.",
+      "example": "SKU universe and competitor URLs",
+      "output": "Timestamped pricing observations",
+      "review": "Review match, currency and observed date",
+      "bullets": [
+        "Track advertised prices across approved channels and markets",
+        "Capture promotional terms, discounts, bundles and changes",
+        "Configure alerts for agreed movement thresholds",
+        "Maintain historical observations for trend analysis"
+      ],
+      "detail": "Track displayed competitor prices, promotions and product availability against a defined product list and market scope. Capture the observation time and offer conditions so a change can be evaluated in context."
+    },
+    {
+      "title": "Price Benchmarking & Competitive Positioning",
+      "short": "Price Benchmarking & Competitive Positioning",
+      "key": "research",
+      "url": "",
+      "link": "Explore Price Benchmarking & Competitive Positioning",
+      "description": "Compare like-for-like offers so price decisions reflect real market context.",
+      "example": "Own prices and matched market offers",
+      "output": "Price benchmark report",
+      "review": "Confirm variant, pack size and channel",
+      "bullets": [
+        "Compare comparable SKUs by channel and region",
+        "Assess price and margin scenarios using client-approved inputs",
+        "Identify potential underpricing and overpricing for review",
+        "Define independent price bands and margin guardrails"
+      ],
+      "detail": "Compare equivalent products across stores, sellers, regions and channels using matching attributes. Separate unmatched or ambiguous products from the benchmark rather than allowing them to distort price positioning."
+    },
+    {
+      "title": "Dynamic Pricing Strategy & Analytics",
+      "short": "Dynamic Pricing Strategy & Analytics",
+      "key": "prompt",
+      "url": "",
+      "link": "Explore Dynamic Pricing Strategy & Analytics",
+      "description": "Support independent pricing decisions using documented rules and safeguards.",
+      "example": "Margin targets and demand inputs",
+      "output": "Tested pricing scenarios",
+      "review": "Check thresholds and client approval",
+      "bullets": [
+        "Define internal pricing rules, limits and approval requirements",
+        "Simulate proposed price changes before deployment",
+        "Support authorised repricing integrations with client control",
+        "Evaluate revenue and margin trade-offs independently"
+      ],
+      "detail": "Use documented competitor observations as one input to independently assess price scenarios against internal cost, stock and margin assumptions. Agree thresholds, approval rules and the limits of any integration before implementation."
+    },
+    {
+      "title": "Assortment & Stock Availability Analysis",
+      "short": "Assortment & Stock Availability Analysis",
+      "key": "cart",
+      "url": "",
+      "link": "Explore Assortment & Stock Availability Analysis",
+      "description": "Monitor product ranges and availability signals to inform merchandising.",
+      "example": "Competitor categories and SKU mappings",
+      "output": "Assortment and availability register",
+      "review": "Review observable stock status",
+      "bullets": [
+        "Track visible availability, stockout and replenishment indicators",
+        "Identify apparent assortment gaps and overlaps",
+        "Use market signals as one input to inventory planning",
+        "Compare merchandising patterns with observed demand trends"
+      ],
+      "detail": "Monitor public product ranges and displayed stock status to identify changes in category coverage. Distinguish unavailable pages, delisted items and stated out-of-stock offers rather than inferring warehouse inventory."
+    },
+    {
+      "title": "Promotional Effectiveness & Win-Loss Analysis",
+      "short": "Promotional Effectiveness & Win-Loss Analysis",
+      "key": "science",
+      "url": "",
+      "link": "Explore Promotional Effectiveness & Win-Loss Analysis",
+      "description": "Connect promotional observations with your own commercial performance data.",
+      "example": "Promotion observations and client sales data",
+      "output": "Promotion analysis report",
+      "review": "Distinguish observed evidence from assumptions",
+      "bullets": [
+        "Evaluate lift, substitution and ROI using available internal results",
+        "Assess win-loss reasons with documented evidence where available",
+        "Recommend independent offers and bundle scenarios for review",
+        "Supply structured findings through reports or agreed APIs"
+      ],
+      "detail": "Combine observed promotions and agreed internal sales or campaign information where available to analyze offer effectiveness. Report assumptions and missing evidence so commercial teams can assess pricing or merchandising options independently."
+    }
+  ],
+  "support": [
+    "Have a specific competitor analysis requirement?",
+    "Share your product universe, approved competitor sources, comparable attributes and reporting cadence. We can define a practical scope and delivery model.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Timely market visibility",
+      [
+        [
+          "Less manual monitoring",
+          "Release analysts from repetitive checking of approved websites."
+        ],
+        [
+          "Faster market awareness",
+          "Identify material competitor changes on the agreed monitoring schedule."
+        ],
+        [
+          "Consistent comparisons",
+          "Compare changes using consistent product identifiers and timestamps."
+        ]
+      ]
+    ],
+    [
+      "Better margin decisions",
+      [
+        [
+          "Clearer pricing gaps",
+          "Distinguish genuine pricing gaps from offer and pack differences."
+        ],
+        [
+          "Better informed margin reviews",
+          "Evaluate price decisions against internal margin objectives."
+        ],
+        [
+          "Fewer misleading comparisons",
+          "Reduce comparisons that would otherwise lead to unnecessary price changes."
+        ]
+      ]
+    ],
+    [
+      "Scalable commercial intelligence",
+      [
+        [
+          "Flexible category coverage",
+          "Extend monitoring when the assortment or markets expand."
+        ],
+        [
+          "Less tooling overhead",
+          "Avoid managing every collection workflow internally."
+        ],
+        [
+          "Useful reports for merchandising",
+          "Provide structured price and availability history for category reviews."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Scheduled comparable-offer monitoring",
+      "We collect approved price and availability observations with timestamps and change reporting. An agreed product and source register reduces repeated searches. Consistent collection dates and change reporting give your commercial team a more useful basis for investigating movements."
+    ],
+    [
+      "Like-for-like benchmarking",
+      "We map product attributes, currencies and promotional context before evaluating price differences. Matching brand, model, pack quantity and variant before comparing prices prevents irrelevant offers from being treated as equivalent. Include currency, shipping and promotional conditions in the benchmark when relevant."
+    ],
+    [
+      "Managed research and structured reporting",
+      "We agree coverage, update cadence and formats and maintain an exception register. We define which product groups, competitors and reporting intervals matter most to the business. A managed workflow can then adapt as categories change without requiring your staff to maintain every collection rule."
+    ]
+  ],
+  "industries": [
+    [
+      "E-commerce & Retail",
+      "Track comparable marketplace offers and catalog assortment to support pricing and merchandising.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Manufacturing & Industrial",
+      "Compare published distributor offers for equivalent equipment or technical configurations.",
+      "",
+      "factory"
+    ],
+    [
+      "Automotive & Mobility",
+      "Benchmark matching vehicle parts and tyre specifications while accounting for model and fitment differences.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Technology & ITES",
+      "Compare public software plans and feature bundles on consistent subscription terms.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Logistics & Transportation",
+      "Review publicly available service rates with comparable routes, terms and service levels.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Energy & Utilities",
+      "Compare published equipment and supplier offers on consistent product specifications.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Real Estate",
+      "Compare advertised property offers by relevant location, size and property characteristics.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Travel & Hospitality",
+      "Monitor comparable published travel or accommodation offers by dates, inclusions and booking conditions.",
+      "",
+      "travel"
+    ]
+  ],
+  "process": [
+    [
+      "Define comparison universe",
+      "Agree products, markets, channels and price definitions.Agree products, markets, channels and price definitions."
+    ],
+    [
+      "Map comparable offers",
+      "Match variants and pack sizes and verify allowed sources.Match variants and pack sizes and verify allowed sources."
+    ],
+    [
+      "Test observation sample",
+      "Review prices, availability, promotions and currency context.Review prices, availability, promotions and currency context."
+    ],
+    [
+      "Monitor and analyze",
+      "Collect observations on the agreed schedule and report changes.Collect observations on the agreed schedule and report changes."
+    ],
+    [
+      "Deliver actionable reporting",
+      "Present benchmarks and independent pricing scenarios for client review.Present benchmarks and independent pricing scenarios for client review."
+    ]
+  ],
+  "quality": [
+    [
+      "Verify comparability",
+      "Check variant, pack quantity, currency and seller context. Check identifiers, variant, pack size, offer terms and market before adding a product to the comparable set."
+    ],
+    [
+      "Record observation evidence",
+      "Retain dates, sources and promotion conditions for representative records. Capture the observation time and source, and distinguish displayed stock status from inferred inventory."
+    ],
+    [
+      "Separate facts and assumptions",
+      "Flag missing prices, ambiguous matches and estimates; require approval for repricing. Treat unavailable or unmatched offers separately from confirmed price changes; internal pricing decisions require client approval."
+    ]
+  ],
+  "security": [
+    [
+      "Authorized access",
+      "Agree permitted sources, role-based access and the minimum information required for the assignment. Use permitted public or otherwise authorized sources and separate them from proprietary product and cost data."
+    ],
+    [
+      "Controlled handling",
+      "Define approved storage, transfer, retention and deletion arrangements before sharing production records. Restrict access to your product master, historical reports and internal pricing assumptions."
+    ],
+    [
+      "Client approval and escalation",
+      "Agree approval authority, handling of uncertain records and escalation of security or policy concerns. Keep price setting independent; your team approves commercial thresholds, repricing and production integrations."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model based on SKU count, competitor sources, markets, product-match complexity, update frequency and reporting requirements. Confirm commercial terms and acceptance criteria before work starts.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Benchmark a defined category, market or set of equivalent offers for a commercial review.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Collect and refresh price, promotion and displayed availability observations at an agreed cadence.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Support a continuing price-intelligence operation across product groups, channels or markets.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Test matching and reporting on a representative product set with known variant and promotion differences.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on SKU count, competitor sources, markets, product-match complexity, update frequency and reporting requirements. Provide a sample and the required output format to receive a tailored quotation.",
+  "comparisonIntro": "Compare who owns the competitor analysis workflow, tools and review. The best model depends on your data and business requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, quality review and reporting; your team approves scope and acceptance.",
+      "Multiple markets or channels with continuing product matching and observation review."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Pricing strategy and commercial decisions requiring close internal coordination."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "A stable competitor universe where staff can manage monitoring, match exceptions and interpretation."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A defined market benchmark or category research project."
+    ]
+  ],
+  "caseIntro": "One project focused on matching competitor prices to products. The other kept catalogue details consistent across product listings.",
+  "cases": [
+    [
+      "MANUFACTURING · PRICE INTELLIGENCE",
+      "Automated competitor price benchmarking",
+      "A multinational tyre manufacturer replaced manual price tracking with automated market observations.",
+      [
+        [
+          "80%",
+          "Less manual effort"
+        ],
+        [
+          "2.5%",
+          "Improved gross margins"
+        ]
+      ],
+      "/case-studies/automated-competitor-price-benchmarking-web-research",
+      "science"
+    ],
+    [
+      "RETAIL · PRODUCT DATA",
+      "Catalog management and SEO-integrated product listing",
+      "A GCC retailer established reusable product records and a coordinated catalog workflow across markets.",
+      [
+        [
+          "55%",
+          "Reduction in time to market"
+        ],
+        [
+          "40%",
+          "Increase in organic visibility"
+        ]
+      ],
+      "/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing",
+      "cart"
+    ]
+  ],
+  "related": [
+    [
+      "Data Management Services",
+      "Coordinate cleansing, enrichment, validation, standardization and ongoing database maintenance around shared business rules and data ownership.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Web Scraping Services",
+      "Collect defined fields from permitted web sources and deliver recurring structured feeds with source-change and exception reporting.",
+      "/web-scraping-services",
+      "entry"
+    ],
+    [
+      "Web Research Services",
+      "Research companies, markets and relevant online information, retain suitable references and organize findings for review.",
+      "/web-research-services",
+      "entry"
+    ],
+    [
+      "Data Mining Services",
+      "Identify useful patterns, segments and relationships in available data to support analysis and informed business decisions.",
+      "/data-mining-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are competitor analysis services?",
+      "They gather and organize relevant competitive information, including prices, promotions, assortments and availability. Computyne's offering focuses on documented price intelligence and comparable product observations for commercial decisions. It is most useful when equivalent offers and their observation context are recorded consistently."
+    ],
+    [
+      "Service scope",
+      "How do you match products across competing websites?",
+      "We use agreed identifiers such as SKU, GTIN, model, pack size and variant attributes. When identifiers differ, representative matches are reviewed, and unresolved candidates are not treated as confirmed equivalents. An unmatched SKU is retained for review rather than silently compared to a similar product."
+    ],
+    [
+      "Methods & systems",
+      "How often can competitor prices be monitored?",
+      "Cadence is agreed per source and market, ranging from a one-time benchmark to scheduled observations. Website access, source changes and scope affect feasible frequency; continuous real-time visibility is not guaranteed. Agree a useful cadence for category volatility; capture timestamps and report unsuccessful observations."
+    ],
+    [
+      "Methods & systems",
+      "Can you monitor stock and promotions?",
+      "Yes, where the relevant information is available and collection is permitted. Reports can distinguish displayed availability, promotional conditions and observation times from inferred inventory or sales estimates. Displayed stock status is not a guarantee of available physical inventory or actual sales."
+    ],
+    [
+      "Quality & controls",
+      "Can you support dynamic pricing?",
+      "We can scope independent scenario analysis, internal pricing rules and authorized integration support. Your team approves pricing decisions and guardrails. Market observations should not be used to coordinate pricing with competitors. Your business decides its own prices independently using approved rules and internal economics."
+    ],
+    [
+      "Quality & controls",
+      "What happens when a competitor listing changes?",
+      "We can review affected mappings, identify missing or changed listings and document the result in an exception register. A recurring engagement defines rechecking and escalation procedures. An unavailable source should be distinguished from a confirmed delisting or stockout."
+    ],
+    [
+      "Delivery & maintenance",
+      "What formats can we receive?",
+      "An engagement can deliver structured CSV or spreadsheet observations, dashboard-ready tables or an agreed API integration. Define price fields, currencies, timestamps and match identifiers during scoping. A consistent comparison key makes it possible to join price history to your product master."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does competitor monitoring cost?",
+      "Pricing depends on SKU count, competitor sources, countries, matching effort and update cadence. Share your product universe and required reports to receive a scoped quotation. Market coverage, variants, matching and data freshness requirements affect effort, not SKU count alone."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample before outsourcing competitor analysis?",
+      "Yes. Share your product universe, approved competitor sources, comparable attributes and reporting cadence. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Include ambiguous variants, promotions and different sellers in the sample to test comparability."
+    ],
+    [
+      "Quality & controls",
+      "How is our information protected during competitor analysis?",
+      "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Scope access to proprietary product masters, internal costs and proposed price strategies separately from public-source observations."
+    ]
+  ],
+  "seo": {
+    "title": "Competitor Analysis Services | Computyne",
+    "description": "Outsource competitor analysis and price monitoring to Computyne. Compare matched products, promotions and stock across channels with actionable reporting.",
+    "canonical": "https://www.computyne.com/competitor-analysis-services",
+    "alt": "Competitor Analysis Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Manual price checks quickly become stale when thousands of offers change.",
+    "Comparisons between different packs or variants can distort pricing decisions.",
+    "Monitoring new markets and categories strains internal teams."
+  ]
+}

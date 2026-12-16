@@ -1,0 +1,197 @@
+{
+  "slug": "ites",
+  "label": "ITES solutions",
+  "breadcrumb": "ITES",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CSV",
+      "Excel",
+      "databases",
+      "approved applications"
+    ],
+    [
+      "OCR",
+      "PDF",
+      "document repositories"
+    ],
+    [
+      "SQL",
+      "validation rules",
+      "QA reports"
+    ],
+    [
+      "Excel",
+      "SQL",
+      "BI tools"
+    ],
+    [
+      "LLM APIs where approved",
+      "prompt libraries",
+      "test datasets"
+    ]
+  ],
+  "outputs": [
+    "Client workflow specification",
+    "Processing and quality rulebook",
+    "Reviewed sample and correction notes",
+    "Processed records and exception register",
+    "SLA and quality review summary"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your ites requirements",
+    "Share example work items, client acceptance criteria, permitted systems, estimated volumes and the SLA measurement method.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For IT-enabled services, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "ITES outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "ites_solution_view",
+    "ites_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing IT-enabled services",
+  "processTitle": "How we deliver managed support for IT-enabled services",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "ITES delivery operations workspace",
+    "kind": "management",
+    "sources": [
+      [
+        "entry",
+        "Client data"
+      ],
+      [
+        "document",
+        "Document queues"
+      ],
+      [
+        "prompt",
+        "AI workflow inputs"
+      ]
+    ],
+    "stages": [
+      "Apply account rules",
+      "Process work",
+      "Validate outputs"
+    ],
+    "output": "Reviewed client deliverables",
+    "metrics": [
+      "Account separation",
+      "Quality review",
+      "SLA reporting"
+    ],
+    "overview": "Client queue review",
+    "columns": [
+      "Work item",
+      "Rule",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Account A",
+        "Schema mapped",
+        "Checked"
+      ],
+      [
+        "Document B",
+        "Index complete",
+        "Checked"
+      ],
+      [
+        "Record C",
+        "Source missing",
+        "Review"
+      ]
+    ],
+    "note": "Unresolved items retain a separate review status."
+  },
+  "whyIntro": "The value of outsourcing IT-enabled services is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "ITES companies often deliver services under commitments made to another organization. A missing field or an incorrectly processed record can therefore become a client-facing issue, not simply an internal data defect.",
+  "challengeImpact": [
+    "Backlogs, variable delivery performance and additional recruitment effort.",
+    "Rejected deliverables, repeat processing and avoidable SLA disputes.",
+    "Limited visibility into performance and slower resolution of client issues."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "You need a delivery team for recurring data operations",
+      "Documents and records need consistent indexing or migration",
+      "Your client SLAs require a visible review and exception process"
+    ],
+    "brief": "Share example work items, client acceptance criteria, permitted systems, estimated volumes and the SLA measurement method."
+  },
+  "challengeTitle": "Operational challenges in IT-enabled services",
+  "coverageIntro": "Our delivery model is designed for IT-enabled organizations that depend on consistent information processing, documented workflows and dependable client-facing operational outputs.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/ites-desktop.webp",
+      "width": 1600,
+      "height": 760
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/ites-medium.webp",
+      "width": 1000,
+      "height": 475
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/ites-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "hero": {
+    "title": "Real Estate Property Listing Data Entry & MLS Management Services",
+    "tagline": "Accurate listings. Consistent channels. Faster publishing.",
+    "description": "Keep property details, prices, availability and media consistent across your MLS, property portals and CRM. Computyne provides managed real estate listing data entry for brokers, developers, property managers and investment teams. We prepare platform-ready records and review approved information so your authorized publishing team can bring listings to market efficiently.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "One approved property record, consistently presented across channels"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized property listing data entry capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where property listing data entry supports business operations"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right property listing data entry engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your property listing data entry workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about property listing data entry"
+    ]
+  },
+  "overview": [
+    "Real estate property listing data entry services turn broker-approved property information into structured records for multiple listing services (MLS), IDX feeds, property portals and real estate CRMs. Computyne supports brokers, agencies, developers and property businesses with recurring listing creation, status updates and portfolio maintenance. The purpose is to keep the information that potential buyers and tenants see aligned with the approved property record, while reducing the administrative work required of agents.",
+    "We capture property characteristics, price, listing status, agent references, approved media, descriptions and commercial property attributes. Each MLS board and portal has its own field requirements, display permissions and upload rules; RESO data standards help structure information exchange but do not replace local participant agreements. A listing that is complete in one system may be missing mandatory information in another. Our workflow maps the approved master record to each agreed channel, with particular attention to identity, availability and material facts.",
+    "Computyne offers scoped listing projects and ongoing managed support for portfolios and recurring updates. We establish required fields, approved source information, publishing access and quality checks, then validate a representative sample before production. Receive listing-ready records, documented discrepancies and agreed status reports. Your broker or authorized publisher retains control of content approval, legal disclosures, publication and price decisions, including applicable fair-housing and advertising requirements."
+  ],
+  "challenges": [
+    [
+      "Outdated prices and availability create inconsistent listings",
+      "A price reduction or status change is recorded in one application but not in another. Manual updates across multiple portals can leave properties displayed with old information or cause duplicate listings.",
+      "house"
+    ],
+    [
+      "Each platform needs a different field and media format",
+      "MLS boards, portals and broker websites have different required attributes, allowed values, image specifications and publication rules. Reusing an identical record without checking those rules can result in missing information or rejected imports.",
+      "entry"
+    ],
+    [
+      "Descriptions and photographs do not match the property",
+      "When assets and descriptions are reused across a portfolio, an image, floorplan or material property fact may be attached to the wrong listing. Unsupported location or feature claims can make the listing misleading.",
+      "document"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "MLS Listing Data Entry & Management",
+      "short": "MLS Listing Data Entry & Management",
+      "key": "house",
+      "url": "/property-data-collection-services",
+      "link": "Explore MLS Listing Data Entry & Management",
+      "description": "MLS boards differ in their required attributes, permissible values and change deadlines. We use the broker's authorized instructions and applicable field set, preparing records for approval without overriding agent responsibilities or access conditions.",
+      "example": "Broker-approved listing instructions",
+      "output": "MLS-ready listing record",
+      "review": "Board rules, status, price and identifier review",
+      "bullets": [
+        "Enter active, pending, returned-to-market and sold listing updates",
+        "Capture required price, room, lot, year-built, HOA and supported school-district fields",
+        "Format records for authorized RESO Web API or legacy RETS workflows as applicable",
+        "Enter listing agent and co-listing agent identifiers using supplied board references",
+        "Record approved open-house schedules and showing instructions"
+      ]
+    },
+    {
+      "title": "IDX Data Entry & Compliance Support",
+      "short": "IDX Data Entry & Compliance Support",
+      "key": "prompt",
+      "url": "",
+      "link": "Explore IDX Data Entry & Compliance Support",
+      "description": "IDX publishing depends on the MLS participant's display rights and data requirements. We check required fields, photo specifications and listing statuses against the broker's instructions and report feed mismatches without claiming authority to grant display rights.",
+      "example": "Authorized listing feed and participant requirements",
+      "output": "Reviewed IDX field and feed register",
+      "review": "Display rules and record status comparison",
+      "bullets": [
+        "Prepare listing data against applicable IDX participant requirements",
+        "Complete required listing type, status, price and property attributes",
+        "Check image count, resolution and orientation against supplied requirements",
+        "Review feed records for broker-site and permitted portal display",
+        "Reconcile MLS status with the authorized IDX display record"
+      ]
+    },
+    {
+      "title": "Property Portal Listing Data Entry",
+      "short": "Property Portal Listing Data Entry",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Property Portal Listing Data Entry",
+      "description": "Use one approved property record as the reference for multiple platforms. We map details to each channel's attributes and image requirements rather than copying one identical listing into every destination.",
+      "example": "Approved listing master and media",
+      "output": "Portal-specific listing records",
+      "review": "Portal fields and duplicate candidates",
+      "bullets": [
+        "Prepare US listing records for Zillow, Trulia and Realtor.com",
+        "Enter UK property information for Rightmove, Zoopla, OnTheMarket and PrimeLocation",
+        "Support approved Australian listings for Domain and REA Group channels",
+        "Prepare commercial listing records for LoopNet and CoStar",
+        "Apply channel-specific features, media flags and formatting requirements",
+        "Detect duplicate candidates and request approval for removal or consolidation"
+      ]
+    },
+    {
+      "title": "Listing Description Writing & SEO Optimization",
+      "short": "Listing Description Writing & SEO Optimization",
+      "key": "document",
+      "url": "",
+      "link": "Explore Listing Description Writing & SEO Optimization",
+      "description": "A useful listing description helps a prospective buyer or tenant understand the property before making an enquiry. We prepare fact-led content from supplied specifications, avoiding unsupported neighborhood claims, discriminatory language and keyword stuffing.",
+      "example": "Verified property facts and approved marketing brief",
+      "output": "Listing titles and descriptions",
+      "review": "Factual claims, accessibility and policy review",
+      "bullets": [
+        "Write clear descriptions using verified property details and the broker's brand voice",
+        "Describe approved room, storage, parking and outdoor-space features",
+        "Include supported location, amenity and transport information without steering",
+        "Prepare portal headlines and feature fields for relevant search filters",
+        "Rewrite approved portfolio descriptions for consistent presentation"
+      ]
+    },
+    {
+      "title": "Property Listing Image & Media Data Entry",
+      "short": "Property Listing Image & Media Data Entry",
+      "key": "spark",
+      "url": "",
+      "link": "Explore Property Listing Image & Media Data Entry",
+      "description": "Photos and floorplans should belong to the right listing and version. We organize the approved assets and check technical upload requirements before an authorized publisher releases them.",
+      "example": "Property photographs, plans and tours",
+      "output": "Associated and indexed listing assets",
+      "review": "Property/image match, dimensions and rights",
+      "bullets": [
+        "Upload approved images and record the agreed display sequence and primary image",
+        "Label rooms and property areas using supplied asset information",
+        "Enter descriptive alternative text for accessibility and relevant discovery",
+        "Check resolution, file limits and watermark requirements",
+        "Associate authorized virtual tours and floorplans with property records"
+      ]
+    },
+    {
+      "title": "Listing Verification & Data Accuracy Checks",
+      "short": "Listing Verification & Data Accuracy Checks",
+      "key": "review",
+      "url": "/appraisal-data-entry-services",
+      "link": "Explore Listing Verification & Data Accuracy Checks",
+      "description": "Listing verification helps catch differences before incorrect information is distributed. We compare supplied listing fields with authoritative client-approved materials, preserving unresolved issues for the broker rather than asserting that every property claim is legally verified.",
+      "example": "Listing fields and authorized reference material",
+      "output": "Verified listing field register and exceptions",
+      "review": "Price, identity and material specifications",
+      "bullets": [
+        "Compare listing details with authorized title, plan and instruction documents",
+        "Check pricing against the approved CRM or broker record",
+        "Review supplied dimensions, lot size, EPC and council tax attributes where applicable",
+        "Check required portal fields and client-provided disclaimer requirements",
+        "Compare photographs and descriptions with the approved listing facts"
+      ]
+    },
+    {
+      "title": "Commercial Property Listing Data Entry",
+      "short": "Commercial Property Listing Data Entry",
+      "key": "brief",
+      "url": "",
+      "link": "Explore Commercial Property Listing Data Entry",
+      "description": "Commercial property listings carry operational and financial fields that differ from residential listings. We preserve the basis, units and dates of supplied rent, area and investment figures so the business can review them in context.",
+      "example": "Commercial property schedules and lease data",
+      "output": "Commercial listing and investment field record",
+      "review": "Units, rent basis and source date",
+      "bullets": [
+        "Enter office, retail, industrial and mixed-use property details",
+        "Capture supplied lease term, break dates, review dates and service charges",
+        "Record authorized EPC, accessibility and planning-use information",
+        "Enter supplied rateable value and business-rate information",
+        "Capture documented passing rent, ERV, NIY and WAULT values",
+        "Map records to approved commercial portal formatting requirements"
+      ]
+    },
+    {
+      "title": "CRM Population & Database Management",
+      "short": "CRM Population & Database Management",
+      "key": "team",
+      "url": "/data-management-services",
+      "link": "Explore CRM Population & Database Management",
+      "description": "A broker's CRM should reflect approved listing changes, not an outdated portal snapshot. We maintain consistent record identifiers and capture authorized updates, including migration and duplicate review, while leaving publication and client communications with the broker.",
+      "example": "Approved property updates and CRM exports",
+      "output": "Maintained property database",
+      "review": "Original IDs, price and status reconciliation",
+      "bullets": [
+        "Create property records in approved real estate CRM platforms",
+        "Enter authorized listing status and price changes",
+        "Maintain investment and property-management portfolio records",
+        "Prepare mapped data when migrating between CRM systems",
+        "Identify duplicates and consolidate only under approved rules"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your property listing data entry requirements",
+    "Share broker-approved listing examples, required MLS/portal fields, publishing permissions, media and update cadence. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Bring approved listings to market efficiently",
+      [
+        [
+          "Less agent administration",
+          "Delegate repetitive capture, formatting and portfolio updates."
+        ],
+        [
+          "Faster listing readiness",
+          "Prepare required fields for authorized publishing without avoidable rekeying."
+        ],
+        [
+          "Flexible launch support",
+          "Scale processing around new developments or seasonal demand."
+        ]
+      ]
+    ],
+    [
+      "Build buyer confidence through reliable details",
+      [
+        [
+          "Fewer avoidable listing errors",
+          "Review material fields and record associations before release."
+        ],
+        [
+          "More consistent channel information",
+          "Keep agreed status and price updates aligned with the master record."
+        ],
+        [
+          "More relevant enquiries",
+          "Provide clear factual details and attributes that help buyers assess fit."
+        ]
+      ]
+    ],
+    [
+      "Maintain scalable property databases",
+      [
+        [
+          "Less database rework",
+          "Retain identifiers and flag duplicates for authorized review."
+        ],
+        [
+          "Clearer portfolio visibility",
+          "Track listing records, pending updates and exceptions."
+        ],
+        [
+          "Easier multi-channel expansion",
+          "Reuse approved source data while respecting destination-specific rules."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Coordinated channel-ready entry",
+      "We create consistent mappings from the approved property record to each channel, prepare media and required fields, and review a representative sample before processing full batches."
+    ],
+    [
+      "Source-backed listing checks",
+      "We compare approved property information with supplied instructions, CRM references and authorized documents. Flag unsupported specifications and inconsistent media before publication."
+    ],
+    [
+      "Managed listing maintenance",
+      "We preserve stable property identifiers, maintain approved update queues and report incomplete records. Map variations in MLS, portal and CRM structures before recurring updates."
+    ]
+  ],
+  "industries": [
+    [
+      "Residential Real Estate Agencies",
+      "Create and maintain broker-approved sale and rental listings across authorized MLS and portal channels.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Commercial Property Brokerages",
+      "Capture supplied lease, area, rent and commercial property attributes for portal records.",
+      "",
+      "brief"
+    ],
+    [
+      "Property Developers",
+      "Prepare listings, specifications and approved media for multi-unit development launches.",
+      "",
+      "construction"
+    ],
+    [
+      "Property Management Firms",
+      "Maintain unit, rent, occupancy and availability records for approved rental listings.",
+      "",
+      "house"
+    ],
+    [
+      "Real Estate Investment Firms",
+      "Organize portfolio property records and approved listing updates for asset operations.",
+      "",
+      "science"
+    ],
+    [
+      "PropTech & Listing Platforms",
+      "Map property fields, media associations and update files to platform-specific data models.",
+      "",
+      "prompt"
+    ],
+    [
+      "Vacation & Serviced Accommodation",
+      "Prepare property amenities, availability references and approved media for relevant listing channels.",
+      "",
+      "travel"
+    ],
+    [
+      "Mortgage & REO Property Teams",
+      "Maintain authorized real-estate-owned asset records and listing information for designated owners.",
+      "/finance-and-accounting",
+      "invoice"
+    ]
+  ],
+  "process": [
+    [
+      "Review property and channel requirements",
+      "Identify the approved property record, listing channels, mandatory fields, media requirements and local publication rules. Confirm who controls prices, disclosures and release."
+    ],
+    [
+      "Prepare secure access and templates",
+      "Set up approved MLS, portal and CRM access or agreed import files. Document channel-specific mappings, allowed statuses and media specifications."
+    ],
+    [
+      "Validate representative listings",
+      "Prepare a sample of properties with different statuses and media requirements. The broker reviews factual details, formatting and readiness against agreed criteria."
+    ],
+    [
+      "Process listings and updates",
+      "Capture approved property information, map it to agreed channels and review required fields, identifiers and media. Escalate discrepancies before an authorized publisher releases changes."
+    ],
+    [
+      "Maintain records and reporting",
+      "Process agreed status and price changes, reconcile duplicate candidates and report outstanding approvals. Update mapping rules when platforms or source templates change."
+    ]
+  ],
+  "quality": [
+    [
+      "Use the approved property record",
+      "Confirm identity, source date, status and price before entering material listing fields. Follow the broker's current MLS and portal instructions."
+    ],
+    [
+      "Check fields and media associations",
+      "Review required attributes, units, images, descriptions and permitted formatting. Flag unsupported claims, missing disclosures or inconsistent values for the authorized owner."
+    ],
+    [
+      "Keep publishing decisions controlled",
+      "Record listing changes and review status. The broker or authorized publisher approves final content, price, status and publication under applicable requirements."
+    ]
+  ],
+  "security": [
+    [
+      "Limit portal and MLS permissions",
+      "Use authorized accounts and confirm data-sharing, IDX and media rights. Do not use shared or unauthorized MLS credentials."
+    ],
+    [
+      "Protect property and client information",
+      "Agree secure asset transfer, storage and retention. Restrict access to non-public owner, tenant and transaction records."
+    ],
+    [
+      "Preserve broker approval and fair-housing controls",
+      "Follow client-approved publication and advertising instructions. Escalate potential discriminatory or unsupported language; regulated and legal decisions remain with the client."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to listing volume, number of channels, required fields, media assets, descriptions, update frequency and review requirements. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined property listing data entry backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing property listing data entry work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring property listing data entry workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative property listing data entry inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on listing volume, number of channels, required fields, media assets, descriptions, update frequency and review requirements. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages property listing data entry, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex property listing data entry workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "See how US real estate teams used verified foreclosure records and property research in their day-to-day work.",
+  "cases": [
+    [
+      "Real estate · Research operations",
+      "Property data and market research for a US real estate firm",
+      "Computyne combined automated property research with specialist validation to produce current, structured information for the client’s systems.",
+      [
+        [
+          "80%",
+          "faster data aggregation"
+        ],
+        [
+          "60%",
+          "less manual effort"
+        ]
+      ],
+      "/case-studies/real-estate-property-data-collection-and-market-research",
+      "house"
+    ],
+    [
+      "Real estate · Property data",
+      "Foreclosure data collection and entry for a US real estate company",
+      "A property investment business needed dependable foreclosure information. Computyne combined automated collection, record standardisation and specialist verification to update the client’s CRM.",
+      [
+        [
+          "99%",
+          "data accuracy"
+        ],
+        [
+          "70%",
+          "faster turnaround"
+        ]
+      ],
+      "/case-studies/foreclosure-data-entry-collection-services-usa-real-estate",
+      "house"
+    ]
+  ],
+  "related": [
+    [
+      "Data Entry Services",
+      "Keep your business records complete and available without expanding your internal processing team.",
+      "/data-entry-services",
+      "entry"
+    ],
+    [
+      "Image Data Entry Services",
+      "Convert scans, photographs, forms and complex image-based documents into structured business data.",
+      "/image-data-entry-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ],
+    [
+      "Web Research Services",
+      "Get focused online research for market expansion, competitor analysis, company profiling and prospect research.",
+      "/web-research-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is real estate property listing data entry?",
+      "It is the capture and maintenance of approved property details, listing prices, statuses, descriptions, media and agent references in MLS, portal and CRM records. Computyne prepares structured records and updates for review, helping property businesses reduce repetitive entry and maintain consistent listing information."
+    ],
+    [
+      "Service scope",
+      "Can you support residential and commercial property listings?",
+      "Yes, within agreed field and platform requirements. Residential listings typically include rooms, area, amenities, price and availability. Commercial records may include supplied lease terms, rent, floor area and investment figures. We preserve the units and basis of each approved value."
+    ],
+    [
+      "Methods & systems",
+      "Which MLS systems and property portals are supported?",
+      "Computyne's published service includes Matrix, Paragon, Flexmls, Zillow, Realtor.com, Rightmove, Zoopla, Domain and commercial platforms. Access and supported functions vary by local board, account and channel. Confirm your platform and participant permissions before production."
+    ],
+    [
+      "Methods & systems",
+      "What is the difference between MLS and IDX data entry?",
+      "MLS is a listing database governed by its applicable participant and board requirements. IDX allows eligible participants to display approved MLS data under defined rules. Our support maps and reviews fields for these workflows, while display rights and publication remain with authorized participants."
+    ],
+    [
+      "Quality & controls",
+      "How do you keep property listings accurate across platforms?",
+      "We use the approved listing master as the source for mapped channel records. Critical fields such as price, status, property identity and media associations receive agreed checks. Missing or conflicting values are recorded for the broker rather than published without approval."
+    ],
+    [
+      "Quality & controls",
+      "Can you write listing descriptions and prepare images?",
+      "Yes, based on supplied factual property information, approved media and brand guidance. We can prepare descriptions, feature fields, image labels, alternative text and sequencing. The broker approves claims, disclosures, advertising compliance and final publication; we avoid unsupported or discriminatory wording."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you manage ongoing property price and status updates?",
+      "Yes, using agreed update triggers, source priority and processing schedules. We capture authorized changes and report pending or rejected updates. Portal propagation times and feed availability are outside the control of the data entry team and should be considered in the delivery plan."
+    ],
+    [
+      "Delivery & maintenance",
+      "Do you work directly in our real estate CRM?",
+      "Direct updates can be scoped for authorized CRM accounts and fields. We confirm the required record IDs, duplicate rules and system permissions first. Alternatively, we prepare mapped files so your own team can review and import approved records."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does property listing data entry cost?",
+      "Pricing depends on listing volume, channel count, attributes, media and the frequency of maintenance. Computyne publishes indicative hourly and monthly dedicated rates along with per-listing quotations. Confirm the precise commercial terms and scope, especially where multiple portals or custom descriptions are involved."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we test listing quality with a pilot?",
+      "The published listing service offers an eligible free pilot of 10 to 25 listings. We agree sample scope, authorized access, output format and review criteria with your team. A useful sample includes several property types or channels and representative update scenarios."
+    ]
+  ],
+  "seo": {
+    "title": "Real Estate Property Listing Services | Computyne",
+    "description": "Outsource property listing data entry, MLS and IDX updates, portal listings, descriptions and CRM maintenance. Accurate, platform-ready real estate records.",
+    "canonical": "https://www.computyne.com/real-estate-property-listing-services",
+    "alt": "Real Estate Property Listing Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Agents spend hours preparing records and repeating approved updates across systems instead of handling customer enquiries.",
+    "Incorrect prices, status or property attributes can cause enquiries for homes or commercial spaces that do not meet buyer requirements.",
+    "Property portfolios change continuously, and old records become difficult to reconcile when different applications use different IDs."
+  ]
+}

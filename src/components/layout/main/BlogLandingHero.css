@@ -1,0 +1,75 @@
+/* Blog listing hero */
+.bl-shell .bl-page .bl-libraryHero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin: 0;
+  padding: clamp(32px, 4vw, 70px) 0 clamp(50px, 5.5vw, 90px);
+  background: radial-gradient(ellipse at 82% 35%, #20525b, transparent 56%), #0b2432;
+  color: #fff;
+}
+.bl-contours {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background-image: radial-gradient(#ace4dc40 .85px, transparent 1px);
+  background-size: 17px 17px;
+  mask-image: linear-gradient(105deg, transparent 5%, #0005 35%, #000 65%);
+}
+/* Offset elliptical line fields give the background its layered contour. */
+.bl-contours i {
+  position: absolute;
+  width: max(58vw, 620px);
+  aspect-ratio: 1.8;
+  border-radius: 50%;
+  background: repeating-radial-gradient(ellipse, transparent 0 13px, #96d8cb60 14px, transparent 15px 19px);
+  transform: rotate(-28deg);
+}
+.bl-contours i:nth-child(1) { top: -48%; right: -6%; }
+.bl-contours i:nth-child(2) { bottom: -34%; right: 7%; transform: rotate(-20deg); }
+.bl-contours i:nth-child(3) { bottom: -56%; right: -24%; background: repeating-radial-gradient(ellipse, transparent 0 18px, #ffbc8059 19px, transparent 20px 25px); }
+
+.bl-libraryHero .bl-libraryCrumb { display: flex; align-items: center; gap: 12px; margin-bottom: clamp(24px, 3vw, 48px); color: #cee0e4; font-size: 13px; }
+.bl-libraryCrumb a { color: inherit; }
+.bl-libraryCrumb [aria-current], .bl-libraryHero .bl-eyebrow { color: #ffc49e; }
+.bl-libraryHero .bl-eyebrow::before { background: #ffa368; }
+.bl-shell .bl-libraryHero .bl-libraryHeroGrid { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); align-items: center; gap: clamp(32px, 6vw, 100px); }
+.bl-shell .bl-libraryHero .bl-libraryIntro h1 { max-width: 22ch; margin: 15px 0 18px; color: #fff; font-size: clamp(38px, 4.5vw, 76px); font-weight: 650; line-height: 1.04; letter-spacing: -.045em; text-wrap: balance; }
+.bl-shell .bl-libraryHero .bl-libraryIntro h1 span { color: #a9dfd6; }
+.bl-libraryHero .bl-libraryIntro p { max-width: 57ch; margin: 0; color: #d5e5e8; font-size: clamp(16px, 1.15vw, 19px); line-height: 1.6; }
+.bl-libraryTopics { display: flex; flex-wrap: wrap; gap: 7px; margin: 20px 0 24px; }
+.bl-libraryTopics span { padding: 5px 11px; border: 1px solid #81aaa958; border-radius: 99px; color: #dbe9e9; background: #112e3b; font-size: 12px; }
+.bl-libraryHero .bl-libraryButton { display: inline-flex; align-items: center; gap: 18px; padding: 13px 20px; border: 0; border-radius: 8px; background: #ff9b58; color: #112735; font-weight: 700; cursor: pointer; }
+.bl-libraryButton:hover { filter: brightness(1.08); }
+.bl-libraryHero :is(a,button):focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+
+.bl-libraryTiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  width: min(100%, 480px);
+  justify-self: center;
+  border: 1px solid #83adae;
+  border-radius: 15px;
+  background: #123441;
+  box-shadow: 6px 7px 0 -1px #163b47, 6px 7px 0 #608b90, 12px 14px 0 -1px #102f3e, 12px 14px 0 #416770, 0 22px 42px #05182455;
+}
+.bl-libraryTile { display: grid; align-content: start; justify-items: start; gap: 5px; min-width: 0; padding: clamp(17px, 2vw, 32px); }
+.bl-libraryTile:nth-child(odd) { border-right: 1px solid #729a9e60; }
+.bl-libraryTile:nth-child(-n+2) { border-bottom: 1px solid #729a9e60; }
+.bl-libraryIcon { display: grid; place-items: center; width: 34px; height: 34px; margin-bottom: 9px; border-radius: 8px; color: #ffb584; background: #234551; }
+.bl-libraryIcon svg { width: 20px; height: 20px; }
+.bl-libraryTile strong { color: #fff; font-size: clamp(21px, 2vw, 34px); line-height: 1.15; letter-spacing: -.035em; }
+.bl-libraryTile > span:last-child { font-size: 14px; color: #cedee2; line-height: 1.45; }
+
+@media (max-width: 900px) {
+  .bl-shell .bl-libraryHero .bl-libraryHeroGrid { grid-template-columns: minmax(0,1fr); }
+  .bl-libraryTiles { justify-self: start; width: min(calc(100% - 12px), 520px); }
+  .bl-contours { mask-image: linear-gradient(160deg, transparent 15%, #0005 50%, #000); }
+}
+@media (max-width: 480px) {
+  .bl-libraryTile { padding: 15px; }
+  .bl-libraryTile > span:last-child { font-size: 12px; }
+  .bl-libraryIcon { margin-bottom: 4px; }
+}

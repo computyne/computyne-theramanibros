@@ -1,0 +1,114 @@
+{
+  "whyMap": [
+    1,
+    0,
+    2
+  ],
+  "outputs": [
+    "Field definitions and processing scope",
+    "Matched specialist and access plan",
+    "Approved field mapping and sample",
+    "Structured business records",
+    "Quality review and progress report"
+  ],
+  "tools": [
+    [
+      "Salesforce",
+      "HubSpot",
+      "Zoho CRM",
+      "Microsoft Dynamics",
+      "Pipedrive"
+    ],
+    [
+      "QuickBooks",
+      "Xero",
+      "Sage",
+      "NetSuite",
+      "SAP",
+      "Oracle Financials"
+    ],
+    [
+      "Shopify",
+      "WooCommerce",
+      "Magento",
+      "Amazon Seller Central",
+      "eBay"
+    ],
+    [
+      "Epic",
+      "Cerner",
+      "eClinicalWorks"
+    ],
+    [
+      "Microsoft Excel",
+      "Google Sheets",
+      "Approved document tools"
+    ],
+    [
+      "Microsoft Excel",
+      "Google Sheets",
+      "Approved property or finance systems"
+    ]
+  ],
+  "label": "Explore data entry workflows",
+  "slug": "hire-data-entry-specialists",
+  "parent": false,
+  "breadcrumb": "Hire Data Entry Specialists",
+  "heroSecondaryIntent": "pilot",
+  "qualityHeadings": [
+    "How we maintain data quality",
+    "How we protect your information"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and a clear exception record",
+    "Agreed access, handling and escalation rules"
+  ],
+  "ownership": [
+    "Manages specialist coordination, processing, quality checks and reporting.",
+    "Controls business rules, permissions, sensitive decisions and final approvals."
+  ],
+  "faqTitle": "Your data entry questions",
+  "faqLabels": [
+    [
+      "team",
+      "Dedicated specialists"
+    ],
+    [
+      "clock",
+      "Flexible engagement"
+    ],
+    [
+      "review",
+      "Data quality"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "entry",
+      "System compatibility"
+    ]
+  ],
+  "qualityIntro": "Agree how records will be checked, how information will be handled and which decisions stay with your team before processing starts.",
+  "processCta": [
+    "Start with a representative task",
+    "Agree a sample output and review criteria before expanding your workload.",
+    "pilot",
+    null
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "hire_data_entry_workflow_view",
+    "hire_data_entry_enquiry_intent"
+  ],
+  "whyTitle": "Data entry specialists backed by managed delivery",
+  "processTitle": "From your first sample to ongoing data entry support",
+  "outputDetails": [
+    "Agreed input sources, field rules, workload and delivery schedule.",
+    "",
+    "",
+    "CRM or ERP updates, Excel/CSV files or completed forms; source, duplicate and required-field checks.",
+    "Completed volumes, quality summaries, corrections and escalation notes."
+  ]
+}

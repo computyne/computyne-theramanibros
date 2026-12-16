@@ -1,0 +1,188 @@
+{
+  "slug": "data-appending-services",
+  "label": "Data Appending capabilities",
+  "breadcrumb": "Data Appending Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CRM",
+      "approved directories",
+      "CSV"
+    ],
+    [
+      "Email validation",
+      "CRM",
+      "CSV"
+    ],
+    [
+      "Country calling codes",
+      "CRM",
+      "suppression lists"
+    ],
+    [
+      "SIC",
+      "NAICS",
+      "company registries"
+    ],
+    [
+      "Licensed aggregate data",
+      "segment definitions",
+      "CSV"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "CSV"
+    ],
+    [
+      "SQL",
+      "APIs",
+      "CSV"
+    ]
+  ],
+  "outputs": [
+    "Append specification",
+    "Matching plan",
+    "Sample append with statuses",
+    "Append file and exceptions",
+    "Mapped updates and match report"
+  ],
+  "outputDetails": [
+    "Target field list, authorized data categories, source restrictions and update policy.",
+    "Record-key mapping with match criteria, confidence thresholds and exclusion rules.",
+    "Sample append showing input IDs, proposed values, match status and unresolved fields.",
+    "Batch output linked to existing records, plus supported sources and ambiguous candidates.",
+    "Mapped import file, match and fill-rate summary, and exception register."
+  ],
+  "processCta": [
+    "Discuss your data appending requirements",
+    "Share sample records, missing field list, permitted data sources and intended use. We will help define scope and expected outputs.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Matched append file with documented review status.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Permitted sources, business rules, access and final approval."
+  ],
+  "qualityIntro": "Agree acceptance criteria and information-handling rules before processing. We separate supported results from issues requiring review.",
+  "faqTitle": "Data Appending questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Missing fields"
+    ],
+    [
+      "research",
+      "Match confidence"
+    ],
+    [
+      "review",
+      "Contact validation"
+    ],
+    [
+      "lock",
+      "Outreach permissions"
+    ],
+    [
+      "clock",
+      "Append pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_appending_services_solution_view",
+    "data_appending_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data appending",
+  "processTitle": "How we deliver data appending",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Field completion workspace",
+    "kind": "append",
+    "sources": [
+      [
+        "brief",
+        "CRM records"
+      ],
+      [
+        "document",
+        "Approved sources"
+      ],
+      [
+        "review",
+        "Match rules"
+      ]
+    ],
+    "stages": [
+      "Match records",
+      "Append fields",
+      "Check status"
+    ],
+    "output": "Matched append file",
+    "metrics": [
+      "Defined rules",
+      "Exception reporting",
+      "Client approval"
+    ],
+    "overview": "Append status register",
+    "columns": [
+      "Record",
+      "Field",
+      "Status"
+    ],
+    "rows": [
+      [
+        "AC-101",
+        "Company size",
+        "Added"
+      ],
+      [
+        "AC-102",
+        "Industry",
+        "Added"
+      ],
+      [
+        "AC-103",
+        "Phone",
+        "Review"
+      ]
+    ],
+    "note": "A match is not treated as consent to contact the individual."
+  },
+  "whyIntro": "Outsourcing data appending gives your organization dedicated operational capacity with clear review responsibilities. Here is how Computyne addresses your challenges and what your business gains.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Incomplete databases can block outreach, account routing and operational reporting even when the underlying records are otherwise accurate. A useful append service fills specific gaps while preserving the identity and integrity of the existing dataset.",
+  "challengeImpact": [
+    "Incomplete segments and time lost to repeated lookups.",
+    "Incorrect CRM updates and avoidable review or reversal work.",
+    "Unusable additions and unnecessary privacy or compliance exposure."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data appending",
+    "items": [
+      "Specific contact or company fields are missing from existing records.",
+      "You need to complete an export without changing trusted values.",
+      "Matching and reviewing large batches strains internal capacity."
+    ],
+    "brief": "Share record identifiers, missing fields and permitted source requirements."
+  },
+  "challengeTitle": "Why missing fields make existing databases less useful"
+}

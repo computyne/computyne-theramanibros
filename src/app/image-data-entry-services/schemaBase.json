@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/image-data-entry-services#webpage",
+      "url": "https://www.computyne.com/image-data-entry-services",
+      "name": "Outsourced Image Data Entry Services for Structured Records",
+      "description": "Computyne provides image data entry services for businesses that need to convert scanned documents, photographs, handwritten records and complex visual information into structured, searchable data for operational systems. We combine optical character recognition (OCR) with human verification to reduce manual rework and deliver records against your agreed field requirements.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/image-data-entry-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/image-data-entry-services#service",
+      "name": "Image Data Entry Services",
+      "serviceType": "Image data entry and OCR data extraction",
+      "url": "https://www.computyne.com/image-data-entry-services",
+      "description": "Computyne provides image data entry services for businesses that need to convert scanned documents, photographs, handwritten records and complex visual information into structured, searchable data for operational systems. We combine optical character recognition (OCR) with human verification to reduce manual rework and deliver records against your agreed field requirements.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

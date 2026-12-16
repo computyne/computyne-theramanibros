@@ -1,0 +1,175 @@
+{
+  "slug": "data-labeling-services",
+  "label": "Data Labeling Services capabilities",
+  "breadcrumb": "Data Labeling Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "CVAT",
+      "Labelbox",
+      "COCO",
+      "YOLO"
+    ],
+    [
+      "CVAT",
+      "frame IDs",
+      "video tracks"
+    ],
+    [
+      "JSONL",
+      "label rubrics",
+      "NER",
+      "preference pairs"
+    ],
+    [
+      "3D cuboids",
+      "point clouds",
+      "sensor timestamps"
+    ]
+  ],
+  "outputs": [
+    "Annotation scope and task definition",
+    "Calibrated guidelines and class map",
+    "Pilot dataset and QA findings",
+    "Reviewed production batches",
+    "Dataset handover and quality report"
+  ],
+  "outputDetails": [
+    "Approved task boundaries, sample requirements, annotation units and class IDs, attributes, annotation geometry, pre-label correction and export conventions.",
+    "Versioned labeling instructions, example library, assigned access permissions and treatment of class-ID mismatches, incorrect pre-labels, missing labels and unsupported geometry.",
+    "Reviewed sample records, acceptance results, documented rule decisions and test export in COCO, YOLO, Pascal VOC, JSON, CSV or another agreed schema.",
+    "Accepted labeled records, versioned class maps and compatible exports, with pending items and review decisions.",
+    "Batch totals, accepted and pending counts, agreed quality measures, class versions and export manifest; future scope for class revisions, incorrect automated labels and new samples for model updates."
+  ],
+  "processCta": [
+    "Plan your data labeling project",
+    "Share representative examples, class definitions, desired output format, expected geometry or labels per item and review requirements. We can help assess the pilot, reviewer coverage and delivery options.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Annotation quality and review",
+    "Data security and governance"
+  ],
+  "qualityOutcomes": [
+    "Accepted labels, review decisions and unresolved exceptions.",
+    "Approved access, tool permissions and escalation."
+  ],
+  "ownership": [
+    "Agreed data labeling production, calibration, review and reporting.",
+    "Data rights, ontology approval, model evaluation and deployment decisions."
+  ],
+  "qualityIntro": "Quality is defined by the intended task and acceptance rules. Agree class agreement, missing-label review, shape-specific measures and export validation and information-handling requirements before production; model performance remains a separate engineering responsibility.",
+  "faqTitle": "Data Labeling Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "science",
+      "Annotation methods"
+    ],
+    [
+      "review",
+      "Quality and review"
+    ],
+    [
+      "lock",
+      "Data security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_labeling_services_solution_view",
+    "data_labeling_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data labeling",
+  "processTitle": "How we deliver data labeling",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "labelann",
+    "title": "Label production workspace",
+    "sources": [
+      [
+        "document",
+        "Raw examples"
+      ],
+      [
+        "entry",
+        "Class dictionary"
+      ],
+      [
+        "science",
+        "Pre-labels"
+      ]
+    ],
+    "stages": [
+      "Assign class",
+      "Check geometry",
+      "Export"
+    ],
+    "output": "Accepted labeled examples",
+    "metrics": [
+      "Class IDs",
+      "Unit cost",
+      "Format check"
+    ],
+    "overview": "Taxonomy and export review",
+    "columns": [
+      "Item",
+      "Label",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Object 024",
+        "Class 03",
+        "Checked"
+      ],
+      [
+        "Text 051",
+        "Intent 02",
+        "Checked"
+      ],
+      [
+        "Cloud 009",
+        "Orientation",
+        "Review"
+      ]
+    ],
+    "note": "Class names and IDs must agree in the final export."
+  },
+  "whyIntro": "Outsourcing data labeling is about more than increasing label volume. Computyne combines managed production, task-specific review and controlled handover so your team can focus on building and evaluating models.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Label throughput matters only when the resulting examples satisfy the model team's requirements. Inconsistent classes, unreviewed pre-labels and incompatible exports can turn apparent production gains into costly dataset rework.",
+  "challengeImpact": [
+    "Incorrect supervision and failed dataset integration.",
+    "Uncorrected false labels and underrepresented edge cases.",
+    "Engineering conversion work and repeated export validation."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data labeling",
+    "items": [
+      "You have a defined labeling taxonomy and recurring training-data batches.",
+      "You need human review of existing machine-generated labels.",
+      "You want a compatible export and documented acceptance process."
+    ],
+    "brief": "Share representative examples, class definitions, desired output format, expected geometry or labels per item and review requirements."
+  },
+  "challengeTitle": "Why scaling label production is difficult without a shared specification"
+}

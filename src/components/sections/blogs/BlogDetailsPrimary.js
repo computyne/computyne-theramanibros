@@ -3,6 +3,7 @@ import BlogSidebar from "@/components/shared/sidebar/BlogSidebar";
 import BlogTagsWidget from "@/components/shared/sidebar/widgets/BlogTagsWidget";
 import RecentBlogWidgetGrid from "@/components/shared/sidebar/widgets/RecentBlogWidgetGrid";
 import getHtmlStringData from "@/libs/getHtmlStringData";
+import cleanFragmentLinks from "@/libs/cleanFragmentLinks";
 import {usePathname} from "next/navigation";
 import {useEffect, useState} from "react";
 
@@ -21,7 +22,7 @@ const BlogDetailsPrimary = ({option}) => {
         if (!slug) return;
 
         getHtmlStringData(slug).then((data) => {
-            setHtmlString(data || "<p>Content not found</p>");
+            setHtmlString(cleanFragmentLinks(data || "<p>Content not found</p>"));
         });
     }, [slug]);
 

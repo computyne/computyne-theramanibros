@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/competitor-analysis-services#webpage",
+      "url": "https://www.computyne.com/competitor-analysis-services",
+      "name": "Outsourced Competitor Analysis Services for Pricing Teams",
+      "description": "Computyne provides competitor analysis services for retailers, brands and eCommerce teams that need comparable pricing, promotional, assortment and availability data across agreed markets and sales channels. We collect, match and validate market observations to support independent pricing decisions, margin planning and merchandising priorities.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/competitor-analysis-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/competitor-analysis-services#service",
+      "name": "Competitor Analysis Services",
+      "serviceType": "Competitor Analysis Services",
+      "url": "https://www.computyne.com/competitor-analysis-services",
+      "description": "Computyne provides competitor analysis services for retailers, brands and eCommerce teams that need comparable pricing, promotional, assortment and availability data across agreed markets and sales channels. We collect, match and validate market observations to support independent pricing decisions, margin planning and merchandising priorities.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

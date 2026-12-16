@@ -1,0 +1,220 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-extraction-services#webpage",
+      "url": "https://www.computyne.com/data-extraction-services",
+      "name": "Data Extraction Services | Computyne",
+      "description": "Outsource data extraction from PDFs, websites, APIs and databases. Computyne delivers structured records with OCR, validation and custom field mapping.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-extraction-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-extraction-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are data extraction services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data extraction services retrieve specified values from documents, websites, APIs or business systems and organise them in a consistent output structure. Computyne defines the target fields and checks before selecting a suitable method."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you extract data from scanned PDFs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Scanned documents may need OCR and additional manual review. We assess scan quality, layout variations and required fields using representative files before proposing the workflow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between OCR and data extraction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OCR converts image-based text into machine-readable characters. Data extraction identifies the relevant fields, maps their values into a structured schema and applies validation. OCR can be one component of a broader extraction workflow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you extract from ERP, CRM or databases?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Authorised system exports and APIs can support extraction from business systems. We confirm access, data relationships and the receiving schema before agreeing on how the records will be retrieved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle extraction errors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The review can compare selected fields with the source, validate identifiers, reconcile totals and flag unreadable or ambiguous values. The acceptance threshold and correction procedure are defined for the dataset."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you handle confidential documents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We review confidentiality, authorised access, approved storage and retention before processing sensitive material. Sector-specific or contractual obligations must be agreed before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is data extraction priced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A quotation depends on source type, field count, page or record volume, document legibility and the level of validation needed. A representative sample helps estimate the effort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What output formats do you deliver?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typical formats include Excel, CSV, JSON, XML and database-ready files. The field names, data types, identifiers and delivery channel are agreed with your team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can extraction be run repeatedly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when source access and structure support repeatable processing. Define the run schedule, change detection needs and what should happen when a source format changes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I provide for an extraction quote?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Provide a small representative source sample, the desired fields, approximate volumes, preferred output and any quality or privacy requirements. Use anonymised records until secure access is established."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-extraction-services#service",
+      "name": "Data Extraction Services",
+      "url": "https://www.computyne.com/data-extraction-services",
+      "serviceType": "Data Extraction Services",
+      "description": "Outsource data extraction from PDFs, websites, APIs and databases. Computyne delivers structured records with OCR, validation and custom field mapping.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-extraction-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Extraction Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web and Data Scraping Services",
+              "description": "Pull specific fields from permitted websites and platforms into a schema that supports reporting.",
+              "url": "https://www.computyne.com/web-scraping-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "PDF & Document Data Extraction Services",
+              "description": "Turn document content into structured records while retaining the source reference for review.",
+              "url": "https://www.computyne.com/document-digitization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Database & Structured Data Extraction Services",
+              "description": "Extract authorised system records while preserving the keys and relationships that make the data useful."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Automated & AI-Powered Data Extraction Solutions",
+              "description": "Combine deterministic rules with AI-assisted extraction when input layouts vary or volumes justify automation."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Industry-Specific Data Extraction Services",
+              "description": "Map fields and checks to the records, constraints and reporting needs of your sector."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI & Machine Learning Training Data Extraction",
+              "description": "Prepare traceable source records for a downstream model training or evaluation workflow.",
+              "url": "https://www.computyne.com/data-annotation-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-extraction-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Collection Services",
+          "item": "https://www.computyne.com/data-collection-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Extraction Services",
+          "item": "https://www.computyne.com/data-extraction-services"
+        }
+      ]
+    }
+  ]
+}

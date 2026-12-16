@@ -35,7 +35,7 @@ const BlogSidebar = ({tags = []}) => {
                             <div className="sec-heading style-4">
                                 <h3 className="sec-title">Talk with our Experts!</h3>
                             </div>
-                            <form id="contact-form-3" action={handleSubmit}>
+                            <form id="contact-form-3" ref={formRef} action={handleSubmit}>
                                 <div className="row wow fadeInUp" data-wow-delay=".5s">
                                     <div className="col-sm-12">
                                         <div className="form-input">
@@ -58,6 +58,9 @@ const BlogSidebar = ({tags = []}) => {
                                         </div>
                                     </div>
                                     <div className="col-sm-12">
+                                        <div className="form-input">
+                                            <input name="cfBusinessName" aria-label="Business Name" autoComplete="organization" placeholder="Business Name *" required maxLength={160}/>
+                                        </div>
                                         <div className="form-input message-input">
                                             <textarea name="cfMessage" id="message" placeholder="Message here... *"></textarea>
                                         </div>

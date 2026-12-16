@@ -1,0 +1,570 @@
+{
+  "hero": {
+    "title": "Outsourced Appraisal & Valuation Data Entry Services",
+    "tagline": "Precise report capture. More time for appraisal expertise.",
+    "description": "Give appraisers, appraisal management companies and lending teams dependable administrative support for valuation records. Computyne captures approved property characteristics, comparable sales, reported valuation figures and collateral documentation. Receive structured, quality-checked information with source references and exceptions, while qualified professionals retain responsibility for valuation conclusions and lending decisions.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Organized valuation data that supports qualified appraisal review"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized appraisal and valuation data entry capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where appraisal and valuation data entry supports business operations"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right appraisal and valuation data entry engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your appraisal and valuation data entry workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about appraisal and valuation data entry"
+    ]
+  },
+  "overview": [
+    "Appraisal and valuation data entry services convert approved property appraisal reports, comparable-sale information and collateral documentation into structured records for appraisal firms, lenders and property intelligence teams. Computyne's role is administrative data processing: capture the facts and conclusions already documented by the qualified professional, map them to the requested format and identify transcription discrepancies. This enables reviewers to spend more time on valuation analysis rather than repeatedly typing the same property fields.",
+    "Our scope includes residential and commercial property characteristics, reported market values, valuation methods, comparable sales grids, lender appraisal information and historical report digitization. Legacy forms such as 1004, 1073 and 2055 and newer Uniform Appraisal Dataset (UAD) formats have different data requirements. Fannie Mae and Freddie Mac are transitioning to UAD 3.6, with transitional exceptions available for certain lenders. We confirm the exact report version and client requirements before mapping records, rather than assuming every appraisal uses the same template.",
+    "A managed appraisal data workflow preserves property and report identifiers, effective dates, units and approved source values. Agree required fields, review methods and escalation ownership, then choose project-based or ongoing support. Deliverables can include structured appraisal records, comparable registers, indexed documents and discrepancy reports for authorized review. Computyne does not replace a licensed appraiser, determine market value or certify a report's regulatory compliance."
+  ],
+  "challenges": [
+    [
+      "The same property appears under different identifiers",
+      "Addresses, parcel references, lender loan IDs and report numbers do not always match across appraisal documents. An incorrect association can attach a valuation figure or comparable property to the wrong subject.",
+      "house"
+    ],
+    [
+      "Report versions and units are mixed",
+      "Historical report templates, updated appraisal datasets and commercial valuation schedules organize fields differently. Area units, effective dates and reported amounts can be misinterpreted when transferred without a version-aware mapping.",
+      "document"
+    ],
+    [
+      "Professional judgment is buried in routine transcription",
+      "Appraisers and analysts must spend time moving approved facts into systems and reviewing missing fields. Incomplete or conflicting values become difficult to track when the original reference and exception owner are not retained.",
+      "review"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Property Appraisal Data Entry Services",
+      "short": "Property Appraisal Data Entry Services",
+      "key": "house",
+      "url": "/property-data-collection-services",
+      "link": "Explore Property Appraisal Data Entry Services",
+      "description": "Record property characteristics, reported condition and comparable details using the required appraisal format. Our processing supports the appraiser's workflow; we do not assess the property's value or substitute for a qualified appraiser.",
+      "example": "Appraiser-approved report and property documents",
+      "output": "Structured appraisal data",
+      "review": "Property ID, area, units and source values",
+      "bullets": [
+        "Capture residential and commercial appraisal report information",
+        "Record supported property characteristics, location and physical attributes",
+        "Map source reports to the agreed appraisal template and version",
+        "Use controlled access and documented review procedures"
+      ]
+    },
+    {
+      "title": "Valuation Report Data Processing Services",
+      "short": "Valuation Report Data Processing Services",
+      "key": "science",
+      "url": "",
+      "link": "Explore Valuation Report Data Processing Services",
+      "description": "Organize the numbers and supporting statements already present in the valuation report. Keeping method, date and currency attached to each figure avoids using one reported value in a different reporting context.",
+      "example": "Completed valuation reports",
+      "output": "Mapped valuation fields and references",
+      "review": "Reported value, effective date and currency",
+      "bullets": [
+        "Enter reported property valuation figures and reference dates",
+        "Capture the documented valuation method and supporting assumptions",
+        "Record reported market value without altering the appraiser's conclusion",
+        "Prepare structured records for the client's compliance and reporting review"
+      ]
+    },
+    {
+      "title": "Comparable Sales Data Entry Services",
+      "short": "Comparable Sales Data Entry Services",
+      "key": "research",
+      "url": "",
+      "link": "Explore Comparable Sales Data Entry Services",
+      "description": "Comparable data entry requires more than copying sale prices. We retain the identifier, source, transaction date, unit of measurement and appraiser-provided adjustments for every comparable so reviewers can trace the original evidence.",
+      "example": "Appraiser-selected comparables and sale evidence",
+      "output": "Comparable property register",
+      "review": "Subject/comparable identity, sale dates and adjustments",
+      "bullets": [
+        "Enter selected comparable sales and transaction dates",
+        "Organize comparable property characteristics and source references",
+        "Capture documented market comparison observations",
+        "Transcribe appraiser-supplied adjustment amounts without recalculating opinions"
+      ]
+    },
+    {
+      "title": "Mortgage & Lending Appraisal Data Entry",
+      "short": "Mortgage & Lending Appraisal Data Entry",
+      "key": "invoice",
+      "url": "",
+      "link": "Explore Mortgage & Lending Appraisal Data Entry",
+      "description": "Give collateral review teams a consistent administrative record of the appraisal report. We match report identifiers to the authorized loan file and flag missing or contradictory fields rather than interpreting lending eligibility.",
+      "example": "Lender-authorized appraisal files",
+      "output": "Indexed collateral report data",
+      "review": "Loan and property identifier matching",
+      "bullets": [
+        "Enter appraisal data from authorized mortgage files",
+        "Prepare collateral information for underwriting review",
+        "Index lending appraisal documents by loan and property reference",
+        "Limit access and deliver approved fields through secure workflows"
+      ]
+    },
+    {
+      "title": "Appraisal Data Validation & Quality Control",
+      "short": "Appraisal Data Validation & Quality Control",
+      "key": "review",
+      "url": "",
+      "link": "Explore Appraisal Data Validation & Quality Control",
+      "description": "Review captured fields for transcription errors, missing values and inconsistencies in units or references. The agreed validation rules are administrative quality controls, not a certification of appraisal quality or regulatory compliance.",
+      "example": "Captured appraisal fields and source documents",
+      "output": "Quality review and discrepancy register",
+      "review": "Source-to-field comparison",
+      "bullets": [
+        "Apply source-to-field review to critical appraisal values",
+        "Check required fields against lender-provided rules",
+        "Maintain traceable review results and exception documentation",
+        "Flag mismatches and obtain approval before corrections"
+      ]
+    },
+    {
+      "title": "Legacy Appraisal Data Digitization Services",
+      "short": "Legacy Appraisal Data Digitization Services",
+      "key": "document",
+      "url": "",
+      "link": "Explore Legacy Appraisal Data Digitization Services",
+      "description": "Historical appraisal reports are valuable only if their date, context and provenance are preserved. We convert approved archives into searchable records while keeping older form versions separate from current requirements.",
+      "example": "Archived reports and historical appraisal records",
+      "output": "Searchable historical report index",
+      "review": "Report date, version and page completeness",
+      "bullets": [
+        "Digitize historical appraisal reports with approved capture fields",
+        "Convert reported valuation information into structured files",
+        "Index supporting appraisal documentation and source versions",
+        "Transfer or store legacy data under agreed retention controls"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your appraisal and valuation data entry requirements",
+    "Share anonymized appraisal reports, report versions, target fields, comparable grids and review requirements. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "More time for professional appraisal work",
+      [
+        [
+          "Lower transcription workload",
+          "Keep appraisers focused on analysis and professional conclusions."
+        ],
+        [
+          "More predictable processing",
+          "Plan capacity against document complexity and report volumes."
+        ],
+        [
+          "Reduced review backlog",
+          "Separate routine entry from the decisions requiring specialist judgment."
+        ]
+      ]
+    ],
+    [
+      "Consistent and traceable appraisal records",
+      [
+        [
+          "Fewer transcription discrepancies",
+          "Catch mismatched IDs, units and reported values before delivery."
+        ],
+        [
+          "More useful comparable data",
+          "Preserve sale dates, source references and documented adjustments."
+        ],
+        [
+          "Better reporting consistency",
+          "Maintain stable field definitions across agreed batches."
+        ]
+      ]
+    ],
+    [
+      "Scalable collateral-data operations",
+      [
+        [
+          "Faster access to organized files",
+          "Reduce time locating approved property and appraisal records."
+        ],
+        [
+          "Clearer review trail",
+          "Keep report versions and source-to-field comparisons available."
+        ],
+        [
+          "Flexible capacity",
+          "Match processing effort to seasonal and portfolio requirements."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Specialized administrative capture",
+      "Our team maps report fields and comparable grids using approved templates and records source references. We prepare information for professional review without altering valuation opinions."
+    ],
+    [
+      "Version-aware field mapping",
+      "Define the applicable schema, report identifiers and measurement units before entry. Review supplied figures against the source report and preserve dates, comparable references and adjustments."
+    ],
+    [
+      "Managed batches and exception review",
+      "Schedule processing based on report formats, volume and required review depth. Keep source evidence and unresolved issues in a register that authorized reviewers can act on."
+    ]
+  ],
+  "industries": [
+    [
+      "Real Estate Appraisal Firms",
+      "Capture approved property report fields and comparable-sale records for appraiser review.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Appraisal Management Companies",
+      "Organize submitted reports, identifiers and administrative completeness checks for designated reviewers.",
+      "",
+      "review"
+    ],
+    [
+      "Mortgage Lenders",
+      "Prepare collateral-related appraisal fields and report references for loan-file review.",
+      "",
+      "invoice"
+    ],
+    [
+      "Banks & Financial Institutions",
+      "Index property valuation information for authorized collateral and portfolio reporting.",
+      "/finance-and-accounting",
+      "brief"
+    ],
+    [
+      "Commercial Real Estate Advisory",
+      "Structure reported rents, property characteristics and valuation evidence for analyst workflows.",
+      "",
+      "science"
+    ],
+    [
+      "Asset & Property Management",
+      "Maintain property valuation histories and appraisal documentation with effective dates.",
+      "",
+      "entry"
+    ],
+    [
+      "Real Estate Investment & Funds",
+      "Organize approved property and comparable records for due diligence and portfolio analysis.",
+      "",
+      "brief"
+    ],
+    [
+      "PropTech & Valuation Platforms",
+      "Prepare structured appraisal data and consistent field mappings for property intelligence systems.",
+      "",
+      "prompt"
+    ]
+  ],
+  "process": [
+    [
+      "Define report formats and fields",
+      "Identify report versions, property types, comparable fields and destination schemas. Agree which reported values are captured and which items require qualified review."
+    ],
+    [
+      "Set up authorized processing",
+      "Agree access, source hierarchy and rules for report identity, duplicate candidates and sensitive collateral information."
+    ],
+    [
+      "Review a representative sample",
+      "Capture property fields and comparable information from typical and complex reports. Compare source values and review ambiguous fields with the appraiser or authorized lender owner."
+    ],
+    [
+      "Capture and validate report data",
+      "Enter approved values, preserve identifiers and effective dates, and apply agreed checks for completeness, unit consistency and transcription fidelity."
+    ],
+    [
+      "Deliver and maintain traceability",
+      "Provide agreed files or approved system updates, including review results. Maintain version and source references for later review or archival conversion."
+    ]
+  ],
+  "quality": [
+    [
+      "Confirm report identity and version",
+      "Match the report to the correct subject property, effective date and approved schema. Separate legacy form mappings from newer UAD workflows."
+    ],
+    [
+      "Compare reported values with evidence",
+      "Review critical values, units, comparable references and appraiser-provided adjustments against source documentation. Do not independently revise a valuation opinion."
+    ],
+    [
+      "Route discrepancies to qualified reviewers",
+      "Flag unavailable facts and conflicting report values. Only the authorized appraiser or client owner can resolve professional judgment and report amendments."
+    ]
+  ],
+  "security": [
+    [
+      "Protect property and collateral records",
+      "Restrict access to approved appraisal files, loan references and systems. Confirm contractual requirements for lender or AMC workflows."
+    ],
+    [
+      "Control report transfers",
+      "Use agreed secure storage, transfer and retention arrangements. Preserve report versions and remove access according to the contract."
+    ],
+    [
+      "Maintain appraisal independence",
+      "Computyne supports administrative entry, not independent appraisal, underwriting or compliance certification. Qualified professionals retain those decisions."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to report types, form or UAD version, comparable counts, required field coverage, source readability and review depth. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined appraisal and valuation data entry backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing appraisal and valuation data entry work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring appraisal and valuation data entry workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative appraisal and valuation data entry inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on report types, form or UAD version, comparable counts, required field coverage, source readability and review depth. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages appraisal and valuation data entry, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex appraisal and valuation data entry workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "These projects show how our teams checked property records and organised appraisal data for real estate businesses.",
+  "cases": [
+    [
+      "REAL ESTATE · ANALYTICS",
+      "Appraisal and valuation data mining for a Canadian CRE intelligence company",
+      "Organised appraisal and valuation information for the client’s commercial real estate intelligence product.",
+      [
+        [
+          "35%",
+          "Increase in reported data accuracy"
+        ],
+        [
+          "150k+",
+          "Records delivered"
+        ]
+      ],
+      "/case-studies/appraisal-valuation-data-mining-for-canadian-cre-intelligence-company",
+      "science"
+    ],
+    [
+      "Real estate · Research operations",
+      "Property data and market research for a US real estate firm",
+      "Computyne combined automated property research with specialist validation to produce current, structured information for the client’s systems.",
+      [
+        [
+          "80%",
+          "faster data aggregation"
+        ],
+        [
+          "60%",
+          "less manual effort"
+        ]
+      ],
+      "/case-studies/real-estate-property-data-collection-and-market-research",
+      "house"
+    ]
+  ],
+  "related": [
+    [
+      "Mortgage Data Entry Support",
+      "Reduce the administrative burden of capturing mortgage applications, income evidence, collateral documents and closing records.",
+      "/mortgage-data-entry-support",
+      "entry"
+    ],
+    [
+      "Data Entry Services",
+      "Keep your business records complete and available without expanding your internal processing team.",
+      "/data-entry-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ],
+    [
+      "Real Estate Property Listing Services",
+      "Keep property details, prices, availability and media consistent across your MLS, property portals and CRM.",
+      "/real-estate-property-listing-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are appraisal and valuation data entry services?",
+      "They organize approved appraisal reports, property characteristics, comparable sales and reported valuation figures into structured records. Computyne captures and validates the transcription against agreed sources and formats. The service supports appraisal firms and lenders with administrative work, not independent valuation or appraisal certification."
+    ],
+    [
+      "Service scope",
+      "Who can benefit from appraisal data entry outsourcing?",
+      "Appraisal firms, AMCs, mortgage lenders, property intelligence businesses, commercial real estate consultants and asset managers can outsource defined capture and indexing work. It is especially useful when report volumes fluctuate or analysts spend significant time transferring approved property facts into systems."
+    ],
+    [
+      "Methods & systems",
+      "Can you support URAR forms and UAD 3.6 data?",
+      "We can assess legacy appraisal forms and newer data-driven report requirements. The exact form, UAD version, lender instructions and destination platform must be confirmed before production. Transitional lender arrangements may affect which format applies; the client determines the applicable requirements."
+    ],
+    [
+      "Methods & systems",
+      "Can you enter comparable sales and valuation adjustments?",
+      "Yes, from appraiser-selected comparables and authorized documents. We capture property identifiers, sale dates, reported attributes and adjustments supplied by the appraiser. We do not select comparable properties independently or change the appraiser's professional analysis."
+    ],
+    [
+      "Quality & controls",
+      "How do you check appraisal data entry accuracy?",
+      "We agree required fields, units, version and source-to-record rules, then review critical information against the approved report. Discrepancies are flagged rather than silently corrected. Accuracy is measured against the agreed transcription criteria, not against an independent determination of property value."
+    ],
+    [
+      "Quality & controls",
+      "Can outsourcing affect appraiser independence?",
+      "Our proposed workflow separates administrative data entry from professional appraisal decisions. The qualified appraiser retains responsibility for methodology, analysis, comparable selection, adjustments and final opinion. Access, approval and review boundaries should be documented in the engagement."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you digitize historical appraisal reports?",
+      "Yes, within agreed source quality and field scope. We can organize scanned or digital archives into searchable indexes and structured files, retaining original dates and form versions. Unreadable or incomplete historical documents are reported separately rather than reconstructed without evidence."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you enter information into our appraisal software?",
+      "Computyne's service offering includes appraisal and lender-system workflows. We confirm the specific software version, report schema, user permissions and authorized access before accepting direct entry. Alternatively, reviewed data can be delivered in agreed import-ready or spreadsheet formats."
+    ],
+    [
+      "Pricing & engagement",
+      "What determines appraisal data entry pricing?",
+      "Pricing depends on report complexity, property type, number of fields and comparable records, version mapping, source readability and required quality review. Share representative examples and expected monthly volumes to receive a scoped quotation rather than a generic per-report rate."
+    ],
+    [
+      "Quality & controls",
+      "How do you protect sensitive appraisal records?",
+      "We establish confidentiality requirements, role-based access, approved transfers, storage and retention before production. Use anonymized examples to define the initial workflow. Any lender-specific safeguards or regulatory requirements must be evaluated and agreed before sharing production information."
+    ]
+  ],
+  "seo": {
+    "title": "Appraisal & Valuation Data Entry Services | Computyne",
+    "description": "Outsource appraisal and valuation data entry for property reports, comparable sales and lender records. Structured data, review controls and secure handling.",
+    "canonical": "https://www.computyne.com/appraisal-data-entry-services",
+    "alt": "Appraisal & Valuation Data Entry Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Qualified reviewers spend valuable time entering approved property facts and report figures rather than applying valuation expertise.",
+    "Misassociated comparable sales, mixed units and outdated report versions can make structured appraisal data unreliable.",
+    "Archived reports and peak lending volumes create irregular demands on appraisal administration."
+  ]
+}

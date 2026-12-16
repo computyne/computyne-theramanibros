@@ -6,7 +6,6 @@ import ErrorPrimary from "@/components/sections/error/ErrorPrimary";
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
-import SubFooter from "@/components/layout/footer/subFooter";
 import HeroInnerMod from "@/components/sections/hero/HeroInnerMod";
 
 export default function Error() {
@@ -21,7 +20,6 @@ export default function Error() {
                         <HeaderSpace/>
                         <HeroInnerMod title={"Error 404"} text={"Error 404"}/>
                         <ErrorPrimary/>
-                        <SubFooter/>
                     </main>
                     <Footer/>
                 </div>

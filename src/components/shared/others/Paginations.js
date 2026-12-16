@@ -37,7 +37,7 @@ const Paginations = ({paginationDetails, type}) => {
                 >
                     <Link
                         className="page-numbers prev"
-                        href="#"
+                        href="/blog"
                         onClick={e =>
                             handleCurrentPage(e, currentpage < 1 ? 0 : currentpage - 1)
                         }
@@ -51,7 +51,7 @@ const Paginations = ({paginationDetails, type}) => {
                             className={`page-numbers ${
                                 item === currentpage ? "current" : ""
                             }`}
-                            href="#"
+                            href="/blog"
                             onClick={e => handleCurrentPage(e, item)}
                         >
                             {modifyNumber(item + 1)}
@@ -70,7 +70,7 @@ const Paginations = ({paginationDetails, type}) => {
                 >
                     <Link
                         className="page-numbers next"
-                        href="#"
+                        href="/blog"
                         onClick={e =>
                             handleCurrentPage(
                                 e,

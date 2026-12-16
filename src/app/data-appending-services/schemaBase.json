@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/data-appending-services#webpage",
+      "url": "https://www.computyne.com/data-appending-services",
+      "name": "Outsourced Data Appending Services for Complete CRM Records",
+      "description": "Computyne provides data appending services for businesses that need to fill missing email addresses, phone numbers, postal addresses and company attributes in existing customer and CRM records. We match records against approved sources, validate appended values and prepare structured updates that support more reliable business workflows.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/data-appending-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-appending-services#service",
+      "name": "Data Appending Services",
+      "serviceType": "Data Appending Services",
+      "url": "https://www.computyne.com/data-appending-services",
+      "description": "Computyne provides data appending services for businesses that need to fill missing email addresses, phone numbers, postal addresses and company attributes in existing customer and CRM records. We match records against approved sources, validate appended values and prepare structured updates that support more reliable business workflows.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

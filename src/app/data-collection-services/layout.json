@@ -1,0 +1,168 @@
+{
+  "slug": "data-collection-services",
+  "label": "Collection capabilities",
+  "breadcrumb": "Data Collection Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "APIs",
+      "OCR",
+      "CSV",
+      "JSON",
+      "XML"
+    ],
+    [
+      "SQL",
+      "statistical analysis",
+      "BI"
+    ],
+    [
+      "Search",
+      "approved databases",
+      "spreadsheets"
+    ],
+    [
+      "CRM",
+      "business directories",
+      "email validation"
+    ],
+    [
+      "APIs",
+      "crawlers",
+      "structured feeds"
+    ],
+    [
+      "MLS feeds",
+      "registries",
+      "GIS"
+    ]
+  ],
+  "outputs": [
+    "Collection specification",
+    "Source inventory",
+    "Sample dataset",
+    "Reviewed records",
+    "Delivered dataset"
+  ],
+  "outputDetails": [
+    "A scoped field map and coverage plan.",
+    "Approved sources and documented limitations.",
+    "A pilot file with mapping and quality checks.",
+    "Structured data and flagged exceptions.",
+    "Files, feed or agreed integration and delivery log."
+  ],
+  "processCta": [
+    "Review your data collection requirements",
+    "Share approved sources, target fields, coverage, volume and refresh requirements. We will help scope the deliverables.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Ready-to-use dataset with agreed review checks.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Source permissions, business rules and final acceptance."
+  ],
+  "qualityIntro": "Define acceptance, permitted access and responsibilities before processing. We flag uncertainty and review issues against agreed criteria rather than silently filling gaps.",
+  "faqTitle": "Data Collection Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Scope & deliverables"
+    ],
+    [
+      "research",
+      "Sources & methods"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Access & permissions"
+    ],
+    [
+      "clock",
+      "Pricing & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_collection_services_solution_view",
+    "data_collection_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data collection",
+  "processTitle": "How we collect and deliver your data",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Data collection pipeline",
+    "kind": "pipeline",
+    "sources": [
+      [
+        "research",
+        "Web & APIs"
+      ],
+      [
+        "document",
+        "Documents"
+      ],
+      [
+        "entry",
+        "Registries"
+      ]
+    ],
+    "stages": [
+      "Discover sources",
+      "Map & collect",
+      "Validate fields"
+    ],
+    "output": "Ready-to-use dataset",
+    "metrics": [
+      "Agreed schema",
+      "Source references",
+      "Refresh schedule"
+    ],
+    "overview": "Multi-source record reconciliation",
+    "columns": [
+      "Record",
+      "Source",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Product A-104",
+        "API feed",
+        "Matched"
+      ],
+      [
+        "Company B-208",
+        "Registry",
+        "Matched"
+      ],
+      [
+        "Listing C-302",
+        "Portal",
+        "Review"
+      ]
+    ],
+    "note": "Conflicting records remain visible for review."
+  },
+  "whyIntro": "Outsourcing data collection gives your team dependable information without building and maintaining every collection workflow in-house. Computyne combines managed research, extraction and validation to reduce processing overhead and support changing data requirements.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ]
+}

@@ -1,0 +1,4 @@
+'use client';
+import s from './enrichment.module.css';
+const entries=[['Solutions','de-solutions'],['Fields','de-coverage'],['Comparison','de-comparison'],['Matching','de-matching'],['Quality','de-quality'],['Delivery','de-delivery'],['Results','de-outcomes'],['Engagement','de-pricing'],['FAQs','de-faq']];
+export default function DataJump(){function go(id){const target=document.getElementById(id);if(!target)return;target.scrollIntoView({block:'start',behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});target.focus({preventScroll:true});}return <nav className={s.jumpMenu} aria-label="On this page"><div data-cp-wrap className={s.wrap}><span>Explore this page</span>{entries.map(([label,id])=><button key={id} onClick={()=>go(id)} type="button">{label}</button>)}</div></nav>}

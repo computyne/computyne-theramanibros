@@ -1,0 +1,2 @@
+'use client';
+export default function ExploreButton({children,className}){return <button type="button" className={className} onClick={()=>{const el=document.getElementById('specialists');if(!el)return;const h=document.querySelector('header.header-area')?.getBoundingClientRect().height||100;window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-h-24,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}}>{children}</button>}

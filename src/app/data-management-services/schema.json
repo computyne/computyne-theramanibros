@@ -1,0 +1,235 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-management-services#webpage",
+      "url": "https://www.computyne.com/data-management-services",
+      "name": "Data Management Services | Computyne",
+      "description": "Outsource data management to Computyne for cleansing, enrichment, validation and database maintenance. Managed delivery for CRM, ERP and analytics systems.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-management-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-management-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are data management services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data management covers organizing, cleansing, enriching, validating and maintaining business information. A managed provider applies defined rules to keep records useful across operational systems and provides quality reporting and exception handling. A managed service can cover a one-time repair or the continuing upkeep of multiple datasets. Define ownership and delivery requirements at the start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is data management different from data cleansing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cleansing is one part of data management. It corrects errors and redundant records; management also defines how data is structured, enriched, verified, delivered and maintained over time. Cleansing is one part of the lifecycle; management additionally coordinates structure, enrichment, validation and ongoing upkeep."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with multiple CRM and ERP systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can scope work across approved CRM, ERP and database exports, including Salesforce, HubSpot, SAP and Oracle environments. Access, supported fields and integration arrangements are confirmed before processing. Agree the system of record and target identifiers before importing updates so linked records remain traceable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is a master data record?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A master record is the approved representation of a business entity, such as a customer, product or supplier. It uses defined identifiers, attribute ownership and rules for resolving conflicting source values. A reliable master record retains stable entity identifiers and approved attribute values, rather than simply copying the latest source."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you maintain data after an initial cleanup?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Agree the refresh frequency, incoming sources, allowed changes and quality measures. A recurring program can review new records and unresolved exceptions rather than repeating a full cleanup each time. Recurring cycles can track changes, check new inputs and review previously unresolved exceptions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage duplicates without losing information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We establish match rules and survivor criteria, preserve necessary source identifiers and record merge decisions. Ambiguous matches are escalated rather than combined automatically. Define which record survives and which fields or relationships must be preserved before any merge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which data quality measures can be reported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Completeness, validity, uniqueness, consistency and freshness can be measured against an agreed baseline. Source coverage and sampling methods should be documented so results can be interpreted correctly. Useful measures include completeness, duplication, rule-pass rates and the size and age of the exception backlog. Define denominators before comparing results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does outsourced data management cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A quotation depends on record volume, systems, matching complexity, source quality and update frequency. A representative sample helps define the scope before pricing is finalized. Provide a sample export, record count, target system and required update cadence; these determine review effort and delivery capacity."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample before outsourcing data management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share record samples, source systems, target fields, quality rules and refresh expectations. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. A sample also helps identify the authoritative source for each important field and quantify unresolved records before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is our information protected during data management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Agree which staff need access to each data domain and whether a segregated export or restricted system workspace is preferable."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-management-services#service",
+      "name": "Data Management Services",
+      "url": "https://www.computyne.com/data-management-services",
+      "serviceType": "Data Management Services",
+      "description": "Outsource data management to Computyne for cleansing, enrichment, validation and database maintenance. Managed delivery for CRM, ERP and analytics systems.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-management-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Management Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Enrichment Services",
+              "description": "Add useful context to incomplete business and customer records.",
+              "url": "https://www.computyne.com/data-enrichment-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Cleansing Services",
+              "description": "Correct inaccurate or redundant information before it affects business systems.",
+              "url": "https://www.computyne.com/data-cleansing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Appending Services",
+              "description": "Fill specified gaps without replacing valid existing information.",
+              "url": "https://www.computyne.com/data-appending-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Validation Services",
+              "description": "Check information against defined business rules and appropriate evidence.",
+              "url": "https://www.computyne.com/data-validation-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Standardization Services",
+              "description": "Bring information from disparate sources into a common structure.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Hygiene Management",
+              "description": "Maintain database quality over repeatable refresh and review cycles.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Competitor Analysis & Intelligence",
+              "description": "Organize approved market observations for commercial decision-making.",
+              "url": "https://www.computyne.com/competitor-analysis-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "E-commerce Catalog Management",
+              "description": "Maintain complete, consistent product information across commerce systems.",
+              "url": "https://www.computyne.com/ecommerce-catalog-management-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-management-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        }
+      ]
+    }
+  ]
+}

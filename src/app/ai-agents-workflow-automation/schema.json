@@ -1,0 +1,232 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/ai-agents-workflow-automation#webpage",
+      "name": "AI Agents & Workflow Automation Services | Computyne",
+      "url": "https://www.computyne.com/ai-agents-workflow-automation",
+      "description": "Build custom AI agents, n8n and Make workflows, MCP integrations and RAG systems with Computyne. Start with a free automation consultation.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/ai-agents-workflow-automation#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/ai-agents-workflow-automation#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are AI agent development services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI agent development services involve designing, integrating and evaluating software that uses models, context and approved tools to carry out defined tasks. Computyne supports custom agents, multi-agent orchestration, MCP integration, knowledge retrieval and intelligent workflow automation, with permissions and human review defined for the use case."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are AI agents different from traditional workflow automation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Traditional workflow automation executes predefined rules and branches. AI agents can use model outputs to interpret unstructured inputs or select from approved tools. The two approaches can work together: use deterministic logic where rules are clear and AI where interpretation is useful, with validation and escalation for uncertain outputs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is intelligent process automation (IPA)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Intelligent process automation combines rule-based automation or robotic process automation (RPA) with AI for tasks such as document extraction, classification and exception identification. Use approved connectors or UI automation for legacy systems, and keep sensitive decisions and unresolved exceptions with the appropriate people."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which workflow platforms and AI models can Computyne work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne scopes workflows with n8n, Make, Zapier, Microsoft Power Automate and other appropriate tools, and evaluates models from providers such as OpenAI, Anthropic and Google. The choice depends on integration coverage, model performance, cost, access, licensing and deployment requirements. Exact versions and capabilities are confirmed during discovery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is MCP and how does it help with integrations?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Model Context Protocol (MCP) is an open protocol for connecting compatible AI applications with tools and data. It can standardise tool definitions and access patterns, but each connection still requires compatible clients and servers, authentication, permissions and testing. Computyne can scope custom servers or existing connectors for approved systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can AI agents work with our internal documents and systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where approved access and suitable interfaces are available. Retrieval-augmented generation (RAG) can retrieve relevant internal information to support grounded answers. Integrations can also use APIs, webhooks or MCP to work with authorised records. Access restrictions, evidence checks and update permissions are defined during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does AI agent development cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes a free initial consultation, scoped pilot projects from $1,500 and dedicated development teams from $5,000 per month. Production builds receive a fixed-price scoped quote. Final terms depend on complexity, integrations, data preparation, deployment and support; third-party usage and hosting costs are scoped separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the AI automation pilot free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The initial automation consultation is free. A scoped working pilot is a paid proof of concept, with published starting pricing of $1,500 per project. We agree the sample tasks, success criteria, deliverables and final price before work begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to deploy a custom AI agent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The schedule depends on the task, integration complexity, data readiness, security review and acceptance tests. A focused pilot may be scheduled over a few weeks, while a production rollout needs agreed testing and approval. Computyne provides a project-specific timeline after discovery rather than a universal delivery guarantee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you deploy AI workflows on-premise or in a private cloud?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Private cloud or on-premise deployment can be assessed for suitable workflows, models and connectors, including self-hosted orchestration options. The architecture must match data residency, network, licensing and security requirements. Hosting alone does not guarantee regulatory compliance or that every external service remains within your data boundary."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you prevent incorrect or unauthorised agent actions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree action limits, access scopes, input and output validation and representative tests. Tool calls must be checked by the application rather than trusting model instructions alone. Sensitive changes require authorised approval, and unresolved failures are logged or routed to review according to the agreed workflow."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after the automation is deployed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The agreed handover can include workflow configuration, test evidence, runbooks, known limitations and monitoring responsibilities. For ongoing support, define alert thresholds, incident escalation, model or connector changes and maintenance ownership. Your organisation approves production releases and controls the authorised use of the system."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ai-agents-workflow-automation#service",
+      "name": "AI Agents & Workflow Automation Services",
+      "serviceType": "Custom AI agent development and business workflow automation",
+      "url": "https://www.computyne.com/ai-agents-workflow-automation",
+      "description": "Automate repeatable business processes with custom AI agents, intelligent workflows and secure system integrations. Computyne designs, builds and tests automation around your existing tools, data and approval rules, from document processing and CRM updates to knowledge retrieval and multi-agent workflows.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/ai-agents-workflow-automation#webpage"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses seeking integrated AI agents and process automation"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI automation solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom AI agent development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "n8n and Make workflow automation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "MCP server development and integration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Agentic RAG and knowledge systems"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-agent orchestration systems"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Intelligent process automation (IPA)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI workflow automation by business function"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/ai-agents-workflow-automation#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Agents & Workflow Automation",
+          "item": "https://www.computyne.com/ai-agents-workflow-automation"
+        }
+      ]
+    }
+  ]
+}

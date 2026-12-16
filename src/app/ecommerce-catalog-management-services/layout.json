@@ -1,0 +1,128 @@
+{
+  "slug": "ecommerce-catalog-management-services",
+  "label": "Catalog services",
+  "breadcrumb": "E-commerce Catalog Management Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Supplier files",
+      "CSV",
+      "Excel",
+      "PIM"
+    ],
+    [
+      "AI exports",
+      "Product specifications",
+      "Review logs"
+    ],
+    [
+      "Store categories",
+      "Marketplace templates",
+      "PIM"
+    ],
+    [
+      "Product master",
+      "Variant matrix",
+      "ERP"
+    ],
+    [
+      "SEO fields",
+      "CMS",
+      "Brand glossary"
+    ],
+    [
+      "Image editors",
+      "Digital asset library",
+      "PIM"
+    ],
+    [
+      "Shopify",
+      "Amazon",
+      "WooCommerce",
+      "Magento"
+    ],
+    [
+      "CSV",
+      "ERP",
+      "PIM",
+      "Test imports"
+    ]
+  ],
+  "outputs": [
+    "Catalog audit",
+    "Field map",
+    "Sample SKUs",
+    "Product files",
+    "Handover report"
+  ],
+  "outputDetails": [
+    "SKU counts and gaps by category.",
+    "Source priorities and approval rules.",
+    "Titles, attributes, images and open questions.",
+    "Import templates and a list of exceptions.",
+    "Changes made, unresolved items and next updates."
+  ],
+  "processCta": [
+    "Have a launch date and SKU count in mind?",
+    "",
+    "quote",
+    "Request a Quote"
+  ],
+  "qualityHeadings": [
+    "Listing quality",
+    "Data and publishing controls"
+  ],
+  "qualityOutcomes": [
+    "A record of what changed and what needs approval.",
+    "You control system access and publishing rights."
+  ],
+  "ownership": [
+    "We prepare records, check the evidence and flag exceptions.",
+    "You set commercial rules and approve publication."
+  ],
+  "qualityIntro": "Agree on the source of truth, what reviewers can change and which decisions stay with your merchandising team.",
+  "faqTitle": "Planning your catalog",
+  "faqLabels": [
+    [
+      "entry",
+      "Supplier files"
+    ],
+    [
+      "review",
+      "AI and human review"
+    ],
+    [
+      "cart",
+      "Channels and variants"
+    ],
+    [
+      "lock",
+      "Publishing controls"
+    ],
+    [
+      "clock",
+      "Scope and timing"
+    ]
+  ],
+  "events": [
+    "ecommerce_catalog_management_services_solution_view",
+    "ecommerce_catalog_management_services_enquiry"
+  ],
+  "whyTitle": "What changes for your merchandising team?",
+  "processTitle": "From supplier file to approved listings",
+  "whyIntro": "Your team sets the range, brand rules and prices. Our catalog specialists handle the work between a supplier update and a listing you can approve.",
+  "benefitIcons": [
+    "clock",
+    "cart",
+    "research"
+  ],
+  "inlineEnquiries": true,
+  "solutionAction": "Request a Sample Listing",
+  "solutionIntent": "pilot",
+  "industryIntro": "A shopper buying a bedspread needs different information from a trade buyer ordering a case of parts. We define the checks for each category with you."
+}

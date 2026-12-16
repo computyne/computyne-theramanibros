@@ -1,0 +1,208 @@
+{
+  "validatedOn": "2026-12-09",
+  "route": "/hire-data-entry-specialists",
+  "status": "Passed route validation; full-application integration remains a deployment check",
+  "productionBuild": {
+    "framework": "Next.js 16.5.1",
+    "renderer": "React 19.3.1",
+    "command": "next build --webpack",
+    "result": "passed",
+    "output": "statically prerendered route",
+    "finalBuildAfterVisualRefinements": true
+  },
+  "contentPreservation": {
+    "contentJsonByteIdentical": true,
+    "sha256": "b9448a987c7d5f5d3e78322d22ddda5a0827caa7c0d09e5136e4f5e77978bac7",
+    "primaryTextStringsMatched": 377,
+    "primaryTextStringsExpected": 377,
+    "activeContentValuesChecked": 255,
+    "missingOriginalPrimaryText": [],
+    "missingOriginalHeadings": [],
+    "sharedFormTextConfigurationUnchanged": true,
+    "counts": {
+      "h1": 1,
+      "bodySections": 14,
+      "solutionAreas": 6,
+      "solutionBullets": 29,
+      "benefits": 10,
+      "primaryIndustries": 8,
+      "additionalIndustries": 3,
+      "deliverablePairs": 5,
+      "workflowSteps": 5,
+      "qualityControls": 5,
+      "securityParagraphs": 2,
+      "platformCategories": 7,
+      "platformChips": 36,
+      "engagementModels": 4,
+      "comparisonFactors": 7,
+      "caseStudies": 2,
+      "relatedServices": 5,
+      "faqQuestions": 12,
+      "faqGroups": 4,
+      "primaryExpectedStrings": 377,
+      "activeContentValues": 255,
+      "sharedFormIntegrations": 1
+    }
+  },
+  "sharedHeaderFooter": {
+    "importsPropsAndRenderCallsPreserved": true,
+    "sourceFilesChanged": false,
+    "existingHeaderWrapperRulePreserved": true
+  },
+  "technicalSEO": {
+    "canonical": "https://www.computyne.com/hire-data-entry-specialists",
+    "titleCharacters": 49,
+    "descriptionCharacters": 137,
+    "originalMetadataWordingPreserved": true,
+    "socialImage": "/service-images/hire-data-entry-specialists-social.png",
+    "socialImageSize": [
+      1200,
+      630
+    ],
+    "schemaTypes": [
+      "Organization",
+      "Service",
+      "OfferCatalog",
+      "WebPage",
+      "BreadcrumbList",
+      "FAQPage"
+    ],
+    "faqCount": 12,
+    "faqVisibleTextAndSchemaParity": true,
+    "singleH1": true,
+    "duplicateIds": false,
+    "brokenAriaIdReferences": false,
+    "deliveryTableNamedAndScoped": true,
+    "jsonLdSafelyEscapedAndServerRendered": true
+  },
+  "browserChecks": {
+    "viewportWidths": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "allFourteenAssertionsPassed": true,
+    "tests": [
+      {
+        "name": "Actual prerendered route HTML returned status 200 in isolated browser fixture",
+        "passed": true
+      },
+      {
+        "name": "One main landmark and one H1",
+        "passed": true
+      },
+      {
+        "name": "Title, description, canonical and 1200 x 630 social-image metadata",
+        "passed": true
+      },
+      {
+        "name": "All 12 FAQ structured-data answers exactly match content.json",
+        "passed": true
+      },
+      {
+        "name": "All six services, 29 service bullets and 12 FAQs present in DOM",
+        "passed": true
+      },
+      {
+        "name": "All 377 original primary text values preserved",
+        "passed": true
+      },
+      {
+        "name": "Axe WCAG 2 A/AA and WCAG 2.1 AA audit: zero route violations",
+        "passed": true
+      },
+      {
+        "name": "Tabs, native FAQ disclosures, keyboard navigation and zero horizontal overflow at 1440px",
+        "passed": true
+      },
+      {
+        "name": "Tabs, native FAQ disclosures, keyboard navigation and zero horizontal overflow at 768px",
+        "passed": true
+      },
+      {
+        "name": "Tabs, native FAQ disclosures, keyboard navigation and zero horizontal overflow at 390px",
+        "passed": true
+      },
+      {
+        "name": "Tabs, native FAQ disclosures, keyboard navigation and zero horizontal overflow at 320px",
+        "passed": true
+      },
+      {
+        "name": "Quote and pilot CTA event contracts, native link fallback and focus destination",
+        "passed": true
+      },
+      {
+        "name": "Zero browser page runtime errors during route interactions",
+        "passed": true
+      },
+      {
+        "name": "JavaScript disabled: every solution and FAQ category visible; CTA navigates to form",
+        "passed": true
+      }
+    ],
+    "runtimeErrors": [],
+    "automatedAccessibility": {
+      "tool": "axe-core",
+      "rules": [
+        "wcag2a",
+        "wcag2aa",
+        "wcag21aa"
+      ],
+      "scope": "route main; shared fixtures excluded",
+      "violations": []
+    },
+    "horizontalDocumentOverflow": false,
+    "noJavaScriptContentAndEnquiryAnchor": "passed",
+    "finalMobileLayoutChecks": [
+      {
+        "width": 390,
+        "documentWidth": 390,
+        "tableFont": "12px",
+        "skip": {
+          "focused": false,
+          "top": -76.19999694824219,
+          "transform": "matrix(1, 0, 0, 1, 0, -88.2)"
+        },
+        "headerBottom": 104,
+        "breadcrumbTop": 124,
+        "activeElement": "BODY"
+      },
+      {
+        "width": 320,
+        "documentWidth": 320,
+        "tableFont": "12px",
+        "skip": {
+          "focused": false,
+          "top": -76.19999694824219,
+          "transform": "matrix(1, 0, 0, 1, 0, -88.2)"
+        },
+        "headerBottom": 104,
+        "breadcrumbTop": 124,
+        "activeElement": "BODY"
+      }
+    ]
+  },
+  "visualReview": {
+    "desktopWidth": 1440,
+    "mobileWidth": 390,
+    "method": "Actual production HTML/CSS with captured live theme/header/footer and local font/image fixtures. Scripts removed only for deterministic screenshot capture; functional interactions verified separately.",
+    "sectionsReviewed": 14,
+    "finalRefinements": [
+      "Mobile hero leaves 20px between captured shared header and breadcrumbs.",
+      "Mobile delivery-table text increased to 12px; no horizontal overflow at 320px and 390px."
+    ],
+    "screenshotsAreInternalOnly": true
+  },
+  "harnessNotes": [
+    "All interaction assertions completed successfully. Single-process Chromium closed a browser during cleanup; this separate teardown issue did not invalidate completed route assertions.",
+    "Repeated navigation in the isolated environment was intermittent. Deterministic visual review used the same compiled markup and styles with assets inlined."
+  ],
+  "integrationLimitations": [
+    "The ZIP is a route module, not the full existing application. Build validation supplied fixtures for shared imports absent from the upload.",
+    "Shared Header/Footer functionality and the real ServiceQuoteForm submission service require the installed application. No enquiry was submitted.",
+    "Site-wide sitemap, robots.txt, HTTP headers, Search Console status, live URL responses and field Core Web Vitals require deployment checks.",
+    "Automated accessibility checks do not replace a complete manual accessibility audit."
+  ],
+  "dependenciesAddedToProduction": []
+}

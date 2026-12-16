@@ -1,0 +1,218 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-enrichment-services#webpage",
+      "url": "https://www.computyne.com/data-enrichment-services",
+      "name": "Data Enrichment Services | Computyne",
+      "description": "Enrich B2B and CRM data with verified company and contact attributes. Computyne provides source checks, field mapping and managed data enrichment services.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-enrichment-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-enrichment-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is B2B data enrichment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "B2B enrichment adds relevant company and professional attributes to existing records. These may include industry, location, company size, business domain and authorized contact fields, depending on the purpose and available evidence. Start with a clear list of target attributes and the business decision each field will support."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between enrichment and appending?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Appending fills specified missing fields. Enrichment is broader: it can add context, update existing attributes and identify quality problems to make a record more useful for a business decision. Appending usually fills specific gaps; enrichment can add new context, classification and updated information beyond the original schema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you enrich Salesforce and HubSpot records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to approved access and field mapping. We can work from exports or an agreed system workflow, preserving record IDs and reviewing proposed changes before import. A mapped import file and representative test batch allow CRM owners to approve changes before updating production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you enrich data for account-based marketing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can add agreed firmographic and account attributes for audience segmentation and qualification. Campaign eligibility, lawful use and suppression requirements remain part of the approved brief. Agree target account criteria, priority segments and permitted contact fields first."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you deal with unavailable company attributes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We return an explicit unavailable or review status rather than inventing information. Where sources disagree, we document the conflict and follow the agreed resolution procedure. An unavailable value is reported as such; we do not treat an estimate as a verified fact."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will you overwrite existing CRM fields?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only according to the agreed update policy. A non-overwrite rule can retain valid existing values and deliver proposed corrections separately for review. Set field-level overwrite rules and protect trusted values or recent internal updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can enriched data improve lead scoring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Additional company and account attributes allow your team to apply more relevant qualification criteria. The enrichment supplies the fields; your team determines the scoring logic and assesses its effectiveness. Your team defines scoring weights; additional attributes can make the inputs more complete, but cannot guarantee a sale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What determines the cost of data enrichment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on the number of records, target attributes, match complexity, permitted source availability and refresh needs. A sample helps establish expected coverage and effort. Attribute complexity, market coverage, source licences, matching effort and review frequency affect the quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample before outsourcing data enrichment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share existing record identifiers, target fields, permitted sources and CRM import rules. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Evaluate match and fill rates separately, with an example of unsupported or conflicting data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is our information protected during data enrichment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Agree permitted sources and use before personal or commercially sensitive data is handled."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-enrichment-services#service",
+      "name": "Data Enrichment Services",
+      "url": "https://www.computyne.com/data-enrichment-services",
+      "serviceType": "Data Enrichment Services",
+      "description": "Enrich B2B and CRM data with verified company and contact attributes. Computyne provides source checks, field mapping and managed data enrichment services.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-enrichment-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Enrichment Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "B2B Data Enrichment",
+              "description": "Build more useful company and contact profiles around your target market."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRM Data Enrichment",
+              "description": "Add context without disrupting established CRM records."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact & Email Data Enrichment",
+              "description": "Improve the completeness of authorised contact information."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Firmographic & Demographic Enrichment",
+              "description": "Add contextual fields for legitimate audience and market analysis."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Cleansing",
+              "description": "Resolve errors that would undermine enrichment and analysis.",
+              "url": "https://www.computyne.com/data-cleansing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sales & Marketing Data Enrichment",
+              "description": "Provide usable attributes for prioritizing accounts and campaigns."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-enrichment-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Enrichment Services",
+          "item": "https://www.computyne.com/data-enrichment-services"
+        }
+      ]
+    }
+  ]
+}

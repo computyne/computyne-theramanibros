@@ -1,0 +1,631 @@
+{
+  "hero": {
+    "title": "Managed Web Scraping Services",
+    "tagline": "Collect at scale. Track change. Trust the feed.",
+    "description": "Turn approved online sources into reliable, structured data feeds. Computyne builds and manages web scraping workflows for product intelligence, competitor monitoring, property listings and business datasets. Define your sources, fields and refresh schedule; we scope collection, validation and delivery around those requirements.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001:2022",
+      "Information security certification"
+    ],
+    [
+      "Custom scope",
+      "Source and field requirements"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Web scraping that delivers the data, not another tool to maintain"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Managed collection for your web data requirements"
+    ],
+    "industries": [
+      "Industries we support",
+      "How web scraping supports different industries"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right web scraping engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for your data operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about web scraping"
+    ]
+  },
+  "overview": [
+    "Web scraping automates the retrieval of selected information from online sources and transforms it into a structured dataset. Computyne provides managed web scraping services for businesses that need repeatable data collection but prefer not to maintain each crawler or parser themselves. We assess source permissions, availability and technical feasibility before deciding how to collect.",
+    "Common assignments include product catalogues, competitor price monitoring, property listings, vacancy data, financial publications and customer reviews. Each source is mapped to a common schema, with rules for identifiers, observation dates, currencies, changes and missing values. Where an authorised API or licensed feed is more suitable, we can scope that approach instead of scraping pages.",
+    "Our data processing experience since 2009 helps connect extraction to operational use. Choose a one-off collection or an ongoing feed, with review thresholds, maintenance responsibilities and delivery schedules defined for your sources."
+  ],
+  "challenges": [
+    [
+      "Changing page layouts",
+      "A changed field or template can leave otherwise successful runs incomplete.",
+      "prompt"
+    ],
+    [
+      "Non-comparable records",
+      "Products and listings require matching rules before price comparisons are meaningful.",
+      "entry"
+    ],
+    [
+      "Stale observations",
+      "Unclear refresh windows make old prices or unavailable offers appear current.",
+      "clock"
+    ],
+    [
+      "Access restrictions",
+      "Source terms, quotas and licences may limit collection and redistribution.",
+      "lock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Web Data Extraction Services",
+      "short": "Website extraction",
+      "key": "entry",
+      "url": "/data-extraction-services",
+      "link": "Explore Web Data Extraction Services",
+      "description": "Build structured datasets from selected web pages instead of requiring analysts to copy individual fields.",
+      "example": "Approved web pages and schema",
+      "output": "Normalised online records",
+      "review": "Required fields and coverage",
+      "bullets": [
+        "Capture defined fields from permitted web sources",
+        "Collect records from authorised portals and directories",
+        "Map outputs to a consistent schema",
+        "Check sample accuracy and missing values"
+      ]
+    },
+    {
+      "title": "Ecommerce Web Scraping Services",
+      "short": "E-commerce scraping",
+      "key": "cart",
+      "url": "",
+      "link": "",
+      "description": "Create comparable product observations for catalogue and pricing teams.",
+      "example": "Product URLs and identifiers",
+      "output": "Product and offer dataset",
+      "review": "SKU, currency and date",
+      "bullets": [
+        "Collect product titles, attributes and identifiers",
+        "Track price and availability at agreed intervals",
+        "Capture published rating and review information where permitted",
+        "Compare seller and brand attributes across sources"
+      ]
+    },
+    {
+      "title": "Competitor Price & Market Monitoring",
+      "short": "Price monitoring",
+      "key": "science",
+      "url": "/competitor-analysis-services",
+      "link": "Explore Competitor Price & Market Monitoring",
+      "description": "Track comparable offers and changes over time with enough context to distinguish a genuine price movement from a product mismatch.",
+      "example": "Competitor list and matching rules",
+      "output": "Price change register",
+      "review": "Product match and currency",
+      "bullets": [
+        "Monitor changes in comparable competitor prices",
+        "Record offers, discounts and their observation dates",
+        "Compare assortment coverage and product variants",
+        "Provide observations for market trend analysis"
+      ]
+    },
+    {
+      "title": "Real Estate Data Scraping Services",
+      "short": "Real estate scraping",
+      "key": "house",
+      "url": "/property-data-collection-services",
+      "link": "Explore Real Estate Data Scraping Services",
+      "description": "Extract permitted residential and commercial listing records for property market analysis.",
+      "example": "Approved listing sources and markets",
+      "output": "Property listing observations",
+      "review": "Property match and listing status",
+      "bullets": [
+        "Capture published listing attributes",
+        "Collect comparable price and rental observations",
+        "Record location and local market fields",
+        "Cover agreed residential and commercial segments"
+      ]
+    },
+    {
+      "title": "Job Board & Recruitment Data Scraping",
+      "short": "Job market scraping",
+      "key": "brief",
+      "url": "",
+      "link": "",
+      "description": "Prepare permitted vacancy data for workforce planning and recruitment market research.",
+      "example": "Approved job sources and job taxonomy",
+      "output": "Vacancy dataset",
+      "review": "Posting dates and duplicate jobs",
+      "bullets": [
+        "Capture public vacancy details from authorised sources",
+        "Track posting volumes and hiring patterns",
+        "Classify skills and role requirements",
+        "Summarise publicly visible company hiring activity"
+      ]
+    },
+    {
+      "title": "Financial & Business Data Scraping",
+      "short": "Finance & business",
+      "key": "invoice",
+      "url": "",
+      "link": "",
+      "description": "Collect published business and financial observations, retaining the reporting period and source for review.",
+      "example": "Approved filings and market sources",
+      "output": "Financial research records",
+      "review": "Units, reporting periods and identifiers",
+      "bullets": [
+        "Extract defined fields from published financial reports",
+        "Collect authorised securities and market observations",
+        "Capture public company profile information",
+        "Track selected economic indicators and release dates"
+      ]
+    },
+    {
+      "title": "Social Media & Review Scraping",
+      "short": "Reviews & sentiment",
+      "key": "message",
+      "url": "",
+      "link": "",
+      "description": "Gather permitted review or aggregate social observations for brand and customer experience analysis.",
+      "example": "Approved public sources and topics",
+      "output": "Review and feedback dataset",
+      "review": "Permission, timestamps and coverage",
+      "bullets": [
+        "Collect accessible reviews within source rules",
+        "Prepare feedback data for sentiment and theme analysis",
+        "Record authorised aggregate engagement metrics",
+        "Support evidence-based brand monitoring"
+      ]
+    },
+    {
+      "title": "Custom Web Scraping Solutions",
+      "short": "Custom scraping",
+      "key": "prompt",
+      "url": "",
+      "link": "",
+      "description": "Develop extraction around a defined business schema and the source access you are entitled to use.",
+      "example": "Source access and field specification",
+      "output": "Custom extraction workflow",
+      "review": "Acceptance test and schema",
+      "bullets": [
+        "Configure source-specific extraction rules",
+        "Map industry-specific information into defined fields",
+        "Supply agreed file or integration formats",
+        "Align collection runs with operational objectives"
+      ]
+    },
+    {
+      "title": "Enterprise Web Crawling Services",
+      "short": "Enterprise crawling",
+      "key": "spark",
+      "url": "",
+      "link": "",
+      "description": "Maintain scoped recurring collection with controlled scheduling and explicit checks for failures.",
+      "example": "Authorised URL inventory and schedule",
+      "output": "Monitored recurring feed",
+      "review": "Run logs, missing records and changes",
+      "bullets": [
+        "Design crawler capacity for agreed source coverage",
+        "Process large authorised datasets in repeatable batches",
+        "Respect access permissions, rate limits and security requirements",
+        "Monitor extraction failures and adapt to approved source changes"
+      ]
+    }
+  ],
+  "support": [
+    "Have a specific web scraping requirement?",
+    "Share approved URLs or feeds, target fields, record volumes and refresh schedule. We can assess feasibility, define deliverables and propose a suitable engagement.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce crawler maintenance overhead",
+      [
+        [
+          "Less technical maintenance",
+          "Reduce the internal effort of maintaining collection scripts."
+        ],
+        [
+          "Lower operational overhead",
+          "Consolidate collection, monitoring and review in a managed workflow."
+        ],
+        [
+          "More time for product development",
+          "Let your engineers focus on the systems that use the data."
+        ]
+      ]
+    ],
+    [
+      "Get more dependable recurring data",
+      [
+        [
+          "More timely market visibility",
+          "Receive observations at an agreed collection frequency."
+        ],
+        [
+          "Fewer misleading comparisons",
+          "Compare records using consistent identifiers, units and dates."
+        ],
+        [
+          "Clearer coverage",
+          "Know which sources or fields need further review."
+        ]
+      ]
+    ],
+    [
+      "Scale data feeds with your business",
+      [
+        [
+          "Expandable coverage",
+          "Add approved sources or markets as requirements grow."
+        ],
+        [
+          "Easier integration",
+          "Receive consistent data formats for analytics and systems."
+        ],
+        [
+          "More predictable delivery",
+          "Agree scope, cadence and acceptance checks before production."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed collection and monitoring",
+      "We select appropriate authorised collection methods, configure field mappings and monitor run coverage. Ongoing maintenance is scoped around source changes and delivery needs."
+    ],
+    [
+      "Schema and coverage checks",
+      "We define product or record matching rules, timestamps and required fields. Representative samples and recurring runs are checked for missing data and mapping changes."
+    ],
+    [
+      "Flexible collection and feed delivery",
+      "We assess permitted source access, test new mappings on representative records and provide structured files or agreed feeds suited to your downstream applications."
+    ]
+  ],
+  "industries": [
+    [
+      "E-commerce & retail",
+      "Automate permitted extraction of product attributes, offer prices, availability and reviews for recurring catalogue and pricing intelligence feeds.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Real estate",
+      "Capture permitted listing prices, property attributes, location references and change history from authorised portals and data feeds.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Finance & banking",
+      "Collect licensed or permitted financial reports, company disclosures and market reference data on an agreed schedule for downstream analysis.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Technology, SaaS & ITES",
+      "Monitor approved public product pages, feature descriptions, subscription tiers and competitor updates using structured extraction rules.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Healthcare & life sciences",
+      "Extract permitted provider-directory entries, public research metadata and medical product listings without collecting private patient information.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Logistics & transportation",
+      "Gather permitted public freight-rate observations, carrier directories and service-area updates to support logistics market monitoring.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Energy & utilities",
+      "Monitor permitted published utility tariffs, energy-price notices, project announcements and regulatory datasets for recurring market updates.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Travel & hospitality",
+      "Monitor permitted accommodation rates, availability, destination listings and review observations for pricing and market intelligence.",
+      "",
+      "travel"
+    ]
+  ],
+  "process": [
+    [
+      "Scope source access",
+      "Agree target websites or feeds, fields, rights, geography and cadence."
+    ],
+    [
+      "Design collection",
+      "Select authorised APIs, feeds or page extraction and configure field mapping."
+    ],
+    [
+      "Test the data",
+      "Run a representative sample and compare the captured fields with source observations."
+    ],
+    [
+      "Run and monitor",
+      "Schedule the agreed collection, track coverage and validate records and changes."
+    ],
+    [
+      "Deliver and maintain",
+      "Deliver the agreed file or feed and assess permitted source changes as part of ongoing scope."
+    ]
+  ],
+  "quality": [
+    [
+      "Define record matching",
+      "Agree identifiers, variants, currencies, observation times and required coverage."
+    ],
+    [
+      "Monitor extraction quality",
+      "Review run counts, required fields, duplicates and source samples."
+    ],
+    [
+      "Handle source changes",
+      "Flag schema changes, failed runs and blocked access rather than silently filling gaps."
+    ]
+  ],
+  "security": [
+    [
+      "Source usage rights",
+      "Check applicable permissions, terms, access limits and licensing before collection."
+    ],
+    [
+      "Controlled collection",
+      "Use approved access methods, respect rate limits and restrict credentials."
+    ],
+    [
+      "Data purpose and retention",
+      "Agree what can be collected, stored, transferred and reused, including privacy-sensitive fields."
+    ]
+  ],
+  "pricingIntro": "Choose an engagement around number of sources, access requirements, page complexity, record count, refresh frequency and maintenance. Confirm acceptance criteria and commercial terms before work begins.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Commission a defined web scraping assignment with agreed outputs.",
+      [
+        "Defined input and acceptance criteria",
+        "Agreed delivery schedule",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed delivery schedule",
+      "Maintain a repeatable flow of web scraping deliverables.",
+      [
+        "Agreed source coverage and cadence",
+        "Change and exception reporting",
+        "Delivery format agreed upfront"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing service agreement",
+      "Assign ongoing capacity to web scraping requirements as volume or scope changes.",
+      [
+        "Agreed roles and responsibilities",
+        "Capacity matched to workload",
+        "Review and reporting cadence"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Scope and terms agreed upfront",
+      "Evaluate a representative sample before committing to production.",
+      [
+        "Representative inputs",
+        "Agreed sample checks",
+        "Review of feasibility and next steps"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on number of sources, access requirements, page complexity, record count, refresh frequency and maintenance. Share representative inputs and the required output (CSV, JSON, Excel or an agreed scheduled API feed) to receive a tailored proposal.",
+  "comparisonIntro": "Compare the cost and responsibility of running web scraping internally, using a tool or commissioning a managed service. The best option depends on your data and operational requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate the agreed workflow, capacity and quality review. Your team approves scope, access and acceptance.",
+      "Recurring or complex web scraping with defined outputs."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, methods and review.",
+      "Work requiring close internal control or permanent specialist capacity."
+    ],
+    [
+      "Self-service software",
+      "Your team configures tools, monitors outputs and resolves exceptions.",
+      "Repeatable inputs and existing technical capacity."
+    ],
+    [
+      "Independent contractor",
+      "Management and quality responsibilities vary by contract.",
+      "Small, well-defined assignments with internal review available."
+    ]
+  ],
+  "caseIntro": "See how our teams collected competitor prices and property data, then checked the records before delivery.",
+  "cases": [
+    [
+      "MANUFACTURING · PRICE INTELLIGENCE",
+      "Automated competitor price benchmarking and web research",
+      "Helped a multinational tyre manufacturer monitor and compare competitor pricing across US and European markets.",
+      [
+        [
+          "80%",
+          "Less manual effort"
+        ],
+        [
+          "2.5%",
+          "Improved gross margins"
+        ]
+      ],
+      "/case-studies/automated-competitor-price-benchmarking-web-research",
+      "cart"
+    ],
+    [
+      "REAL ESTATE · DATA COLLECTION",
+      "Property data collection and market research for a US real estate firm",
+      "Combined property observations into a consistent dataset for market research and operational use.",
+      [
+        [
+          "80%",
+          "Faster data aggregation"
+        ],
+        [
+          "60%",
+          "Less manual effort"
+        ]
+      ],
+      "/case-studies/real-estate-property-data-collection-and-market-research",
+      "house"
+    ]
+  ],
+  "related": [
+    [
+      "Data Collection Services",
+      "Gather and organise approved source information for a defined business dataset.",
+      "/data-collection-services",
+      "entry"
+    ],
+    [
+      "Data Mining Services",
+      "Identify relevant patterns and trends in structured and unstructured data.",
+      "/data-mining-services",
+      "science"
+    ],
+    [
+      "Data Management Services",
+      "Maintain organised, usable information across business systems.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "E-commerce Catalog Management Services",
+      "Maintain consistent product information across online channels.",
+      "/ecommerce-catalog-management-services",
+      "cart"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are managed web scraping services?",
+      "A managed scraping provider configures and runs permitted collection workflows, structures captured fields and supplies the agreed dataset. Computyne also scopes validation, scheduling and maintenance so your team can focus on using the data."
+    ],
+    [
+      "Service scope",
+      "How do I check that a recurring web feed has not silently lost records?",
+      "Compare record counts and missing fields with earlier deliveries. Check a sample against approved source pages when values change unexpectedly. Keep source URLs and collection dates so the team can distinguish a real change from an extraction issue."
+    ],
+    [
+      "Service scope",
+      "Which websites can you collect from?",
+      "Source suitability depends on access rights, terms, available interfaces and technical feasibility. We review target URLs and licensed feeds before accepting the project. A source being publicly viewable does not by itself establish permission for every use."
+    ],
+    [
+      "Service scope",
+      "Can you monitor competitor pricing and availability?",
+      "Yes, from permitted sources. We agree product-matching rules, currency, geography and observation intervals to make comparisons meaningful. Changes are delivered with source and observation context where required."
+    ],
+    [
+      "Service scope",
+      "What is the difference between crawling and scraping?",
+      "Crawling discovers and visits pages; scraping extracts specific information from them. A collection programme may use both to cover the agreed sources and populate a consistent output schema."
+    ],
+    [
+      "Quality & security",
+      "Is web scraping legal?",
+      "Legality depends on jurisdiction, the source, access method, terms, data type and intended use. We assess permissions and restrictions during scoping. We do not treat public access as blanket permission or promise universal legal compliance."
+    ],
+    [
+      "Quality & security",
+      "How do you manage source changes and failed runs?",
+      "We define expected fields and coverage, monitor scheduled runs and flag changed layouts or unavailable sources. Collection changes are assessed against the agreed scope and access conditions before implementation."
+    ],
+    [
+      "Delivery & pricing",
+      "How much does custom web scraping cost?",
+      "Quotes depend on source complexity, number of websites, record volume, frequency, validation and ongoing maintenance. Share representative URLs and target fields to establish a feasible approach and commercial scope."
+    ],
+    [
+      "Delivery & pricing",
+      "Can I receive a daily or weekly dataset?",
+      "Yes, subject to source availability and permitted access. The schedule, timezone, delivery channel, update logic and failed-run procedure are agreed before production begins."
+    ],
+    [
+      "Getting started",
+      "Can you deliver data directly to our systems?",
+      "Structured files and scoped API or database integrations are available depending on the target environment. Confirm authentication, field mapping and operational ownership before the integration is approved."
+    ],
+    [
+      "Getting started",
+      "What should I provide for a scraping pilot?",
+      "Provide representative permitted sources, example fields, estimated volumes, desired refresh cadence and an output sample. We assess access and feasibility before proposing a test batch."
+    ]
+  ],
+  "seo": {
+    "title": "Web Scraping Services | Computyne",
+    "description": "Managed web scraping services for product prices, property listings and business data. Custom extraction, scheduled feeds, validation and delivery.",
+    "canonical": "https://www.computyne.com/web-scraping-services",
+    "alt": "Web Scraping Services — Computyne managed data workflow"
+  },
+  "benefitChallenges": [
+    "Website changes, broken mappings and scheduled jobs demand ongoing technical attention from internal teams.",
+    "Changing prices, unavailable products and inconsistent identifiers make old or incomplete observations misleading.",
+    "Adding websites, markets or fields can make a previously simple collection workflow hard to manage."
+  ]
+}

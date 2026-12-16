@@ -1,0 +1,206 @@
+{
+  "slug": "real-estate-property-listing-services",
+  "label": "Real Estate Property Listing Services capabilities",
+  "breadcrumb": "Real Estate Property Listing Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Matrix",
+      "Paragon",
+      "Flexmls",
+      "Stellar MLS",
+      "CRMLS",
+      "Bright MLS",
+      "MRED"
+    ],
+    [
+      "IDX feed specifications",
+      "MLS",
+      "RESO"
+    ],
+    [
+      "Zillow",
+      "Trulia",
+      "Realtor.com",
+      "Rightmove",
+      "Zoopla",
+      "Domain",
+      "LoopNet"
+    ],
+    [
+      "Broker CMS",
+      "brand guidelines",
+      "portal templates"
+    ],
+    [
+      "Media libraries",
+      "portal upload tools",
+      "CMS"
+    ],
+    [
+      "CRM",
+      "title references",
+      "floorplans",
+      "portal checks"
+    ],
+    [
+      "LoopNet",
+      "CoStar",
+      "EGi",
+      "CRM",
+      "commercial listing templates"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "BoomTown",
+      "LionDesk",
+      "Follow Up Boss"
+    ]
+  ],
+  "outputs": [
+    "Channel and listing specification",
+    "Listing SOP and access plan",
+    "Reviewed listing sample",
+    "Channel-ready property records",
+    "Listing maintenance report"
+  ],
+  "outputDetails": [
+    "Field mappings, source priority, permissions, review requirements and update cadence.",
+    "Destination field templates, authorized roles and exception-handling instructions.",
+    "Listing-ready records, media checks and a list of unresolved issues.",
+    "Structured listings, approved updates and exceptions linked to the property ID.",
+    "Completed updates, pending reviews, rejected imports and relevant channel status records."
+  ],
+  "processCta": [
+    "Discuss your property listing data entry requirements",
+    "Share broker-approved listing examples, required MLS/portal fields, publishing permissions, media and update cadence. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed property listing data entry execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for property listing data entry before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Real Estate Property Listing Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "real_estate_property_listing_services_solution_view",
+    "real_estate_property_listing_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing property listing data entry",
+  "processTitle": "How we deliver property listing data entry",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "listing",
+    "title": "Property listing control panel",
+    "sources": [
+      [
+        "document",
+        "Property brief"
+      ],
+      [
+        "entry",
+        "Approved media"
+      ],
+      [
+        "brief",
+        "CRM record"
+      ]
+    ],
+    "stages": [
+      "Map attributes",
+      "Check channels",
+      "Prepare updates"
+    ],
+    "output": "MLS and portal-ready listings",
+    "metrics": [
+      "Property identity",
+      "Status checks",
+      "Media review"
+    ],
+    "overview": "Multi-channel listing register",
+    "columns": [
+      "Channel",
+      "Current record",
+      "Status"
+    ],
+    "rows": [
+      [
+        "MLS",
+        "Approved price",
+        "Checked"
+      ],
+      [
+        "Portal",
+        "Photo mapping",
+        "Checked"
+      ],
+      [
+        "Broker CRM",
+        "Status change",
+        "Review"
+      ]
+    ],
+    "note": "Release requires broker-authorized approval."
+  },
+  "whyIntro": "Outsourcing property listing data entry helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Property data often moves through agents, a CRM, an MLS feed and several portals before a buyer makes an enquiry. A small change in the approved price or availability must be reflected in all relevant records without losing important listing history.",
+  "challengeImpact": [
+    "Unqualified enquiries, customer frustration and extra work for agents.",
+    "Delayed publishing and reduced listing usability.",
+    "Avoidable corrections, buyer dissatisfaction and advertising or compliance review."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource property listing data entry",
+    "items": [
+      "Your team publishes or updates the same property across multiple authorized channels.",
+      "New development launches or portfolio changes create a listing backlog.",
+      "Agents spend time correcting price, status, media or required-field discrepancies."
+    ],
+    "brief": "Share broker-approved listing examples, required MLS/portal fields, publishing permissions, media and update cadence."
+  },
+  "challengeTitle": "Why property listing errors affect visibility and buyer confidence"
+}

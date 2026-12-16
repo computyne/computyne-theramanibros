@@ -1,0 +1,83 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/ecommerce-catalog-management-services#webpage",
+      "url": "https://www.computyne.com/ecommerce-catalog-management-services",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/ecommerce-catalog-management-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/ecommerce-catalog-management-services#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ecommerce-catalog-management-services#service",
+      "name": "Ecommerce Catalog Management Services",
+      "url": "https://www.computyne.com/ecommerce-catalog-management-services",
+      "serviceType": [
+        "Ecommerce catalog management",
+        "Product data entry",
+        "Human review of AI-generated product listings"
+      ],
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/ecommerce-catalog-management-services#webpage"
+      },
+      "alternateName": "E-commerce Catalogue Management Services"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/ecommerce-catalog-management-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Management Services",
+          "item": "https://www.computyne.com/data-management-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "E-commerce Catalog Management Services",
+          "item": "https://www.computyne.com/ecommerce-catalog-management-services"
+        }
+      ]
+    }
+  ]
+}

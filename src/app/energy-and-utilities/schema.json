@@ -1,0 +1,199 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/energy-and-utilities#webpage",
+      "url": "https://www.computyne.com/energy-and-utilities",
+      "name": "Energy & Utilities BPO Services | Computyne",
+      "description": "Managed energy and utility back-office support for meter-to-cash, billing, customer operations, regulatory reporting and asset data management.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/energy-and-utilities#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/energy-and-utilities#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are energy and utilities BPO services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Energy and utilities BPO services provide managed support for agreed back-office operations such as billing records, meter data checks, customer administration, asset data and reporting preparation. The delivery scope complements internal utility operations and does not transfer technical control, safety decisions or regulatory authority to the processing team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which meter-to-cash tasks can be outsourced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tasks can include organizing meter and usage records, checking account and service-point references, preparing billing inputs, recording adjustment requests and maintaining collections or reporting data. The utility retains responsibility for tariff interpretation, approved billing calculations and financial decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with our billing, GIS or asset management systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to approved access, resource suitability and training. We review the target schema, identifiers, required fields and permitted actions before production. Integration or migration requirements are scoped separately where they go beyond ordinary data maintenance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle missing or unusual meter readings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We apply the agreed checks for required values, units, periods and available source evidence. Missing or unusual readings are recorded for review rather than silently replaced. Any estimation or adjustment follows the utility's approved methods and authorization process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help prepare regulatory and ESG reporting data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can organize relevant operational information, source documents and calculation inputs using approved reporting definitions and periods. The responsible professionals verify the calculations, determine applicable requirements and approve submissions. We do not independently certify regulatory or sustainability claims."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is utility customer and infrastructure information protected?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree restricted access roles, secure transfer and storage, retention requirements and escalation contacts before sharing production data. Administrative processing is separated from safety-critical or operational control functions. Additional requirements specific to the utility or jurisdiction are reviewed during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support ongoing asset data quality and migration projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, scope can include mapping asset registers, capturing field records, reviewing possible duplicates and maintaining scheduled updates. A representative sample helps establish identity rules and reconciliation effort. Unresolved asset matches are returned for technical review before changes are applied."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What operational reports can we receive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Typical reports can include processed record volumes, billing or asset exceptions, pending source documents, quality findings and performance against agreed delivery measures. The scope specifies the reporting cadence, status definitions and owner for each category of unresolved work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What determines the cost of utility outsourcing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on account or asset volume, data frequency, system access, field complexity, reporting requirements and review effort. Provide a representative sample and the expected output and coverage hours to receive a tailored proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can we evaluate a utility data workflow before rollout?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Begin with a defined meter, customer or asset data batch. Compare outputs with approved identifiers, units, reporting rules and review criteria. Agree access, commercial terms and evaluation measures before live data is shared, then use the findings to plan the wider engagement."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/energy-and-utilities#service",
+      "name": "Energy & Utilities BPO and Data Outsourcing Services",
+      "serviceType": "Energy & Utilities BPO and Data Outsourcing Services",
+      "url": "https://www.computyne.com/energy-and-utilities",
+      "description": "Managed energy and utility back-office support for meter-to-cash, billing, customer operations, regulatory reporting and asset data management.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/energy-and-utilities#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Energy & Utilities solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Meter-to-Cash BPO Services",
+              "description": "Support billing administration by preparing meter, consumption, tariff and customer account records under approved rules. Review missing values or unusual readings and route proposed adjustments to the authorized billing owner."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customer Operations & Utility Support",
+              "description": "Maintain accurate account and service-request information and support approved customer communication procedures. Connect queries to the correct account, service point and billing reference without making unauthorized service changes."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Regulatory Compliance & Reporting Support",
+              "description": "Organize the records and supporting evidence needed for regulatory, audit and sustainability-related reporting. Use the client's approved definitions, units and periods; keep interpretation, submission and certification with the responsible qualified owners."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Asset & Field Data Management",
+              "description": "Maintain structured records for assets, locations and maintenance activities under the client's approved data model. Reconcile identifiers across field records, GIS and work orders while preserving uncertain observations for technical review.",
+              "url": "https://www.computyne.com/data-management-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/energy-and-utilities#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.computyne.com/#industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Energy & Utilities",
+          "item": "https://www.computyne.com/energy-and-utilities"
+        }
+      ]
+    }
+  ]
+}

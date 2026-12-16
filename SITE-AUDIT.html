@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SEO and AI search readiness audit</title>
+<style>
+/* One light look, on screen and on paper. The report is read inside the app,
+   which has its own theme toggle, and a saved document has no way to hear about
+   it: a report that follows the OS scheme alone shows a black panel inside a
+   light app for anyone whose two settings disagree. */
+:root{--bg:#fff;--fg:#0a0a0a;--fg-2:#454545;--fg-3:#8f8f8f;--rule:#ebebeb;--rule-2:#dcdcdc;--sunk:#fafafa;
+  /* The one token a report template may change. Left as the text color, so a
+     report with no template looks exactly as it did before. */
+  --accent:var(--fg)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);margin:0;padding:0 24px 120px;font-size:18px;line-height:1.65;letter-spacing:-.003em;
+  font-family:Geist,-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.shell{max-width:1100px;margin:0 auto}
+header{padding:40px 0 0;max-width:660px}
+h1{font-size:clamp(34px,6vw,56px);font-weight:700;line-height:1.03;letter-spacing:-.035em;margin:0;text-wrap:balance}
+.byline{margin:24px 0 0;font-size:16px;color:var(--fg-2)}
+.body{display:grid;grid-template-columns:minmax(0,660px) 1fr;gap:0 64px;margin:48px 0 0}
+/* Both explicitly in row 1: without it the rail auto-places into row 1 and
+   pushes the article down a whole row, opening an empty band above the text. */
+article{grid-column:1;grid-row:1;min-width:0}
+.rail{grid-column:2;grid-row:1;font-size:14px;color:var(--fg-3);padding-top:6px}
+.rail .sticky{position:sticky;top:40px}
+.toc-label{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3);margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li{margin:0 0 7px}
+.toc a{color:var(--fg-2);text-decoration:none}
+.toc a:hover{color:var(--fg)}
+/* Below 900px the rail is dropped rather than stacked: a contents list above
+   the report is a wall to scroll past on a phone, not a shortcut. */
+@media (max-width:900px){.body{grid-template-columns:1fr}.rail{display:none}}
+article p{margin:0 0 26px;text-wrap:pretty}
+h2{font-size:30px;font-weight:600;letter-spacing:-.025em;line-height:1.2;margin:60px 0 22px;text-wrap:balance}
+h3{font-size:20px;font-weight:600;letter-spacing:-.015em;margin:38px 0 14px}
+a{color:var(--fg);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--rule-2)}
+strong{font-weight:600}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:var(--sunk);border:1px solid var(--rule);padding:1px 5px;border-radius:4px}
+ul,ol{margin:0 0 26px;padding-left:22px}li{margin:0 0 11px}li::marker{color:var(--fg-3)}
+li ul,li ol{margin:9px 0 0}li li{margin:0 0 6px;color:var(--fg-2)}
+/* The first screen: the verdict, then the plan. The verdict is the largest
+   text under the title, so the conclusion is what a scanning reader lands on. */
+article p.verdict{font-size:clamp(21px,2.7vw,25px);line-height:1.38;font-weight:500;letter-spacing:-.018em;margin:0 0 8px}
+.plan{list-style:none;counter-reset:plan;margin:0 0 8px;padding:0;border-top:2px solid var(--fg)}
+.plan li{counter-increment:plan;display:grid;grid-template-columns:40px minmax(0,1fr);margin:0;padding:15px 0 16px;border-bottom:1px solid var(--rule-2)}
+.plan li:last-child{border-bottom:none}
+.plan li::before{content:counter(plan);grid-row:1/3;font-size:27px;line-height:1.15;font-weight:700;letter-spacing:-.03em;color:var(--accent)}
+.plan a,.plan b{grid-column:2;font-weight:600;line-height:1.35;text-decoration:none}
+.plan span{grid-column:2;font-size:16px;line-height:1.45;color:var(--fg-2);margin-top:4px}
+/* One move: its size in figures, the steps in a box, the reasons in grey. The
+   steps are the darkest block in the move, the reasons step back. */
+article{counter-reset:move}
+.move{counter-increment:move;margin:46px 0 0;padding:30px 0 0;border-top:1px solid var(--rule-2)}
+.move h3{font-size:24px;line-height:1.24;letter-spacing:-.02em;margin:0 0 20px;text-wrap:balance}
+.move h3::before{content:counter(move) ". ";color:var(--accent)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:16px 28px;margin:0 0 26px}
+article .facts p{margin:0;font-size:14px;line-height:1.4;color:var(--fg-2)}
+.facts b{display:block;font-size:25px;line-height:1.15;font-weight:600;letter-spacing:-.025em;color:var(--fg);font-variant-numeric:tabular-nums;margin:0 0 5px}
+article p.label{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-3);margin:0 0 10px}
+.do{background:var(--sunk);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:4px 10px 10px 4px;padding:18px 22px 8px;margin:0 0 24px}
+.do p.label{color:var(--accent)}
+.do ol,.do ul{margin-bottom:12px}
+/* Steps: the ordered list in a "Do this" box. Each number sits in a circle and
+   a line runs down through the circles; a step's parts hang off it as a
+   nested list. An unordered list in the box stays a plain list. */
+.do>ol{list-style:none;counter-reset:step;padding:0}
+.do>ol>li{counter-increment:step;position:relative;margin:0;padding:0 0 13px 38px}
+.do>ol>li::before{content:counter(step);position:absolute;left:0;top:3px;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--accent);background:var(--bg);color:var(--accent);font-size:13px;font-weight:600;line-height:21px;text-align:center}
+.do>ol>li::after{content:"";position:absolute;left:11px;top:32px;bottom:1px;border-left:1.5px solid var(--rule-2)}
+.do>ol>li:last-child{padding-bottom:0}.do>ol>li:last-child::after{display:none}
+.why{font-size:16.5px}.why li{color:var(--fg-2);margin:0 0 8px}
+.note{border-left:2px solid var(--fg);padding:2px 0 2px 22px;margin:0 0 26px}
+.note p{margin:0;color:var(--fg-2)}
+.note p+p{margin-top:14px}
+.tw{overflow-x:auto;margin:0 0 30px}
+table{border-collapse:collapse;width:100%;font-size:15.5px;min-width:440px}
+/* Headers wrap, so one that names its market and date does not push the table
+   wider than the column. */
+th{text-align:left;font-weight:500;font-size:14px;line-height:1.35;color:var(--fg-3);padding:0 20px 10px 0;border-bottom:1px solid var(--rule-2);vertical-align:bottom}
+td{padding:13px 20px 13px 0;border-bottom:1px solid var(--rule);vertical-align:top;color:var(--fg-2)}
+td:first-child{color:var(--fg)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}td.n{white-space:nowrap}
+td:last-child,th:last-child{padding-right:0}
+tr:last-child td{border-bottom:none}
+/* The rows the plan acts on. */
+tr.pick td{color:var(--fg);background:var(--sunk)}
+tr.pick td:first-child{font-weight:600;box-shadow:inset 3px 0 0 var(--accent);padding-left:12px}
+details{border-top:1px solid var(--rule);padding:16px 0 0;margin:0 0 26px}
+summary{cursor:pointer;font-size:16px;font-weight:600}
+details[open] summary{margin:0 0 20px}
+figure{margin:0 0 30px}
+figcaption{font-size:14px;color:var(--fg-3);margin-top:8px}
+.bars{display:grid;grid-template-columns:minmax(90px,170px) 1fr auto;gap:10px 12px;align-items:center;font-size:14px}
+.bars .label{color:var(--fg-2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bars .track{display:block;height:20px;background:var(--sunk)}
+.bars .bar{display:block;height:100%;background:var(--accent);opacity:.16}
+.bars .value{font-variant-numeric:tabular-nums;min-width:3ch;text-align:right}
+svg{display:block;max-width:100%;height:auto}
+hr{border:none;border-top:1px solid var(--rule);margin:60px 0}
+footer{max-width:660px;margin:64px 0 0;padding:26px 0 0;border-top:1px solid var(--rule);font-size:15px;color:var(--fg-3)}
+@media print{
+  /* A zero top margin hides the browser's own print header (date, tab title);
+     the bottom margin holds a page counter instead of the browser's URL line.
+     The body padding supplies the visible page margins. */
+  @page{margin:0 0 12mm 0;@bottom-center{content:counter(page) " of " counter(pages);font:10px -apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;color:#8f8f8f}}
+  body{background:#fff;color:#111;padding:14mm 16mm 6mm;font-size:11pt}
+  .shell,.body{display:block;max-width:none}
+  header{padding:0;max-width:none}
+  h1{font-size:26pt}
+  h2{font-size:15pt;margin:22pt 0 10pt}
+  h3{font-size:12pt;margin:14pt 0 6pt}
+  article,footer{max-width:none}
+  .rail{display:none}
+  .move{margin:20pt 0 0;padding:16pt 0 0}
+  .move h3{font-size:14pt}
+  article p.verdict{font-size:14pt}
+  .facts b{font-size:16pt}
+  h1,h2,h3,.label{break-after:avoid}
+  table,figure,.note,svg,.plan li,.facts,.do li{break-inside:avoid}
+  .do,tr.pick td{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  tr,td,th{break-inside:avoid}
+  p,li{orphans:3;widows:3}
+  thead{display:table-header-group}
+  .tw{overflow:visible}
+  table{font-size:10pt;min-width:0}
+  .byline,footer,figcaption{font-size:9.5pt}
+  svg,.bars .bar,.bars .track{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  a{text-decoration:none}
+}
+</style></head>
+<body><div class="shell">
+<header><h1>SEO and AI search readiness audit</h1><p class="byline">Computyne · 12 December 2026 · Public website and local production build</p></header>
+<div class="body"><aside class="rail"><div class="sticky"><p class="toc-label">Contents</p><nav class="toc" aria-label="Contents"><ol><li><a href="#what-to-do">What to do</a></li><li><a href="#live-website">Live website</a></li><li><a href="#seo">SEO</a></li><li><a href="#aeo">Answer engine optimization</a></li><li><a href="#geo">Generative and AI search</a></li><li><a href="#responsive">Responsive layouts</a></li><li><a href="#inventory">Page inventory</a></li><li><a href="#method">How this report was made</a></li></ol></nav></div></aside><article>
+<p class="verdict">Release the generated sitemap and URL fixes. The live sitemap lists 62 pages and misses 21 reachable pages. The local build includes all 83, plus 17 more indexable pages.</p>
+<h2 id="what-to-do">What to do</h2>
+<ol class="plan"><li><a href="#move-1">Release and verify the 100-page sitemap</a><span>The production build and all 100 canonical URLs passed local checks.</span></li><li><a href="#move-2">Repair the heading sequence on 10 pages</a><span>Nine articles and the contact page skip a level in their main content.</span></li><li><a href="#move-3">Give the staffing case study a measurement note</a><span>Two prominent results would be easier for a buyer or answer engine to attribute.</span></li></ol>
+<section class="move" id="move-1"><h3>Release and verify the 100-page sitemap</h3><div class="facts"><p><b>62</b> URLs in the public sitemap</p><p><b>100</b> URLs in the verified build</p></div><div class="do"><p class="label">Do this</p><ol><li>Deploy the verified application through the normal release process.</li><li>Check the public sitemap and the data-standardization redirect after release. Submit the root sitemap in Search Console and inspect a newly included case study.</li></ol></div><p class="label">Why</p><ul class="why"><li>The previous local root sitemap listed five of the 17 case studies. The replacement reads the page tree and both content catalogs at build time. Adding a page, post or study updates the XML on the next build.</li><li>Only the 42 articles and studies with recorded content dates have a last-modified entry. The staffing draft, error pages and redirect sources are excluded.</li></ul></section>
+<section class="move" id="move-2"><h3>Repair the heading sequence on 10 pages</h3><div class="facts"><p><b>9</b> blog articles</p><p><b>1</b> contact page</p></div><div class="do"><p class="label">Do this</p><ol><li>Use the heading flags in the page inventory to edit the affected sections. For the resume-parsing article, make “Key Data Points Extracted” an H3 beneath its H2.</li><li>On the contact page, make “Get a quote” an H2 under the page title. Keep typography in CSS so the heading level follows the document structure.</li></ol></div><p class="label">Why</p><ul class="why"><li>The current sequence jumps from H2 to H4 in the resume-parsing article and from H1 to H3 on the contact page. Logical nesting helps readers navigate the page by heading.</li></ul></section>
+<section class="move" id="move-3"><h3>Give the staffing case study a measurement note</h3><div class="facts"><p><b>60%</b> faster turnaround reported</p><p><b>99.5%</b> formatting accuracy reported</p></div><div class="do"><p class="label">Do this</p><ol><li>Ask the account owner for the comparison period, number of resumes reviewed, baseline turnaround and definition of an accurate file.</li><li>Add the confirmed figures beside the results table and identify whose quality review produced them. Use only details the client has cleared for publication.</li></ol></div><p class="label">Why</p><ul class="why"><li>The case study identifies the customer type and workflow and reports specific results. Adding measurement context gives a reader enough information to interpret and attribute those figures. <a href="https://www.computyne.com/case-studies/resume-formatting-services-staffing-recruitment" target="_blank" rel="noopener">UK staffing case study</a></li></ul></section>
+<h2 id="live-website">Live website</h2><p>The direct crawl followed public page links from the production sitemap. The separate 50-page crawler sample also checked heading and snippet conventions.</p>
+<div class="tw"><table><thead><tr><th>Live observation</th><th>Evidence</th><th>Implication</th></tr></thead><tbody><tr><td>Page responses</td><td>92 paths checked. 83 returned HTTP 200, eight redirected permanently, and one returned HTTP 404.</td><td>All 83 successful pages have counterparts in the local sitemap.</td></tr>
+<tr><td>Broken URL</td><td>The data cleansing page linked to /data-standardization-services. The published service uses /data-standarization-services.</td><td>The build redirects the correctly spelled alias to the established canonical URL.</td></tr>
+<tr><td>Headings and snippets</td><td>In the 50-page sample the crawler flagged skipped heading levels on 50, titles over 60 characters on 47, and descriptions over 160 characters on 21.</td><td>Review the visible snippet and heading context. Character thresholds alone do not establish truncation or lost traffic.</td></tr>
+<tr><td>Structured data</td><td>12 of the 83 successful live responses had no JSON-LD script. The live case study listing also had no H1 in its response HTML.</td><td>The verified build supplies a main heading and parseable JSON-LD on every sitemap page.</td></tr></tbody></table></div>
+<h2 id="seo">SEO</h2><p>All 100 sitemap URLs returned HTTP 200, allowed indexing, specified their own canonical URL, and had one H1, a unique title and a unique meta description. Each page had an incoming link in another sitemap page’s HTML.</p>
+<div class="tw"><table><thead><tr><th>Change or check</th><th>Verified result</th></tr></thead><tbody><tr><td>Favicon</td><td>The blue and orange Computyne mark is available as a scalable SVG, a four-size ICO and a 180-pixel Apple touch icon. Next.js advertises the icons in the page head.</td></tr>
+<tr><td>Crawler discovery</td><td>The root sitemap contains 58 fixed pages, 25 blog posts and 17 case studies. Robots.txt advertises it. The existing sectional and legacy blog sitemaps still return valid XML.</td></tr>
+<tr><td>Navigation and status</td><td>The industries breadcrumb leads to the homepage industry section. The nested resume-formatting URL returns HTTP 308. The error URL and unknown article and case study slugs return HTTP 404.</td></tr>
+<tr><td>Preview assets</td><td>Document processing and resume formatting now reference available 1280 × 800 images. The crawl found no missing local image files among the checked image and Open Graph URLs.</td></tr>
+<tr><td>Snippet review</td><td>20 local titles exceed 60 characters and 16 descriptions exceed 160. Use the inventory lengths to select pages for editorial review.</td></tr></tbody></table></div>
+<h2 id="aeo">Answer engine optimization</h2><p>Across 83 pages, 682 marked-up FAQ entries had their questions and answers in the server-rendered main content. This gives crawlers the same answers readers can open on the page. The browser check also opened a homepage FAQ on a phone-sized screen.</p><p>All 25 blog posts expose BlogPosting data and all 17 case studies expose Article data. The automation guide now publishes a page title, canonical URL and WebPage data and has an incoming link from the AI automation service.</p>
+<h2 id="geo">Generative and AI search</h2><p>The published robots.txt permitted Googlebot, OAI-SearchBot and PerplexityBot to request all 83 successful live page paths. The local AI reader guide now points to the article library, case studies, project summaries and canonical sitemap. Server-rendered answers and attributable project results are the stronger evidence a search system can quote. <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" target="_blank" rel="noopener">Google’s generative search guidance</a> · <a href="https://developers.openai.com/api/docs/bots" target="_blank" rel="noopener">OpenAI crawler documentation</a></p><p>Search Console and Analytics were disconnected, and the project had no tracked AI answers. Index coverage, traffic, actual bot fetches, brand mentions and AI citation frequency remain unmeasured.</p>
+<h2 id="responsive">Responsive layouts</h2><p>Headless Chromium tested all 100 indexable pages and the staffing draft at 360, 768 and 1440 CSS pixels. All 303 measurements fit the viewport and kept the main heading within its horizontal bounds. Six affected page layouts were checked again after the final edits.</p><p>The mobile navigation drawer opened and closed, the homepage FAQ toggled, and the contact form fit its visitor-facing controls at 360 pixels. Wide automation comparison tables scrolled inside their containers. The checks covered Chromium with third-party scripts blocked. Safari, Firefox, real-device rendering and field Core Web Vitals remain unmeasured.</p>
+<h2 id="inventory">Page inventory</h2><p>Use this inventory to locate the 10 heading issues and review long search snippets. Counts are from the local production build. A live link opens the public address, which may still serve the previous release.</p><details><summary>All 100 canonical pages</summary><div class="tw"><table><thead><tr><th>Canonical path</th><th>Live crawl¹</th><th>Title / description characters</th><th>FAQ entries</th><th>Main heading sequence</th></tr></thead><tbody><tr><td><a href="https://www.computyne.com/" target="_blank" rel="noopener">/</a></td><td>200</td><td>35 / 154</td><td>4</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/about-us" target="_blank" rel="noopener">/about-us</a></td><td>200</td><td>50 / 144</td><td>8</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/ai-agents-workflow-automation" target="_blank" rel="noopener">/ai-agents-workflow-automation</a></td><td>200</td><td>52 / 139</td><td>12</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/appraisal-data-entry-services" target="_blank" rel="noopener">/appraisal-data-entry-services</a></td><td>200</td><td>53 / 157</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/automation-stack" target="_blank" rel="noopener">/automation-stack</a></td><td>Outside crawl</td><td>52 / 142</td><td>0</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/bill-of-lading-data-entry-services" target="_blank" rel="noopener">/bill-of-lading-data-entry-services</a></td><td>200</td><td>46 / 152</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog" target="_blank" rel="noopener">/blog</a></td><td>200</td><td>59 / 159</td><td>0</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/ai-ocr-invoice-processing-automation-2026" target="_blank" rel="noopener">/blog/ai-ocr-invoice-processing-automation-2026</a></td><td>Outside crawl</td><td>66 / 211</td><td>0</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/best-resume-processing-services-bulk-volumes" target="_blank" rel="noopener">/blog/best-resume-processing-services-bulk-volumes</a></td><td>Outside crawl</td><td>67 / 157</td><td>6</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/best-virtual-assistant-services-businesses-2026" target="_blank" rel="noopener">/blog/best-virtual-assistant-services-businesses-2026</a></td><td>Outside crawl</td><td>65 / 158</td><td>6</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/bulk-invoice-validation-guide" target="_blank" rel="noopener">/blog/bulk-invoice-validation-guide</a></td><td>200</td><td>70 / 192</td><td>6</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/consent-gap-ai-data-enrichment-services-2026" target="_blank" rel="noopener">/blog/consent-gap-ai-data-enrichment-services-2026</a></td><td>Outside crawl</td><td>72 / 181</td><td>0</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/data-entry-outsourcing-what-businesses-should-know" target="_blank" rel="noopener">/blog/data-entry-outsourcing-what-businesses-should-know</a></td><td>Outside crawl</td><td>58 / 158</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/ecommerce-invoice-processing" target="_blank" rel="noopener">/blog/ecommerce-invoice-processing</a></td><td>200</td><td>65 / 146</td><td>5</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/finance-and-accounting-bpo-benefits" target="_blank" rel="noopener">/blog/finance-and-accounting-bpo-benefits</a></td><td>200</td><td>61 / 148</td><td>8</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/freight-invoice-audit-checklist" target="_blank" rel="noopener">/blog/freight-invoice-audit-checklist</a></td><td>200</td><td>74 / 158</td><td>5</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/how-invoice-validation-works" target="_blank" rel="noopener">/blog/how-invoice-validation-works</a></td><td>Outside crawl</td><td>76 / 163</td><td>0</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/how-to-cleanse-data-in-excel" target="_blank" rel="noopener">/blog/how-to-cleanse-data-in-excel</a></td><td>200</td><td>71 / 202</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/human-in-the-loop-real-estate-data-entry" target="_blank" rel="noopener">/blog/human-in-the-loop-real-estate-data-entry</a></td><td>Outside crawl</td><td>62 / 148</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/human-oversight-in-automated-invoice-processing" target="_blank" rel="noopener">/blog/human-oversight-in-automated-invoice-processing</a></td><td>200</td><td>69 / 235</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/invoice-processing-outsourcing-month-end-close" target="_blank" rel="noopener">/blog/invoice-processing-outsourcing-month-end-close</a></td><td>200</td><td>52 / 152</td><td>5</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/manage-ecommerce-product-catalog" target="_blank" rel="noopener">/blog/manage-ecommerce-product-catalog</a></td><td>200</td><td>84 / 149</td><td>5</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/outsource-real-estate-data-entry" target="_blank" rel="noopener">/blog/outsource-real-estate-data-entry</a></td><td>Outside crawl</td><td>58 / 156</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/outsource-vs-inhouse-freight-audit-roi-comparison" target="_blank" rel="noopener">/blog/outsource-vs-inhouse-freight-audit-roi-comparison</a></td><td>Outside crawl</td><td>57 / 149</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/pre-vs-post-freight-audit-cost-savings" target="_blank" rel="noopener">/blog/pre-vs-post-freight-audit-cost-savings</a></td><td>Outside crawl</td><td>81 / 198</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/real-estate-data-collection-due-diligence" target="_blank" rel="noopener">/blog/real-estate-data-collection-due-diligence</a></td><td>Outside crawl</td><td>84 / 193</td><td>0</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/real-estate-data-collection-use-cases-and-sources" target="_blank" rel="noopener">/blog/real-estate-data-collection-use-cases-and-sources</a></td><td>Outside crawl</td><td>64 / 164</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/resume-formatting-services-guide" target="_blank" rel="noopener">/blog/resume-formatting-services-guide</a></td><td>Outside crawl</td><td>70 / 140</td><td>6</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/time-recruiters-waste-on-cv-formatting" target="_blank" rel="noopener">/blog/time-recruiters-waste-on-cv-formatting</a></td><td>Outside crawl</td><td>61 / 158</td><td>4</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/what-is-a-prompt-engineer-and-why-hire-one" target="_blank" rel="noopener">/blog/what-is-a-prompt-engineer-and-why-hire-one</a></td><td>200</td><td>52 / 156</td><td>5</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/what-is-resume-parsing-a-beginners-guide" target="_blank" rel="noopener">/blog/what-is-resume-parsing-a-beginners-guide</a></td><td>Outside crawl</td><td>66 / 180</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/blog/why-startups-hire-virtual-assistants" target="_blank" rel="noopener">/blog/why-startups-hire-virtual-assistants</a></td><td>Outside crawl</td><td>77 / 137</td><td>0</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies" target="_blank" rel="noopener">/case-studies</a></td><td>200</td><td>24 / 136</td><td>4</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise" target="_blank" rel="noopener">/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise</a></td><td>200</td><td>58 / 132</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/appraisal-valuation-data-mining-for-canadian-cre-intelligence-company" target="_blank" rel="noopener">/case-studies/appraisal-valuation-data-mining-for-canadian-cre-intelligence-company</a></td><td>200</td><td>53 / 141</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/automated-competitor-price-benchmarking-web-research" target="_blank" rel="noopener">/case-studies/automated-competitor-price-benchmarking-web-research</a></td><td>200</td><td>52 / 142</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/automating-resume-data-collection-from-handshake" target="_blank" rel="noopener">/case-studies/automating-resume-data-collection-from-handshake</a></td><td>200</td><td>55 / 132</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/business-listing-data-extraction-services-for-consulting-firm" target="_blank" rel="noopener">/case-studies/business-listing-data-extraction-services-for-consulting-firm</a></td><td>200</td><td>53 / 139</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/foreclosure-data-entry-collection-services-usa-real-estate" target="_blank" rel="noopener">/case-studies/foreclosure-data-entry-collection-services-usa-real-estate</a></td><td>200</td><td>56 / 142</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/freight-audit-invoice-validation-global-logistics-company" target="_blank" rel="noopener">/case-studies/freight-audit-invoice-validation-global-logistics-company</a></td><td>200</td><td>55 / 141</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing" target="_blank" rel="noopener">/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing</a></td><td>200</td><td>52 / 141</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/how-data-mining-helped-build-us-physicians-database" target="_blank" rel="noopener">/case-studies/how-data-mining-helped-build-us-physicians-database</a></td><td>200</td><td>49 / 138</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/improving-freight-billing-accuracy-standardized-data-integration" target="_blank" rel="noopener">/case-studies/improving-freight-billing-accuracy-standardized-data-integration</a></td><td>200</td><td>53 / 128</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/invoice-processing-automation-for-global-logistics-company" target="_blank" rel="noopener">/case-studies/invoice-processing-automation-for-global-logistics-company</a></td><td>200</td><td>53 / 151</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/invoice-processing-food-cost-management-software" target="_blank" rel="noopener">/case-studies/invoice-processing-food-cost-management-software</a></td><td>200</td><td>53 / 139</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/real-estate-property-data-collection-and-market-research" target="_blank" rel="noopener">/case-studies/real-estate-property-data-collection-and-market-research</a></td><td>200</td><td>57 / 151</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/real-estate-property-listing-services" target="_blank" rel="noopener">/case-studies/real-estate-property-listing-services</a></td><td>200</td><td>56 / 114</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/resume-formatting-services-staffing-recruitment" target="_blank" rel="noopener">/case-studies/resume-formatting-services-staffing-recruitment</a></td><td>200</td><td>51 / 140</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/salesforce-data-cleansing-enrichment" target="_blank" rel="noopener">/case-studies/salesforce-data-cleansing-enrichment</a></td><td>200</td><td>48 / 140</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/case-studies/transforming-raw-resume-into-structure-resume" target="_blank" rel="noopener">/case-studies/transforming-raw-resume-into-structure-resume</a></td><td>200</td><td>54 / 130</td><td>3</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/competitor-analysis-services" target="_blank" rel="noopener">/competitor-analysis-services</a></td><td>200</td><td>40 / 154</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/contact-us" target="_blank" rel="noopener">/contact-us</a></td><td>200</td><td>51 / 166</td><td>0</td><td>Review skipped level</td></tr>
+<tr><td><a href="https://www.computyne.com/data-annotation-services" target="_blank" rel="noopener">/data-annotation-services</a></td><td>200</td><td>51 / 159</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-appending-services" target="_blank" rel="noopener">/data-appending-services</a></td><td>200</td><td>35 / 139</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-cleansing-services" target="_blank" rel="noopener">/data-cleansing-services</a></td><td>200</td><td>35 / 152</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-collection-services" target="_blank" rel="noopener">/data-collection-services</a></td><td>200</td><td>36 / 150</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-enrichment-services" target="_blank" rel="noopener">/data-enrichment-services</a></td><td>200</td><td>36 / 155</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-entry-services" target="_blank" rel="noopener">/data-entry-services</a></td><td>200</td><td>31 / 156</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-extraction-services" target="_blank" rel="noopener">/data-extraction-services</a></td><td>200</td><td>36 / 151</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-hygiene-services" target="_blank" rel="noopener">/data-hygiene-services</a></td><td>200</td><td>33 / 151</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-labeling-services" target="_blank" rel="noopener">/data-labeling-services</a></td><td>200</td><td>54 / 153</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-management-services" target="_blank" rel="noopener">/data-management-services</a></td><td>200</td><td>36 / 155</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-mining-services" target="_blank" rel="noopener">/data-mining-services</a></td><td>200</td><td>32 / 157</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-solutions-services" target="_blank" rel="noopener">/data-solutions-services</a></td><td>200</td><td>35 / 156</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-standarization-services" target="_blank" rel="noopener">/data-standarization-services</a></td><td>200</td><td>41 / 154</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/data-validation-services" target="_blank" rel="noopener">/data-validation-services</a></td><td>200</td><td>36 / 151</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/document-digitization-services" target="_blank" rel="noopener">/document-digitization-services</a></td><td>200</td><td>48 / 151</td><td>12</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/document-processing-services" target="_blank" rel="noopener">/document-processing-services</a></td><td>200</td><td>51 / 133</td><td>14</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/ecommerce" target="_blank" rel="noopener">/ecommerce</a></td><td>200</td><td>39 / 163</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/ecommerce-catalog-management-services" target="_blank" rel="noopener">/ecommerce-catalog-management-services</a></td><td>200</td><td>50 / 148</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/ecommerce-product-data-entry-services" target="_blank" rel="noopener">/ecommerce-product-data-entry-services</a></td><td>200</td><td>49 / 151</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/energy-and-utilities" target="_blank" rel="noopener">/energy-and-utilities</a></td><td>200</td><td>31 / 143</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/finance-and-accounting" target="_blank" rel="noopener">/finance-and-accounting</a></td><td>200</td><td>41 / 158</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/forms-processing-services" target="_blank" rel="noopener">/forms-processing-services</a></td><td>200</td><td>49 / 145</td><td>12</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/freight-audit-services" target="_blank" rel="noopener">/freight-audit-services</a></td><td>200</td><td>58 / 147</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/healthcare" target="_blank" rel="noopener">/healthcare</a></td><td>200</td><td>38 / 156</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/hire-data-entry-specialists" target="_blank" rel="noopener">/hire-data-entry-specialists</a></td><td>200</td><td>50 / 156</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/hire-data-science-specialist" target="_blank" rel="noopener">/hire-data-science-specialist</a></td><td>200</td><td>52 / 159</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/hire-graphic-designers" target="_blank" rel="noopener">/hire-graphic-designers</a></td><td>200</td><td>50 / 159</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/hire-prompt-engineers" target="_blank" rel="noopener">/hire-prompt-engineers</a></td><td>200</td><td>44 / 150</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/hire-resources" target="_blank" rel="noopener">/hire-resources</a></td><td>200</td><td>59 / 150</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/hire-virtual-assistants" target="_blank" rel="noopener">/hire-virtual-assistants</a></td><td>200</td><td>46 / 149</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/hire-web-researchers" target="_blank" rel="noopener">/hire-web-researchers</a></td><td>200</td><td>53 / 158</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/image-annotation-services" target="_blank" rel="noopener">/image-annotation-services</a></td><td>200</td><td>57 / 155</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/image-data-entry-services" target="_blank" rel="noopener">/image-data-entry-services</a></td><td>200</td><td>37 / 150</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/invoice-processing-services" target="_blank" rel="noopener">/invoice-processing-services</a></td><td>200</td><td>56 / 151</td><td>19</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/ites" target="_blank" rel="noopener">/ites</a></td><td>200</td><td>40 / 161</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/list-building-services" target="_blank" rel="noopener">/list-building-services</a></td><td>200</td><td>38 / 152</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/logistics-and-transportation" target="_blank" rel="noopener">/logistics-and-transportation</a></td><td>200</td><td>47 / 167</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/logistics-data-entry-services" target="_blank" rel="noopener">/logistics-data-entry-services</a></td><td>200</td><td>41 / 143</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/mortgage-data-entry-support" target="_blank" rel="noopener">/mortgage-data-entry-support</a></td><td>200</td><td>39 / 152</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/multimodal-annotation-services" target="_blank" rel="noopener">/multimodal-annotation-services</a></td><td>200</td><td>56 / 161</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/property-data-collection-services" target="_blank" rel="noopener">/property-data-collection-services</a></td><td>200</td><td>45 / 154</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/real-estate" target="_blank" rel="noopener">/real-estate</a></td><td>200</td><td>41 / 163</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/real-estate-property-listing-services" target="_blank" rel="noopener">/real-estate-property-listing-services</a></td><td>200</td><td>49 / 156</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/resume-formatting-services" target="_blank" rel="noopener">/resume-formatting-services</a></td><td>200</td><td>53 / 151</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/text-annotation-services" target="_blank" rel="noopener">/text-annotation-services</a></td><td>200</td><td>51 / 154</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/video-annotation-services" target="_blank" rel="noopener">/video-annotation-services</a></td><td>200</td><td>55 / 151</td><td>11</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/web-research-services" target="_blank" rel="noopener">/web-research-services</a></td><td>200</td><td>33 / 155</td><td>10</td><td>Passed</td></tr>
+<tr><td><a href="https://www.computyne.com/web-scraping-services" target="_blank" rel="noopener">/web-scraping-services</a></td><td>200</td><td>33 / 147</td><td>10</td><td>Passed</td></tr></tbody></table></div><p>¹ HTTP status in the direct public crawl on 12 December 2026. Absence from that crawl does not establish whether a URL exists publicly.</p></details>
+<h2 id="method">How this report was made</h2><p>Prepared by Codex on 12 December 2026. <a href="https://openseo.so/docs/skills/seo-audit" target="_blank" rel="noopener">OpenSEO SEO Audit skill</a></p><ul><li>Direct public crawl of 62 sitemap entries and their reachable internal page links, plus a separate OpenSEO crawl capped at 50 pages. The live crawl checked each path once, ignored query-string variants and asset links, and respected robots.txt.</li><li>Local checks used the production Next.js build, HTTP responses, XML parsing, HTML metadata, JSON-LD, normalized FAQ text and headless Chromium geometry. A matching FAQ answer confirms text agreement, not independent verification of the claim.</li><li>The work was verified locally. Production deployment, Search Console submission, lead-form delivery and measurements of rankings or citations were outside the observed results.</li></ul><details><summary>Evidence and methodology</summary><p>OpenSEO crawl ID 783d4d44-04e9-4721-beaf-e72d89c314a4. The local crawl enumerated fixed routes and both content catalogs independently of the generated XML. The heading check scanned levels in the main content in document order. Date tags in XML were checked for supplied catalog dates. All 100 canonical URLs were distinct. The production sitemap had 62 distinct entries.</p><p><a href="https://www.computyne.com/sitemap.xml" target="_blank" rel="noopener">Live root sitemap</a> · <a href="https://www.computyne.com/robots.txt" target="_blank" rel="noopener">Live crawler directives</a> · <a href="https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap" target="_blank" rel="noopener">Google sitemap documentation</a></p></details>
+</article></div><footer>Computyne website audit · 12 December 2026</footer></div></body></html>

@@ -1,0 +1,175 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/hire-graphic-designers#webpage",
+      "name": "Hire Graphic Designers & Image Editors | Computyne",
+      "url": "https://www.computyne.com/hire-graphic-designers",
+      "description": "Hire dedicated graphic designers from India for branding, ads, e-commerce images and print. Managed creative delivery from $5/hour with a free five-hour pilot.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/hire-graphic-designers#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/hire-graphic-designers#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a dedicated graphic designer do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A dedicated graphic designer creates and adapts visual assets for your business within agreed working arrangements. Typical assignments include logos, campaign graphics, brochures, presentations, infographics and packaging artwork. Computyne can also match an image editor for specialised product or photographic work."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why hire graphic designers from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hiring a dedicated graphic designer from India adds offshore creative capacity without establishing a separate internal team. Computyne coordinates specialist matching, brand onboarding and agreed reviews, giving your business a practical way to manage recurring production and design requests."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can one specialist handle both graphic design and photo editing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where the selected specialist has the required skills. For complex design assignments or large image-editing batches, we may recommend separate specialists or a combined team. We assess the required work, tools and output standards before matching a resource."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to hire a graphic designer from India?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes hourly rates of $5–$8, part-time rates of $320–$480 per month and full-time rates of $600–$900 per month. Managed team pricing depends on scope. These indicative USD rates are subject to confirmation of specialist skills, workload and commercial terms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I hire a part-time or full-time graphic designer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. You can choose flexible hourly support, part-time capacity, full-time dedicated staffing or a managed creative team. The appropriate arrangement depends on your expected request volume, asset complexity and working schedule. We agree the terms before onboarding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I try a designer before starting an ongoing engagement?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Computyne offers a free five-hour design pilot so you can evaluate the workflow and sample output. Share your brief, brand guidelines and required asset type so we can agree the pilot scope and eligibility before work starts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you keep designs consistent with our brand guidelines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We begin by reviewing your approved brand assets, typography, colours, examples and output requirements. Work is checked against those standards, and feedback is incorporated within the agreed revision process. Your team retains final approval of the creative direction and deliverables."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect brand assets and design files?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne states that creative assets are handled under its ISO 27001 information security framework, confidentiality agreements and access controls. We agree authorised workspaces, asset-sharing arrangements, file retention and handover requirements before production begins. Usage rights for third-party fonts and imagery are confirmed separately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What tools and file formats can your designers work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on the specialist and brief, our designers support Adobe Photoshop, Illustrator, InDesign, Figma, Canva Pro and other published creative tools. Deliverables can include editable source files and agreed PNG, JPEG, SVG or PDF exports. We confirm software, licensing and format requirements during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer bulk e-commerce product image editing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Image-editing support includes background removal, masking, retouching, colour correction and ghost mannequin editing. We agree image dimensions, naming, cropping and platform-specific requirements for the batch before processing and reviewing the output."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long do onboarding and design requests take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes a typical onboarding period of three to five business days. Standard digital assets are generally quoted at 24–48 hours, with more complex print or multi-page work at 48–72 hours. Actual schedules depend on the brief, asset availability, approvals and agreed service levels."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-graphic-designers#service",
+      "name": "Dedicated graphic designers and image editors from India",
+      "serviceType": "Managed offshore creative staffing",
+      "url": "https://www.computyne.com/hire-graphic-designers",
+      "description": "Build creative capacity without expanding your in-house team. Computyne’s dedicated graphic designers and image editors turn briefs into brand-aligned marketing assets, product visuals, presentations and print-ready artwork. Get specialist support for everyday design requests, campaign rollouts and high-volume image editing, with agreed quality checks and delivery schedules.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/hire-graphic-designers#webpage"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Businesses requiring dedicated graphic design and image editing support"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/hire-graphic-designers#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hire Resources",
+          "item": "https://www.computyne.com/hire-resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hire Graphic Designers",
+          "item": "https://www.computyne.com/hire-graphic-designers"
+        }
+      ]
+    }
+  ]
+}

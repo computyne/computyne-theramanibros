@@ -1,0 +1,85 @@
+.scene {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 754px;
+  margin-inline: auto;
+  user-select: none;
+  /* The ambient glow extends behind the preceding CTAs on small screens. */
+  pointer-events: none;
+}
+.scene::before {
+  content: "";
+  position: absolute;
+  inset: -15%;
+  background: radial-gradient(ellipse, #0b9f9c47, transparent 66%);
+  z-index: -1;
+}
+.art {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 17px 16px #001a2e54);
+}
+.ticket {
+  display: flex;
+  align-items: center;
+  position: absolute;
+  gap: 2cqw;
+  padding: 1.9cqw 2.5cqw;
+  border-radius: 2.2cqw;
+  background: linear-gradient(130deg, #fff, #e6f7f8);
+  border: 1px solid #fff;
+  color: #103247;
+  box-shadow: 0 2px 1px #8ebcc7, 0 12px 26px #001d32a1;
+  line-height: 1.35;
+  white-space: nowrap;
+  bottom: 6%;
+  left: 13%;
+  font-size: clamp(11px, 2.75cqw, 20px);
+}
+.ticket i {
+  color: #006666;
+  background: #d2f0ec;
+  border-radius: 50%;
+  width: 6.7cqw;
+  height: 6.7cqw;
+  display: grid;
+  place-items: center;
+}
+.ticket svg { width: 3.8cqw; height: 3.8cqw; }
+.ticket strong { display: block; font-weight: 750; }
+.ticket small { display: block; color: #37596a; font-size: .9em; }
+.ticket b {
+  display: flex;
+  align-items: center;
+  gap: 1cqw;
+  padding-left: 2cqw;
+  border-left: 1px solid #bfd4d7;
+  color: #903f17;
+  font-weight: 700;
+  font-size: .86em;
+}
+.ticket b::before {
+  content: "";
+  width: 1.25cqw;
+  height: 1.25cqw;
+  background: #ed752d;
+  border-radius: 50%;
+}
+.collection { left: auto; right: 1%; bottom: 7%; }
+.collection b { color: #006b5f; }
+.collection b::before { background: #059b86; }
+.validation { bottom: 7%; }
+@media (prefers-reduced-motion: no-preference) {
+  .pulse { animation: trail 3s linear 1; }
+  .scan { animation: readPage 2s ease-in-out 2 alternate; }
+}
+@keyframes trail { to { stroke-dashoffset: -240; } }
+@keyframes readPage {
+  0% { transform: translateY(0); }
+  44% { transform: translateY(-78px); }
+  100% { transform: translateY(70px); }
+}

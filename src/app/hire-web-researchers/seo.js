@@ -1,0 +1,17 @@
+import c from "./content.json";
+const site="https://www.computyne.com";
+const {title,description,canonical}=c.seo;
+const organization=site+"/#organization", website=site+"/#website";
+const image={url:"/service-images/hire-web-researchers-og.png",width:1200,height:630,alt:c.seo.alt};
+export const metadata={metadataBase:new URL(site),title:{absolute:title},description,
+ alternates:{canonical},robots:{index:true,follow:true,googleBot:{index:true,follow:true,"max-image-preview":"large","max-snippet":-1,"max-video-preview":-1}},
+ openGraph:{type:"website",siteName:"Computyne",title,description,url:canonical,locale:"en_GB",images:[image]},
+ twitter:{card:"summary_large_image",title,description,images:[image.url]}};
+export const structuredData={"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","@id":organization,name:"Computyne",url:site+"/"},
+ {"@type":"WebSite","@id":website,name:"Computyne",url:site+"/",publisher:{"@id":organization}},
+ {"@type":["WebPage","FAQPage"],"@id":canonical+"#webpage",name:title,url:canonical,description,inLanguage:"en",isPartOf:{"@id":website},publisher:{"@id":organization},about:{"@id":canonical+"#service"},breadcrumb:{"@id":canonical+"#breadcrumb"},mainEntity:c.faqs.map(([,name,text])=>({"@type":"Question",name,acceptedAnswer:{"@type":"Answer",text}}))},
+ {"@type":"Service","@id":canonical+"#service",name:"Dedicated web researchers from India",serviceType:"Managed offshore web research staffing",url:canonical,description:c.hero.description,provider:{"@id":organization},mainEntityOfPage:{"@id":canonical+"#webpage"},audience:{"@type":"BusinessAudience",audienceType:"Businesses requiring dedicated web research and business intelligence support"}},
+ {"@type":"BreadcrumbList","@id":canonical+"#breadcrumb",itemListElement:[{"@type":"ListItem",position:1,name:"Home",item:site+"/"},{"@type":"ListItem",position:2,name:"Hire Resources",item:site+"/hire-resources"},{"@type":"ListItem",position:3,name:"Hire Web Researchers",item:canonical}]}
+]};
+export const quoteConfig={service:"Hire Web Researchers",sourcePage:"/hire-web-researchers",eyebrow:"Get in touch",title:"Tell us what you need to research",intro:"Share your research brief, target entities, sources and expected deliverables. We will help define the right research engagement.",intents:[{value:"quote",label:"Request a Quote",description:"Price your research scope and working schedule"},{value:"pilot",label:"Request a Free Pilot",description:"Evaluate a representative sample, subject to eligibility"},{value:"consult",label:"Discuss Requirements",description:"Define research scope and source rules"}],defaultIntent:"quote",intentSubmitLabels:{quote:"Request my quote",pilot:"Request my pilot",consult:"Request a consultation"},conversionEvents:{quote:"hire_web_researcher_quote_request",pilot:"hire_web_researcher_pilot_request",consult:"hire_web_researcher_consultation_request"},nextSteps:[{title:"Share your research brief",description:"Tell us about your target entities, fields, sources and deadlines."},{title:"Review engagement options",description:"Define researcher capacity, permitted sources and acceptance criteria."},{title:"Get started",description:"Confirm terms, onboarding and an eligible pilot."}],contactPhone:"+1 402-513-7304",contactTel:"tel:+14025137304",messagePlaceholder:"Describe your research objectives, fields, source access and delivery requirements.",privacy:"Use an anonymised example. Do not include confidential or personal records."};

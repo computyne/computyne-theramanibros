@@ -1,0 +1,77 @@
+{
+  "/data-management-services": {
+    "kind": "management",
+    "kicker": "DATA LIFECYCLE",
+    "caption": "Connected master records"
+  },
+  "/data-enrichment-services": {
+    "kind": "enrichment",
+    "kicker": "PROFILE ENRICHMENT",
+    "caption": "Account context added"
+  },
+  "/data-appending-services": {
+    "kind": "append",
+    "kicker": "MISSING FIELD COMPLETION",
+    "caption": "Supported values appended"
+  },
+  "/data-validation-services": {
+    "kind": "validate",
+    "kicker": "EVIDENCE & RULE CHECKS",
+    "caption": "Verified or flagged records"
+  },
+  "/data-cleansing-services": {
+    "kind": "cleanse",
+    "kicker": "CORRECTION & DEDUPLICATION",
+    "caption": "Clean, reconciled dataset"
+  },
+  "/data-hygiene-services": {
+    "kind": "hygiene",
+    "kicker": "RECURRING DATA QUALITY",
+    "caption": "Scheduled health checks"
+  },
+  "/data-collection-services": {
+    "kind": "pipeline",
+    "kicker": "MULTI-SOURCE COLLECTION",
+    "caption": "Structured source records"
+  },
+  "/data-extraction-services": {
+    "kind": "document",
+    "kicker": "DOCUMENT TO DATA",
+    "caption": "Extracted structured fields"
+  },
+  "/data-mining-services": {
+    "kind": "mining",
+    "kicker": "PATTERNS & ANALYTICS",
+    "caption": "Actionable data insights"
+  },
+  "/data-entry-services": {
+    "kind": "dataentry",
+    "kicker": "RECORD CAPTURE",
+    "caption": "Accurately entered records"
+  },
+  "/web-research-services": {
+    "kind": "research",
+    "kicker": "RESEARCH & EVIDENCE",
+    "caption": "Documented findings"
+  },
+  "/web-scraping-services": {
+    "kind": "web",
+    "kicker": "SCHEDULED WEB CAPTURE",
+    "caption": "Refreshable data feeds"
+  },
+  "/list-building-services": {
+    "kind": "list",
+    "kicker": "TARGET ACCOUNT RESEARCH",
+    "caption": "Qualified prospect list"
+  },
+  "/ecommerce-product-data-entry-services": {
+    "kind": "productentry",
+    "kicker": "PRODUCT RECORD CAPTURE",
+    "caption": "SKU attributes entered"
+  },
+  "/competitor-analysis-services": {
+    "kind": "competition",
+    "kicker": "PRICE & MARKET INTELLIGENCE",
+    "caption": "Comparable offer history"
+  }
+}

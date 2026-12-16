@@ -1,0 +1,860 @@
+{
+  "revision": 2,
+  "date": "2026-12-09",
+  "status": "PASS",
+  "route": "hire-data-entry-specialists",
+  "combinedBrowserCheckCount": 96,
+  "combinedBrowserIssues": [],
+  "build": {
+    "framework": "Next.js",
+    "version": "16.5.1",
+    "command": "next build --webpack",
+    "status": "passed",
+    "routes": [
+      "invoice-processing-services",
+      "hire-data-entry-specialists"
+    ]
+  },
+  "preservationMethod": "Fresh route snapshots extracted from the actual delivered Redesigned ZIP files; before/after server rendering plus source and CSS AST comparison. Primary body text includes inactive panels and collapsed answers. Decorative aria-hidden artwork and script/style/noscript text are excluded.",
+  "preservation": {
+    "status": "PASS",
+    "baselineZip": "Computyne_Hire_Data_Entry_Specialists_Redesigned.zip",
+    "h1Exact": true,
+    "h1": "Hire Dedicated Data Entry Specialists for Your Business",
+    "h2WordingExact": true,
+    "activeJsonByteIdentical": true,
+    "contentSha256": "b9448a987c7d5f5d3e78322d22ddda5a0827caa7c0d09e5136e4f5e77978bac7",
+    "bodyCopyPreservedExceptAuthorisedRemovals": true,
+    "baselineUniquePrimaryStrings": 394,
+    "authorisedRemovedTextOccurrences": {
+      "OVERVIEW": 1,
+      "OUR SOLUTIONS": 1,
+      "THE IMPACT": 1,
+      "OUR PROCESS": 1,
+      "COMMERCIAL & ONBOARDING": 1,
+      "FREQUENTLY ASKED QUESTIONS": 1
+    },
+    "unexpectedRemovedTextOccurrences": {},
+    "unexpectedAddedTextOccurrences": {},
+    "removedHeadingOccurrences": [],
+    "addedHeadingOccurrences": [],
+    "sharedQuoteConfigExact": true,
+    "metadataExact": true,
+    "schemaExact": true,
+    "jsonLdScripts": 1,
+    "faqSchemaPairs": 12,
+    "headerFooterImportsRenderCallsAndPropsExact": true,
+    "headerFooterCompatibilityStylesExactIgnoringWhitespace": true,
+    "removedLinkDestinations": [
+      "#benefits",
+      "#faq",
+      "#overview",
+      "#pricing",
+      "#services",
+      "#workflow"
+    ],
+    "addedLinkDestinations": [],
+    "actualCounts": {
+      "h1": 1,
+      "h2": 13,
+      "localSections": 14,
+      "trustHighlights": 5,
+      "solutionPanels": 6,
+      "solutionBullets": 29,
+      "benefits": 10,
+      "industryCards": 11,
+      "linkedIndustries": 9,
+      "deliverableRecords": 5,
+      "processSteps": 5,
+      "qualityControls": 5,
+      "platformCategories": 7,
+      "engagementModels": 4,
+      "caseStudies": 2,
+      "relatedServices": 5,
+      "faqQuestions": 12,
+      "faqGroups": 4
+    },
+    "expectedStructuralCountChanges": {},
+    "missingCssReferences": [],
+    "renderedClassesWithoutLocalCssRules": [],
+    "definedCssClasses": 150,
+    "renderedCssClasses": 134,
+    "duplicateIds": {},
+    "brokenAriaReferences": [],
+    "pageSha256": "bdcf4a35ed4c2f01a23c6780baa7a650fa1789e65ef63e14d8f8d57c4d9894d2"
+  },
+  "browserChecks": [
+    {
+      "name": "Active source JSON byte-identical to delivered ZIP",
+      "passed": true
+    },
+    {
+      "name": "PageNavigation component removed",
+      "passed": true
+    },
+    {
+      "name": "Production HTML loads in isolated harness",
+      "passed": true
+    },
+    {
+      "name": "Original H1 preserved exactly",
+      "passed": true
+    },
+    {
+      "name": "No section navigation remains in main",
+      "passed": true
+    },
+    {
+      "name": "All preserved baseline primary text values remain",
+      "passed": true
+    },
+    {
+      "name": "FAQ schema remains exactly aligned with all source answers",
+      "passed": true
+    },
+    {
+      "name": "Canonical URL preserved",
+      "passed": true
+    },
+    {
+      "name": "Title/description/social metadata present",
+      "passed": true
+    },
+    {
+      "name": "All services and FAQs remain in DOM",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 1920",
+      "passed": true
+    },
+    {
+      "name": "Trust items form one desktop row at 1920",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 1920",
+      "passed": true
+    },
+    {
+      "name": "Section intros sit right with vertical divider at 1920",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 1920",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 1440",
+      "passed": true
+    },
+    {
+      "name": "Trust items form one desktop row at 1440",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 1440",
+      "passed": true
+    },
+    {
+      "name": "Section intros sit right with vertical divider at 1440",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 1440",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 768",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 768",
+      "passed": true
+    },
+    {
+      "name": "Section intros stack below heading at 768",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 768",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 390",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 390",
+      "passed": true
+    },
+    {
+      "name": "Section intros stack below heading at 390",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 390",
+      "passed": true
+    },
+    {
+      "name": "Hero contains five plain trust items at 320",
+      "passed": true
+    },
+    {
+      "name": "No document horizontal overflow at 320",
+      "passed": true
+    },
+    {
+      "name": "Section intros stack below heading at 320",
+      "passed": true
+    },
+    {
+      "name": "Service/FAQ keyboard navigation continues at 320",
+      "passed": true
+    },
+    {
+      "name": "Every service tab opens its corresponding panel",
+      "passed": true
+    },
+    {
+      "name": "Hero uses the shared dark-petrol gradient",
+      "passed": true
+    },
+    {
+      "name": "Contextual CTA bands use the same dark-petrol gradient",
+      "passed": true
+    },
+    {
+      "name": "Hero primary CTA uses aqua and readable dark text",
+      "passed": true
+    },
+    {
+      "name": "No route browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "Actual mobile viewport begins at top with unfocused skip link hidden",
+      "passed": true
+    },
+    {
+      "name": "Actual keyboard focus reveals skip link after transition settles",
+      "passed": true
+    },
+    {
+      "name": "Skip link returns offscreen after focus leaves",
+      "passed": true
+    },
+    {
+      "name": "Settled service and FAQ keyboard focus clear diagnostic sticky header",
+      "passed": true
+    },
+    {
+      "name": "All contextual CTA source text meets contrast thresholds against computed background",
+      "passed": true
+    },
+    {
+      "name": "Metadata/schema source unchanged from delivered baseline",
+      "passed": true
+    }
+  ],
+  "responsiveMeasurements": [
+    {
+      "viewportWidth": 1920,
+      "documentWidth": 1920,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "60px",
+        "fontWeight": "700",
+        "lineHeight": "65.4px",
+        "letterSpacing": "-2.7px",
+        "color": "rgb(255, 255, 255)",
+        "left": 240
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 1440,
+      "documentWidth": 1440,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "51.84px",
+        "fontWeight": "700",
+        "lineHeight": "56.5056px",
+        "letterSpacing": "-2.3328px",
+        "color": "rgb(255, 255, 255)",
+        "left": 108
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 768,
+      "documentWidth": 768,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "40.704px",
+        "fontWeight": "700",
+        "lineHeight": "44.3674px",
+        "letterSpacing": "-1.83168px",
+        "color": "rgb(255, 255, 255)",
+        "left": 38.40625
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 390,
+      "documentWidth": 390,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "32.955px",
+        "fontWeight": "700",
+        "lineHeight": "36.9096px",
+        "letterSpacing": "-1.48298px",
+        "color": "rgb(255, 255, 255)",
+        "left": 18
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "viewportWidth": 320,
+      "documentWidth": 320,
+      "trustInsideHero": true,
+      "trustItemCount": 5,
+      "trustIconCount": 0,
+      "heroBackground": "linear-gradient(110deg, rgb(16, 45, 61) 0px, rgb(10, 33, 48) 85%)",
+      "h1Typography": {
+        "fontFamily": "\"Mona Sans\", \"Mona Sans Fallback\"",
+        "fontSize": "32px",
+        "fontWeight": "700",
+        "lineHeight": "35.84px",
+        "letterSpacing": "-1.44px",
+        "color": "rgb(255, 255, 255)",
+        "left": 18
+      },
+      "primaryCTA": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    }
+  ],
+  "headingMeasurements": [
+    {
+      "viewportWidth": 1920,
+      "splitIntroSectionCount": 7,
+      "sections": [
+        {
+          "id": "services",
+          "title": "Dedicated data entry capabilities for business teams",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "industries",
+          "title": "Industries that benefit from dedicated data entry",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "delivery",
+          "title": "Data entry inputs and expected deliverables",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -26.69
+        },
+        {
+          "id": "quality",
+          "title": "Quality assurance and exception handling",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "platforms",
+          "title": "Data entry systems and platform compatibility",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -106.75
+        },
+        {
+          "id": "pricing",
+          "title": "Engagement models and pricing for dedicated data entry specialists",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "comparison",
+          "title": "Why choose Computyne for dedicated data entry?",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        }
+      ]
+    },
+    {
+      "viewportWidth": 1440,
+      "splitIntroSectionCount": 7,
+      "sections": [
+        {
+          "id": "services",
+          "title": "Dedicated data entry capabilities for business teams",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "industries",
+          "title": "Industries that benefit from dedicated data entry",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        },
+        {
+          "id": "delivery",
+          "title": "Data entry inputs and expected deliverables",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -53.38
+        },
+        {
+          "id": "quality",
+          "title": "Quality assurance and exception handling",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -106.75
+        },
+        {
+          "id": "platforms",
+          "title": "Data entry systems and platform compatibility",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -133.44
+        },
+        {
+          "id": "pricing",
+          "title": "Engagement models and pricing for dedicated data entry specialists",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -106.75
+        },
+        {
+          "id": "comparison",
+          "title": "Why choose Computyne for dedicated data entry?",
+          "introLeftBorder": "2px",
+          "introLeftPadding": "24px",
+          "introToHeadingBottomOffset": -80.06
+        }
+      ]
+    },
+    {
+      "viewportWidth": 768,
+      "splitIntroSectionCount": 7,
+      "sections": [
+        {
+          "id": "services",
+          "title": "Dedicated data entry capabilities for business teams",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "industries",
+          "title": "Industries that benefit from dedicated data entry",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "delivery",
+          "title": "Data entry inputs and expected deliverables",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "quality",
+          "title": "Quality assurance and exception handling",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "platforms",
+          "title": "Data entry systems and platform compatibility",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "pricing",
+          "title": "Engagement models and pricing for dedicated data entry specialists",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "comparison",
+          "title": "Why choose Computyne for dedicated data entry?",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        }
+      ]
+    },
+    {
+      "viewportWidth": 390,
+      "splitIntroSectionCount": 7,
+      "sections": [
+        {
+          "id": "services",
+          "title": "Dedicated data entry capabilities for business teams",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "industries",
+          "title": "Industries that benefit from dedicated data entry",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "delivery",
+          "title": "Data entry inputs and expected deliverables",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "quality",
+          "title": "Quality assurance and exception handling",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "platforms",
+          "title": "Data entry systems and platform compatibility",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "pricing",
+          "title": "Engagement models and pricing for dedicated data entry specialists",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "comparison",
+          "title": "Why choose Computyne for dedicated data entry?",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        }
+      ]
+    },
+    {
+      "viewportWidth": 320,
+      "splitIntroSectionCount": 7,
+      "sections": [
+        {
+          "id": "services",
+          "title": "Dedicated data entry capabilities for business teams",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "industries",
+          "title": "Industries that benefit from dedicated data entry",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "delivery",
+          "title": "Data entry inputs and expected deliverables",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "quality",
+          "title": "Quality assurance and exception handling",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "platforms",
+          "title": "Data entry systems and platform compatibility",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "pricing",
+          "title": "Engagement models and pricing for dedicated data entry specialists",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        },
+        {
+          "id": "comparison",
+          "title": "Why choose Computyne for dedicated data entry?",
+          "introLeftBorder": "0px",
+          "introLeftPadding": "0px",
+          "introToHeadingBottomOffset": 17.0
+        }
+      ]
+    }
+  ],
+  "ctaBands": [
+    {
+      "heading": "Dedicated support",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "heading": "Data security and compliance considerations",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "heading": "Tools and access agreed before delivery",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    {
+      "heading": "Team package",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "heading": "Start with a representative sample",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgb(156, 226, 222)",
+        "color": "rgb(11, 43, 56)"
+      }
+    },
+    {
+      "heading": "Managed specialists versus freelance hiring",
+      "background": "linear-gradient(110deg, rgb(16, 45, 61), rgb(10, 33, 48) 85%)",
+      "color": "rgb(255, 255, 255)",
+      "button": {
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(255, 255, 255)"
+      }
+    }
+  ],
+  "contrastSummary": {
+    "bandCount": 7,
+    "textRunsChecked": 27,
+    "minimumMeasuredRatio": 10.13,
+    "allPassed": true,
+    "method": "Computed foreground against nearest solid surface or lighter endpoint of the shared petrol gradient; focused check covers text/links/actions in contextual CTA bands."
+  },
+  "keyboardFocus": {
+    "skipUnfocused": {
+      "top": -76.19999694824219,
+      "bottom": -27.199996948242188,
+      "activeElement": false,
+      "focus": false,
+      "focusVisible": false,
+      "documentHasFocus": true,
+      "scrollY": 0,
+      "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+      "transition": "0s"
+    },
+    "skipKeyboardFocused": {
+      "top": 12,
+      "bottom": 61,
+      "activeElement": true,
+      "focus": true,
+      "focusVisible": true,
+      "documentHasFocus": true,
+      "scrollY": 0,
+      "transform": "matrix(1, 0, 0, 1, 0, 0)",
+      "transition": "0s"
+    },
+    "skipRestored": {
+      "top": -76.19999694824219,
+      "bottom": -27.199996948242188,
+      "activeElement": false,
+      "focus": false,
+      "focusVisible": false,
+      "documentHasFocus": true,
+      "scrollY": 0,
+      "transform": "matrix(1, 0, 0, 1, 0, -88.2)",
+      "transition": "0s"
+    },
+    "serviceFocus": {
+      "tabTop": 182.34375,
+      "tabBottom": 250.625,
+      "headerBottom": 90,
+      "headers": [
+        {
+          "top": 0,
+          "bottom": 90,
+          "visibility": "visible"
+        }
+      ],
+      "focused": true,
+      "selected": "true",
+      "scrollMarginTop": "124px"
+    },
+    "faqFocus": {
+      "tabTop": 540.171875,
+      "tabBottom": 583.171875,
+      "headerBottom": 90,
+      "headers": [
+        {
+          "top": 0,
+          "bottom": 90,
+          "visibility": "visible"
+        }
+      ],
+      "focused": true,
+      "selected": "true",
+      "scrollMarginTop": "124px"
+    }
+  },
+  "runtimeErrors": [],
+  "visualReview": {
+    "status": "PASS",
+    "desktopHeroes": [
+      1920
+    ],
+    "solutionsAndSupportCTAs": [
+      1920,
+      1440,
+      390
+    ],
+    "sectionHeadings": [
+      1440,
+      390
+    ],
+    "mobileHeroAndTrust": [
+      390
+    ],
+    "scope": "Reviewed route presentation. Diagnostic shared header/footer appearance is excluded."
+  },
+  "sourceFileSHA256": {
+    "EnquiryButton.js": "b6c5ad382f4fe3779f30215eac5dd71235ac2851973c58d23d84609dff47cf1c",
+    "EntrySections.js": "ffbf68a7e2b9dd3faf90d81475adc75c8edbb75ff34eeec9004441a35a49c453",
+    "HireFaq.js": "6cba88a5a19561af9f9c4c349bed01c87c4f9ba962f34de86c3a12d9bee254c3",
+    "HireGraphics.js": "e99bd703478c692c3767fdc377ee47fc63c704c184a171ecbcc09519079eaacf",
+    "HireIcon.js": "3f24bad76f6f33c36db779cba5891432d7e5dc01a6396d758f7e8d7393ecba69",
+    "HireSolutions.js": "c929e7af2dd7caae771187ca0130fda50debae978bf5894b6dad82fb0d18255d",
+    "content.json": "b9448a987c7d5f5d3e78322d22ddda5a0827caa7c0d09e5136e4f5e77978bac7",
+    "hire.module.css": "d52e86de10afc218889a6a275842fdb206d270cec048973657aa1c0dba90b764",
+    "page.js": "bdcf4a35ed4c2f01a23c6780baa7a650fa1789e65ef63e14d8f8d57c4d9894d2",
+    "schemaBase.json": "84357542e5d96370c242c8191de6adb83c7eddeb1c284b88f01becb9248ca4ca",
+    "seo.js": "3e218f23ec76cbb5e38210f6be6bcdbd1290901591021d40185a04eb4da35a99"
+  },
+  "limitations": [
+    "The complete application was not supplied. Shared header/footer/form fixtures are diagnostic only; existing shared imports, render calls and props were preserved.",
+    "The combined production build and browser checks use the real revised route code. Browser loading uses local production HTML/chunks, not live public URL responses.",
+    "Production header menus, backend enquiry submission, deployed indexing and real-world performance require the complete host application. No form was submitted during these checks."
+  ],
+  "crossPageConsistencyChecks": [
+    {
+      "name": "Shared H1 typography and alignment at 1920",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 1920",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 1440",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 1440",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 768",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 768",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 390",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 390",
+      "passed": true
+    },
+    {
+      "name": "Shared H1 typography and alignment at 320",
+      "passed": true
+    },
+    {
+      "name": "Shared hero/primary CTA palette at 320",
+      "passed": true
+    }
+  ]
+}

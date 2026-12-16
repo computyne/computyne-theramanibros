@@ -1,0 +1,70 @@
+{
+  "plans": [
+    {
+      "title": "Part-Time",
+      "description": "Dedicated research support for recurring assignments",
+      "schedule": "20 hrs/week · Monthly package",
+      "range": "$350–$400",
+      "unit": "per month",
+      "billing": "Agreed monthly capacity",
+      "terms": [
+        "Scheduled part-time research capacity",
+        "Suitable for recurring research and database updates",
+        "Agree working hours, priorities and review scope"
+      ],
+      "icon": "clock"
+    },
+    {
+      "title": "Full-Time",
+      "description": "Dedicated capacity for ongoing business research",
+      "schedule": "40 hrs/week · Monthly package",
+      "range": "$600–$700",
+      "unit": "per month",
+      "billing": "Dedicated monthly capacity",
+      "terms": [
+        "Dedicated researcher for ongoing workloads",
+        "Agreed supervision and delivery priorities",
+        "Suitable for a continuous research pipeline"
+      ],
+      "icon": "user"
+    },
+    {
+      "title": "Hourly or Project-Based",
+      "description": "Flexible support for one-off tasks and overflow",
+      "schedule": "Flexible hours · Scoped project",
+      "range": "$6–$9",
+      "unit": "per hour",
+      "billing": "Fixed project quotes also available",
+      "terms": [
+        "Research sprints and short-term assignments",
+        "Agree hours, deliverables and acceptance criteria",
+        "Scale the scope to your immediate requirements"
+      ],
+      "icon": "layers"
+    }
+  ],
+  "specialistRates": [
+    {
+      "role": "Data Entry",
+      "rate": "$4–$7",
+      "unit": "/hr",
+      "icon": "entry",
+      "detail": "Structured records and data preparation"
+    },
+    {
+      "role": "Virtual Assistants",
+      "rate": "$600–$700",
+      "unit": "/mo",
+      "icon": "user",
+      "detail": "Ongoing administrative support"
+    },
+    {
+      "role": "Data Science",
+      "rate": "$1,200–$1,500",
+      "unit": "/mo",
+      "icon": "chart",
+      "detail": "Fractional specialist capacity"
+    }
+  ],
+  "note": "Indicative USD pricing. Monthly packages are priced separately from flexible hourly work; confirm actual hours, scope, tools, review requirements and commercial terms in a written quote."
+}

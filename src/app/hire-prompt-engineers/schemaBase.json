@@ -1,0 +1,104 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-prompt-engineers#service",
+      "name": "Hire Dedicated Prompt Engineers",
+      "serviceType": "Dedicated prompt engineering staffing",
+      "url": "https://www.computyne.com/hire-prompt-engineers",
+      "description": "Computyne helps businesses hire dedicated prompt engineers from India to design, test and refine large language model prompts for AI assistants, content workflows, information extraction and business automation. Our specialists work within your agreed AI environment, helping improve output consistency and reduce avoidable rework through systematic evaluation.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.computyne.com/hire-prompt-engineers#offer-catalog"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.computyne.com/hire-prompt-engineers#offer-catalog",
+      "name": "Prompt engineering capabilities",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "LLM Prompt Design and Optimisation",
+            "description": "Develop prompts that translate business requirements into consistent instructions, examples, context and response formats."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI Workflow Automation",
+            "description": "Support prompt-driven steps within approved business processes, with clear responsibilities and escalation paths."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Prompt Testing and Evaluation",
+            "description": "Evaluate prompt behaviour against representative tasks before changes are approved for release."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI Integration Support",
+            "description": "Work alongside your technical team to connect prompt logic with approved applications and data sources."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Model Evaluation and Selection",
+            "description": "Compare suitable models for the same business task to inform an evidence-based implementation decision."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Prompt Libraries and Documentation",
+            "description": "Keep reusable prompt assets understandable, maintainable and available to the authorised team."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "LLM Fine-Tuning Support",
+            "description": "Scope the data and evaluation work needed to adapt a language model to a defined task. Confirm engineering responsibilities and model-provider requirements before training."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Bias Detection and Output Quality Assurance",
+            "description": "Review model responses against task-specific fairness, consistency and safety criteria, with qualified reviewers for sensitive applications."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Multi-Turn Conversation and Agent Design",
+            "description": "Plan bounded conversational and agent workflows, keeping system permissions and release authority with the responsible engineering team."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "hero": {
+    "title": "Outsourced Web Research Services",
+    "tagline": "Better evidence. Clearer business decisions.",
+    "description": "Get focused online research for market expansion, competitor analysis, company profiling and prospect research. Computyne researches approved sources, cross-checks important findings and delivers structured evidence that your strategy, sales and operations teams can review and use.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001:2022",
+      "Information security certification"
+    ],
+    [
+      "Custom scope",
+      "Source and field requirements"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Business web research with evidence you can review"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Research expertise for better business decisions"
+    ],
+    "industries": [
+      "Industries we support",
+      "How web research supports different industries"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose a research engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for your data operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about web research"
+    ]
+  },
+  "overview": [
+    "Computyne provides managed web research services for organisations that need reliable business information but cannot dedicate internal analysts to every research task. Instead of supplying a generic collection of links, we define the research questions, coverage and evidence requirements with your team. Findings are organised in a format suited to the decision you are preparing to make.",
+    "Our research scope includes market and competitor intelligence, company profiling, lead research, email and business address verification, academic reference support and permitted professional or social data. Analysts can combine public information, licensed databases and structured source comparisons. Source dates, conflicting evidence and missing information matter as much as the values themselves.",
+    "Computyne has supported data and knowledge process outsourcing since 2009. Commission a research project or a recurring intelligence update, with source priorities, reporting expectations and review criteria established before work begins."
+  ],
+  "challenges": [
+    [
+      "Unreliable sources",
+      "Different publications may report conflicting figures or use inconsistent definitions.",
+      "flag"
+    ],
+    [
+      "Research bottlenecks",
+      "Commercial teams lose time finding and checking evidence manually.",
+      "clock"
+    ],
+    [
+      "Outdated intelligence",
+      "Competitor and company details can change between research and use.",
+      "research"
+    ],
+    [
+      "Poorly scoped briefs",
+      "Unclear geography, audience or dates lead to findings that do not answer the question.",
+      "brief"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Market & Competitive Research",
+      "short": "Market & competitors",
+      "key": "science",
+      "url": "/competitor-analysis-services",
+      "link": "Explore Market & Competitive Research",
+      "description": "Compare markets and competitors using a consistent research framework, with evidence behind important observations.",
+      "example": "Target markets and comparison criteria",
+      "output": "Market comparison brief",
+      "review": "Date, scope and source evidence",
+      "bullets": [
+        "Investigate market movement, risks and opportunities",
+        "Compare competing products, prices and positioning",
+        "Document demand indicators and customer preferences",
+        "Prepare findings for launch or expansion planning"
+      ]
+    },
+    {
+      "title": "Business & Industry Research",
+      "short": "Business & industry",
+      "key": "brief",
+      "url": "",
+      "link": "",
+      "description": "Research organisations and sectors against an agreed framework for commercial or investment teams.",
+      "example": "Company universe and research questions",
+      "output": "Industry and company profiles",
+      "review": "Source quality and classification",
+      "bullets": [
+        "Compile sector reports and relevant industry evidence",
+        "Build company profiles and market landscape maps",
+        "Organise SWOT, PESTLE and comparison inputs",
+        "Gather data to support planning and forecasts"
+      ]
+    },
+    {
+      "title": "Email & Address Verification Research",
+      "short": "Contact verification",
+      "key": "review",
+      "url": "",
+      "link": "",
+      "description": "Check permitted business contact fields against approved evidence and report uncertain results separately.",
+      "example": "Existing contacts and addresses",
+      "output": "Verification status register",
+      "review": "Match confidence and check date",
+      "bullets": [
+        "Assess business email validity and verification status",
+        "Cross-check published business address information",
+        "Flag stale or questionable records before outreach",
+        "Help teams target the correct organisation or business role"
+      ]
+    },
+    {
+      "title": "Lead & Prospect Research",
+      "short": "Lead & prospects",
+      "key": "team",
+      "url": "/list-building-services",
+      "link": "Explore Lead & Prospect Research",
+      "description": "Research the companies and permitted professional contacts that match a defined target audience.",
+      "example": "Ideal customer profile",
+      "output": "Qualified prospect research file",
+      "review": "Fit criteria and duplicates",
+      "bullets": [
+        "Compile relevant business prospect records",
+        "Identify roles involved in buying decisions",
+        "Validate company attributes and permitted contact fields",
+        "Segment results for the client's approved campaign objectives"
+      ]
+    },
+    {
+      "title": "Web & Database Research",
+      "short": "Web & databases",
+      "key": "entry",
+      "url": "",
+      "link": "",
+      "description": "Find relevant information in approved online resources and maintain a structured reference set.",
+      "example": "Research brief and access permissions",
+      "output": "Searchable research repository",
+      "review": "Traceability and completeness",
+      "bullets": [
+        "Investigate public and authorised database sources",
+        "Compile a tailored repository of findings",
+        "Organise fields and references into reusable formats",
+        "Prepare research inputs for reporting and analytics"
+      ]
+    },
+    {
+      "title": "Academic & Educational Research Support",
+      "short": "Education research",
+      "key": "document",
+      "url": "",
+      "link": "",
+      "description": "Support institutional research and content teams by finding, organising and referencing suitable information.",
+      "example": "Topic and inclusion criteria",
+      "output": "Reference library or dataset",
+      "review": "Citation and relevance checks",
+      "bullets": [
+        "Gather reference material for curriculum and content teams",
+        "Identify credible scholarly and sector sources",
+        "Compile structured research datasets for education platforms",
+        "Organise and check records to reduce repeated research effort"
+      ]
+    },
+    {
+      "title": "LinkedIn and Social Media Research",
+      "short": "Professional & social",
+      "key": "message",
+      "url": "",
+      "link": "",
+      "description": "Use permitted professional and social information for business research, without assuming private access or consent.",
+      "example": "Approved audience and public sources",
+      "output": "Professional and aggregate social research",
+      "review": "Source permissions and dates",
+      "bullets": [
+        "Research business prospects within the agreed criteria",
+        "Profile relevant public professional roles and organisations",
+        "Summarise available brand feedback and engagement indicators",
+        "Map publicly documented professional affiliations where appropriate"
+      ]
+    },
+    {
+      "title": "Data Mining & Web Data Collection",
+      "short": "Data mining & collection",
+      "key": "science",
+      "url": "/data-mining-services",
+      "link": "Explore Data Mining & Web Data Collection",
+      "description": "Build a larger body of evidence for quantitative research from approved online and historical sources.",
+      "example": "Source list and data fields",
+      "output": "Structured research dataset",
+      "review": "Coverage and observation dates",
+      "bullets": [
+        "Gather records from websites, portals and business directories",
+        "Collect current and historical observations where available",
+        "Source relevant secondary and open datasets",
+        "Prepare checked records for analysis"
+      ]
+    },
+    {
+      "title": "Data Cleansing & Validation Services",
+      "short": "Cleansing & validation",
+      "key": "review",
+      "url": "/data-cleansing-services",
+      "link": "Explore Data Cleansing & Validation Services",
+      "description": "Make research records consistent, usable and easier to verify before they are imported or analysed.",
+      "example": "Raw research workbook",
+      "output": "Standardised research records",
+      "review": "Duplicate and conflict report",
+      "bullets": [
+        "Identify duplicate or stale records",
+        "Correct inconsistent values and field formats",
+        "Compare important fields across appropriate sources",
+        "Prepare reliable reporting and analytics inputs"
+      ]
+    }
+  ],
+  "support": [
+    "Have a specific web research requirement?",
+    "Share research questions, target industries or organisations, required evidence and output format. We can assess feasibility, define deliverables and propose a suitable engagement.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce research time and overhead",
+      [
+        [
+          "Less manual searching",
+          "Reduce the time spent finding and compiling source material."
+        ],
+        [
+          "Lower research overhead",
+          "Access specialist capacity without building a full research team."
+        ],
+        [
+          "More time for strategy",
+          "Let commercial teams concentrate on interpreting and using findings."
+        ]
+      ]
+    ],
+    [
+      "Improve confidence in research findings",
+      [
+        [
+          "More dependable intelligence",
+          "Use findings supported by appropriate source evidence."
+        ],
+        [
+          "Fewer avoidable research errors",
+          "Identify inconsistencies before the findings are accepted."
+        ],
+        [
+          "Clearer comparisons",
+          "Compare markets and competitors using consistent definitions."
+        ]
+      ]
+    ],
+    [
+      "Turn research into actionable intelligence",
+      [
+        [
+          "Faster decision support",
+          "Receive organised findings rather than raw search results."
+        ],
+        [
+          "Flexible market coverage",
+          "Extend research to additional sectors or geographies as needed."
+        ],
+        [
+          "Easier handover",
+          "Use outputs in strategy, CRM and reporting workflows."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed research specialists",
+      "We define the research question, target organisations, geography and evidence requirements, then allocate specialists to gather and organise the relevant information."
+    ],
+    [
+      "Evidence-led source verification",
+      "We prioritise relevant sources, record observation dates and definitions, and separate confirmed findings from conflicting or unavailable information."
+    ],
+    [
+      "Business-ready research delivery",
+      "We agree the output format and refresh requirements, then prepare structured datasets, company profiles or research reports with relevant source context."
+    ]
+  ],
+  "industries": [
+    [
+      "Technology, SaaS & ITES",
+      "Research competing products, feature sets, vendor pricing, adoption signals and target accounts to inform product positioning and growth plans.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "E-commerce & retail",
+      "Investigate marketplace assortments, competitor promotions, customer reviews and product trends to support merchandising decisions.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance & banking",
+      "Compile cited company profiles, published financial benchmarks and regulatory developments for market analysis and due diligence research.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Healthcare & life sciences",
+      "Research provider organisations, medical product categories, published clinical literature and sector developments using approved sources.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Real estate",
+      "Research comparable listings, sale and rental trends, location characteristics and development activity for property market assessments.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & transportation",
+      "Research carrier networks, service capabilities, route coverage and transport market benchmarks to support vendor selection and planning.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Energy & utilities",
+      "Research published tariff changes, energy market reports, utility providers and renewable project developments for market and regulatory monitoring.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Consulting & professional services",
+      "Compile company landscapes, industry benchmarks and cited secondary research for advisory projects and client-facing reports.",
+      "",
+      "brief"
+    ]
+  ],
+  "process": [
+    [
+      "Define the questions",
+      "Agree the research purpose, target entities, geography, dates and required fields."
+    ],
+    [
+      "Select sources",
+      "Identify appropriate public or licensed sources and establish a priority order."
+    ],
+    [
+      "Research and capture",
+      "Gather findings, document provenance and structure comparable observations."
+    ],
+    [
+      "Verify and resolve",
+      "Cross-check important values, remove duplicates and flag unavailable or conflicting information."
+    ],
+    [
+      "Present and refresh",
+      "Deliver the agreed report or dataset and plan further research or periodic updates."
+    ]
+  ],
+  "quality": [
+    [
+      "Define evidence standards",
+      "Agree preferred source types, observation dates and comparability rules."
+    ],
+    [
+      "Cross-check key findings",
+      "Compare important records with appropriate references and review conflicting evidence."
+    ],
+    [
+      "Distinguish unknowns",
+      "Document unavailable values, estimates and source limitations rather than fill gaps."
+    ]
+  ],
+  "security": [
+    [
+      "Respect source rights",
+      "Review access, licences and intended use for public and private information."
+    ],
+    [
+      "Limit research collection",
+      "Gather only relevant approved attributes, with suitable privacy safeguards."
+    ],
+    [
+      "Control files and access",
+      "Agree transfer, permissions, retention and escalation before receiving confidential inputs."
+    ]
+  ],
+  "pricingIntro": "Choose an engagement around research complexity, geography, entity count, evidence requirements, source licences and refresh schedule. Confirm acceptance criteria and commercial terms before work begins.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Commission a defined web research assignment with agreed outputs.",
+      [
+        "Defined input and acceptance criteria",
+        "Agreed delivery schedule",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed delivery schedule",
+      "Maintain a repeatable flow of web research deliverables.",
+      [
+        "Agreed source coverage and cadence",
+        "Change and exception reporting",
+        "Delivery format agreed upfront"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing service agreement",
+      "Assign ongoing capacity to web research requirements as volume or scope changes.",
+      [
+        "Agreed roles and responsibilities",
+        "Capacity matched to workload",
+        "Review and reporting cadence"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Scope and terms agreed upfront",
+      "Evaluate a representative sample before committing to production.",
+      [
+        "Representative inputs",
+        "Agreed sample checks",
+        "Review of feasibility and next steps"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on research complexity, geography, entity count, evidence requirements, source licences and refresh schedule. Share representative inputs and the required output (Excel, CSV, Google Sheets, CRM-compatible files or structured reports) to receive a tailored proposal.",
+  "comparisonIntro": "Compare the cost and responsibility of running web research internally, using a tool or commissioning a managed service. The best option depends on your data and operational requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate the agreed workflow, capacity and quality review. Your team approves scope, access and acceptance.",
+      "Recurring or complex web research with defined outputs."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, methods and review.",
+      "Work requiring close internal control or permanent specialist capacity."
+    ],
+    [
+      "Self-service software",
+      "Your team configures tools, monitors outputs and resolves exceptions.",
+      "Repeatable inputs and existing technical capacity."
+    ],
+    [
+      "Independent contractor",
+      "Management and quality responsibilities vary by contract.",
+      "Small, well-defined assignments with internal review available."
+    ]
+  ],
+  "caseIntro": "Compare the research behind a consulting firm’s business listings and a manufacturer’s competitor price checks.",
+  "cases": [
+    [
+      "CONSULTING · BUSINESS DATA",
+      "Business listing data extraction for a consulting firm",
+      "Prepared and reviewed business listing records to support the client’s research workflow.",
+      [
+        [
+          "100%",
+          "Reported verified accuracy"
+        ],
+        [
+          "50%",
+          "Less manual research time"
+        ]
+      ],
+      "/case-studies/business-listing-data-extraction-services-for-consulting-firm",
+      "research"
+    ],
+    [
+      "MANUFACTURING · PRICE INTELLIGENCE",
+      "Automated competitor price benchmarking and web research",
+      "Helped a multinational tyre manufacturer monitor and compare competitor pricing across US and European markets.",
+      [
+        [
+          "80%",
+          "Less manual effort"
+        ],
+        [
+          "2.5%",
+          "Improved gross margins"
+        ]
+      ],
+      "/case-studies/automated-competitor-price-benchmarking-web-research",
+      "cart"
+    ]
+  ],
+  "related": [
+    [
+      "Data Collection Services",
+      "Gather and organise approved source information for a defined business dataset.",
+      "/data-collection-services",
+      "entry"
+    ],
+    [
+      "Data Extraction Services",
+      "Convert documents, systems and digital sources into structured records.",
+      "/data-extraction-services",
+      "document"
+    ],
+    [
+      "Data Enrichment Services",
+      "Add relevant, authorised attributes to existing records.",
+      "/data-enrichment-services",
+      "entry"
+    ],
+    [
+      "Hire Web Researchers",
+      "Add dedicated research capacity for recurring assignments.",
+      "/hire-web-researchers",
+      "team"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are web research services?",
+      "Web research services gather, assess and organise information from online sources to answer defined questions. Computyne supports company, market, competitor, prospect and sector research, with the evidence and deliverable format agreed for each assignment."
+    ],
+    [
+      "Service scope",
+      "Can you verify a directory using websites only, without calls or emails?",
+      "Yes. Specify the official websites reviewers may use and the fields to check. For each record, request the source URL, the date checked and a status for values that are confirmed, changed, unpublished or unclear."
+    ],
+    [
+      "Service scope",
+      "How is web research different from web scraping?",
+      "Web research involves analyst judgement about relevance, credibility and interpretation. Web scraping automates the retrieval of fields from permitted sources. A project may use both, but research normally requires a clear evidence and review framework."
+    ],
+    [
+      "Service scope",
+      "Can you research competitors in several markets?",
+      "Yes. We agree the competitors, markets, products and comparison criteria first. Findings are documented with observation dates and source context so teams can distinguish comparable offers from different market conditions."
+    ],
+    [
+      "Service scope",
+      "Do you conduct academic and education research?",
+      "We can support educational content and institutional teams with reference discovery, source organisation and structured datasets. Academic authorship, original scholarship and conclusions remain the responsibility of the relevant researcher or institution."
+    ],
+    [
+      "Quality & security",
+      "How do you verify online research?",
+      "We use an agreed source hierarchy and cross-check important findings where appropriate. Values are dated and uncertainties are recorded, including situations in which authoritative sources disagree or information is unavailable."
+    ],
+    [
+      "Quality & security",
+      "Can you verify business email and address records?",
+      "We can review permitted business contact details using appropriate source and validation methods. Results include verification status where agreed; an email validation result does not guarantee future delivery or consent to outreach."
+    ],
+    [
+      "Delivery & pricing",
+      "How much does web research cost?",
+      "Pricing depends on the depth of the research, source access, geography, number of entities, validation requirements and reporting format. A sample brief helps establish the effort and delivery schedule."
+    ],
+    [
+      "Delivery & pricing",
+      "What formats do you provide?",
+      "Depending on scope, findings can be delivered as Excel, CSV, Google Sheets, CRM-compatible records, profiles or research reports. Required fields and source citations are specified in the brief."
+    ],
+    [
+      "Getting started",
+      "Can we outsource ongoing research instead of a one-time study?",
+      "Yes. Agree the entities or topics to monitor, update frequency and how changes will be reported. For ongoing specialist capacity, a dedicated researcher engagement may also be appropriate."
+    ],
+    [
+      "Getting started",
+      "What should a web research brief include?",
+      "Describe the business decision, questions, coverage, inclusion and exclusion rules, preferred sources, deadlines and output format. Share an example record or report if available."
+    ]
+  ],
+  "seo": {
+    "title": "Web Research Services | Computyne",
+    "description": "Outsource web research for markets, competitors, companies and prospects. Computyne delivers source-checked findings, custom datasets and research reports.",
+    "canonical": "https://www.computyne.com/web-research-services",
+    "alt": "Web Research Services — Computyne managed data workflow"
+  },
+  "benefitChallenges": [
+    "Commercial teams spend valuable hours searching websites and checking information that may not answer the brief.",
+    "Conflicting sources, stale information and inconsistent definitions can undermine market comparisons.",
+    "Unstructured notes and one-off spreadsheets make findings difficult to share, refresh or use in business systems."
+  ]
+}

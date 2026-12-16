@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/text-annotation-services#webpage",
+      "url": "https://www.computyne.com/text-annotation-services",
+      "name": "Text Annotation & NLP Labeling Services | Computyne",
+      "description": "Managed text annotation services for NLP and LLM data: NER, sentiment, intent classification and semantic linking. Calibrated guidelines and human review.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/text-annotation-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/text-annotation-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is text annotation in NLP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Text annotation assigns structured information to language, such as class labels, entity spans, intent categories or semantic relationships. These labels become supervision or evaluation examples for a specified model task. Computyne manages the agreed labeling and review workflow while your team defines the expected interpretation, corpus permissions and final acceptance rules."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is named entity recognition different from text classification?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "NER identifies specific spans within text, such as a company name or date, and assigns entity types. Text classification assigns categories to an entire document, sentence or other defined unit. A project may require both, but each needs different output fields and quality checks. The annotation specification defines how they are combined."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle sarcasm, overlapping entities and ambiguous intent?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree examples that distinguish the approved classes and span boundaries, including ambiguous or overlapping cases. Annotators apply the same interpretation rules and escalate examples that are not resolved by the instructions. For subjective tasks, agreement measures and reviewer adjudication are more informative than treating all disagreements as simple mistakes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you support multilingual and specialized text annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes multilingual and domain-specific text annotation capabilities. We confirm language coverage, available expertise, glossary requirements and reviewer suitability before accepting the workload. For medical, legal or financial content, the client must define the labeling scope and the professional decisions that remain outside routine annotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you prepare text labels for search, chatbots and LLM workflows?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Intent classes and entities can support routing and retrieval, while semantic links or categorized documents can support search-related training data. The precise annotation schema must reflect the downstream task. Prompt design and model training can be separately scoped; labeled text by itself is not a guarantee of response accuracy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure text annotation quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For NER, distinguish exact-span matches from partial matches and validate offsets against the unchanged source text. For classification, agree how overlapping topics or subjective sentiment are adjudicated. Inter-annotator agreement measures consistency rather than accuracy against a reference. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when annotators disagree?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For nested spans, mixed sentiment, unresolved intent and ambiguous entity links, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential training data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes ISO/IEC 27001-aligned information security practices. For text annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What will we receive after a text annotation project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deliverables can include document classes, entity offsets, linked concepts and review logs. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in JSONL, CSV, token tags or structured span records helps your team validate compatibility with its own ingestion and training workflows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does text annotation outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on document length, label types, annotation unit, language and domain expertise, overlap rules and review depth. We first agree the annotation unit (document, text span or accepted classification task) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we start a pilot and scale text annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate entity types and offsets, intent and sentiment classes, glossary and overlapping-span conventions and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/text-annotation-services#service",
+      "name": "Text Annotation Services",
+      "url": "https://www.computyne.com/text-annotation-services",
+      "serviceType": "Text Annotation Services",
+      "description": "Outsource the detailed linguistic work behind NLP, search and conversational AI. Computyne’s managed text annotation services cover entity recognition, classification, sentiment, intent and semantic linking. Get reviewed language datasets built around your domain glossary, annotation rules and output format, with a dedicated delivery workflow that keeps ambiguous examples visible.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/text-annotation-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "AI product, machine learning and enterprise data teams"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/text-annotation-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Annotation Services",
+          "item": "https://www.computyne.com/data-annotation-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Text Annotation Services",
+          "item": "https://www.computyne.com/text-annotation-services"
+        }
+      ]
+    }
+  ]
+}

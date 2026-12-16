@@ -1,0 +1,198 @@
+{
+  "slug": "data-management-services",
+  "label": "Data Management capabilities",
+  "breadcrumb": "Data Management Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Salesforce",
+      "HubSpot",
+      "Marketo",
+      "Dynamics 365"
+    ],
+    [
+      "Salesforce",
+      "SAP",
+      "Oracle",
+      "SQL"
+    ],
+    [
+      "CSV",
+      "CRM",
+      "approved reference sources"
+    ],
+    [
+      "Postal reference data",
+      "CRM",
+      "validation rules"
+    ],
+    [
+      "SQL",
+      "CSV",
+      "ERP",
+      "BI"
+    ],
+    [
+      "CRM",
+      "scheduled rules",
+      "quality dashboards"
+    ],
+    [
+      "Approved web sources",
+      "BI",
+      "APIs"
+    ],
+    [
+      "Amazon",
+      "eBay",
+      "Shopify",
+      "Magento",
+      "WooCommerce"
+    ]
+  ],
+  "outputs": [
+    "Data inventory and baseline",
+    "Approved data specification",
+    "Reviewed sample and exception log",
+    "Quality-checked master records",
+    "Delivery log and maintenance plan"
+  ],
+  "outputDetails": [
+    "Source inventory with entity counts, duplicate candidates, missing fields and known data owners.",
+    "Field dictionary, match rules, protected values and the required delivery format.",
+    "Representative corrected records with a change register and items awaiting decisions.",
+    "Mapped customer, supplier or product records with agreed acceptance statuses and exceptions.",
+    "Reconciliation totals, quality measures and a proposed refresh calendar for continuing support."
+  ],
+  "processCta": [
+    "Discuss your data management requirements",
+    "Share record samples, source systems, target fields, quality rules and refresh expectations. We will help define scope and expected outputs.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and validation",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Governed master records with documented review status.",
+    "Access, handling and responsibilities agreed."
+  ],
+  "ownership": [
+    "Agreed processing, checks and reporting.",
+    "Permitted sources, business rules, access and final approval."
+  ],
+  "qualityIntro": "Agree acceptance criteria and information-handling rules before processing. We separate supported results from issues requiring review.",
+  "faqTitle": "Data Management questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Data quality baseline"
+    ],
+    [
+      "research",
+      "Master record governance"
+    ],
+    [
+      "review",
+      "System compatibility"
+    ],
+    [
+      "lock",
+      "Secure handling"
+    ],
+    [
+      "clock",
+      "Recurring maintenance"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_management_services_solution_view",
+    "data_management_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data management",
+  "processTitle": "How we deliver data management",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "title": "Master data control center",
+    "kind": "management",
+    "sources": [
+      [
+        "entry",
+        "CRM exports"
+      ],
+      [
+        "document",
+        "ERP records"
+      ],
+      [
+        "review",
+        "Reference data"
+      ]
+    ],
+    "stages": [
+      "Profile",
+      "Reconcile",
+      "Govern"
+    ],
+    "output": "Governed master records",
+    "metrics": [
+      "Defined rules",
+      "Exception reporting",
+      "Client approval"
+    ],
+    "overview": "Master record reconciliation",
+    "columns": [
+      "Record",
+      "Change",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Account AC-14",
+        "Merge reviewed",
+        "Checked"
+      ],
+      [
+        "Vendor VN-25",
+        "Format normalized",
+        "Checked"
+      ],
+      [
+        "Product PR-31",
+        "Conflicting unit",
+        "Review"
+      ]
+    ],
+    "note": "Approved field rules and original identifiers remain traceable."
+  },
+  "whyIntro": "Outsourcing data management gives your organization dedicated operational capacity with clear review responsibilities. Here is how Computyne addresses your challenges and what your business gains.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "When customer, supplier and product records are maintained by different departments, the cost of poor data quality extends far beyond database administration. Sales, finance, procurement and analytics teams need consistent information to complete their daily work.",
+  "challengeImpact": [
+    "Failed integrations, duplicate work and inconsistent management reports.",
+    "Slow decisions and difficult reconciliation across departments.",
+    "Growing maintenance costs and deteriorating trust in operational data."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data management",
+    "items": [
+      "Several systems hold conflicting customer, supplier or product data.",
+      "A migration or growing database has created a quality backlog.",
+      "You need recurring maintenance beyond an initial cleanup."
+    ],
+    "brief": "Share source systems, record volumes and the main business rules."
+  },
+  "challengeTitle": "Where fragmented enterprise data slows your business"
+}

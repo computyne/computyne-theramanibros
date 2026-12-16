@@ -1,25 +1,22 @@
 'use client';
 
 import React from 'react';
-import Head from 'next/head';
+import Link from 'next/link';
+import ServiceQuoteForm from '@/components/shared/ServiceQuoteForm/ServiceQuoteForm';
+import {questions} from './questions';
 
 const AutomationStackPage = () => {
     return (
         <>
-            <Head>
-                <title>The Automation Stack Computyne Builds On | Computyne</title>
-                <meta name="description" content="AI agents and automated workflows built on orchestration platforms, model interfaces, protocol standards, and integration layers. Platform-agnostic and model-agnostic solutions." />
-            </Head>
-
-            <div className="automation-stack-page">
+            <main className="automation-stack-page">
                 <section className="hero-section section-gap-y">
                     <div className="container">
-                        <div className="text-center">
+                        <div className="stackIntro">
                             <h1 className="page-title">
-                                The Automation Stack Computyne Builds On
+                                AI workflow automation tools and integrations
                             </h1>
                             <p className="page-subtitle">
-                                AI agents and automated workflows are built on top of a rapidly maturing ecosystem of orchestration platforms, model interfaces, protocol standards, and integration layers. Computyne engineers are active practitioners across all of the major tools in this stack. We are platform-agnostic and model-agnostic: we select the right tool for each use case rather than defaulting to one provider.
+                                Computyne connects your documents, business rules and existing software. Compare tools for extracting data, routing exceptions to a reviewer and returning approved records to your systems.
                             </p>
                         </div>
                     </div>
@@ -42,7 +39,7 @@ const AutomationStackPage = () => {
                                     <tr>
                                         <td><strong>n8n</strong></td>
                                         <td>Technical teams, self-hosted enterprise</td>
-                                        <td>Open-source, 400+ nodes, built-in AI Agent node with LLM reasoning. Self-hosted for GDPR and HIPAA compliance.</td>
+                                        <td>Connect webhooks, APIs and review steps in a self-hosted workflow.</td>
                                         <td>Complex multi-branch workflows, data pipeline automation, on-premise deployments, agentic task automation</td>
                                     </tr>
                                     <tr>
@@ -54,7 +51,7 @@ const AutomationStackPage = () => {
                                     <tr>
                                         <td><strong>Zapier</strong></td>
                                         <td>Non-technical teams, rapid no-code builds</td>
-                                        <td>8,000+ app integrations, AI Orchestration and Agents add-on, MCP support, fastest time-to-automation.</td>
+                                        <td>Connect applications through triggers, filters and actions.</td>
                                         <td>Marketing automation, sales triggers, CRM and email connections, quick-win process automation</td>
                                     </tr>
                                     <tr>
@@ -72,7 +69,7 @@ const AutomationStackPage = () => {
                                     <tr>
                                         <td><strong>Pabbly Connect</strong></td>
                                         <td>SMB and budget-conscious teams</td>
-                                        <td>Flat-rate pricing, 1,000+ connectors, no per-task charges.</td>
+                                        <td>Trigger actions across connected applications.</td>
                                         <td>Budget automation for SMBs, Shopify and eCommerce workflows, email marketing automation</td>
                                     </tr>
                                     <tr>
@@ -104,7 +101,7 @@ const AutomationStackPage = () => {
                                     <tr>
                                         <td><strong>Claude Code (Anthropic)</strong></td>
                                         <td>Agentic coding and automation</td>
-                                        <td>Reads entire codebases, multi-file editing, CLI and IDE, multi-agent spawning, MCP-connected, CI/CD integration. Stripe deployed across 1,370 engineers.</td>
+                                        <td>Reads entire codebases, multi-file editing, CLI and IDE, multi-agent spawning, MCP-connected, CI/CD integration.</td>
                                         <td>Developer workflow automation, automated code review, CI/CD pipeline agents, documentation automation</td>
                                     </tr>
                                     <tr>
@@ -145,12 +142,12 @@ const AutomationStackPage = () => {
 
                 <section className="mcp-integration section-gap-y">
                     <div className="container">
-                        <h2 className="section-title">MCP Server Integration: Connecting AI Agents to Any Tool or Data Source</h2>
+                        <h2 className="section-title">Connecting AI agents to business systems with MCP</h2>
                         <p className="section-description">
-                            The Model Context Protocol (MCP) is the open standard that changed how AI agents connect to external systems. Released by Anthropic in November 2024 and now governed by the Linux Foundation's Agentic AI Foundation, MCP has been adopted by OpenAI, Google DeepMind, Microsoft, and every major AI tool in the ecosystem.
+                            Model Context Protocol (MCP) lets compatible AI applications access tools and data through a common interface. For example, a support agent can retrieve a customer record before drafting a response.
                         </p>
                         <p className="section-description">
-                            Think of it as USB-C for AI: one standardised connection that lets any AI agent plug into any data source, API, or tool. Before MCP, connecting an agent to multiple systems required a custom integration for every model-tool combination. MCP eliminates that entirely. Computyne builds, configures, and deploys MCP servers for both off-the-shelf business tools and client-specific internal systems as part of every agentic AI engagement.
+                            Define which records the agent can read, which changes need approval and who reviews exceptions before connecting a live system.
                         </p>
 
                         <h3 className="subsection-title">What Computyne Connects via MCP</h3>
@@ -225,10 +222,10 @@ const AutomationStackPage = () => {
 
                         <h3 className="subsection-title">Why MCP Matters for Enterprise Clients</h3>
                         <ul className="feature-list">
-                            <li><strong>Write the server once:</strong> every MCP-compatible AI model (Claude, GPT-4o, Gemini, any future model) can use it</li>
-                            <li><strong>No vendor lock-in:</strong> switching or adding AI models does not require rebuilding integrations</li>
-                            <li><strong>Standardised security:</strong> consistent authentication, access controls, and audit logging across all systems</li>
-                            <li><strong>Neutral governance:</strong> Linux Foundation controls the protocol, independent of any single AI vendor</li>
+                            <li>Expose only the tools needed for the task.</li>
+                            <li>Test how each connected application handles errors and missing values.</li>
+                            <li>Set access permissions and logging requirements for each system.</li>
+                            <li>Assign a reviewer for actions that change customer records.</li>
                             <li><strong>Custom server builds:</strong> Computyne builds MCP servers for proprietary internal systems as a standard service</li>
                         </ul>
                     </div>
@@ -236,9 +233,9 @@ const AutomationStackPage = () => {
 
                 <section className="llm-providers section-gap-y bg-light">
                     <div className="container">
-                        <h2 className="section-title">LLM-Agnostic Development: The Right Model for Every Task</h2>
+                        <h2 className="section-title">How to choose a language model for your workflow</h2>
                         <p className="section-description">
-                            Every Computyne engagement begins with model selection. The right large language model depends on the task type, latency requirements, data sensitivity, cost targets, and deployment environment. We are model-agnostic: we select the best model for each use case rather than defaulting to one provider.
+                            Test candidate models on the same sample. Compare errors by field, response time, data handling requirements and cost per approved result. Confirm model availability with your provider before deployment.
                         </p>
 
                         <div className="table-responsive">
@@ -255,8 +252,8 @@ const AutomationStackPage = () => {
                                     <tr>
                                         <td><strong>Anthropic Claude</strong></td>
                                         <td>Claude Opus 4.6, Sonnet 4.6, Haiku 4.5</td>
-                                        <td>Complex reasoning, long-context document agents, code automation, agentic loops. Stripe deployed Claude Code across 1,370 engineers.</td>
-                                        <td>Anthropic API, AWS Bedrock, Google Vertex AI, on-premise via Bedrock</td>
+                                        <td>Complex reasoning, long-context document agents, code automation, agentic loops.</td>
+                                        <td>Anthropic API, AWS Bedrock, Google Vertex AI, managed cloud deployment</td>
                                     </tr>
                                     <tr>
                                         <td><strong>OpenAI</strong></td>
@@ -267,19 +264,19 @@ const AutomationStackPage = () => {
                                     <tr>
                                         <td><strong>Google Gemini</strong></td>
                                         <td>Gemini 2.5 Pro, Gemini 2.0 Flash</td>
-                                        <td>Multi-modal workflows, Google Workspace native, 1M token window for massive document context.</td>
+                                        <td>Multi-modal workflows, Google Workspace native, long-document review.</td>
                                         <td>Google AI Studio, Vertex AI, Google Cloud</td>
                                     </tr>
                                     <tr>
                                         <td><strong>Meta Llama (open source)</strong></td>
                                         <td>Llama 4 Scout, Llama 4 Maverick, Llama 3.3</td>
-                                        <td>On-premise and air-gapped deployments. Zero data leaves your environment. No usage fees.</td>
+                                        <td>On-premise and air-gapped deployments. Check infrastructure costs, licence terms and network access.</td>
                                         <td>Self-hosted, AWS Bedrock, Groq, Together AI</td>
                                     </tr>
                                     <tr>
                                         <td><strong>Mistral AI</strong></td>
                                         <td>Mistral Large, Mistral Small, Codestral</td>
-                                        <td>European data residency, GDPR-native. Strong coding performance. Azure AI Foundry available.</td>
+                                        <td>Review data residency for the selected region. Strong coding performance. Azure AI Foundry available.</td>
                                         <td>Mistral API, Azure AI Foundry, self-hosted</td>
                                     </tr>
                                     <tr>
@@ -300,16 +297,16 @@ const AutomationStackPage = () => {
 
                         <h3 className="subsection-title">Model-Mixing Cost Strategy</h3>
                         <p className="section-description">
-                            Enterprise deployments use model mixing to optimise cost without sacrificing quality. High-volume classification, summarisation, and simple routing tasks are handled by faster, cheaper models such as Claude Haiku or GPT-4o-mini. Complex reasoning, multi-step agent loops, and high-accuracy tasks are routed to Opus 4.6 or GPT-4o. Computyne configures this routing layer as standard on enterprise engagements, typically reducing LLM operating costs by 40 to 60%.
+                            A team can use one model for routine classification and another for complex documents. Include the cost of retries and manual checks when comparing options.
                         </p>
                     </div>
                 </section>
 
                 <section className="productivity-integrations section-gap-y">
                     <div className="container">
-                        <h2 className="section-title">AI Agents That Connect to Your Entire Tool Stack</h2>
+                        <h2 className="section-title">Examples of business software integrations</h2>
                         <p className="section-description">
-                            Agents built by Computyne integrate directly with the tools your teams use every day. Below is the full integration map across the most common enterprise productivity categories.
+                            Confirm API access and account permissions for each application. The examples below show tasks to consider when scoping a workflow.
                         </p>
 
                         <h3 className="subsection-title">Communication and Collaboration</h3>
@@ -449,7 +446,21 @@ const AutomationStackPage = () => {
                         </div>
                     </div>
                 </section>
-            </div>
+                <section className="section-gap-y bg-light">
+                    <div className="container">
+                        <h2 className="section-title">Planning an automation project</h2>
+                        {questions.map(([question, answer]) => <details key={question}>
+                            <summary>{question}</summary><p>{answer}</p>
+                        </details>)}
+                        <p className="related">Explore <Link href="/ai-agents-workflow-automation">AI agent development</Link> and <Link href="/data-validation-services">human data validation</Link>.</p>
+                    </div>
+                </section>
+                <ServiceQuoteForm config={{
+                    sourcePage: '/automation-stack', service: 'Workflow automation and integrations',
+                    title: 'Discuss your automation project',
+                    intro: 'Tell us which applications you use, what starts the workflow and where your team needs to approve the result.',
+                }}/>
+            </main>
 
             <style jsx>{`
                 .automation-stack-page {
@@ -457,11 +468,18 @@ const AutomationStackPage = () => {
                 }
 
                 .hero-section {
-                    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                    background: linear-gradient(112deg, #081d29, #104855);
                     color: white;
                     padding: 80px 0;
                 }
 
+                .hero-section.section-gap-y { padding-block: var(--site-section-space); }
+                .stackIntro { max-width: 900px; }
+                .stackIntro .page-subtitle { color: #e2eff4; --site-copy-size: var(--site-intro-size); }
+                details { border-bottom: 1px solid #cddfe5; padding-block: 18px; max-width: 850px; }
+                summary { font-weight: 700; color: #102b46; }
+                details p, .related { margin: 16px 0 0; }
+                .related a { color: #006269; text-decoration: underline; }
                 .page-title {
                     font-size: 3rem;
                     font-weight: 700;
@@ -471,8 +489,8 @@ const AutomationStackPage = () => {
 
                 .page-subtitle {
                     font-size: 1.25rem;
-                    max-width: 800px;
-                    margin: 0 auto;
+                    max-width: 62ch;
+                    margin: 0;
                     line-height: 1.6;
                     opacity: 0.95;
                 }
@@ -488,8 +506,7 @@ const AutomationStackPage = () => {
                 .section-title {
                     font-size: 2.5rem;
                     font-weight: 700;
-                    text-align: center;
-                    margin-bottom: 3rem;
+                    margin-bottom: var(--site-content-gap);
                     color: #2d3748;
                 }
 

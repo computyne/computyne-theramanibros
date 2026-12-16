@@ -1,0 +1,5 @@
+"record_id","field","ai_value","reviewed_value","status","reason","primary_source","secondary_source","checked_on","example_only"
+"BR-014","Opening time","08:00","09:00","Corrected","The branch page says 09:00. The earlier time belongs to head office.","https://example.org/branches/014","","2026-12-01","Fictional training example"
+"BR-014","Closing time","17:00","17:00","Confirmed","The branch lists 17:00 for weekdays.","https://example.org/branches/014","","2026-12-01","Fictional training example"
+"BR-014","Walk-ins","Yes","","Not published","The page lists hours but gives no walk-in policy.","https://example.org/branches/014","","2026-12-01","Fictional training example"
+"BR-014","Saturday","Open","","Flagged","The branch page says closed. The booking page offers Saturday appointments.","https://example.org/branches/014","https://example.org/booking/014","2026-12-01","Fictional training example"

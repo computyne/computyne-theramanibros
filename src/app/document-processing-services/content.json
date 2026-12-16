@@ -1,0 +1,390 @@
+{
+  "meta": {
+    "title": "Outsourced Document Processing Services | Computyne",
+    "description": "Computyne combines OCR, intelligent document processing and specialist verification for structured business records. Request a quote.",
+    "url": "https://www.computyne.com/document-processing-services"
+  },
+  "hero": {
+    "title": "Document Processing Services for Efficient Business Workflows",
+    "tagline": "From documents to decisions",
+    "description": "Computyne extracts and checks the details your teams need from invoices, freight bills, forms and CVs. We combine optical character recognition (OCR) with human review to prepare records for your finance, logistics and recruitment systems.",
+    "eyebrow": "Document operations",
+    "highlights": [
+      [
+        "Since 2009",
+        "Business process outsourcing"
+      ],
+      [
+        "Mixed formats",
+        "Scans, PDFs and digital files"
+      ],
+      [
+        "Field capture",
+        "OCR and manual entry"
+      ],
+      [
+        "Exception review",
+        "Unclear values flagged"
+      ],
+      [
+        "Structured output",
+        "Mapped to your system"
+      ]
+    ]
+  },
+  "overview": {
+    "title": "How we capture and verify document data",
+    "paragraphs": [
+      "An invoice number can sit at the top of one supplier’s bill and in a table on the next. A freight bill may refer to several shipments. Before processing a batch, we look at examples of each layout and agree which fields identify a record, which values to check and where the data should go.",
+      "Computyne classifies each document, captures the agreed fields and checks them against the source. Our reviewers flag missing references, duplicates and unclear values for the people you authorise to resolve them.",
+      "You receive the checked records in your chosen format, with exceptions kept separate so your team can work through them without holding up the rest of the batch."
+    ]
+  },
+  "services": {
+    "title": "Our Document Processing Services",
+    "intro": "Choose the services that match your workload. We agree the records, fields, access and results you need before we start.",
+    "items": [
+      {
+        "title": "Invoice Processing Services",
+        "text": "Your finance team needs invoice records it can match and approve, not another queue of unstructured PDFs. Computyne prepares invoice data from digital files and scans. We check key fields and line items so staff can review differences before posting or payment.",
+        "bullets": [
+          "Capture supplier references, dates and invoice lines.",
+          "Check amounts against approved purchase records.",
+          "Flag duplicate invoices and disputed fields.",
+          "Prepare accounting-ready data for authorised review.",
+          "Capture taxes, currency and payment terms as supplied.",
+          "Link header fields and line items to the source invoice.",
+          "Route unresolved PO and receipt mismatches to accounts payable."
+        ],
+        "icon": "invoice",
+        "href": "/invoice-processing-services",
+        "link": "Explore Invoice Processing Services"
+      },
+      {
+        "title": "Freight Audit Services",
+        "text": "Freight costs are hard to check when carrier bills use different charge names and rate structures. We compare approved rates, shipment details and billing records, so transport and finance teams have the evidence they need to review charges.",
+        "bullets": [
+          "Compare carrier bills with contracted rate information.",
+          "Check freight references and accessorial charges.",
+          "Investigate approved discrepancies with supporting evidence.",
+          "Provide reconciliation and freight spend reports.",
+          "Identify missing shipment references and repeated accessorial charges.",
+          "Separate disputed and accepted charges in the audit file."
+        ],
+        "icon": "box",
+        "href": "/freight-audit-services",
+        "link": "Explore Freight Audit Services"
+      },
+      {
+        "title": "Resume Formatting Services",
+        "text": "Recruiters need clear CVs that keep the candidate's original experience intact. Computyne puts candidate information into your agreed template, with checks for structure, content and layout. Recruiters keep control of any changes to candidate facts or hiring decisions.",
+        "bullets": [
+          "Format CVs using agency-approved templates.",
+          "Align headings, typography and candidate information.",
+          "Preserve source experience and qualifications.",
+          "Review readability and document layout.",
+          "Prepare agreed Word or PDF output formats.",
+          "Check page breaks, headings and template consistency."
+        ],
+        "icon": "user",
+        "href": "/resume-formatting-services",
+        "link": "Explore Resume Formatting Services"
+      },
+      {
+        "title": "Forms Processing Services",
+        "text": "Forms arrive in many layouts, from typed online applications to scanned handwritten records. We turn the required answers into structured fields, and flag incomplete forms. Your own staff can then review the exceptions and make decisions using a consistent record.",
+        "bullets": [
+          "Capture fields from scanned and digital forms.",
+          "Interpret suitable typed and handwritten entries.",
+          "Check mandatory responses and duplicate submissions.",
+          "Deliver coded form records with exceptions.",
+          "Keep form version and original submission references.",
+          "Apply approved range, code and cross-field checks."
+        ],
+        "icon": "po",
+        "href": "/forms-processing-services",
+        "link": "Explore Forms Processing Services"
+      },
+      {
+        "title": "Document Digitisation Services",
+        "text": "Paper files and image-only PDFs make it harder to find the right record. Computyne converts approved documents into organised digital files, adds indexes and checks page completeness. Searchable text helps staff find records in your existing repository.",
+        "bullets": [
+          "Convert paper files or supplied scans to digital assets.",
+          "Apply OCR and agreed document indexing.",
+          "Reconcile pages and validate metadata.",
+          "Package searchable files for approved repositories.",
+          "Create searchable text layers where image quality permits.",
+          "Deliver a file manifest and source-to-index reference.",
+          "Agree physical document custody and return arrangements where needed."
+        ],
+        "icon": "layers",
+        "href": "/document-digitization-services",
+        "link": "Explore Document Digitisation Services"
+      },
+      {
+        "title": "Data Analytics and Reporting",
+        "text": "Once document data is structured, it can help managers see where work slows down. Computyne prepares reports from agreed fields, showing the volume of accepted records, the types of errors and the status of unresolved cases.",
+        "bullets": [
+          "Summarise accepted document volumes and exceptions.",
+          "Report recurring discrepancy types and queue age.",
+          "Prepare approved spend or workflow datasets.",
+          "Track agreed processing quality and turnaround.",
+          "Group exceptions by cause, source or document type.",
+          "Show agreed service measures alongside batch volumes."
+        ],
+        "icon": "chart",
+        "href": null
+      }
+    ]
+  },
+  "automation": {
+    "title": "How does intelligent document processing differ from OCR?",
+    "paragraphs": [
+      "OCR converts visible characters into machine-readable text. Intelligent document processing identifies document types and extracts meaningful fields from different layouts. Computyne combines these methods with specialist review and agreed validation rules, so uncertain dates, amounts or identifiers are flagged before the extracted records enter your business workflow.",
+      "For an invoice, we link each line item to its header and retain a reference to the original file. For a CV, we move the supplied facts into your template. You can add these checks to your existing software and receive structured records, searchable files or formatted documents."
+    ]
+  },
+  "workflow": {
+    "title": "How we deliver document processing services",
+    "intro": "Start with the records your team uses today. We plan how to do the work and how to check the results before we handle full volumes.",
+    "steps": [
+      {
+        "title": "Define the scope",
+        "text": "Classify document types and agree critical fields."
+      },
+      {
+        "title": "Test a sample of typical records",
+        "text": "Test sample documents including difficult layouts."
+      },
+      {
+        "title": "Process approved records",
+        "text": "Capture, format or extract information."
+      },
+      {
+        "title": "Review quality and exceptions",
+        "text": "Review low-confidence and inconsistent fields."
+      },
+      {
+        "title": "Deliver and review results",
+        "text": "Deliver records with source references and issue logs."
+      }
+    ],
+    "note": "Before work starts, agree the sources, output fields and who can resolve issues. Review the sample and sign off on the delivery schedule."
+  },
+  "quality": {
+    "title": "Quality checks that make the output useful",
+    "text": "We agree which measures to track: field accuracy, accepted documents, exception rate, and turnaround by document type. Agree what to count as a correct field or record. Define the sample, the main types of errors and the rules for passing a record. Track failed and unclear records on their own, and ask the data owner to review changes."
+  },
+  "delivery": {
+    "title": "What you provide and what you receive",
+    "inputs": "Invoices, freight bills, CVs, forms, reports and scanned files.",
+    "outputs": "Structured data, formatted documents, searchable files and exception reports.",
+    "platformTitle": "Industry platforms & standards",
+    "platformText": "Accounting, ERP, applicant tracking and document management systems, with agreed CSV, Excel, XML, JSON, Word or PDF outputs as suitable. Integration and direct access are assessed when we agree the scope. Recognition tools are selected for the document type and available source quality."
+  },
+  "benefits": {
+    "title": "Business benefits of outsourcing document processing services",
+    "items": [
+      {
+        "title": "Reduce document handling queues",
+        "text": "Assign repeatable capture and formatting to a managed processing workflow instead of routing every item through an internal specialist."
+      },
+      {
+        "title": "Keep approvals with the right people",
+        "text": "Provide finance, recruitment and operations teams with checked information and explicit discrepancies before they make decisions."
+      },
+      {
+        "title": "Adapt to document variability",
+        "text": "Test complex layouts, handwriting and mixed files before work starts rather than assuming every item can be processed automatically."
+      }
+    ]
+  },
+  "industries": {
+    "title": "How the service fits your industry",
+    "items": [
+      {
+        "title": "Finance and accounting",
+        "text": "Finance teams need the fields that feed their accounts payable process. We capture invoice headers and lines, and flag records that do not match the approved purchase or receipt data."
+      },
+      {
+        "title": "Logistics",
+        "text": "Freight bills and shipment records often arrive from several carriers. We link the required fields to the right shipment and leave disputed charges for your team to review."
+      },
+      {
+        "title": "Staffing and recruitment",
+        "text": "Recruiters can send CVs in varied layouts. We apply the approved template and check the text against the source, so the team can focus on candidates rather than formatting."
+      },
+      {
+        "title": "Insurance administration",
+        "text": "Claims and policy teams need clear records from each form. We prepare approved fields for review, while your approved staff make claim and policy decisions."
+      },
+      {
+        "title": "Records teams",
+        "text": "Records teams can use searchable files and indexes to find the right documents. We agree the file names, key fields and page checks before converting each batch."
+      }
+    ],
+    "example": {
+      "title": "Invoice exception handling",
+      "text": "An accounts payable platform may already extract invoice headers and amounts. Computyne can support the unresolved queue by checking low-confidence values, comparing approved source records and returning validated fields with reasons for exceptions. The client keeps payment approval and accounting decisions."
+    }
+  },
+  "cases": {
+    "title": "Client results in practice",
+    "items": [
+      {
+        "title": "European food and cost management software provider",
+        "text": "A food and cost management software provider needed high-volume invoice fields prepared from variable and sometimes difficult source images. Computyne combined capture with specialist checks of uncertain financial fields.",
+        "metrics": [
+          [
+            "10,000+",
+            "Invoices monthly"
+          ],
+          [
+            "99.95%+",
+            "Reported accuracy"
+          ],
+          [
+            "45% faster",
+            "Processing"
+          ]
+        ],
+        "href": "/case-studies/invoice-processing-food-cost-management-software"
+      },
+      {
+        "title": "European global logistics enterprise, accounts payable",
+        "text": "A logistics enterprise needed a more efficient accounts payable workflow. Computyne captured invoice data, supported checks against approved purchase and receipt records and returned verified information for ERP processing.",
+        "metrics": [
+          [
+            "60% faster",
+            "Receipt-to-ready-for-payment processing"
+          ],
+          [
+            "95% reduction",
+            "Manual errors"
+          ]
+        ],
+        "href": "/case-studies/invoice-processing-automation-for-global-logistics-company"
+      }
+    ]
+  },
+  "global": {
+    "title": "A delivery partner for your operating requirements",
+    "paragraphs": [
+      "Computyne provides outsourced business data and document processing services from India.",
+      "Computyne has provided business process outsourcing services since 2009. Our company profile describes work across the USA, UK, Australia, Europe, Singapore and the Gulf. Tell us where your business operates so we can agree the scope, work hours and data access for your project."
+    ]
+  },
+  "security": {
+    "title": "Information handling and accountability",
+    "paragraphs": [
+      "Computyne reports ISO/IEC 27001:2022 certification. We agree who can see your data, how it is shared, how long it is kept and when it must be returned or deleted. Confirm the certificate scope and any rules that apply to your records before sharing live data.",
+      "Our company profile describes two ways of working: approved remote access within your own system, or a managed environment at Computyne. Choose the approach that fits your access and data handling requirements. Agree the controls for your project before any live records are processed.",
+      "Document capture supports administrative preparation. Financial, clinical, legal, hiring and other substantive decisions remain with authorised personnel."
+    ]
+  },
+  "pricing": {
+    "title": "Flexible engagement and pricing",
+    "paragraphs": [
+      "We can quote per document, page or CV, or for a recurring volume of work.",
+      "Your quote depends on document count, layout variability, field count, format and review requirements. Agree what counts as a finished record, how to handle fixes and when to send the work. Set the terms before work starts."
+    ],
+    "pilot": {
+      "title": "Start with a representative pilot",
+      "text": "Share a non-sensitive sample of invoices, freight bills, CVs, forms, reports and scanned files, the required output and your quality expectations. We will review the data, test the field rules and discuss what your team needs to check. Agree the pilot size, terms and timing before sharing live data."
+    },
+    "support": {
+      "title": "Support and turnaround",
+      "text": "Computyne lists general contact hours as 24/7. We agree work hours, delivery targets and response times for each project. Tell us when your teams need the output and when they can review open issues."
+    }
+  },
+  "related": [
+    {
+      "title": "Data Extraction Services",
+      "href": "/data-extraction-services",
+      "text": "Retrieve defined fields from digital sources.",
+      "icon": "search"
+    },
+    {
+      "title": "Data Entry Services",
+      "href": "/data-entry-services",
+      "text": "Populate agreed records in business applications.",
+      "icon": "entry"
+    },
+    {
+      "title": "Data Validation Services",
+      "href": "/data-validation-services",
+      "text": "Check records against agreed rules and references.",
+      "icon": "verify"
+    },
+    {
+      "title": "Data Management Services",
+      "href": "/data-management-services",
+      "text": "Maintain business information across systems.",
+      "icon": "database"
+    },
+    {
+      "title": "Data Collection Services",
+      "href": "/data-collection-services",
+      "text": "Acquire additional records from approved sources.",
+      "icon": "layers"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does Computyne offer through its document processing services?",
+      "answer": "Document processing services turn business files into records that teams can use. Computyne captures fields from invoices, freight bills and forms, and formats CVs and scans. We use recognition tools where they fit the source. Staff check hard-to-read values and send open issues to the right people."
+    },
+    {
+      "question": "Who can use Computyne’s document processing services, and which markets are relevant?",
+      "answer": "Computyne’s document processing services are for finance, recruitment, logistics and operations teams. Computyne’s company profile describes work across the USA, UK, Australia, Europe, Singapore and GCC countries. Check the source locations, scope and delivery plan with us before work starts."
+    },
+    {
+      "question": "What is the difference between OCR and intelligent document processing?",
+      "answer": "OCR reads visible characters from a document. Intelligent document processing helps classify files and identify particular fields across different layouts. Computyne combines suitable recognition methods with specialist checks. When a result is unclear, the team checks the source and flags the field for review instead of treating it as confirmed."
+    },
+    {
+      "question": "Which document types can you process?",
+      "answer": "Computyne processes agreed business documents such as invoices, receipts, freight bills, forms, CVs and scanned records. The required output can differ by document type. For an invoice, it may be header and line-item data; for a CV, it may be a formatted file. The sample determines the capture and review method."
+    },
+    {
+      "question": "Can Computyne work with our existing document automation software?",
+      "answer": "Yes, where the client's access and workflow are approved. Computyne can support document capture, checking and exception review around an existing system. Share the extraction output, source files, review rules and destination fields. We assess a sample before agreeing direct system entry or file-based delivery."
+    },
+    {
+      "question": "How do you deal with handwriting and low-quality scans?",
+      "answer": "Computyne assesses how well source text can be read before choosing a recognition method. Specialists can transcribe or review difficult fields when the source permits. Illegible values remain marked as exceptions. The agreed quality measures should reflect document type, source quality and the importance of each field."
+    },
+    {
+      "question": "How can we measure document processing quality?",
+      "answer": "Computyne can agree measures for sampled field accuracy, complete records, accepted batches and on-time delivery. We also track missing or disputed values separately. Start with a representative sample and agree which fields are critical, what counts as an error and how corrections will be reviewed."
+    },
+    {
+      "question": "Can different document workflows be outsourced together?",
+      "answer": "Yes. Computyne can assess a combined scope for invoices, freight records, forms, CVs and digitisation. Each workflow needs its own field rules, review steps and approved output. Agree the volumes and decision owners for each document type so that one generic accuracy or turnaround target does not hide important differences."
+    },
+    {
+      "question": "What relevant project experience does Computyne have?",
+      "answer": "A published Computyne case study covers a European food and cost management software provider. 10,000+ invoices monthly; 99.95%+ reported accuracy; 45% faster processing. These results apply to that project only. Read the published case to see the work behind the results."
+    },
+    {
+      "question": "How is pricing for document processing services calculated?",
+      "answer": "Computyne scopes document processing services based on document count, layout variability, field count, format and review requirements. We can quote per document, page or CV, or for a recurring volume of work. Ask for a quote that sets out the work, checks and cost of any corrections."
+    },
+    {
+      "question": "How does the pilot and onboarding process work?",
+      "answer": "Computyne starts by reviewing your document processing needs and a sample. We agree document types and key fields, test the output and check open issues before work starts. Agree who can access the data, how to check the results and when to deliver. We agree the start date with you."
+    },
+    {
+      "question": "How does Computyne protect business data?",
+      "answer": "Computyne reports ISO/IEC 27001:2022 certification. For document processing services, we agree who can access the records, where work takes place, how files are shared and when data must be deleted. Confirm the certificate scope and any sector-particular needs before sharing live data."
+    },
+    {
+      "question": "What support hours and response times can we agree?",
+      "answer": "Computyne lists general contact hours as 24/7. Work hours, delivery targets and response times for document processing services are agreed for your project. Tell us when your team needs the output, which time zones matter and who can review issues. This helps us plan the right handover and support arrangements."
+    },
+    {
+      "question": "How do I request a quote or a free pilot?",
+      "answer": "Choose Request a Quote or Start a Free Pilot to discuss document processing services with Computyne. Tell us where the data comes from, which fields you need, the amount of work and the checks you want. Do not share private records or account logins in the public form. We can agree how to share a sample."
+    }
+  ]
+}

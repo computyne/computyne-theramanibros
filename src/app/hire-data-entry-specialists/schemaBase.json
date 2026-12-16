@@ -1,0 +1,60 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-data-entry-specialists#service",
+      "name": "Dedicated Data Entry Specialists",
+      "serviceType": "Dedicated data entry staffing",
+      "url": "https://www.computyne.com/hire-data-entry-specialists",
+      "description": "Computyne helps businesses hire dedicated data entry specialists from India to manage CRM records, invoices, product catalogues, digital documents and operational databases within their existing business systems. Our managed teams follow agreed processing workflows and quality checks to reduce administrative workloads, maintain data consistency and support scalable operations.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.computyne.com/hire-data-entry-specialists#offer-catalog"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.computyne.com/hire-data-entry-specialists#offer-catalog",
+      "name": "Data entry engagement models",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Per-hour managed"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Per-record or per-page"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Full-time specialist"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Team package"
+          }
+        }
+      ]
+    }
+  ]
+}

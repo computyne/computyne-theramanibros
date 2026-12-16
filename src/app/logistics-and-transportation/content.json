@@ -1,0 +1,559 @@
+{
+  "hero": {
+    "title": "Logistics BPO & Transportation Back-Office Outsourcing Services",
+    "tagline": "Keep freight moving. Keep operational records aligned.",
+    "description": "Give freight and supply chain teams dependable support for shipment milestones, carrier coordination, document processing, customs administration and operational reporting. Computyne combines managed back-office capacity with structured quality checks to help logistics businesses maintain accurate records, resolve exceptions and prepare information for timely freight decisions.",
+    "actions": [
+      "Get a Custom Quote",
+      "Discuss Your Requirements"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "Managed delivery",
+      "Defined scope and accountability"
+    ],
+    [
+      "Quality review",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled access",
+      "Approved systems and permissions"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing support"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Operational support built around your freight lifecycle"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Integrated logistics and freight back-office support"
+    ],
+    "industries": [
+      "Industry coverage",
+      "Who we support across logistics and transportation"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-controlled delivery with clear approval ownership"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right support model for logistics operations"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Managed outsourcing, internal operations or specialist tools?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Relevant projects and published results"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for logistics operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about logistics operations"
+    ]
+  },
+  "overview": [
+    "Logistics business process outsourcing (BPO) helps transportation companies manage repeatable back-office work from shipment setup to delivery documentation and billing review. Computyne supports freight forwarders, carriers, third-party logistics providers and supply chain teams with managed processing of shipment information, documentation, operational coordination and reporting. The scope is defined around your transportation management system (TMS), warehouse management system (WMS), enterprise resource planning (ERP) platform or approved exchange files.",
+    "Freight records must remain connected across bookings, bills of lading, packing lists, milestone updates, proof of delivery and carrier invoices. One wrong shipment reference or missing accessorial charge can affect customer visibility, invoicing and reconciliation. Our teams follow approved data rules, compare relevant records, maintain a pending-exception queue and route discrepancies to the appropriate operations or finance owner. For cross-border movements, documentation support follows client-approved instructions; authorized customs professionals retain responsibility for classifications, declarations and clearance decisions.",
+    "Whether you need daily documentation coverage, a dedicated logistics support team or a defined backlog project, we agree lanes, cutoffs, priorities, exception types and service levels before deployment. Workflows can include carrier communication within approved procedures, scheduled milestone updates and document indexing. Reports distinguish completed work, pending inputs and items needing intervention, allowing your operations leaders to focus on shipment execution, customer commitments and carrier relationships instead of repeated administrative checks."
+  ],
+  "challenges": [
+    [
+      "Disconnected shipment references",
+      "Booking, carrier, container and customer references may be recorded differently across a TMS, WMS and ERP. When data arrives by email or scanned documents, the relationship between these records can become unclear.",
+      "truck"
+    ],
+    [
+      "Documentation and cross-border exceptions",
+      "Freight documents can contain missing quantities, inconsistent consignee details or mismatched commercial references. Import and export files need review against the relevant approved requirements before an authorized party submits them.",
+      "document"
+    ],
+    [
+      "Unreconciled freight charges",
+      "Carrier invoices may include accessorial charges, rate differences or duplicate submissions that require review. A busy operations team may not have time to trace each difference to the agreed tariff or shipment event.",
+      "invoice"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Freight Forwarding Support",
+      "short": "Freight Forwarding Support",
+      "key": "truck",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Coordinate the administrative flow of shipments using your dispatch, carrier communication and milestone rules. Keep operational references connected and flag delays, missing events or charge differences for authorized decisions.",
+      "example": "Bookings, carrier updates and rate references",
+      "output": "Updated shipment register and exception log",
+      "review": "Reference and milestone reconciliation",
+      "bullets": [
+        "Support carrier coordination using approved contact procedures",
+        "Capture shipment milestones and status updates",
+        "Compare freight billing references and route audit discrepancies",
+        "Maintain dispatch support, exception queues and escalation records"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Export and Import Support",
+      "short": "Export and Import Support",
+      "key": "document",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Prepare structured cross-border documentation and collect supporting information against the client’s approved shipment requirements. Work with the authorized broker or trade team for any classification, licence or filing decision.",
+      "example": "Packing lists, commercial invoices and trade instructions",
+      "output": "Review-ready import/export file",
+      "review": "Document and reference checks",
+      "bullets": [
+        "Prepare and check export document fields",
+        "Organize import declaration information for authorized filing",
+        "Assist with HS-code reference checks under approved instructions",
+        "Track licence documents and cross-border handoffs"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Customs Clearance Support",
+      "short": "Customs Clearance Support",
+      "key": "review",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Support the documentation and exception-review work that precedes or follows customs clearance. We organize supporting evidence and approved calculation inputs, while licensed or authorized personnel determine classifications, duties and declarations.",
+      "example": "Declaration references, invoices and approved codes",
+      "output": "Organized customs review file",
+      "review": "Consistency and escalation checks",
+      "bullets": [
+        "Review customs document fields and supporting evidence",
+        "Prepare duty and valuation calculation inputs for review",
+        "Track relevant regulatory instructions supplied or approved by the client",
+        "Organize post-clearance queries and audit documents"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Analytics and Reporting Assistance",
+      "short": "Analytics and Reporting Assistance",
+      "key": "science",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Turn operational records into usable management reporting. Define how shipment milestones, turnaround and charges are measured, then prepare consistent views that distinguish completed movements from open exceptions.",
+      "example": "Shipment events, billing records and SLA definitions",
+      "output": "Operational KPI and exception reports",
+      "review": "KPI definitions and reconciliation",
+      "bullets": [
+        "Prepare logistics performance dashboards",
+        "Organize cost and profitability analysis inputs",
+        "Track SLA exceptions and recurring discrepancy patterns",
+        "Produce agreed supply chain management reports"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Logistics Document Processing",
+      "short": "Logistics Document Processing",
+      "key": "entry",
+      "url": "/bill-of-lading-data-entry-services",
+      "link": "Explore related service",
+      "description": "Capture essential information from freight documents and connect it to the correct shipment. Maintain indexed evidence for review, especially when original documents are incomplete or multiple versions exist.",
+      "example": "BOLs, PODs, invoices and packing lists",
+      "output": "Indexed shipment documents and structured fields",
+      "review": "Shipment identity and document completeness",
+      "bullets": [
+        "Capture and validate bill of lading information",
+        "Enter invoice and packing-list references",
+        "Index proof of delivery files and statuses",
+        "Organize approved document storage and retrieval"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    }
+  ],
+  "support": [
+    "Need support for your specific logistics & transportation workflow?",
+    "Share sample BOLs, shipment and invoice references, lane coverage, processing cutoffs, access permissions and escalation rules.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduced back-office workload per shipment",
+      [
+        [
+          "Less repeated data entry",
+          ""
+        ],
+        [
+          "More time for shipment coordination",
+          ""
+        ],
+        [
+          "Capacity for peak volumes",
+          ""
+        ]
+      ]
+    ],
+    [
+      "More reliable freight records and billing",
+      [
+        [
+          "Fewer avoidable discrepancies",
+          ""
+        ],
+        [
+          "Clearer billing exceptions",
+          ""
+        ],
+        [
+          "Better audit visibility",
+          ""
+        ]
+      ]
+    ],
+    [
+      "More timely operational visibility",
+      [
+        [
+          "More dependable status reports",
+          ""
+        ],
+        [
+          "Faster exception triage",
+          ""
+        ],
+        [
+          "Better customer communication readiness",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Coordinated freight processing queues",
+      "We map references, agree priorities and manage recurring processing against documented instructions."
+    ],
+    [
+      "Cross-document reconciliation",
+      "We compare booking, shipment, POD and invoice records where appropriate and route unresolved differences to the designated owner."
+    ],
+    [
+      "Milestone and reporting discipline",
+      "We define update schedules, status definitions and escalation rules, then report open issues consistently."
+    ]
+  ],
+  "industries": [
+    [
+      "Freight forwarders",
+      "Coordinate booking information, shipment milestones and supporting documentation for air, ocean and inland freight movements.",
+      "",
+      "truck"
+    ],
+    [
+      "3PL & 4PL providers",
+      "Maintain order and shipment references, client-specific exception queues and performance reports across contracted logistics operations.",
+      "",
+      "brief"
+    ],
+    [
+      "Trucking & road carriers",
+      "Support dispatch records, load references, POD indexing and billing preparation for authorized carrier teams.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Ocean freight & shipping operators",
+      "Organize bill of lading data, container references, voyage milestones and supporting documents for review.",
+      "",
+      "document"
+    ],
+    [
+      "Air cargo operators",
+      "Maintain air waybill references, cargo status updates and handoff documentation under agreed operational cutoffs.",
+      "",
+      "travel"
+    ],
+    [
+      "Customs brokers & trade services",
+      "Prepare documentation and reference data for authorized declaration, classification and post-clearance review.",
+      "",
+      "review"
+    ],
+    [
+      "Warehousing & distribution",
+      "Reconcile shipment, receipt and inventory movement records with warehouse management and distribution systems.",
+      "",
+      "factory"
+    ],
+    [
+      "Enterprise supply chain teams",
+      "Consolidate logistics performance, freight costs and delivery exceptions for procurement and operations reporting.",
+      "",
+      "science"
+    ]
+  ],
+  "process": [
+    [
+      "Map the shipment workflow",
+      "Confirm modes, lanes, document types, cutoffs, system access and client approval boundaries."
+    ],
+    [
+      "Define reference and status rules",
+      "Agree shipment identifiers, milestone definitions, charge references and missing-document escalation."
+    ],
+    [
+      "Run representative shipment sample",
+      "Test document capture and status review using different shipment types and carrier sources."
+    ],
+    [
+      "Operate the agreed queue",
+      "Process documents and milestone updates, reconcile references and route operational or billing exceptions."
+    ],
+    [
+      "Report and refine",
+      "Review completed volume, exceptions, agreed performance measures and process changes with your team."
+    ]
+  ],
+  "quality": [
+    [
+      "Connect the correct shipment",
+      "Use booking, BOL, container and order references together where available. Do not merge different loads simply because dates or customer names match."
+    ],
+    [
+      "Reconcile document evidence",
+      "Check required fields against the supplied source, approved tariff or reference document. Track conflicting charges and missing PODs independently."
+    ],
+    [
+      "Escalate exceptions within agreed cutoffs",
+      "Document issues, route them to the named dispatcher, broker or finance owner and record the authorized decision."
+    ]
+  ],
+  "security": [
+    [
+      "System and carrier permissions",
+      "Agree TMS, WMS, ERP and carrier portal permissions. Do not use unauthorized credentials or publish shipment information outside scope."
+    ],
+    [
+      "Controlled freight document handling",
+      "Protect commercial invoices, shipper information and customer addresses. Define approved transfer, storage and retention periods."
+    ],
+    [
+      "Customs and payment boundaries",
+      "Licensed brokers or authorized trade personnel approve declarations and classifications. Finance owners approve payments, credits and disputed charges."
+    ]
+  ],
+  "pricingIntro": "Choose a defined project, recurring processing arrangement or dedicated managed team. Pricing depends on shipment and document volumes, transport modes, lane coverage, operating cutoffs, system access, review complexity and required coverage hours. The commercial scope and review responsibilities are agreed before production.",
+  "prices": [
+    [
+      "Defined project",
+      "Custom quote",
+      "Per agreed scope",
+      "Address a backlog or defined logistics & transportation project with agreed deliverables and acceptance criteria.",
+      [
+        "Defined scope and workload",
+        "Agreed deliverable format",
+        "Review and exception handling"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain recurring work queues for logistics operations, with defined priorities, reporting and review procedures.",
+      [
+        "Recurring volume and cadence",
+        "Defined processing cutoffs",
+        "Quality and progress reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Dedicated managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Add managed specialist capacity for ongoing logistics & transportation requirements across agreed workflows.",
+      [
+        "Matched resources",
+        "Defined access and responsibilities",
+        "Agreed quality and escalation rules"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Scoped sample / pilot",
+      "Terms agreed",
+      "Representative sample",
+      "Evaluate a representative logistics & transportation workload, including difficult examples, before expanding the engagement.",
+      [
+        "Sample acceptance criteria",
+        "Effort and feasibility review",
+        "Agreed scope and commercial terms"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Your quotation is based on shipment and document volumes, transport modes, lane coverage, operating cutoffs, system access, review complexity and required coverage hours. Share sample BOLs, shipment and invoice references, lane coverage, processing cutoffs, access permissions and escalation rules. We confirm the review effort and deliverables before proposing commercial terms.",
+  "comparisonIntro": "The best approach to logistics operations depends on the workload, internal expertise and decision boundaries. Compare the ongoing ownership of tools, processing, quality and review rather than price alone.",
+  "comparison": [
+    [
+      "Computyne managed delivery",
+      "Computyne coordinates the agreed processing queue, assigned resources, quality review and reporting. Your authorized team approves scope, rules and sensitive decisions.",
+      "Recurring work or defined projects requiring capacity and documented review."
+    ],
+    [
+      "In-house operations",
+      "Your organization recruits, trains, allocates work and supervises all processing and quality controls.",
+      "Permanent functions requiring close internal coordination or direct decision authority."
+    ],
+    [
+      "Independent contractors",
+      "Your team normally defines assignments and agrees review, access and coverage terms with each contractor.",
+      "Discrete assignments where internal management capacity is available."
+    ],
+    [
+      "Software-only automation",
+      "Your team owns configuration, input quality, output validation and exception handling unless separately contracted.",
+      "Stable repeatable workflows with established internal support and review."
+    ]
+  ],
+  "caseIntro": "These two logistics projects cover supplier invoice matching and the review of carrier charges against freight agreements.",
+  "cases": [
+    [
+      "Logistics | Related AI automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ],
+    [
+      "LOGISTICS · FREIGHT AUDIT",
+      "Freight audit and invoice validation for a global logistics company",
+      "Computyne standardized carrier invoice records and introduced automated matching to identify discrepancies and support reconciliation.",
+      [
+        [
+          "30%",
+          "Reported reduction in billing errors"
+        ]
+      ],
+      "/case-studies/freight-audit-invoice-validation-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Freight Audit Services",
+      "Review carrier invoice charges against shipment and agreed rate references, with documented exceptions for approval.",
+      "/freight-audit-services",
+      "freightaudit"
+    ],
+    [
+      "Logistics Data Entry Services",
+      "Maintain accurate booking, shipment, inventory and operational records across authorized transportation systems.",
+      "/logistics-data-entry-services",
+      "logistics"
+    ],
+    [
+      "Invoice Processing Services",
+      "Prepare structured invoice records and matching exceptions for accounts payable review.",
+      "/invoice-processing-services",
+      "invoice"
+    ],
+    [
+      "Document Digitization Services",
+      "Create searchable, indexed records from scanned freight and delivery documentation.",
+      "/document-digitization-services",
+      "digitize"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are logistics BPO services?",
+      "Logistics BPO services provide outsourced support for agreed transportation and supply chain back-office workflows, including shipment data entry, freight documentation, milestone tracking, billing review and operational reporting. Computyne manages the defined execution process while your authorized team retains carrier, trade and commercial decisions."
+    ],
+    [
+      "Service scope",
+      "What information helps a freight team challenge an invoice discrepancy?",
+      "Start with the shipment reference, invoice line, contracted rate and supporting documents. An exception report can show the amount billed, expected charge, difference and reason for review so your team can decide whether to contact the carrier."
+    ],
+    [
+      "Service scope",
+      "Which logistics processes can be outsourced?",
+      "Typical projects include booking and shipment record maintenance, BOL and POD capture, freight invoice review support, import/export documentation preparation, carrier updates and KPI reporting. Each scope specifies the transport modes, systems, permitted actions and exceptions that need internal review."
+    ],
+    [
+      "Methods & systems",
+      "Can you work in our TMS, WMS or ERP?",
+      "Yes, subject to access, resource suitability and workflow training. We review required fields, integrations and user permissions before production. Work may be performed through approved system access, structured file transfers or agreed interfaces depending on the environment."
+    ],
+    [
+      "Methods & systems",
+      "Can you support customs clearance documentation?",
+      "We can prepare and organize document fields, reference checks and supporting evidence under your approved instructions. Customs classification, declaration submission, duty determinations and clearance approvals remain the responsibility of the appropriate authorized or licensed professionals."
+    ],
+    [
+      "Quality & controls",
+      "How do you handle missing or inconsistent freight records?",
+      "Missing BOLs, disputed accessorial charges, conflicting milestone dates and other discrepancies are recorded with the relevant shipment references. We follow agreed validation rules and escalation cutoffs. An unresolved exception is not treated as a confirmed or approved record."
+    ],
+    [
+      "Quality & controls",
+      "How is commercially sensitive freight information handled?",
+      "We define access rights, confidentiality, approved document channels and retention requirements before work begins. Access should be limited to the tasks required for each resource, including controls for carrier portals, invoices, customer records and transport documentation."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you support seasonal or high-volume freight operations?",
+      "An engagement can include recurring coverage and additional resources for agreed volume changes. We assess expected shipment mix, document effort, operating hours and cutoff requirements to plan capacity. Any change to turnaround or staffing is agreed with your operations team."
+    ],
+    [
+      "Delivery & maintenance",
+      "What reporting can a logistics support team provide?",
+      "Reports can show completed shipments or documents, open exceptions, pending evidence, processing volumes and performance against agreed service measures. The exact metrics and definitions are confirmed upfront so operations leaders can interpret results consistently."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does logistics outsourcing cost?",
+      "The quotation depends on shipment volumes, document types, transport modes, processing complexity, working-hour coverage and required integrations. Share representative shipment files and expected cutoffs so we can estimate effort and propose a suitable pricing model."
+    ],
+    [
+      "Pricing & engagement",
+      "How do we start a logistics outsourcing engagement?",
+      "Begin with a defined lane, shipment type or document batch. We review the processing rules, train the assigned team and validate a sample before wider rollout. Confirm commercial terms, source access, service measures and escalation ownership before production."
+    ]
+  ],
+  "seo": {
+    "title": "Logistics BPO & Freight Back-Office Services | Computyne",
+    "description": "Outsource freight audits, shipment data entry and logistics document checks. Receive matched charges and exceptions for your transport team to review.",
+    "canonical": "https://www.computyne.com/logistics-and-transportation",
+    "alt": "Computyne Logistics & Transportation managed outsourcing services"
+  },
+  "benefitChallenges": [
+    "Operations staff repeatedly enter shipment information, locate supporting documents and chase missing milestones.",
+    "Incomplete document fields and unmatched charges cause correction requests and additional finance review.",
+    "Shipment status and exception information can arrive at different times across carriers and systems."
+  ]
+}

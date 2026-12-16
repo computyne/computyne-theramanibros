@@ -1,0 +1,2 @@
+[data-about-page] { --about-container:1620px; --about-gutter:clamp(16px,3vw,48px); }
+[data-about-page] :is(.container,.au-wrap,.au-container,.about-wrap,.about-container,.cs-wrap) { box-sizing:border-box; width:100%; max-width:var(--about-container); margin-inline:auto; padding-inline:var(--about-gutter); }

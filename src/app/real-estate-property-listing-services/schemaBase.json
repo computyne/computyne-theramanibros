@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/real-estate-property-listing-services#webpage",
+      "url": "https://www.computyne.com/real-estate-property-listing-services",
+      "name": "Real Estate Property Listing Data Entry Services for Agencies",
+      "description": "Computyne provides property listing data entry services for real estate agencies, developers, property managers and digital platforms that need accurate, consistent records across MLS systems, property portals and CRM databases. We prepare, verify and maintain listings against agreed field requirements so your team can focus on clients and transactions.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/real-estate-property-listing-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/real-estate-property-listing-services#service",
+      "url": "https://www.computyne.com/real-estate-property-listing-services",
+      "name": "Real Estate Property Listing Data Entry Services",
+      "serviceType": "Property listing data entry services",
+      "description": "Computyne provides property listing data entry services for real estate agencies, developers, property managers and digital platforms that need accurate, consistent records across MLS systems, property portals and CRM databases. We prepare, verify and maintain listings against agreed field requirements so your team can focus on clients and transactions.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

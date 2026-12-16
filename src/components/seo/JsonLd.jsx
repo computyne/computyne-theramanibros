@@ -6,7 +6,7 @@ export default function JsonLd({id, schema}) {
             id={id}
             type="application/ld+json"
             dangerouslySetInnerHTML={{
-                __html: JSON.stringify(schema, null, 2)
+                __html: JSON.stringify(schema).replace(/</g, "\\u003c")
             }}
         />
     );

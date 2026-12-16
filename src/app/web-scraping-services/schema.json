@@ -1,0 +1,244 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/web-scraping-services#webpage",
+      "url": "https://www.computyne.com/web-scraping-services",
+      "name": "Web Scraping Services | Computyne",
+      "description": "Managed web scraping services for product prices, property listings and business data. Custom extraction, scheduled feeds, validation and delivery.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/web-scraping-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/web-scraping-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are managed web scraping services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A managed scraping provider configures and runs permitted collection workflows, structures captured fields and supplies the agreed dataset. Computyne also scopes validation, scheduling and maintenance so your team can focus on using the data."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which websites can you collect from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Source suitability depends on access rights, terms, available interfaces and technical feasibility. We review target URLs and licensed feeds before accepting the project. A source being publicly viewable does not by itself establish permission for every use."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you monitor competitor pricing and availability?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, from permitted sources. We agree product-matching rules, currency, geography and observation intervals to make comparisons meaningful. Changes are delivered with source and observation context where required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between crawling and scraping?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crawling discovers and visits pages; scraping extracts specific information from them. A collection programme may use both to cover the agreed sources and populate a consistent output schema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is web scraping legal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Legality depends on jurisdiction, the source, access method, terms, data type and intended use. We assess permissions and restrictions during scoping. We do not treat public access as blanket permission or promise universal legal compliance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage source changes and failed runs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We define expected fields and coverage, monitor scheduled runs and flag changed layouts or unavailable sources. Collection changes are assessed against the agreed scope and access conditions before implementation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does custom web scraping cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Quotes depend on source complexity, number of websites, record volume, frequency, validation and ongoing maintenance. Share representative URLs and target fields to establish a feasible approach and commercial scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I receive a daily or weekly dataset?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to source availability and permitted access. The schedule, timezone, delivery channel, update logic and failed-run procedure are agreed before production begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you deliver data directly to our systems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Structured files and scoped API or database integrations are available depending on the target environment. Confirm authentication, field mapping and operational ownership before the integration is approved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What should I provide for a scraping pilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Provide representative permitted sources, example fields, estimated volumes, desired refresh cadence and an output sample. We assess access and feasibility before proposing a test batch."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/web-scraping-services#service",
+      "name": "Web Scraping Services",
+      "url": "https://www.computyne.com/web-scraping-services",
+      "serviceType": "Web Scraping Services",
+      "description": "Managed web scraping services for product prices, property listings and business data. Custom extraction, scheduled feeds, validation and delivery.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/web-scraping-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Web Scraping Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Data Extraction Services",
+              "description": "Build structured datasets from selected web pages instead of requiring analysts to copy individual fields.",
+              "url": "https://www.computyne.com/data-extraction-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ecommerce Web Scraping Services",
+              "description": "Create comparable product observations for catalogue and pricing teams."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Competitor Price & Market Monitoring",
+              "description": "Track comparable offers and changes over time with enough context to distinguish a genuine price movement from a product mismatch.",
+              "url": "https://www.computyne.com/competitor-analysis-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Real Estate Data Scraping Services",
+              "description": "Extract permitted residential and commercial listing records for property market analysis.",
+              "url": "https://www.computyne.com/property-data-collection-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Job Board & Recruitment Data Scraping",
+              "description": "Prepare permitted vacancy data for workforce planning and recruitment market research."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Financial & Business Data Scraping",
+              "description": "Collect published business and financial observations, retaining the reporting period and source for review."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social Media & Review Scraping",
+              "description": "Gather permitted review or aggregate social observations for brand and customer experience analysis."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Web Scraping Solutions",
+              "description": "Develop extraction around a defined business schema and the source access you are entitled to use."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Enterprise Web Crawling Services",
+              "description": "Maintain scoped recurring collection with controlled scheduling and explicit checks for failures."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/web-scraping-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Collection Services",
+          "item": "https://www.computyne.com/data-collection-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Web Scraping Services",
+          "item": "https://www.computyne.com/web-scraping-services"
+        }
+      ]
+    }
+  ]
+}

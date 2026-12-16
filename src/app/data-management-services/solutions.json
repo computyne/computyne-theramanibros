@@ -1,0 +1,186 @@
+[
+  {
+    "id": 1,
+    "title": "Data Enrichment Services",
+    "desc": "Enhance existing databases with verified information and missing attributes to improve CRM segmentation, personalisation and analytics.",
+    "url": "/data-enrichment-services",
+    "data": [
+      {
+        "value": "Fill missing fields using verified third-party and public sources"
+      },
+      {
+        "value": "Append firmographic data: industry, company size, revenue, employee count"
+      },
+      {
+        "value": "Enrich customer and lead profiles with validated contact and demographic data"
+      },
+      {
+        "value": "Technology stack and intent signal appending for B2B sales and ABM"
+      },
+      {
+        "value": "Compatible with: Salesforce, HubSpot, Marketo, Dynamics 365, custom databases"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Data Cleansing Services",
+    "desc": "Remove duplicates, outdated entries and formatting errors through automated and manual quality controls.",
+    "url": "/data-cleansing-services",
+    "data": [
+      {
+        "value": "Duplicate detection and merging using rule-based and ML-assisted matching"
+      },
+      {
+        "value": "Correction of formatting errors: inconsistent date formats, phone structures, address fields"
+      },
+      {
+        "value": "Removal of invalid, outdated, or test records from live databases"
+      },
+      {
+        "value": "Standardisation of field values across categories and taxonomies"
+      },
+      {
+        "value": "Compatible with: Salesforce, SAP, Oracle, HubSpot, SQL databases, flat file exports"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Data Appending Services",
+    "desc": "Fill missing contact and business attributes to improve campaign performance, segmentation and CRM usability.",
+    "url": "/data-appending-services",
+    "data": [
+      {
+        "value": "Email address appending from verified sources with deliverability validation"
+      },
+      {
+        "value": "Phone number appending: direct dial, mobile, and switchboard numbers"
+      },
+      {
+        "value": "Postal address appending and standardisation"
+      },
+      {
+        "value": "Social media profile and LinkedIn URL appending for sales teams"
+      },
+      {
+        "value": "Demographic and firmographic attribute appending for segmentation"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Data Validation Services",
+    "desc": "Verify records against authoritative sources and business rules before they enter your systems.",
+    "url": "/data-validation-services",
+    "data": [
+      {
+        "value": "Email validation: syntax, domain, and mailbox-level checks"
+      },
+      {
+        "value": "Phone number validation against national and international formats"
+      },
+      {
+        "value": "Address validation using postal authority databases (Royal Mail, USPS, Canada Post)"
+      },
+      {
+        "value": "Cross-source verification against Companies House, LinkedIn, and industry directories"
+      },
+      {
+        "value": "Rule-based validation against your specific business logic and field requirements"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Standardisation Services",
+    "desc": "Convert inconsistent source formats into a common structure for reliable integrations, reporting and deduplication.",
+    "url": "/data-standarization-services",
+    "data": [
+      {
+        "value": "Naming convention standardisation across company names, job titles, and product categories"
+      },
+      {
+        "value": "Date, currency, and unit format normalisation"
+      },
+      {
+        "value": "Address structure standardisation to match CRM and postal requirements"
+      },
+      {
+        "value": "Taxonomy alignment for product categories, industry codes, and classification fields"
+      },
+      {
+        "value": "Integration-ready output formatting for CRM, ERP, and BI platform imports"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Data Hygiene Management",
+    "desc": "Maintain database accuracy through scheduled refreshes, suppression and ongoing quality monitoring.",
+    "url": "/data-hygiene-services",
+    "data": [
+      {
+        "value": "Scheduled refresh cycles to identify and update changed or decayed records"
+      },
+      {
+        "value": "Suppression list management to remove unsubscribes, bounces, and deceased contacts"
+      },
+      {
+        "value": "Low-value and inactive record identification and archiving"
+      },
+      {
+        "value": "Ongoing deduplication monitoring to prevent record accumulation"
+      },
+      {
+        "value": "Database health reporting with accuracy rate tracking"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Competitor Analysis and Intelligence Data",
+    "desc": "Collect and maintain competitive datasets covering pricing, positioning, market share and strategic changes.",
+    "url": "/competitor-analysis-services",
+    "data": [
+      {
+        "value": "Competitor pricing, product, and feature tracking across digital channels"
+      },
+      {
+        "value": "Market share benchmarking using public data, filings, and industry sources"
+      },
+      {
+        "value": "Positioning and messaging analysis from competitor websites and communications"
+      },
+      {
+        "value": "Ongoing monitoring with scheduled updates and alert triggers"
+      },
+      {
+        "value": "Structured output for competitive intelligence dashboards and leadership reporting"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "eCommerce Catalogue Management",
+    "desc": "Improve product data quality, search visibility and catalogue consistency across eCommerce platforms.",
+    "url": "/ecommerce-catalog-management-services",
+    "data": [
+      {
+        "value": "Product listing creation, enrichment, and attribute standardisation at scale"
+      },
+      {
+        "value": "SEO-integrated product title and description optimisation"
+      },
+      {
+        "value": "Category taxonomy structuring and product classification"
+      },
+      {
+        "value": "Image tagging, alt text, and digital asset management"
+      },
+      {
+        "value": "Marketplace compliance for Amazon, eBay, Shopify, Magento, WooCommerce"
+      }
+    ]
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/healthcare#service",
+      "name": "Healthcare BPO Services",
+      "serviceType": "Managed non-clinical healthcare business process outsourcing",
+      "url": "https://www.computyne.com/healthcare",
+      "description": "Computyne provides healthcare BPO services for hospitals, physician groups, health plans and digital health companies seeking reliable revenue cycle support, medical records processing, claims administration and provider credentialling. Our managed workflows combine human validation and appropriate automation to reduce administrative workloads, improve data quality and support accountable delivery.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Integrated BPO solutions for healthcare providers and payers",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Medical Billing & Revenue Cycle Management (RCM)",
+              "description": "Support the administrative revenue cycle from documented charges to authorised claims processing, follow-up and reconciliation."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Healthcare Data Management & Medical Records Processing",
+              "description": "Organise and validate medical records within approved data handling and access arrangements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Insurance Claims Processing & Payer Operations",
+              "description": "Support administrative claims workflows while preserving the payer’s responsibility for adjudication and coverage decisions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Provider Credentialling & Enrolment Services",
+              "description": "Maintain provider records and prepare applications within payer and healthcare network procedures."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Healthcare Administrative & Back-Office Support",
+              "description": "Coordinate routine patient and provider administration within approved procedures and communication boundaries."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Healthcare Compliance & Quality Reporting Support",
+              "description": "Prepare accurate, traceable information for compliance, quality and audit owners."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "slug": "data-entry-services",
+  "label": "Data Entry Services capabilities",
+  "breadcrumb": "Data Entry Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Excel",
+      "Google Sheets",
+      "SQL",
+      "CRM",
+      "ERP"
+    ],
+    [
+      "OCR",
+      "PDF",
+      "CSV",
+      "Excel"
+    ],
+    [
+      "TMS",
+      "ERP",
+      "WMS",
+      "EDI"
+    ],
+    [
+      "BOL templates",
+      "TMS",
+      "EDI"
+    ],
+    [
+      "Appraisal templates",
+      "UAD",
+      "Excel",
+      "valuation software"
+    ],
+    [
+      "MLS",
+      "IDX",
+      "RESO",
+      "broker CRM"
+    ]
+  ],
+  "outputs": [
+    "Field and record specification",
+    "Processing SOP and access plan",
+    "Sample file and review notes",
+    "Reviewed data-entry batch",
+    "Quality and delivery report"
+  ],
+  "outputDetails": [
+    "An approved mapping document, required fields and rules for empty or ambiguous values.",
+    "A tested capture template, authorized access arrangement and review instructions.",
+    "A representative output batch with corrections, pending values and agreed changes.",
+    "Structured records or approved system updates with an exception log and batch totals.",
+    "Accepted and rejected counts, quality measures, pending reviews and recommended SOP refinements."
+  ],
+  "processCta": [
+    "Discuss your data entry requirements",
+    "Share sample source documents, required output fields, estimated record count and expected delivery schedule. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed data entry execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for data entry before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Data Entry Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "data_entry_services_solution_view",
+    "data_entry_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing data entry",
+  "processTitle": "How we deliver data entry",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "dataentry",
+    "title": "Structured record entry",
+    "sources": [
+      [
+        "document",
+        "Source forms"
+      ],
+      [
+        "entry",
+        "Spreadsheets"
+      ],
+      [
+        "brief",
+        "Scanned files"
+      ]
+    ],
+    "stages": [
+      "Read source",
+      "Map fields",
+      "Validate"
+    ],
+    "output": "Import-ready records",
+    "metrics": [
+      "Field mapping",
+      "Batch totals",
+      "Exception log"
+    ],
+    "overview": "Source-to-record review",
+    "columns": [
+      "Field",
+      "Captured value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Account ID",
+        "AC-1042",
+        "Checked"
+      ],
+      [
+        "Quantity",
+        "24 units",
+        "Checked"
+      ],
+      [
+        "Address",
+        "Unclear source",
+        "Review"
+      ]
+    ],
+    "note": "Uncertain characters remain flagged for review."
+  },
+  "whyIntro": "Outsourcing data entry helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Unprocessed records affect more than administration: they can delay customer follow-up, stock updates, invoicing and accurate reporting. The real question is how to capture information once, check it properly and make it available at the right time.",
+  "challengeImpact": [
+    "Slower customer response, delayed processing and less time for high-value work.",
+    "Repeated corrections, inconsistent records and reduced confidence in business data.",
+    "Inconsistent throughput and time-consuming review of unrecognized information."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource data entry",
+    "items": [
+      "You have an entry backlog, recurring batches or migration project.",
+      "Your team repeatedly transfers records between documents, spreadsheets and systems.",
+      "Quality problems in existing entry workflows are causing review or import failures."
+    ],
+    "brief": "Share sample source documents, required output fields, estimated record count and expected delivery schedule."
+  },
+  "challengeTitle": "When repetitive data entry starts affecting business performance"
+}

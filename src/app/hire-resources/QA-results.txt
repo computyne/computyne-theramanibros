@@ -1,0 +1,19 @@
+HIRE RESOURCES V2 | Targeted route-level verification
+
+PASS: Eight JSX/JS modules transpiled without syntax diagnostics; static HTML render with placeholders for shared components.
+PASS: Exactly three overview paragraphs and one overview H2.
+PASS: One combined quality and security section; three ordered QA steps and three security controls; both legacy anchor IDs remain unique.
+PASS: Client Feedback section and feedback data removed; both case studies retained.
+PASS: One H1, six specialist panels, eleven FAQ items with matching FAQPage schema, four comparison cards, unique main content links and element IDs.
+PASS: All other content.json fields unchanged; artwork, analytics, quote integration, solution explorer, FAQ, icon and SEO modules byte-identical to the previous ZIP.
+PASS: Chromium layout at 1440, 1024, 768, 390 and 320px; no horizontal page overflow or detected offscreen main content outside the existing solution rail.
+PASS: Visually inspected updated overview and combined quality/security desktop and mobile previews; refined skip-link clipping for tall capture and mobile ownership divider.
+
+Viewport   Quality layout     Page width
+1440       Two columns        1440
+1024       Two columns        1024
+768        Stacked            768
+390        Stacked            390
+320        Stacked            320
+
+LIMITATIONS: Static preview uses placeholders and system fonts where shared project resources are missing. No full Next.js build, actual React hydration, live link checks, form submission, central sitemap validation or deployed Lighthouse/Core Web Vitals measurement is possible from the route ZIP alone. Original social image path retained; asset not supplied. The public site contains different rates from the supplied content, which are not changed in this targeted revision. Confirm commercial details before deployment. SEO/AEO/GEO optimization does not guarantee placement or indexing.

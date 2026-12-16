@@ -1,0 +1,192 @@
+{
+  "slug": "energy-and-utilities",
+  "label": "Energy & Utilities solutions",
+  "breadcrumb": "Energy & Utilities",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Meter data systems",
+      "billing platforms",
+      "ERP"
+    ],
+    [
+      "CRM",
+      "utility customer information systems",
+      "ticketing"
+    ],
+    [
+      "Reporting templates",
+      "spreadsheets",
+      "document repositories"
+    ],
+    [
+      "GIS",
+      "EAM",
+      "CMMS",
+      "spreadsheets"
+    ]
+  ],
+  "outputs": [
+    "Utility workflow specification",
+    "Record and field mapping",
+    "Reviewed sample and exception notes",
+    "Updated utility records and issue register",
+    "Quality and operational reporting summary"
+  ],
+  "outputDetails": [
+    "Agreed requirements and responsibilities recorded for review.",
+    "Documented rules and references for consistent processing.",
+    "Representative outputs with recorded quality findings and unresolved items.",
+    "Accepted-format outputs and a status register for pending review.",
+    "Agreed processing, quality and exception measures for the next delivery cycle."
+  ],
+  "processCta": [
+    "Discuss your energy & utilities requirements",
+    "Share sample meter, customer or asset records, permitted systems, units and tariff references, acceptance rules and approval owners.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "How we review your work",
+    "How we control information access"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and documented exceptions.",
+    "Permitted access, defined approvals and information-handling rules."
+  ],
+  "ownership": [
+    "Managed execution, agreed review steps, exception reporting and operational coordination.",
+    "System permissions, business rules, sensitive decisions and final approvals."
+  ],
+  "qualityIntro": "Every engagement begins with agreed scope, review criteria and responsibility boundaries. For energy and utility operations, we separate completed administrative work from items requiring your authorized decision.",
+  "faqTitle": "Energy & Utilities outsourcing questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Systems & workflows"
+    ],
+    [
+      "review",
+      "Quality & review"
+    ],
+    [
+      "lock",
+      "Information governance"
+    ],
+    [
+      "clock",
+      "Engagement & delivery"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "energy_and_utilities_solution_view",
+    "energy_and_utilities_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing energy and utility operations",
+  "processTitle": "How we deliver managed support for energy and utility operations",
+  "heroSecondaryIntent": "consult",
+  "art": {
+    "title": "Utility meter and asset operations",
+    "kind": "utility",
+    "sources": [
+      [
+        "energy",
+        "Meter readings"
+      ],
+      [
+        "team",
+        "Customer accounts"
+      ],
+      [
+        "construction",
+        "Asset & field data"
+      ]
+    ],
+    "stages": [
+      "Match service point",
+      "Validate units",
+      "Review exceptions"
+    ],
+    "output": "Review-ready utility records",
+    "metrics": [
+      "Period checks",
+      "Asset identity",
+      "Approved changes"
+    ],
+    "overview": "Meter-to-cash review",
+    "columns": [
+      "Field",
+      "Evidence",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Meter ID",
+        "Service point",
+        "Checked"
+      ],
+      [
+        "Usage period",
+        "Reading date",
+        "Checked"
+      ],
+      [
+        "Adjustment",
+        "Tariff review",
+        "Review"
+      ]
+    ],
+    "note": "Unusual readings require utility-owner approval."
+  },
+  "whyIntro": "The value of outsourcing energy and utility operations is measured in the work your team can complete with less avoidable rework and better visibility. Our delivery approach connects defined business challenges to practical processing controls and expected outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Utility operations depend on connections between the customer account, service point, meter, tariff and asset record. Inconsistent information in these systems creates avoidable administrative work and can delay the review of important operational or billing issues.",
+  "challengeImpact": [
+    "Repeated billing investigation, delayed adjustments and additional customer enquiries.",
+    "Slower maintenance planning and repeated asset-data reconciliation.",
+    "More preparation time, unresolved reporting gaps and weaker audit visibility."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource",
+    "items": [
+      "Billing records require repeated manual corrections",
+      "Asset and work order data need reconciliation",
+      "Reporting preparation depends on multiple fragmented sources"
+    ],
+    "brief": "Share sample meter, customer or asset records, permitted systems, units and tariff references, acceptance rules and approval owners."
+  },
+  "challengeTitle": "Operational challenges in energy and utility operations",
+  "coverageIntro": "Our workflows support the administrative and information requirements of utility providers, energy businesses and infrastructure service organizations across billing, customer, asset and reporting operations.",
+  "heroImage": {
+    "desktop": {
+      "src": "/service-images/industry-heroes/energy-and-utilities-desktop.webp",
+      "width": 1600,
+      "height": 760
+    },
+    "medium": {
+      "src": "/service-images/industry-heroes/energy-and-utilities-medium.webp",
+      "width": 1000,
+      "height": 475
+    },
+    "mobile": {
+      "src": "/service-images/industry-heroes/energy-and-utilities-mobile.webp",
+      "width": 720,
+      "height": 430
+    }
+  }
+}

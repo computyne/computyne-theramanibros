@@ -1,0 +1,92 @@
+{
+  "/document-processing-services": {
+    "tone": "teal",
+    "checks": [
+      "Join tables that continue onto the next page.",
+      "Keep row labels, units and footnotes with the values they qualify.",
+      "Reconcile line items with printed totals where available."
+    ],
+    "tools": ["PDF parsing", "Table extraction", "Excel", "CSV"],
+    "setup": "Choose one row per document, transaction or line item before the sample run.",
+    "example": [
+      "Supplier price list",
+      "One row per SKU",
+      "Pack size and currency"
+    ]
+  },
+  "/forms-processing-services": {
+    "tone": "blue",
+    "checks": [
+      "Separate printed fields from handwritten amendments.",
+      "Check lookalike characters in codes, dates and amounts.",
+      "Flag illegible entries with their page location."
+    ],
+    "tools": ["OCR", "Manual capture", "Field checks", "Excel"],
+    "setup": "Include a difficult scan in the sample so we can assess how much manual review it needs.",
+    "example": [
+      "Scanned application",
+      "Mapped form fields",
+      "Unreadable entries"
+    ]
+  },
+  "/web-scraping-services": {
+    "tone": "green",
+    "checks": [
+      "Match the ID and sales unit to the selected variant.",
+      "Separate the list price from the price for that variant.",
+      "Preserve the URL and source label for any disputed field."
+    ],
+    "tools": ["Web scraping", "APIs", "CSV", "JSON"],
+    "setup": "For large recurring crawls, we can scope web scraping separately.",
+    "example": [
+      "Approved item URLs",
+      "One row per variant",
+      "Price, unit and SKU"
+    ]
+  },
+  "/data-management-services": {
+    "tone": "blue",
+    "checks": [
+      "Map source columns to the destination schema.",
+      "Keep primary keys and parent–child relationships intact.",
+      "Compare source and output counts and investigate missing rows."
+    ],
+    "tools": ["SQL exports", "APIs", "JSON", "XML"],
+    "setup": "An authorised export is often enough to test the mapping before arranging system access.",
+    "example": [
+      "Customer and order exports",
+      "Linked import files",
+      "Duplicate or unmatched IDs"
+    ]
+  },
+  "/data-validation-services": {
+    "tone": "violet",
+    "checks": [
+      "Route uncertain fields, failed checks and high-risk values for review.",
+      "Compare each proposed value with the original page and nearby labels.",
+      "Return the decision, supporting evidence and original record ID."
+    ],
+    "tools": ["OCR", "AI extraction", "Review queues", "JSON"],
+    "setup": "Agree which corrections reviewers can make and which decisions stay with your team.",
+    "example": [
+      "AI output and source page",
+      "Field-level decision log",
+      "Reason for each correction"
+    ]
+  },
+  "/data-annotation-services": {
+    "tone": "green",
+    "checks": [
+      "Keep document IDs and page numbers with each answer.",
+      "Apply consistent rules to dates, currencies and units.",
+      "Verify the reference values against the source before testing."
+    ],
+    "tools": ["Document parsing", "Field labels", "JSON", "CSV"],
+    "setup": "Set aside a separate evaluation sample so you can test performance on unseen records.",
+    "example": [
+      "Permitted documents",
+      "Reference answers by field",
+      "Page and label checks"
+    ]
+  }
+}

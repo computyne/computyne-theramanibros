@@ -1,0 +1,115 @@
+{
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "outputs": [
+    "Research brief and field requirements",
+    "Matched researcher and source plan",
+    "Approved sample and evidence rules",
+    "Sourced findings and checked records",
+    "Research datasets, briefs and refresh report"
+  ],
+  "tools": [
+    [
+      "Statista",
+      "Google Trends",
+      "Crunchbase",
+      "Similarweb"
+    ],
+    [
+      "LinkedIn Sales Navigator",
+      "Apollo.io",
+      "ZoomInfo",
+      "Hunter.io",
+      "NeverBounce"
+    ],
+    [
+      "Semrush",
+      "Similarweb",
+      "Google Trends"
+    ],
+    [
+      "Excel",
+      "CSV",
+      "Google Sheets",
+      "Approved data sources"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "Pipedrive",
+      "NeverBounce",
+      "Snov.io"
+    ],
+    [
+      "Crunchbase",
+      "Statista",
+      "Slack",
+      "Asana",
+      "Trello"
+    ]
+  ],
+  "label": "Explore research services",
+  "slug": "hire-web-researchers",
+  "parent": false,
+  "breadcrumb": "Hire Web Researchers",
+  "heroSecondaryIntent": "pilot",
+  "qualityHeadings": [
+    "How we validate research findings",
+    "How we protect your information"
+  ],
+  "qualityOutcomes": [
+    "Traceable findings and a clear exception record",
+    "Agreed access, handling and escalation rules"
+  ],
+  "ownership": [
+    "Manages researcher coordination, source checks, delivery and reporting.",
+    "Controls research priorities, permitted sources, intended use and final decisions."
+  ],
+  "faqTitle": "Your web research questions",
+  "faqLabels": [
+    [
+      "team",
+      "Dedicated researchers"
+    ],
+    [
+      "clock",
+      "Flexible engagement"
+    ],
+    [
+      "review",
+      "Source verification"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "entry",
+      "Research tools"
+    ]
+  ],
+  "qualityIntro": "Agree source rules, verification methods and information handling before research begins.",
+  "processCta": [
+    "Start with a representative research sample",
+    "Agree the research fields, sources and acceptance criteria before expanding your workload.",
+    "pilot",
+    null
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "hire_web_researcher_workflow_view",
+    "hire_web_researcher_enquiry_intent"
+  ],
+  "whyTitle": "Dedicated researchers backed by data operations expertise",
+  "processTitle": "From research brief to dependable ongoing intelligence",
+  "outputDetails": [
+    "Required entities, geography, fields and intended use.",
+    "",
+    "",
+    "Market summaries, company profiles or competitor matrices with sources, dates and limitations.",
+    "Excel, CSV or CRM-ready records; verification status, pending items and scheduled refreshes."
+  ]
+}

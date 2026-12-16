@@ -1,0 +1,610 @@
+{
+  "hero": {
+    "title": "Hire Dedicated Web Researchers from India",
+    "tagline": "Better sources. Clearer findings. Reliable research.",
+    "description": "Build a dependable research capability without expanding your in-house team. Computyne’s dedicated web researchers gather, verify and organise online information for market intelligence, competitor tracking, B2B prospect research and recurring data collection. Work with specialists who follow your research brief and deliver findings in the formats your teams need.",
+    "actions": [
+      "Hire a Web Researcher",
+      "Start a Free Pilot Project"
+    ]
+  },
+  "trust": [
+    [
+      "Dedicated researchers",
+      "Matched to your research brief"
+    ],
+    [
+      "ISO 27001 Certified",
+      "Information security"
+    ],
+    [
+      "Flexible engagement",
+      "Part-time to dedicated teams"
+    ],
+    [
+      "Multi-level QA",
+      "Source and field verification"
+    ],
+    [
+      "Since 2009",
+      "Data and outsourcing expertise"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Dedicated web research for better business decisions"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialist research for your business priorities"
+    ],
+    "impact": [
+      "Business benefits",
+      "Spend less time searching and more time deciding"
+    ],
+    "industries": [
+      "Industries we support",
+      "Research expertise across data-intensive industries"
+    ],
+    "delivery": [
+      "Service deliverables",
+      "What your dedicated web researcher delivers"
+    ],
+    "process": [
+      "Our process",
+      "From research brief to dependable ongoing intelligence"
+    ],
+    "quality": [
+      "Quality assurance & data security",
+      "Evidence you can trace. Information you control."
+    ],
+    "why": [
+      "Why Computyne",
+      "Dedicated researchers backed by data operations expertise"
+    ],
+    "technology": [
+      "Systems we work with",
+      "Research tools that fit your existing workflow"
+    ],
+    "pricing": [
+      "Flexible engagement models",
+      "Flexible engagement models for your research workload"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Which web research hiring model fits your team?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Research and data collection outcomes in practice"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for your research operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "What businesses ask about hiring web researchers"
+    ]
+  },
+  "overview": [
+    "A dedicated web researcher is a remote specialist who finds, assesses and structures online information against a defined business brief. Computyne provides India-based researchers for sales, strategy, procurement and operations teams that need recurring research capacity without recruiting and supervising an additional employee internally.",
+    "Our specialists support market and industry research, B2B prospect identification, competitor monitoring, company profiling and web data collection. They work with approved websites, public registers and licensed databases, recording relevant findings, source references and verification status in spreadsheets, reports or CRM-ready datasets.",
+    "With data processing and outsourcing experience since 2009, Computyne combines dedicated research resources with documented workflows, quality reviews and agreed reporting. Start with a representative research sample, then select part-time, full-time, project-based or team support according to the complexity and frequency of your requirements. Your team retains control of priorities, source permissions and decisions."
+  ],
+  "challenges": [
+    [
+      "Fragmented information",
+      "Important facts sit across company websites, directories and reports. Comparing inconsistent sources consumes time that teams could spend evaluating opportunities.",
+      "research"
+    ],
+    [
+      "Stale prospect records",
+      "Roles, company details and contact channels change. Without a planned refresh cycle, sales teams work from incomplete or outdated prospect lists.",
+      "clock"
+    ],
+    [
+      "Inconsistent research methods",
+      "Different researchers may use different definitions or sources, making market comparisons difficult and leaving important findings without a clear evidence trail.",
+      "review"
+    ],
+    [
+      "Growing research queues",
+      "Recurring competitor checks and prospecting tasks compete with urgent research requests, leaving strategy and sales teams without timely inputs.",
+      "team"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Market research and business intelligence",
+      "short": "Market intelligence",
+      "key": "science",
+      "url": "",
+      "description": "Give strategy teams a structured view of markets, segments and demand signals using relevant, attributable secondary sources.",
+      "bullets": [
+        "Market sizing and trend research",
+        "Industry and segment mapping",
+        "Consumer demand and opportunity research",
+        "Research briefs with evidence references"
+      ],
+      "example": "Market brief and target geography",
+      "output": "Sourced market findings",
+      "review": "Date, scope and methodology"
+    },
+    {
+      "title": "B2B lead generation and contact research",
+      "short": "B2B lead research",
+      "key": "team",
+      "url": "/list-building-services",
+      "description": "Build targeted prospect datasets aligned with your ideal customer profile and permitted professional information sources.",
+      "bullets": [
+        "Company and account identification",
+        "Decision-maker role and firmographic research",
+        "Permitted business contact verification",
+        "Deduplicated, CRM-ready lists"
+      ],
+      "example": "Target account and buyer criteria",
+      "output": "Qualified prospect dataset",
+      "review": "Fit, source and verification status"
+    },
+    {
+      "title": "Competitor research and intelligence",
+      "short": "Competitor intelligence",
+      "key": "research",
+      "url": "/competitor-analysis-services",
+      "description": "Track relevant competitors and compare published offerings so your product and commercial teams can review market changes consistently.",
+      "bullets": [
+        "Company profiles and capability mapping",
+        "Product, pricing and positioning comparisons",
+        "Market developments and partnership tracking",
+        "Scheduled competitor briefs and alerts"
+      ],
+      "example": "Competitor list and comparison fields",
+      "output": "Comparable research matrix",
+      "review": "Pricing date and source consistency"
+    },
+    {
+      "title": "Web data collection and validation",
+      "short": "Web data collection",
+      "key": "entry",
+      "url": "/data-collection-services",
+      "description": "Collect and structure information from permitted public websites, directories and approved databases, with checks against agreed field requirements.",
+      "bullets": [
+        "Source discovery and record capture",
+        "Cross-reference material fields",
+        "Standardisation and duplicate checks",
+        "Structured datasets and exceptions"
+      ],
+      "example": "Approved sources and data fields",
+      "output": "Validated structured records",
+      "review": "Source match and field rules"
+    },
+    {
+      "title": "Company profiling and data refresh",
+      "short": "Company data refresh",
+      "key": "clock",
+      "url": "/data-enrichment-services",
+      "description": "Maintain business information over time so research repositories and CRM records remain useful for ongoing operations.",
+      "bullets": [
+        "Company and sector profiling",
+        "Existing record enrichment",
+        "Scheduled record refreshes",
+        "Change logs and unresolved fields"
+      ],
+      "example": "Existing company database",
+      "output": "Refreshed records and change log",
+      "review": "Record identity and freshness"
+    },
+    {
+      "title": "Industry-specific research support",
+      "short": "Industry research",
+      "key": "brief",
+      "url": "/property-data-collection-services",
+      "description": "Apply agreed sector definitions to research assignments that require specialist familiarity with industry sources and business context.",
+      "bullets": [
+        "Property and comparable listing research",
+        "Healthcare provider and market research",
+        "Carrier and vendor profiling",
+        "Financial, retail and technology research"
+      ],
+      "example": "Sector brief and approved sources",
+      "output": "Industry-specific research dataset",
+      "review": "Sector definitions and evidence coverage"
+    }
+  ],
+  "support": [
+    "Need a researcher for a specialised assignment?",
+    "Share your research questions, required fields, preferred sources and update frequency. We will help define the right research resource and delivery scope.",
+    "Discuss Your Research Requirements"
+  ],
+  "benefits": [
+    [
+      "Improve confidence in findings",
+      [
+        [
+          "Trace information to its source",
+          "Retain references and dates so findings can be checked."
+        ],
+        [
+          "Compare like with like",
+          "Use consistent field definitions and research criteria."
+        ],
+        [
+          "Make uncertainty visible",
+          "Flag conflicting or unavailable information instead of guessing."
+        ]
+      ]
+    ],
+    [
+      "Give teams more research capacity",
+      [
+        [
+          "Reduce repetitive searches",
+          "Delegate recurring online research and verification tasks."
+        ],
+        [
+          "Maintain current information",
+          "Schedule refreshes for changing records and competitor data."
+        ],
+        [
+          "Support decision-making",
+          "Receive organised research inputs for sales and strategy."
+        ]
+      ]
+    ],
+    [
+      "Manage research spend",
+      [
+        [
+          "Limit recruitment overhead",
+          "Engage dedicated specialists through a managed model."
+        ],
+        [
+          "Align capacity with demand",
+          "Choose part-time, full-time or scoped project support."
+        ],
+        [
+          "Review work against agreed scope",
+          "Set deliverables and review criteria before expanding work."
+        ]
+      ]
+    ]
+  ],
+  "industries": [
+    [
+      "Real estate and property",
+      "Research property attributes, ownership records, comparable listings and market trends.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Healthcare and life sciences",
+      "Gather public provider profiles, industry information and relevant market sources under agreed data safeguards.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Logistics and supply chain",
+      "Research carrier capabilities, vendor profiles and published freight benchmarks.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Finance and accounting",
+      "Compile company information, published regulatory materials and market benchmarks.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "E-commerce and retail",
+      "Compare product assortments, pricing, catalogue attributes and market trends.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Technology and SaaS",
+      "Map software categories, company profiles, product capabilities and target markets.",
+      "/ites",
+      "science"
+    ]
+  ],
+  "delivery": [
+    [
+      "Structured research datasets",
+      "Receive Excel, CSV or CRM-ready records with agreed fields, source references and verification status."
+    ],
+    [
+      "Research briefs and comparisons",
+      "Receive market summaries, company profiles or competitor matrices with dates, evidence and relevant limitations."
+    ],
+    [
+      "Progress and exception reporting",
+      "Review agreed weekly status reports, completed records, pending verification and scheduled refreshes."
+    ]
+  ],
+  "process": [
+    [
+      "Define the research brief",
+      "Agree the business question, target geography, entities, required fields and intended use of the findings."
+    ],
+    [
+      "Match a dedicated researcher",
+      "Identify relevant research experience and confirm source access, working arrangements and communication requirements."
+    ],
+    [
+      "Calibrate with a sample",
+      "Review representative findings to agree source priorities, field definitions, evidence requirements and acceptance criteria."
+    ],
+    [
+      "Research and verify",
+      "Collect information from approved sources, cross-check relevant fields and escalate conflicting or incomplete records."
+    ],
+    [
+      "Deliver and refresh",
+      "Provide agreed datasets or briefs, review exceptions with your team and update research as the agreed schedule requires."
+    ]
+  ],
+  "quality": [
+    [
+      "Set research acceptance rules",
+      "Agree eligible sources, entity definitions, required fields, freshness criteria and what counts as a verified finding."
+    ],
+    [
+      "Cross-check source evidence",
+      "Review material fields against credible sources, record dates and identify duplicates or conflicting definitions. Apply agreed review procedures."
+    ],
+    [
+      "Flag gaps and uncertainty",
+      "Mark unavailable information or conflicting evidence for review. Distinguish verified facts from estimates and research interpretations."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and source permissions",
+      "Agree confidentiality terms, authorised databases and role-based access. Respect source licensing and permitted uses."
+    ],
+    [
+      "Controlled collection and retention",
+      "Limit personal information to agreed business purposes. Define approved transfer channels, retention rules and access removal before processing."
+    ],
+    [
+      "Approval and escalation",
+      "Your team determines permitted uses, outreach rules and regulatory requirements. Escalate sensitive requests and potential incidents to authorised contacts."
+    ]
+  ],
+  "why": [
+    [
+      "Research grounded in data operations",
+      "Since 2009, Computyne has helped businesses collect, organise and process information. Our researchers focus on findings that fit the records and workflows your teams use."
+    ],
+    [
+      "Managed execution and review",
+      "Work with dedicated research resources supported by agreed methods, source checks, supervision and reporting, rather than managing every search yourself."
+    ],
+    [
+      "Flexible research coverage",
+      "Build recurring research capacity or scope a defined assignment. Adjust the specialist mix and refresh schedule as your business priorities evolve."
+    ]
+  ],
+  "technology": [
+    [
+      "Prospecting and company research",
+      "LinkedIn Sales Navigator, Apollo.io, ZoomInfo and Hunter.io, subject to permitted access and use."
+    ],
+    [
+      "Market and competitive research",
+      "Semrush, Crunchbase, Statista, Google Trends and Similarweb, depending on research scope and available licences."
+    ],
+    [
+      "Data validation",
+      "NeverBounce and Snov.io, alongside agreed source checks, deduplication and validation rules."
+    ],
+    [
+      "Delivery and collaboration",
+      "Salesforce, HubSpot, Pipedrive, Excel, CSV, Google Sheets, Slack, Asana and Trello, subject to your workflow."
+    ]
+  ],
+  "pricingIntro": "Select a research arrangement based on workload, depth of investigation, refresh frequency and coverage. We confirm the price and commercial terms after reviewing your brief.",
+  "prices": [
+    [
+      "Part-time researcher",
+      "Get a quote",
+      "hourly engagement",
+      "For regular research needs on an agreed weekly schedule.",
+      [
+        "Agreed part-time hours",
+        "Recurring research tasks",
+        "Defined sources and outputs"
+      ],
+      "Get a Part-Time Quote"
+    ],
+    [
+      "Full-time dedicated researcher",
+      "Get a quote",
+      "monthly engagement",
+      "For ongoing research pipelines and regular business intelligence support.",
+      [
+        "Dedicated research capacity",
+        "Agreed full-time schedule",
+        "Weekly progress reporting"
+      ],
+      "Hire a Full-Time Researcher"
+    ],
+    [
+      "Project-based research",
+      "Custom quote",
+      "per scoped deliverable",
+      "For market entry studies, defined datasets or time-limited research assignments.",
+      [
+        "Defined research questions",
+        "Agreed delivery milestones",
+        "Documented acceptance rules"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Research team augmentation",
+      "Custom quote",
+      "team-based pricing",
+      "For organisations that need multiple researchers across workstreams.",
+      [
+        "Coordinated research assignments",
+        "Agreed service levels",
+        "Consolidated reporting"
+      ],
+      "Build Your Research Team"
+    ]
+  ],
+  "budgetExample": "Your quotation reflects research depth, number of entities, source licensing, validation requirements, delivery formats, working hours and refresh cadence. We agree the scope and pricing before work begins.",
+  "comparisonIntro": "Compare research ownership, source validation and supervision before choosing an engagement for your information needs.",
+  "comparison": [
+    [
+      "Computyne managed web researchers",
+      "Computyne coordinates research execution and agreed quality reviews; you define questions, priorities and permitted sources.",
+      "Recurring research requiring consistent methods and managed oversight."
+    ],
+    [
+      "Independent freelancers",
+      "You and the researcher agree scope, availability, source rules and review responsibilities.",
+      "Discrete research assignments with internal review capacity."
+    ],
+    [
+      "Traditional staffing provider",
+      "The contract determines responsibility for research methods, supervision, cover and quality checks.",
+      "Businesses that need researchers they can supervise directly."
+    ],
+    [
+      "In-house research team",
+      "Your organisation recruits, trains and manages researchers and their tools.",
+      "Permanent functions needing close internal collaboration or decision authority."
+    ]
+  ],
+  "cases": [
+    [
+      "Real estate · Market research",
+      "Property data and market research for a US real estate firm",
+      "A combined data collection and manual validation workflow gave the client more current property information for market analysis.",
+      [
+        [
+          "80%",
+          "faster data aggregation"
+        ],
+        [
+          "60%",
+          "less manual effort"
+        ]
+      ],
+      "/case-studies/real-estate-property-data-collection-and-market-research",
+      "house"
+    ],
+    [
+      "Consulting · Business intelligence",
+      "Business listing research for a global consulting firm",
+      "Computyne automated directory data collection and verification to supply structured information for the client’s market intelligence work.",
+      [
+        [
+          "100%",
+          "verified data accuracy"
+        ],
+        [
+          "50%",
+          "less manual research time"
+        ]
+      ],
+      "/case-studies/business-listing-data-extraction-services-for-consulting-firm",
+      "research"
+    ]
+  ],
+  "caseIntro": "Compare the source checks behind a property research project and a business listings database.",
+  "related": [
+    [
+      "Web Research Services",
+      "Outsource a defined research project with agreed scope, sources and deliverables.",
+      "/web-research-services",
+      "document"
+    ],
+    [
+      "Data Validation Services",
+      "Check existing information against approved sources and field requirements.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "Hire Data Entry Specialists",
+      "Add dedicated resources to capture and maintain your research records in business systems.",
+      "/hire-data-entry-specialists",
+      "entry"
+    ],
+    [
+      "Hire Virtual Assistants",
+      "Delegate broader administrative and operational tasks beyond specialist research.",
+      "/hire-virtual-assistants",
+      "assistant"
+    ]
+  ],
+  "faqs": [
+    [
+      "Hiring",
+      "What does a dedicated web researcher do?",
+      "A dedicated web researcher gathers, verifies and organises online information against a defined brief. Typical assignments include market research, competitor monitoring, company profiling, B2B prospect research and database updates. Computyne delivers structured datasets or research briefs using agreed sources, field definitions and review criteria."
+    ],
+    [
+      "Hiring",
+      "Why hire web researchers from India?",
+      "Hiring web researchers from India gives your business access to dedicated research capacity without establishing a separate local research operation. Computyne combines specialist resources with managed execution, agreed quality checks and reporting, allowing your internal teams to concentrate on interpreting findings and making decisions."
+    ],
+    [
+      "Hiring",
+      "What is the difference between a web researcher and a virtual assistant?",
+      "A web researcher specialises in finding, checking and organising information from online sources. A virtual assistant covers broader operational duties such as scheduling, inbox management and administrative support. Choose a web researcher when your principal requirement is structured research, evidence verification or recurring information updates."
+    ],
+    [
+      "Pricing & terms",
+      "How much does it cost to hire a web researcher from India?",
+      "Pricing depends on working hours, research complexity, source access, required fields, validation depth and delivery schedule. Computyne offers part-time, full-time, project-based and team arrangements. We provide a tailored quotation after reviewing your research requirements."
+    ],
+    [
+      "Pricing & terms",
+      "Can I hire a part-time or full-time dedicated researcher?",
+      "Yes. You can engage a part-time or full-time researcher, scope a defined project or add a managed research team. The working schedule, responsibilities, source permissions and reporting arrangements are agreed before the engagement begins."
+    ],
+    [
+      "Pricing & terms",
+      "Can I request a free research pilot?",
+      "Yes. Computyne offers a free pilot project, subject to scope and eligibility. Agree a representative research sample, authorised sources, expected output and acceptance criteria so you can evaluate the proposed approach before expanding the engagement."
+    ],
+    [
+      "Quality & security",
+      "How do you ensure research accuracy and data freshness?",
+      "We agree source priorities, field definitions and freshness requirements before starting. Research checks can include cross-referencing material facts, reviewing dates, identifying duplicate records and documenting source references. Conflicting or unavailable information is flagged rather than treated as verified. Refresh frequency is agreed for recurring research."
+    ],
+    [
+      "Quality & security",
+      "How do you handle data privacy and GDPR requirements?",
+      "Computyne agrees confidentiality, permitted source access, data handling and retention arrangements before processing. Where personal data is involved, applicable privacy obligations and contractual responsibilities must be assessed for the specific project. Public availability alone does not establish permission to collect or reuse personal data."
+    ],
+    [
+      "Systems & onboarding",
+      "Which research tools and delivery formats do you support?",
+      "Depending on the assignment and authorised access, researchers can use tools such as LinkedIn Sales Navigator, Apollo.io, Semrush, Crunchbase and Google Trends. Findings can be prepared in Excel, CSV, Google Sheets, research reports or CRM-ready formats, including Salesforce and HubSpot."
+    ],
+    [
+      "Systems & onboarding",
+      "How quickly can a web research engagement start?",
+      "The start date depends on researcher availability, research complexity, approved source access and any required training. We confirm the onboarding schedule after reviewing your brief, sample deliverables and working arrangements."
+    ],
+    [
+      "Systems & onboarding",
+      "Can a researcher monitor competitors and refresh our database regularly?",
+      "Yes. Recurring research can include competitor pricing, product changes, company profiles and existing database updates. We agree the entities, fields, authorised sources and refresh frequency in advance, then report material changes, completed work and unresolved items."
+    ]
+  ],
+  "seo": {
+    "primary": "hire web researchers",
+    "title": "Hire Dedicated Web Researchers from India | Computyne",
+    "description": "Hire dedicated web researchers from India for market intelligence, B2B leads and competitor research. Managed delivery, source checks and flexible engagement.",
+    "canonical": "https://www.computyne.com/hire-web-researchers",
+    "alt": "Computyne web research workflow from approved sources to checked research findings."
+  }
+}

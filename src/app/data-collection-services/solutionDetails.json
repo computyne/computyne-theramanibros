@@ -1,0 +1,97 @@
+{
+  "/web-scraping-services": {
+    "tone": "teal",
+    "checks": [
+      "Match product variants and pack sizes across stores.",
+      "Record the price, currency, source URL and date checked.",
+      "Flag missing listings and unexpected changes for review."
+    ],
+    "tools": ["Web scraping", "APIs", "CSV", "JSON"],
+    "setup": "Choose a full file or a feed that contains only new and changed records.",
+    "example": [
+      "Product URLs and target fields",
+      "Price and availability feed",
+      "Variant matches and missing prices"
+    ]
+  },
+  "/list-building-services": {
+    "tone": "blue",
+    "checks": [
+      "Apply your industry, location and company size criteria.",
+      "Match branches to their parent company using published evidence.",
+      "Remove duplicate accounts and keep the source for each match."
+    ],
+    "tools": [
+      "Business directories",
+      "Company websites",
+      "Excel",
+      "CRM imports"
+    ],
+    "setup": "Choose whether each row represents a legal entity, a trading name or a branch.",
+    "example": [
+      "Target sectors and regions",
+      "Company and branch list",
+      "Duplicate and entity checks"
+    ]
+  },
+  "/web-research-services": {
+    "tone": "green",
+    "checks": [
+      "Define which competitors, territories and products to compare.",
+      "Record the date and unit behind each published figure.",
+      "Flag sources that use a different reporting period or definition."
+    ],
+    "tools": ["Web research", "Published reports", "Excel", "Google Sheets"],
+    "setup": "Set a common reporting period and decide which source takes priority when figures differ.",
+    "example": [
+      "Competitor list and research brief",
+      "Comparison file with source links",
+      "Coverage and source consistency"
+    ]
+  },
+  "/data-extraction-services": {
+    "tone": "blue",
+    "checks": [
+      "Find catalogues for the agreed suppliers, languages and markets.",
+      "Record the version, publication date and source URL where available.",
+      "Identify missing suppliers and superseded editions."
+    ],
+    "tools": ["Supplier sites", "Source register", "Excel", "CSV"],
+    "setup": "If you also need the items inside each PDF, use the catalogue register as the starting point for extraction.",
+    "example": [
+      "Target suppliers and markets",
+      "Dated catalogue register",
+      "Missing or outdated editions"
+    ]
+  },
+  "/data-annotation-services": {
+    "tone": "violet",
+    "checks": [
+      "Define the formats, languages and categories to cover.",
+      "Record permissions and the source ID for each example.",
+      "Group near-duplicates before splitting training and evaluation data."
+    ],
+    "tools": ["Source registers", "JSON", "CSV", "Annotation tools"],
+    "setup": "Agree which examples need labels and which must stay separate for evaluation.",
+    "example": [
+      "Category list and permitted sources",
+      "Training and evaluation files",
+      "Coverage and duplicate checks"
+    ]
+  },
+  "/data-validation-services": {
+    "tone": "green",
+    "checks": [
+      "Match the proposed value to the correct record and source.",
+      "Keep the original value beside any correction.",
+      "Distinguish missing information from conflicting evidence."
+    ],
+    "tools": ["AI review queues", "Source websites", "CSV", "JSON"],
+    "setup": "Keep your existing IDs and agree the review codes your system expects.",
+    "example": [
+      "Flagged field and record ID",
+      "Reviewed value and source link",
+      "Reason for correction or escalation"
+    ]
+  }
+}

@@ -1,0 +1,559 @@
+{
+  "hero": {
+    "title": "Finance & Accounting Outsourcing Services",
+    "tagline": "More dependable books. Clearer finance operations.",
+    "description": "Give your finance team dependable support for invoice processing, receivables, general ledger records, payroll administration and financial reporting. Computyne manages agreed transactional and back-office workflows, helping businesses reduce repetitive work, maintain review-ready records and retain control of financial approvals.",
+    "actions": [
+      "Get a Custom Quote",
+      "Discuss Your Requirements"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "Managed delivery",
+      "Defined scope and accountability"
+    ],
+    [
+      "Quality review",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled access",
+      "Approved systems and permissions"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing support"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Managed finance operations with disciplined record controls"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Finance and accounting support across core functions"
+    ],
+    "industries": [
+      "Industry coverage",
+      "Who we support across finance and accounting"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-controlled delivery with clear approval ownership"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right support model for finance and accounting operations"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Managed outsourcing, internal operations or specialist tools?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Relevant projects and published results"
+    ],
+    "related": [
+      "Related services",
+      "Additional expertise for finance and accounting operations"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about finance and accounting operations"
+    ]
+  },
+  "overview": [
+    "Finance and accounting outsourcing (F&A BPO) gives businesses additional capacity for recurring financial administration and transaction processing. Computyne supports accounts payable, accounts receivable, general ledger accounting, payroll processing and financial reporting within an agreed scope. Our work can complement an internal finance team, a shared-service center or an accounting practice that needs help organizing large volumes of financial records and supporting documents.",
+    "Reliable finance operations depend on accurate source documents, correct account and supplier references, documented approvals and reconciliation. An invoice may need to be matched to a purchase order and goods receipt before it is ready for payment review. Receipts must be allocated to the right customer account, while payroll records require controlled access and approved calculation inputs. We help prepare, review and organize those records and flag unresolved discrepancies. Payments, tax and statutory submissions, financial sign-off and professional accounting decisions remain with the appropriate authorized personnel.",
+    "We agree the transaction mix, accounting policies, chart of accounts, close calendar, system permissions and acceptance criteria before production. A project can address a backlog or a defined migration; ongoing support can be organized around recurring queues and reporting cycles. Computyne's managed delivery model combines assigned resources and documented quality review, with progress reporting that helps finance leaders distinguish completed transactions from pending documents or approvals. This supports a more predictable operating process without transferring financial authority outside your organization."
+  ],
+  "challenges": [
+    [
+      "High-volume transaction administration",
+      "Invoices, receipts and supporting documents arrive throughout the month in different formats. Finance staff repeatedly extract details and search for missing references while also managing close and reporting deadlines.",
+      "invoice"
+    ],
+    [
+      "Unresolved matching and reconciliation differences",
+      "Duplicate invoices, partial receipts, inconsistent account codes and incomplete references can prevent a clean match. Without a controlled exception process, staff repeat investigations at each reporting cycle.",
+      "review"
+    ],
+    [
+      "Complex approval and information controls",
+      "Payroll records, supplier bank details and financial adjustments require restricted access and clear approval authority. A workflow that does not distinguish preparation from authorization increases governance risk.",
+      "lock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Accounts Payable Outsourcing Services",
+      "short": "Accounts Payable Outsourcing Services",
+      "key": "invoice",
+      "url": "/invoice-processing-services",
+      "link": "Explore related service",
+      "description": "Prepare supplier invoices for the agreed AP workflow, linking them to purchase orders, receipts and vendor master records. Record exceptions clearly so authorized finance users can review payment readiness without relying on unsupported matches.",
+      "example": "Supplier invoices, POs, receipts and vendor rules",
+      "output": "Matched invoice records and AP exceptions",
+      "review": "Invoice identity, amounts and approvals",
+      "bullets": [
+        "Capture and validate invoices and three-way match references",
+        "Maintain approved vendor master information and flag changes",
+        "Prepare payment schedules and disbursement support records for approval",
+        "Support AP reconciliation and reporting"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Accounts Receivable Outsourcing Services",
+      "short": "Accounts Receivable Outsourcing Services",
+      "key": "science",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Maintain billing, customer and receipt information so finance teams can review outstanding balances and allocate payments accurately. Follow approved customer communication, collections and dispute-handling procedures.",
+      "example": "Customer invoices, receipts and aging rules",
+      "output": "Reviewed AR and aging records",
+      "review": "Customer identity and receipt allocation",
+      "bullets": [
+        "Prepare invoices and review billing information",
+        "Track and allocate receipts under approved rules",
+        "Support authorized collections follow-ups and dispute queues",
+        "Prepare AR aging and receivables reports"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "General Ledger Accounting Services",
+      "short": "General Ledger Accounting Services",
+      "key": "entry",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Support ledger maintenance, reconciliation preparation and close-related records using the client's chart of accounts and posting rules. Document unresolved differences, proposed entries and review requirements for the responsible accountant.",
+      "example": "Trial balances, source records and account rules",
+      "output": "Review-ready GL and reconciliation files",
+      "review": "Period, account code and balance checks",
+      "bullets": [
+        "Prepare and enter approved journal records with review controls",
+        "Organize periodic account reconciliations",
+        "Support month-end and year-end close preparation",
+        "Prepare draft financial statement information for authorized review"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Payroll Processing Outsourcing",
+      "short": "Payroll Processing Outsourcing",
+      "key": "team",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Support payroll administration with controlled employee and calculation inputs. Follow approved pay rules, deductions and cutoffs; retain sensitive decisions, payment authorization and statutory approvals with qualified client personnel.",
+      "example": "Approved employee inputs, timesheets and payroll rules",
+      "output": "Payroll preparation and reconciliation files",
+      "review": "Input completeness and authorized sign-off",
+      "bullets": [
+        "Prepare payroll calculations from approved inputs",
+        "Organize statutory deduction and filing information for review",
+        "Generate payslip records and approved distribution support",
+        "Prepare reconciliation and payroll reporting files"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    },
+    {
+      "title": "Financial Reporting & Compliance Support",
+      "short": "Financial Reporting & Compliance Support",
+      "key": "review",
+      "url": "",
+      "link": "Explore related service",
+      "description": "Prepare operational finance reports and supporting evidence in the agreed reporting structure. Map relevant account and period definitions and record gaps for the responsible finance or compliance owner, rather than representing draft reports as approved submissions.",
+      "example": "Approved ledger data, reporting templates and policies",
+      "output": "Review-ready MIS and audit support files",
+      "review": "Period, source and calculation checks",
+      "bullets": [
+        "Prepare management reports and performance dashboards",
+        "Organize audit and compliance documentation",
+        "Support budget, forecast and variance data preparation",
+        "Prepare statutory or regulatory reporting inputs for authorized review"
+      ],
+      "detail": "We agree the required output, review rules and escalation owner before processing. Deliverables are prepared for your approved workflow, including a record of unresolved issues where applicable."
+    }
+  ],
+  "support": [
+    "Need support for your specific finance & accounting workflow?",
+    "Share sample transaction types, accounting systems, monthly volumes, chart of accounts, approval matrix and reporting calendar.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Less transaction processing overhead",
+      [
+        [
+          "Less repetitive administration",
+          ""
+        ],
+        [
+          "More finance time for analysis",
+          ""
+        ],
+        [
+          "Capacity aligned with transaction volume",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Clearer reconciliation and close readiness",
+      [
+        [
+          "Fewer avoidable corrections",
+          ""
+        ],
+        [
+          "Better visibility of open balances",
+          ""
+        ],
+        [
+          "More predictable close preparation",
+          ""
+        ]
+      ]
+    ],
+    [
+      "Stronger operational controls",
+      [
+        [
+          "More traceable financial records",
+          ""
+        ],
+        [
+          "Clearer approval ownership",
+          ""
+        ],
+        [
+          "Less uncontrolled processing risk",
+          ""
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Managed finance processing queues",
+      "We agree a repeatable transaction scope, allocate resources and maintain documented review procedures."
+    ],
+    [
+      "Document-led reconciliation and exception review",
+      "We prepare matched records and reconciliation inputs, identify discrepancies and return unresolved items for authorized decisions."
+    ],
+    [
+      "Defined access and approval boundaries",
+      "We organize evidence and status reporting around the client's accounting policies, segregation of duties and approved decision owners."
+    ]
+  ],
+  "industries": [
+    [
+      "Accounting & bookkeeping practices",
+      "Support recurring transaction capture, reconciliation preparation and client document organization while accountants retain professional responsibility.",
+      "",
+      "brief"
+    ],
+    [
+      "Corporate finance departments",
+      "Maintain AP, AR, ledger and reporting queues under the organization's accounting policies and approval matrix.",
+      "",
+      "invoice"
+    ],
+    [
+      "Shared service centers",
+      "Support standardized transaction work and exception reporting across approved business units and entities.",
+      "",
+      "team"
+    ],
+    [
+      "Retail & eCommerce businesses",
+      "Reconcile order, receipt, refund and supplier invoice references to support transaction review across sales channels.",
+      "",
+      "cart"
+    ],
+    [
+      "Manufacturers & distributors",
+      "Prepare supplier, purchase order, goods receipt and inventory-related finance records for AP and reconciliation workflows.",
+      "",
+      "factory"
+    ],
+    [
+      "Logistics & transportation companies",
+      "Connect freight invoice and shipment references, organize billing records and support dispute and reconciliation review.",
+      "",
+      "truck"
+    ],
+    [
+      "Property & professional service businesses",
+      "Maintain recurring billing, supplier records, lease-related accounting inputs and reporting documentation.",
+      "",
+      "house"
+    ],
+    [
+      "Growing small & mid-sized businesses",
+      "Add finance operations capacity as transaction volumes grow, with agreed scope, reporting and access controls.",
+      "",
+      "science"
+    ]
+  ],
+  "process": [
+    [
+      "Define finance scope and responsibility",
+      "Confirm transaction types, entities, policies, system access and the authorized finance owners."
+    ],
+    [
+      "Configure posting and matching rules",
+      "Review chart of accounts, invoice and receipt references, approval routes and reporting definitions."
+    ],
+    [
+      "Validate a representative batch",
+      "Test varied invoices, credits, receipts and exceptions against approved processing rules."
+    ],
+    [
+      "Process and reconcile records",
+      "Maintain the agreed transaction queue, prepare reconciliation inputs and route discrepancies to the named approver."
+    ],
+    [
+      "Deliver finance reports and handover",
+      "Prepare agreed volume, quality, reconciliation and close-support reports; review recurring issues with your team."
+    ]
+  ],
+  "quality": [
+    [
+      "Check source-to-record accuracy",
+      "Review invoice identifiers, parties, dates, amounts, account references and required supporting documents. Separate unsupported fields from reviewed records."
+    ],
+    [
+      "Reconcile under approved accounting rules",
+      "Compare transaction records with purchase orders, receipts, customer allocations or account balances as applicable. Document unexplained differences."
+    ],
+    [
+      "Keep review and authorization separate",
+      "Prepare proposed changes and payment-related records for the designated finance owner. Track corrections and approved instructions without bypassing controls."
+    ]
+  ],
+  "security": [
+    [
+      "Restrict financial access",
+      "Agree named users, segregation of duties, permitted entities and system roles. Sensitive bank-detail changes require independent authorization."
+    ],
+    [
+      "Protect financial and payroll documents",
+      "Define confidentiality, approved transfer and storage channels, access removal and retention requirements. Limit access to necessary employee or supplier fields."
+    ],
+    [
+      "Preserve professional accountability",
+      "Payment release, financial statements, tax filings, statutory submissions and regulated accounting advice remain with qualified, authorized decision-makers."
+    ]
+  ],
+  "pricingIntro": "Choose a defined project, recurring processing arrangement or dedicated managed team. Pricing depends on monthly transaction volume, entity and currency mix, document quality, accounting software, reconciliation depth, review and coverage requirements. The commercial scope and review responsibilities are agreed before production.",
+  "prices": [
+    [
+      "Defined project",
+      "Custom quote",
+      "Per agreed scope",
+      "Address a backlog or defined finance & accounting project with agreed deliverables and acceptance criteria.",
+      [
+        "Defined scope and workload",
+        "Agreed deliverable format",
+        "Review and exception handling"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain recurring work queues for finance and accounting operations, with defined priorities, reporting and review procedures.",
+      [
+        "Recurring volume and cadence",
+        "Defined processing cutoffs",
+        "Quality and progress reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Dedicated managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Add managed specialist capacity for ongoing finance & accounting requirements across agreed workflows.",
+      [
+        "Matched resources",
+        "Defined access and responsibilities",
+        "Agreed quality and escalation rules"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Scoped sample / pilot",
+      "Terms agreed",
+      "Representative sample",
+      "Evaluate a representative finance & accounting workload, including difficult examples, before expanding the engagement.",
+      [
+        "Sample acceptance criteria",
+        "Effort and feasibility review",
+        "Agreed scope and commercial terms"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Your quotation is based on monthly transaction volume, entity and currency mix, document quality, accounting software, reconciliation depth, review and coverage requirements. Share sample transaction types, accounting systems, monthly volumes, chart of accounts, approval matrix and reporting calendar. We confirm the review effort and deliverables before proposing commercial terms.",
+  "comparisonIntro": "The best approach to finance and accounting operations depends on the workload, internal expertise and decision boundaries. Compare the ongoing ownership of tools, processing, quality and review rather than price alone.",
+  "comparison": [
+    [
+      "Computyne managed delivery",
+      "Computyne coordinates the agreed processing queue, assigned resources, quality review and reporting. Your authorized team approves scope, rules and sensitive decisions.",
+      "Recurring work or defined projects requiring capacity and documented review."
+    ],
+    [
+      "In-house operations",
+      "Your organization recruits, trains, allocates work and supervises all processing and quality controls.",
+      "Permanent functions requiring close internal coordination or direct decision authority."
+    ],
+    [
+      "Independent contractors",
+      "Your team normally defines assignments and agrees review, access and coverage terms with each contractor.",
+      "Discrete assignments where internal management capacity is available."
+    ],
+    [
+      "Software-only automation",
+      "Your team owns configuration, input quality, output validation and exception handling unless separately contracted.",
+      "Stable repeatable workflows with established internal support and review."
+    ]
+  ],
+  "caseIntro": "These two logistics projects cover supplier invoice matching and the review of carrier charges against freight agreements.",
+  "cases": [
+    [
+      "RELATED PROJECT · Logistics",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ],
+    [
+      "RELATED PROJECT · LOGISTICS",
+      "Freight audit and invoice validation for a global logistics company",
+      "Computyne standardized carrier invoice records and introduced automated matching to identify discrepancies and support reconciliation.",
+      [
+        [
+          "30%",
+          "Reported reduction in billing errors"
+        ]
+      ],
+      "/case-studies/freight-audit-invoice-validation-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Freight Audit Services",
+      "Review freight invoices and rate-related exceptions to support finance and logistics reconciliation.",
+      "/freight-audit-services",
+      "freightaudit"
+    ],
+    [
+      "Data Validation Services",
+      "Check supplier, customer and transaction fields against approved acceptance rules and reference evidence.",
+      "/data-validation-services",
+      "validate"
+    ],
+    [
+      "Document Digitization Services",
+      "Organize searchable invoice, receipt and supporting financial documentation.",
+      "/document-digitization-services",
+      "digitize"
+    ],
+    [
+      "Data Management Services",
+      "Maintain consistent supplier, customer and master records across operational and finance systems.",
+      "/data-management-services",
+      "management"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is finance and accounting outsourcing?",
+      "Finance and accounting outsourcing covers agreed transactional and administrative finance functions, including AP, AR, bookkeeping, reconciliation preparation, payroll support and reporting. Computyne supports defined processing and quality review, while authorized finance leaders and qualified professionals retain accounting policy, payment authority and statutory sign-off."
+    ],
+    [
+      "Service scope",
+      "Can an outsourced team review invoice exceptions without authorising payments?",
+      "Yes. A reviewer can compare flagged invoice lines with purchase orders and receipts, record the reason for each mismatch and return the evidence to accounts payable. Your authorised staff retain payment approval."
+    ],
+    [
+      "Service scope",
+      "Which accounting processes can Computyne support?",
+      "The published service scope includes accounts payable, accounts receivable, general ledger, payroll administration and finance reporting support. Individual engagements may focus on invoice matching, receipt allocation, reconciliation preparation or recurring transaction records. The exact duties and decision boundaries are agreed in advance."
+    ],
+    [
+      "Methods & systems",
+      "Can you work in our accounting or ERP system?",
+      "We assess your existing application, transaction workflows, approved access roles and required training before proposing a delivery model. Work can use authorized system entry or structured file exchange. System compatibility and integration work are confirmed during scoping."
+    ],
+    [
+      "Methods & systems",
+      "How do you support three-way invoice matching?",
+      "We capture invoice, purchase order and goods receipt references, then check agreed fields and tolerances. Missing receipts, unmatched amounts and duplicate candidates are recorded for review. Your designated finance users approve exceptions, payment scheduling and release according to company policy."
+    ],
+    [
+      "Quality & controls",
+      "Who approves payments and accounting adjustments?",
+      "Your authorized finance personnel retain payment authority and approve accounting adjustments, bank-detail changes and other sensitive actions. Computyne can prepare transaction records, proposed changes and supporting evidence, but production approval follows the agreed segregation-of-duties model."
+    ],
+    [
+      "Quality & controls",
+      "How do you protect payroll and financial information?",
+      "We define named user access, permitted entities, confidentiality, secure channels and retention rules before live data is shared. Payroll and supplier bank information should be limited to the people and tasks that require it. Additional jurisdiction-specific obligations are reviewed with your organization."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can outsourcing help with month-end close?",
+      "Yes, defined tasks can include ledger support, reconciliation preparation, outstanding-item tracking and supporting schedule preparation. We agree the close calendar and deliverable dates. The responsible accountant or finance leader reviews and approves the final financial results."
+    ],
+    [
+      "Delivery & maintenance",
+      "What reports will our finance team receive?",
+      "Reports can include transaction volumes, open AP or AR exceptions, reconciliation status, aging summaries and quality findings. We agree reporting fields and measurement definitions in advance, so the team can distinguish processing progress from balances or financial decisions requiring approval."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does finance and accounting outsourcing cost?",
+      "Pricing depends on monthly volumes, entity count, transaction complexity, systems, review requirements and working-hour coverage. We can propose a defined project or ongoing managed support after reviewing representative transaction samples and your approval process."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with only accounts payable or a limited finance task?",
+      "Yes. A focused pilot or one-time batch can establish the processing effort, matching rules, exception rate and review process before extending scope. Agree commercial terms, access and acceptance criteria before sharing live financial records."
+    ]
+  ],
+  "seo": {
+    "title": "Finance & Accounting Outsourcing Services | Computyne",
+    "description": "Outsource accounts payable, invoice checks and reconciliations. Get validated records and a clear list of exceptions for your finance team.",
+    "canonical": "https://www.computyne.com/finance-and-accounting",
+    "alt": "Computyne Finance & Accounting managed outsourcing services"
+  },
+  "benefitChallenges": [
+    "Internal finance staff spend hours gathering invoices, recording routine transactions and locating missing support.",
+    "Missing evidence, mismatched references and incorrect account coding create repeated work before close.",
+    "Sensitive data and payments require a clear distinction between processing and approval."
+  ]
+}

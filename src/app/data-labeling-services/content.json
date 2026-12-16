@@ -1,0 +1,541 @@
+{
+  "hero": {
+    "title": "Managed Data Labeling Services for AI & ML Training",
+    "tagline": "Defined classes. Reviewed labels. Repeatable production.",
+    "description": "Build a reliable supply of labeled examples for supervised learning with Computyne. Our managed data labeling teams support image, video, text and LiDAR datasets, working to your class definitions, geometry rules and export requirements. Combine human review with approved automation to reduce daily labeling overhead and prepare consistent datasets for model development.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Human-in-the-loop",
+      "Managed annotation and review"
+    ],
+    [
+      "Defined acceptance criteria",
+      "Task-specific quality measures"
+    ],
+    [
+      "Flexible capacity",
+      "Pilot and recurring delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Reliable labeled datasets for repeatable machine learning workflows"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized data labeling capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data labeling supports AI development"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality-reviewed training data and controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data labeling engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed annotation with other delivery options"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary expertise for your AI data workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data labeling"
+    ]
+  },
+  "overview": [
+    "Data labeling services assign class identifiers, attributes or other structured targets to examples used for supervised machine learning. Computyne provides a managed labeling operation for organizations that need consistent outputs across images, text, video and spatial sensor data. The service focuses on production execution: how examples are assigned, how classes are interpreted, how labels are reviewed and how accepted batches are delivered in a format that the engineering pipeline can consume.",
+    "The required label unit varies by task. Image detection might use one bounding box per object; video tracking adds frame and identity information; NLP tasks can require a character span, a document class or a human preference comparison; LiDAR examples may include 3D cuboids and orientation. When pre-labeling is available, human review can correct missing or inconsistent outputs instead of accepting model suggestions automatically. The pilot establishes how much detail is required and which cases need reviewer attention.",
+    "We align the labeling workflow to your chosen tooling and target dataset specification. Class dictionaries, sample review results and delivery manifests help preserve the meaning of labels when volumes increase or datasets are revised. For example, a valid export file can still contain an incorrect category mapping; both structural and semantic checks matter. Computyne coordinates the agreed production and review tasks while your engineering team owns model architecture, dataset split strategy, acceptance standards and downstream validation."
+  ],
+  "challenges": [
+    [
+      "Class mapping varies between batches",
+      "Names, numeric category IDs and allowed attributes may change when datasets are assembled from multiple sources. A structurally valid label may represent a different class than the training pipeline expects.",
+      "entry"
+    ],
+    [
+      "Automation misses difficult examples",
+      "Pre-labeling can accelerate easy tasks but may omit small objects, unusual wording or rare classes. Accepting suggestions without a suitable review plan carries model errors into the new dataset.",
+      "review"
+    ],
+    [
+      "Output format does not preserve required information",
+      "A simple detection format may discard tracking IDs, mask detail or attributes needed for the intended task. Conversion after delivery can introduce information loss.",
+      "handover"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Image Data Labeling",
+      "short": "Image Data Labeling",
+      "key": "research",
+      "url": "/image-annotation-services",
+      "link": "Explore Image Data Labeling",
+      "description": "Convert images into consistent supervised examples with the correct label geometry for your model. Use the pilot to agree how small, cropped and occluded objects should be represented before large batches are released.",
+      "example": "Images and visual class list",
+      "output": "Object labels, contours and landmarks",
+      "review": "Geometry, category IDs and missing objects",
+      "bullets": [
+        "Assign object classes and attributes according to the visual ontology.",
+        "Create bounding boxes and polygon segmentation for required objects.",
+        "Mark keypoints and visibility states for landmark-based tasks.",
+        "Review annotation completeness and export class mapping in an agreed format."
+      ]
+    },
+    {
+      "title": "Video Data Labeling",
+      "short": "Video Data Labeling",
+      "key": "clock",
+      "url": "/video-annotation-services",
+      "link": "Explore Video Data Labeling",
+      "description": "Prepare labeled motion sequences for perception or activity-recognition models. A consistent track identifier and accurate start/end frame matter as much as an individual box, especially when objects overlap or disappear temporarily.",
+      "example": "Video clips and event definitions",
+      "output": "Temporal labels and track records",
+      "review": "ID continuity, frame coverage and timing",
+      "bullets": [
+        "Label required objects across the specified frame range and sampling rate.",
+        "Track objects with stable identities and defined occlusion rules.",
+        "Tag events and action intervals according to the temporal specification.",
+        "Verify frame references and sequence continuity before delivery."
+      ]
+    },
+    {
+      "title": "Text Labeling & NLP Annotation",
+      "short": "Text Labeling & NLP Annotation",
+      "key": "entry",
+      "url": "/text-annotation-services",
+      "link": "Explore Text Labeling & NLP Annotation",
+      "description": "Build reliable linguistic supervision for classifiers and language-model training. Alongside entity and sentiment labels, scoped human preference tasks can supply examples for model alignment; the actual reinforcement learning or fine-tuning remains a separate model-development activity.",
+      "example": "Messages, documents and model outputs",
+      "output": "Entity labels, sentiment and preference examples",
+      "review": "Span checks, rubric agreement and unresolved cases",
+      "bullets": [
+        "Identify entity spans and classify sentiment, topics or intents.",
+        "Apply multilingual labeling rules suited to the task and language.",
+        "Rank or compare model responses under an approved human-feedback rubric.",
+        "Review ambiguous examples and prepare validated text or preference records."
+      ]
+    },
+    {
+      "title": "LiDAR & Sensor Data Labeling",
+      "short": "LiDAR & Sensor Data Labeling",
+      "key": "science",
+      "url": "",
+      "link": "Explore LiDAR & Sensor Data Labeling",
+      "description": "Spatial perception models depend on consistent object dimensions, orientation and coordinate conventions. The annotation task may include sparse point returns and partially visible objects; the project must define what evidence is sufficient for a 3D label.",
+      "example": "Point clouds and synchronized sensor data",
+      "output": "Labeled 3D objects and spatial attributes",
+      "review": "Coordinate frames, class IDs and cross-sensor alignment",
+      "bullets": [
+        "Annotate objects in 3D point clouds using approved cuboid and class definitions.",
+        "Mark dimensions, orientation and relevant spatial attributes.",
+        "Associate camera and sensor observations where calibration data is supplied.",
+        "Review coordinate conventions, uncertain objects and export compatibility."
+      ]
+    }
+  ],
+  "support": [
+    "Plan your data labeling project",
+    "Share representative examples, class definitions, desired output format, expected geometry or labels per item and review requirements. We can help assess the pilot, reviewer coverage and delivery options.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce cost per accepted training example",
+      [
+        [
+          "Less repeated administration",
+          "Consolidate routine label assignment and reporting."
+        ],
+        [
+          "Clearer unit economics",
+          "Compare the cost of accepted examples across delivery options."
+        ],
+        [
+          "Less engineering distraction",
+          "Reserve model specialists for technical decisions."
+        ]
+      ]
+    ],
+    [
+      "Deliver consistent classes and labels",
+      [
+        [
+          "Fewer mapping errors",
+          "Keep label IDs aligned with the agreed class dictionary."
+        ],
+        [
+          "Better review visibility",
+          "Identify unresolved items before acceptance."
+        ],
+        [
+          "More dependable integration",
+          "Test export compatibility with the intended training pipeline."
+        ]
+      ]
+    ],
+    [
+      "Scale with new tasks and retraining cycles",
+      [
+        [
+          "More predictable batch availability",
+          "Schedule production around model milestones."
+        ],
+        [
+          "Support for changing volumes",
+          "Adjust agreed delivery as labeling demand evolves."
+        ],
+        [
+          "Reduced repeated setup",
+          "Reuse approved taxonomies and review conventions."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Controlled labeling production",
+      "We assess representative complexity, select an agreed task unit and coordinate production and reviewer coverage. Estimate commercial terms using accepted outputs, not just raw item count."
+    ],
+    [
+      "Shared taxonomy and acceptance rules",
+      "We calibrate annotators on representative examples and apply structural checks alongside class-specific review. Document changes and exceptions so batches can be compared."
+    ],
+    [
+      "Flexible managed labeling teams",
+      "We scope new labeling units and classes before expansion and use versioned guidelines and review results to maintain continuity."
+    ]
+  ],
+  "industries": [
+    [
+      "Automotive & Mobility",
+      "Label road objects and spatial observations for supervised perception datasets.",
+      "",
+      "vehicle"
+    ],
+    [
+      "Healthcare & Medical AI",
+      "Prepare authorized medical labels under agreed clinical review and information-handling requirements.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Retail & E-commerce",
+      "Label product attributes, shelf objects and search-related examples for retail AI.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance & Insurance",
+      "Classify approved forms and transaction records for document or risk-model research.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Agriculture & Geospatial",
+      "Annotate crop features, aerial images and mapped regions for remote sensing applications.",
+      "",
+      "leaf"
+    ],
+    [
+      "Industrial Automation",
+      "Label defect categories and components in inspection imagery and sensor observations.",
+      "",
+      "factory"
+    ],
+    [
+      "Technology & SaaS",
+      "Prepare intent, entity and model-feedback labels for AI-enabled platforms.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Logistics & Warehousing",
+      "Label packages, equipment and inventory scenes for warehouse perception systems.",
+      "/logistics-and-transportation",
+      "truck"
+    ]
+  ],
+  "process": [
+    [
+      "Scope the annotation task",
+      "Review the model objective, representative inputs and the expected annotation unit. Agree class IDs, attributes, annotation geometry, pre-label correction and export conventions, including examples that should be rejected or escalated. Define source access, reviewer responsibilities and the final output structure."
+    ],
+    [
+      "Calibrate guidelines and tools",
+      "Prepare instructions and reference examples for supervised labeling across visual, textual and sensor data. Confirm the task configuration and whether approved pre-labeling is suitable. Review the treatment of class-ID mismatches, incorrect pre-labels, missing labels and unsupported geometry with the client before wider assignment."
+    ],
+    [
+      "Run a representative pilot",
+      "Use representative images, text, tracks and point clouds including difficult or pre-labeled examples to assess annotation effort and compare reviewer decisions. Agree the acceptance method and resolve rule gaps, then test a sample export before setting a realistic production schedule."
+    ],
+    [
+      "Annotate, review and adjudicate",
+      "Assign batches according to the approved specification. Apply class agreement, missing-label review, shape-specific measures and export validation. Record uncertain cases, correction decisions and changes in instructions rather than silently modifying the taxonomy."
+    ],
+    [
+      "Deliver and support ongoing updates",
+      "Provide accepted labeled records, versioned class maps and compatible exports in the agreed format. Reconcile assigned, accepted and pending items. Review recurring defects and plan future batches around class revisions, incorrect automated labels and new samples for model updates without changing approved labels without authorization."
+    ]
+  ],
+  "quality": [
+    [
+      "Calibrate the expected labels",
+      "Agree class IDs, attributes, annotation geometry, pre-label correction and export conventions. A reference set or independently reviewed examples can establish how to judge difficult cases. Changes to the labeling specification need a named decision-maker and an effective version."
+    ],
+    [
+      "Measure the right type of quality",
+      "Check that numeric IDs match the approved class dictionary, and that each output preserves the required attributes. Geometry and text labels need separate acceptance checks; review coverage is agreed during the pilot. A valid export file alone does not establish that the label is correct."
+    ],
+    [
+      "Review disagreements and release exceptions",
+      "Use peer or senior review according to the agreed risk and sampling plan. Escalate class-ID mismatches, incorrect pre-labels, missing labels and unsupported geometry to the responsible owner. Deliver unresolved items separately from accepted records and document any approved changes to the dataset."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and authorized access",
+      "Confirm data ownership, processing permissions, confidentiality requirements and role-based access before assigning data labeling tasks. Limit access to the information necessary for the agreed work and review any special handling requirements for sensitive media or text."
+    ],
+    [
+      "Approved tooling and retention",
+      "Agree the transfer channel, annotation platform, storage location, permitted pre-labeling tools and retention arrangements. Personal or proprietary training data must not be shared with unapproved third-party models. Specialized isolation or residency controls require feasibility and contract confirmation."
+    ],
+    [
+      "Escalation and responsible use",
+      "Keep identifiable or sensitive information within approved processing boundaries. Agree how to report suspected incidents and remove access at project completion. The client retains responsibility for lawful data sourcing, downstream AI use, regulatory obligations and any specialist approvals."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery arrangement based on label geometry, objects per example, point-cloud complexity, class hierarchy, review level and target format. The commercial basis should reflect the effort required to deliver accepted annotations, not just the number of raw files.",
+  "prices": [
+    [
+      "Scoped project",
+      "Custom quote",
+      "Per agreed batch or task",
+      "Complete a defined data labeling dataset or a relabeling assignment against agreed milestones.",
+      [
+        "Defined labeling specification",
+        "Accepted batch deliverables",
+        "Agreed reviewer coverage"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring annotation",
+      "Custom quote",
+      "Per agreed production cycle",
+      "Schedule ongoing batches for class revisions, incorrect automated labels and new samples for model updates, with consistent reporting and version control.",
+      [
+        "Agreed delivery cadence",
+        "Quality and exception reports",
+        "Versioned instructions"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed annotation team",
+      "Custom quote",
+      "Dedicated capacity",
+      "Allocate managed production and review capacity for ongoing supervised labeling across visual, textual and sensor data.",
+      [
+        "Defined team responsibilities",
+        "Capacity matched to task complexity",
+        "Ongoing calibration"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Pilot and calibration",
+      "Scoped pilot",
+      "Terms agreed upfront",
+      "Test representative images, text, tracks and point clouds including difficult or pre-labeled examples before committing to production.",
+      [
+        "Representative sample",
+        "Acceptance and throughput review",
+        "Test export"
+      ],
+      "Discuss a Pilot"
+    ]
+  ],
+  "budgetExample": "For data labeling, we estimate the cost of accepted labels, objects, frames, text items or scoped batches using representative samples. Review coverage, tool access and revisions to the labeling specification affect the quotation. Request a scoped proposal after confirming the expected deliverable and acceptance method.",
+  "comparisonIntro": "Compare who manages data labeling production, resolves ambiguous examples and validates the final dataset. Keep model ownership and deployment decisions with your engineering team.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate scoped annotation production, review and reporting under approved guidelines.",
+      "Recurring or complex datasets requiring managed capacity and consistent review."
+    ],
+    [
+      "In-house team",
+      "Your team recruits, trains and supervises annotators and owns tool configuration and acceptance.",
+      "Stable workloads with available internal labeling operations and specialist oversight."
+    ],
+    [
+      "Self-service annotation platform",
+      "Your team configures tasks and automation, then reviews and resolves the output.",
+      "Teams with internal annotation resources and a well-defined task specification."
+    ],
+    [
+      "Independent contractors",
+      "Task assignment, review coverage and escalation depend on the individual agreement.",
+      "Bounded batches with clear guidelines and available internal reviewers."
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "cases": [
+    [
+      "Recruitment · Related data preparation",
+      "Structured candidate data for a recruitment business",
+      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ],
+    [
+      "Logistics · Related document automation",
+      "Automated invoice processing for a global logistics business",
+      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "related": [
+    [
+      "Data Annotation Services",
+      "Manage multiple annotation types through a coordinated training-data workflow.",
+      "/data-annotation-services",
+      "entry"
+    ],
+    [
+      "Multimodal Annotation Services",
+      "Link image, language, audio and sensor observations into aligned examples.",
+      "/multimodal-annotation-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check data against defined rules and suitable evidence before use.",
+      "/data-validation-services",
+      "entry"
+    ],
+    [
+      "Hire Data Science Specialists",
+      "Add dedicated data science capacity for modeling and evaluation.",
+      "/hire-data-science-specialist",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is the difference between data labeling and data annotation?",
+      "The terms overlap: both describe adding supervision to data. Labeling often emphasizes assigning classes or attributes at scale, while annotation can also involve detailed spans, geometry, relationships or time alignment. Computyne's labeling page focuses on managed production, class consistency and compatible exports; its annotation offering covers the wider task-design and modality-specific workflows."
+    ],
+    [
+      "Service scope",
+      "Can you review labels generated by our existing model?",
+      "Yes, where the pre-labels and source examples can be made available through an approved workflow. Reviewers can correct missed objects, inaccurate boundaries and class mismatches according to the project rules. The pilot measures how much manual review is needed; an existing model's predictions are not automatically treated as ground truth."
+    ],
+    [
+      "Methods & systems",
+      "Which data labeling formats are supported?",
+      "Computyne advertises JSON, CSV, XML, COCO, YOLO and Pascal VOC among its export options. The suitable format depends on the task and the annotation platform: a detection format may not preserve all tracking or segmentation attributes. We confirm a representative export and class mapping before committing to production delivery."
+    ],
+    [
+      "Methods & systems",
+      "Can you label LiDAR point clouds and sensor data?",
+      "Yes, subject to the supplied point-cloud format, coordinate definitions, calibration data and agreed 3D annotation specification. Spatial labels can include class, orientation and cuboid dimensions. Reviewers flag observations that lack sufficient depth or alignment evidence rather than inventing spatial coordinates."
+    ],
+    [
+      "Methods & systems",
+      "How is the cost per accepted label determined?",
+      "The cost depends on the annotation unit and effort required to reach the agreed acceptance standard. A simple category assignment usually differs from a segmentation mask or 3D cuboid. We use representative tasks to estimate annotation, reviewer and rework effort, then agree the commercial basis before larger production volumes."
+    ],
+    [
+      "Quality & controls",
+      "How do you measure data labeling quality?",
+      "Check that numeric IDs match the approved class dictionary, and that each output preserves the required attributes. Geometry and text labels need separate acceptance checks; review coverage is agreed during the pilot. A valid export file alone does not establish that the label is correct. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+    ],
+    [
+      "Quality & controls",
+      "What happens when annotators disagree?",
+      "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For class-ID mismatches, incorrect pre-labels, missing labels and unsupported geometry, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+    ],
+    [
+      "Delivery & security",
+      "How do you protect confidential training data?",
+      "Computyne publishes ISO/IEC 27001-aligned information security practices. For data labeling, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+    ],
+    [
+      "Delivery & security",
+      "What will we receive after a data labeling project?",
+      "Deliverables can include accepted labeled records, versioned class maps and compatible exports. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in COCO, YOLO, Pascal VOC, JSON, CSV or another agreed schema helps your team validate compatibility with its own ingestion and training workflows."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does data labeling outsourcing cost?",
+      "Pricing depends on label geometry, objects per example, point-cloud complexity, class hierarchy, review level and target format. We first agree the annotation unit (accepted label, object, frame, text item or scoped batch) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+    ],
+    [
+      "Pricing & engagement",
+      "How do we start a pilot and scale data labeling?",
+      "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate class IDs, attributes, annotation geometry, pre-label correction and export conventions and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+    ]
+  ],
+  "seo": {
+    "title": "Managed Data Labeling Services for AI & ML | Computyne",
+    "description": "Managed data labeling services for AI: image, video, text and LiDAR labels, human review and scoped COCO, YOLO or JSON exports. Request a tailored quote.",
+    "canonical": "https://www.computyne.com/data-labeling-services",
+    "alt": "Data Labeling Services — training data workflow"
+  },
+  "benefitChallenges": [
+    "Internal staff spend time managing tasks and repeatedly reviewing inconsistent pre-labels.",
+    "Inconsistent category IDs and unchecked automated labels make batches difficult to combine.",
+    "Model teams need additional examples as data distributions change, but fixed production capacity is difficult to adjust."
+  ]
+}

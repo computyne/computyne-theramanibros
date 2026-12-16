@@ -1,0 +1,530 @@
+/* Each scene has a fixed drawing space, scaled by its own inline container.
+   The text beside the illustration has independent, accessible font sizing. */
+.frame {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: none;
+  pointer-events: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  isolation: isolate;
+  --paper: linear-gradient(146deg, #fff 21%, #f5fbfc 72%, #cde0e7);
+  --metal: linear-gradient(
+    120deg,
+    #657b87,
+    #f9ffff 16%,
+    #9eb9c3 27%,
+    #456072 44%,
+    #dceff4 68%,
+    #fff 79%,
+    #526d7e
+  );
+  --tealGlass: linear-gradient(
+    145deg,
+    #7cead6,
+    #12aea9 31%,
+    #00727d 70%,
+    #07505b
+  );
+  --amber: linear-gradient(145deg, #ffe2ae, #ffab5c 32%, #fe8236 74%, #e75f20);
+  --rim:
+    inset 1em 1em 2em #ffffffc9, 0 2em 0 #c1d9e0, 0 4em 0 #8daab7,
+    -3em 11em 13em -4em #0b2c4254;
+}
+.square::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: radial-gradient(#10516426 0.85px, transparent 1.1px) 0 0 / 13px
+    13px;
+  mask-image: linear-gradient(
+    80deg,
+    black,
+    transparent 32%,
+    transparent 68%,
+    black
+  );
+}
+.square {
+  width: 46%;
+  max-width: 265px;
+}
+.square::before {
+  inset: -2% 0;
+  mask-image: radial-gradient(ellipse, #000 20%, transparent 72%);
+}
+.stage {
+  width: 100%;
+  container-type: inline-size;
+}
+.canvas {
+  position: relative;
+  isolation: isolate;
+  width: 240em;
+  height: 215em;
+  line-height: 1;
+  font-family: Arial, sans-serif;
+  font-size: calc(100cqw / 240);
+  color: #15374a;
+}
+.canvas * {
+  box-sizing: border-box;
+}
+.canvas :where(div, i, b, span) {
+  display: block;
+  position: absolute;
+  font-style: normal;
+}
+.canvas::before {
+  content: "";
+  position: absolute;
+  inset: 75% 3% 1%;
+  filter: blur(6em);
+  z-index: -1;
+  background: radial-gradient(ellipse, #17364f4f, transparent 66%);
+}
+/* Product browser, map pin and structured output. */
+.browser {
+  width: 147em;
+  height: 110em;
+  left: 29em;
+  top: 35em;
+  border-radius: 11em;
+  background: var(--paper);
+  border: 1em solid #b4d0d7;
+  box-shadow: var(--rim);
+  transform: perspective(450em) rotateY(14deg) rotateZ(-6deg);
+}
+.address {
+  inset: -1em -1em auto;
+  height: 21em;
+  border-radius: 10em 10em 0 0;
+  background: linear-gradient(120deg, #476778, #123246 66%);
+  box-shadow: inset 0 1em 1em #fff8;
+}
+.address i {
+  top: 8em;
+  left: 10em;
+  width: 5em;
+  height: 5em;
+  border-radius: 50%;
+  background: #ff964a;
+}
+.address i:nth-child(2) {
+  left: 19em;
+  background: #ffdb9c;
+}
+.address i:nth-child(3) {
+  left: 28em;
+  background: #78dfce;
+}
+.address b {
+  top: 7em;
+  left: 48em;
+  right: 9em;
+  height: 7em;
+  border-radius: 4em;
+  background: #ffffff48;
+}
+.pin {
+  width: 48em;
+  height: 48em;
+  left: 53em;
+  top: 25em;
+  background: var(--amber);
+  border-radius: 50% 50% 50% 6em;
+  transform: rotate(-45deg);
+  box-shadow:
+    inset 2em 2em 3em #fff9,
+    -3em 3em #ed7228,
+    -5em 5em #ba531e,
+    -8em 9em 9em #723f2452;
+}
+.pin i {
+  inset: 13em;
+  border-radius: 50%;
+  background: #f9fdfd;
+  box-shadow:
+    inset 2em 2em 4em #94370f85,
+    0 1em 1em #ffdec9;
+}
+/* A flagged AI record and the check against a source. */
+
+.price {
+  right: 10em;
+  bottom: 23em;
+  width: 84em;
+  height: 45em;
+  transform: rotate(12deg);
+  background: var(--paper);
+  border-radius: 8em;
+  box-shadow:
+    0 3em #b0c3c5,
+    0 8em 11em #5534225c;
+}
+.price i {
+  left: 10em;
+  top: 17em;
+  width: 10em;
+  height: 10em;
+  border-radius: 50%;
+  background: #866344;
+  box-shadow: inset 0 2em 2em #55342299;
+}
+.price b {
+  font-size: 23em;
+  left: 1.12em;
+  top: 0.49em;
+  color: #133349;
+  letter-spacing: -0.06em;
+}
+/* A single building with two office suites on one floor. */
+.island {
+  top: 114em;
+  left: 41em;
+  width: 157em;
+  height: 86em;
+  border-radius: 12em;
+  background: linear-gradient(30deg, #e5f7f5, #fff);
+  transform: rotate(20deg) skewX(-42deg);
+  box-shadow:
+    inset 0 1em 2em white,
+    5em 5em #bdd0db,
+    7em 7em #708e9e,
+    14em 13em 10em #28526f44;
+}
+.office {
+  left: 42em;
+  top: 26em;
+  width: 156em;
+  height: 157em;
+  filter: drop-shadow(-7em 9em 5em #12314330);
+}
+.roof {
+  inset: 0 0 auto;
+  height: 62em;
+  clip-path: polygon(0 47%, 43% 0, 100% 53%, 57% 100%);
+  background: linear-gradient(30deg, #d5eaf2, #fff);
+}
+.roof i {
+  inset: 7em 16em;
+  background: linear-gradient(157deg, #153c52, #88aebb);
+  clip-path: inherit;
+}
+.office .facade,
+.office .wing {
+  display: grid;
+  grid-template-rows: repeat(4, 1fr);
+  gap: 7em;
+  top: 29em;
+  left: 0;
+  width: 90em;
+  height: 99em;
+  transform: skewY(20deg);
+  transform-origin: 0 0;
+  padding: 7em 6em 0;
+  background: linear-gradient(110deg, #e5f1f6, #a9c7d2);
+}
+.office .facade {
+  left: 89em;
+  top: 61em;
+  width: 67em;
+  transform: skewY(-23.5deg);
+  background: linear-gradient(90deg, #7faabc, #5e8da5);
+}
+.office :is(.facade, .wing) div {
+  position: relative;
+  display: flex;
+  gap: 2em;
+}
+.office :is(.facade, .wing) i {
+  position: relative;
+  flex: 1;
+  background: linear-gradient(145deg, #377287, #0e3f5b 55%, #2c6178);
+  box-shadow:
+    inset 0 2em 1em #082a47aa,
+    0 1em #ffffff5c;
+}
+.office .wing div:nth-child(3) i {
+  background: linear-gradient(130deg, #ffe5a8, #fe9859);
+}
+.office .wing div:nth-child(3) i:nth-child(2) {
+  margin-right: 6em;
+}
+.office .wing div:last-child i:nth-child(2) {
+  flex: 2;
+  background: #143246;
+  border: 1em solid #acc7cb;
+}
+.property .pin {
+  top: 9em;
+  left: 123em;
+  width: 52em;
+  height: 52em;
+}
+.tree {
+  left: 14em;
+  bottom: 60em;
+  width: 26em;
+  height: 34em;
+  border-radius: 60% 60% 48% 48%;
+  background: radial-gradient(
+    ellipse at 20% 20%,
+    #85e6c7,
+    #138884 62%,
+    #045453
+  );
+  box-shadow: 0 7em 8em #01434b33;
+}
+.tree::before {
+  content: "";
+  position: absolute;
+  left: 44%;
+  bottom: -9em;
+  width: 4em;
+  height: 10em;
+  background: #30585c;
+  border-radius: 2em;
+  box-shadow: 1em 3em 4em #14324399;
+}
+.tree + .tree {
+  left: 183em;
+  bottom: 44em;
+  width: 29em;
+  height: 40em;
+}
+/* The delivery folder includes a file of records and a separate review log. */
+@media (max-width: 1080px) {
+  .square {
+    width: 180px;
+  }
+}
+@media (max-width: 760px) {
+  .square {
+    width: min(40%, 210px);
+  }
+}
+@media (max-width: 435px) {
+  .square {
+    width: 172px;
+  }
+}
+
+/* A price list passing beneath a scanner. */
+/* A selected shirt variant on a product page. */
+.retail .browser {
+  top: 40em;
+  left: 19em;
+  width: 193em;
+  height: 139em;
+  transform: perspective(650em) rotateY(14deg) rotateZ(-8deg);
+}
+.product {
+  left: 9em;
+  width: 103em;
+  top: 30em;
+  height: 98em;
+  border-radius: 6em;
+  background: linear-gradient(144deg, #d4edeb, #c3dee4);
+}
+.shirt {
+  inset: 10em 8em;
+  clip-path: polygon(
+    0 18%,
+    33% 0,
+    42% 7%,
+    58% 7%,
+    67% 0,
+    100% 18%,
+    88% 41%,
+    76% 35%,
+    77% 100%,
+    23% 100%,
+    24% 35%,
+    12% 41%
+  );
+  background: linear-gradient(
+    100deg,
+    #0d525f,
+    #49cebd 24%,
+    #11a79e 36%,
+    #048282 69%,
+    #004e63 80%,
+    #189c98
+  );
+}
+.shirt::before {
+  content: "";
+  position: absolute;
+  left: 27em;
+  top: -19em;
+  width: 30em;
+  height: 28em;
+  border: 3em solid #bff3eb;
+  border-radius: 50%;
+}
+.shirt::after {
+  content: "";
+  position: absolute;
+  left: 49em;
+  top: 26em;
+  width: 12em;
+  height: 11em;
+  border: 1em solid #6de6d6;
+  border-radius: 0 0 5em 5em;
+}
+.variants {
+  left: 121em;
+  right: 9em;
+  top: 40em;
+  height: 46em;
+  border-top: 8em solid #244a5b;
+  border-radius: 3em;
+}
+.variants i {
+  top: 12em;
+  left: 2em;
+  width: 12em;
+  height: 12em;
+  border-radius: 50%;
+  background: var(--tealGlass);
+  outline: 2em solid #0a676d;
+  outline-offset: 2em;
+}
+.variants i:nth-child(2) {
+  left: 23em;
+  background: #ffa048;
+  outline: none;
+}
+.variants i:nth-child(3) {
+  left: 42em;
+  background: #284960;
+  outline: none;
+}
+.variants b {
+  font: 700 15em/1 Arial;
+  top: 2.3em;
+  left: 0;
+  color: white;
+  background: #17394c;
+  padding: 0.32em 0.55em;
+  border-radius: 0.24em;
+}
+.retail .price {
+  bottom: 21em;
+  background: var(--amber);
+  box-shadow:
+    0 3em #ca581e,
+    0 8em 11em #5534224a;
+  right: 16em;
+  bottom: 36em;
+}
+/* Cartons, pallet and shipping document */
+.pallet {
+  left: 21em;
+  top: 167em;
+  width: 171em;
+  height: 12em;
+  background: linear-gradient(#eaa967, #c7894c);
+  box-shadow:
+    0 2em #875529,
+    0 12em 12em #1732434f;
+}
+.pallet::before {
+  content: "";
+  position: absolute;
+  inset: -26em 0 100%;
+  transform-origin: 0 100%;
+  transform: skewX(-54deg);
+  background: repeating-linear-gradient(0deg, #f4c48d 0 7em, #915927 7em 10em);
+}
+.pallet i {
+  width: 24em;
+  height: 11em;
+  top: 12em;
+  left: 1em;
+  background: #995c31;
+}
+.pallet i:nth-child(2) {
+  left: 73em;
+}
+.pallet i:last-child {
+  left: 146em;
+}
+.carton {
+  width: 78em;
+  height: 66em;
+}
+.carton .side {
+  inset: 0 -31em 0 100%;
+  transform-origin: 0 100%;
+  transform: skewY(-34deg);
+  background: linear-gradient(112deg, #b57640, #995531);
+  border: 1em solid #a15c27;
+}
+.carton .lid {
+  inset: -21em 0 100%;
+  transform-origin: 0 100%;
+  transform: skewX(-56deg);
+  background: linear-gradient(90deg, #ffd79e 40%, #fff1c8 40% 60%, #ffd79e 60%);
+}
+.carton .face {
+  inset: 0;
+  border: 1em solid #dda565;
+  background: linear-gradient(135deg, #f3cb8f, #d89351);
+  box-shadow: inset 0 -3em 2em #b8713730;
+}
+.face::before {
+  content: "";
+  position: absolute;
+  left: 30em;
+  top: -1em;
+  width: 16em;
+  height: 24em;
+  background: #ffe3b0;
+}
+.face i {
+  left: 11em;
+  bottom: 10em;
+  width: 32em;
+  height: 18em;
+  border: 3em solid white;
+  background: repeating-linear-gradient(
+    90deg,
+    #fff 0 1em,
+    #17354b 1em 3em,
+    #fff 3em 5em,
+    #17354b 5em 6em
+  );
+}
+.docket {
+  width: 88em;
+  height: 95em;
+  right: 15em;
+  top: 93em;
+  border-radius: 7em;
+  transform: rotate(10deg);
+  background: var(--paper);
+  box-shadow: var(--rim);
+}
+.docket b {
+  font-size: 17em;
+  letter-spacing: -0.04em;
+  left: 0.73em;
+  top: 0.9em;
+}
+.docket i {
+  inset: 41em 12em 15em;
+  background: repeating-linear-gradient(#82a5ae 0 4em, transparent 4em 11em);
+}
+.docket span {
+  top: -4em;
+  left: 25em;
+  width: 40em;
+  height: 11em;
+  background: var(--metal);
+  border-radius: 4em;
+  box-shadow: 0 2em #25465d6e;
+}

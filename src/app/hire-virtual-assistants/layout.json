@@ -1,0 +1,120 @@
+{
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "outputs": [
+    "Organised daily task list",
+    "Matched assistant and schedule",
+    "Approved SOPs and permissions",
+    "Business-ready outputs",
+    "Visible progress and pending approvals"
+  ],
+  "tools": [
+    [
+      "Asana",
+      "Trello",
+      "Monday.com",
+      "Notion",
+      "ClickUp",
+      "Slack",
+      "Microsoft Teams",
+      "Zoom"
+    ],
+    [
+      "Shopify",
+      "Amazon Seller Central",
+      "WooCommerce",
+      "eBay"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "Zoho",
+      "Pipedrive",
+      "Buffer",
+      "Hootsuite",
+      "Canva"
+    ],
+    [
+      "Zendesk",
+      "Freshdesk",
+      "Gorgias"
+    ],
+    [
+      "QuickBooks",
+      "Xero",
+      "FreshBooks",
+      "Wave",
+      "Spreadsheet trackers"
+    ],
+    [
+      "Salesforce",
+      "HubSpot",
+      "Pipedrive",
+      "Approved calendar tools"
+    ]
+  ],
+  "label": "Explore VA specialties",
+  "slug": "hire-virtual-assistants",
+  "parent": false,
+  "breadcrumb": "Hire Virtual Assistants",
+  "heroSecondaryIntent": "pilot",
+  "qualityHeadings": [
+    "How we review delegated work",
+    "How we protect your information"
+  ],
+  "qualityOutcomes": [
+    "Reviewed deliverables and a clear exception record",
+    "Agreed access, handling and escalation rules"
+  ],
+  "ownership": [
+    "Manages assistant coordination, task execution, quality reviews and reporting.",
+    "Controls priorities, permissions, customer commitments and final approvals."
+  ],
+  "faqTitle": "Your virtual assistant questions",
+  "faqLabels": [
+    [
+      "team",
+      "Dedicated assistants"
+    ],
+    [
+      "clock",
+      "Flexible engagement"
+    ],
+    [
+      "review",
+      "Work quality"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "entry",
+      "System compatibility"
+    ]
+  ],
+  "qualityIntro": "Agree how tasks will be reviewed, how information will be handled and which decisions remain with your team before work starts.",
+  "processCta": [
+    "Start with a representative task",
+    "Agree a sample output and review criteria before expanding your workload.",
+    "pilot",
+    null
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "hire_virtual_assistant_workflow_view",
+    "hire_virtual_assistant_enquiry_intent"
+  ],
+  "whyTitle": "More than an extra pair of hands",
+  "processTitle": "From your first task to a dependable working routine",
+  "outputDetails": [
+    "Owners, due dates and items requiring your response.",
+    "",
+    "",
+    "Meeting notes, calendars, catalogue records, customer replies or reports, as agreed.",
+    "Weekly reporting, pending approvals and escalation notes."
+  ]
+}

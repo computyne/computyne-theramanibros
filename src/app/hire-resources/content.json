@@ -1,0 +1,711 @@
+{
+  "hero": {
+    "title": "Hire Remote Staff in India for Your Back-Office Operations",
+    "tagline": "Delegate Work. Keep Control.",
+    "description": "Hire remote staff in India through Computyne when your team needs help researching target accounts, keeping records accurate, coordinating daily work or producing reports and creative assets. Compare six dedicated roles, choose hourly or monthly support and review a sample deliverable through a free pilot.",
+    "actions": [
+      "Request a Quote",
+      "Start a Free Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Six specialist roles",
+      "Choose by work type"
+    ],
+    [
+      "Dedicated hours",
+      "Reserve time for your team"
+    ],
+    [
+      "Managed delivery",
+      "One named account contact"
+    ],
+    [
+      "Quality checks",
+      "Review work against your brief"
+    ],
+    [
+      "Weekly reporting",
+      "Track progress and exceptions"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "What is managed remote staffing?"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Which specialist fits your workload?"
+    ],
+    "pricing": [
+      "Engagement models and pricing",
+      "What does it cost to hire remote staff?"
+    ],
+    "impact": [
+      "The impact",
+      "What changes when one person owns the work?"
+    ],
+    "comparison": [
+      "Engagement comparison",
+      "Who manages the work under each hiring model?"
+    ],
+    "process": [
+      "Our process",
+      "From a sample task to a working relationship"
+    ],
+    "delivery": [
+      "Inputs and deliverables",
+      "What to hand over and what to expect back"
+    ],
+    "quality": [
+      "Quality assurance & data security",
+      "Quality-checked work. Secure access. Your control."
+    ],
+    "technology": [
+      "Tools and platforms",
+      "Work in the systems your team already uses"
+    ],
+    "why": [
+      "Why choose Computyne",
+      "Who will look after your account?"
+    ],
+    "industries": [
+      "Industry applications",
+      "Where dedicated remote staff can help"
+    ],
+    "cases": [
+      "Related project experience",
+      "How two teams changed the way they processed data"
+    ],
+    "related": [
+      "Related services",
+      "Need a specific piece of work delivered?"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Questions about hiring remote staff"
+    ],
+    "contact": [
+      "Get a quote",
+      "Tell us about the work you want to hand over"
+    ]
+  },
+  "overview": [
+    "Computyne provides managed remote staffing services from India for businesses that need additional capacity without expanding their in-house team. Dedicated specialists work in your existing systems, follow your standard operating procedures (SOPs) and deliver against agreed requirements, with supervision and account management built into the engagement.",
+    "Choose from six specialist roles: web researchers, data entry specialists, virtual assistants, data science specialists, prompt engineers and graphic designers. Whether you need verified market research, accurate business records, administrative support, analytical reports, refined AI prompts or production-ready creative assets, we match the specialist to your workload and tools.",
+    "Engage a specialist on an hourly, part-time, full-time or project basis, depending on the role. Computyne manages execution, quality checks and reporting while your team retains control over priorities, access permissions and final approvals. Begin with a scoped pilot to assess the fit before committing to ongoing support."
+  ],
+  "roles": [
+    {
+      "title": "Hire web researchers",
+      "short": "Web research",
+      "key": "research",
+      "url": "/hire-web-researchers",
+      "description": "Give a recurring research question to a specialist who records where each answer came from. Agree the sources, inclusion rules and fields before the first list is built.",
+      "bullets": [
+        "Map market segments, track trends and identify potential opportunities.",
+        "Research business prospects and verify contact details against agreed sources.",
+        "Track competitors, compare prices and document strengths, weaknesses, opportunities and threats.",
+        "Refresh ageing records and mark the date each source was checked.",
+        "Scope access to LinkedIn Sales Navigator, Apollo.io, ZoomInfo, Semrush or Crunchbase.",
+        "Budget US$6–$9 per hour, US$350–$400 per month part-time or US$600–$700 per month full-time."
+      ],
+      "example": "Target accounts",
+      "output": "Source-linked company list",
+      "review": "Source and date checked"
+    },
+    {
+      "title": "Hire data entry specialists",
+      "short": "Data entry",
+      "key": "entry",
+      "url": "/hire-data-entry-specialists",
+      "description": "Assign repeatable record updates to a specialist who follows your field definitions. Your team receives completed records alongside the items that need a decision.",
+      "bullets": [
+        "Maintain customer and prospect records in Salesforce, HubSpot or Zoho CRM.",
+        "Capture supplier invoices and accounts payable fields for QuickBooks, Xero, SAP or NetSuite.",
+        "Maintain product and variant records for Shopify, WooCommerce, Amazon or Magento.",
+        "Enter approved administrative healthcare data in systems such as Epic, Cerner or eClinicalWorks.",
+        "Digitise forms and documents, checking required fields against the source.",
+        "Budget US$4–$7 per hour or US$600–$900 per month full-time. Request per-record pricing for a defined batch."
+      ],
+      "example": "Supplier invoices",
+      "output": "Validated invoice register",
+      "review": "Exceptions flagged"
+    },
+    {
+      "title": "Hire virtual assistants",
+      "short": "Virtual assistance",
+      "key": "assistant",
+      "url": "/hire-virtual-assistants",
+      "description": "Give routine coordination to a dedicated virtual assistant. Define which messages they can answer, which updates they can make and which decisions come back to you.",
+      "bullets": [
+        "Manage inboxes, calendars, travel arrangements and meeting documents.",
+        "Update marketplace listings, track orders and coordinate returns or customer queries.",
+        "Schedule social posts, monitor responses and compile campaign reports.",
+        "Maintain property listings and CRM records, and coordinate viewing appointments.",
+        "Prepare invoices, reconciliation records and payroll inputs in Xero or QuickBooks for approval.",
+        "Choose hourly cover at US$5–$8, part-time support at US$320–$480 per month or full-time support at US$600–$700 per month."
+      ],
+      "example": "Meeting requests",
+      "output": "Updated team calendar",
+      "review": "Conflicts escalated"
+    },
+    {
+      "title": "Hire data science specialists",
+      "short": "Data science",
+      "key": "science",
+      "url": "/hire-data-science-specialist",
+      "description": "Bring an analyst or modeller into a defined business question. Start with a decision you need to make, the data available and a way to judge whether the result is useful.",
+      "bullets": [
+        "Build and test models for demand forecasting, churn prediction or fraud detection.",
+        "Create reporting dashboards in Power BI, Tableau, Looker or Metabase.",
+        "Apply natural language processing to classification, sentiment analysis or model adaptation.",
+        "Develop computer vision workflows for object detection, inspection or image analysis.",
+        "Prepare datasets and ETL pipelines using platforms such as BigQuery, Snowflake or Airflow.",
+        "Budget US$1,200–$1,500 per month for fractional support. Request hourly or full-time pricing against your scope."
+      ],
+      "example": "Sales history",
+      "output": "Demand forecast",
+      "review": "Test period reviewed"
+    },
+    {
+      "title": "Hire prompt engineers",
+      "short": "Prompt engineering",
+      "key": "prompt",
+      "url": "/hire-prompt-engineers",
+      "description": "Turn a language-model task into a repeatable workflow. A prompt engineer defines the expected response, tests difficult examples and records how changes affect the output.",
+      "bullets": [
+        "Write prompts for tasks such as extracting fields, classifying requests or summarising documents.",
+        "Test alternative instructions against representative examples and a scoring guide.",
+        "Build a versioned prompt library with usage notes and approved examples.",
+        "Connect prompt steps to an agreed workflow and define when a human reviews the result.",
+        "Evaluate consistency, bias and formatting errors across routine and unusual inputs.",
+        "Budget US$12–$20 per hour, US$800–$1,400 per month part-time or US$1,600–$2,500 per month full-time, depending on scope."
+      ],
+      "example": "Support requests",
+      "output": "Versioned prompt library",
+      "review": "Outputs tested"
+    },
+    {
+      "title": "Hire graphic designers",
+      "short": "Graphic design",
+      "key": "design",
+      "url": "/hire-graphic-designers",
+      "description": "Maintain a steady flow of creative work from an approved brief. A dedicated designer can carry the same visual rules through catalogue images, paid campaigns and print artwork.",
+      "bullets": [
+        "Develop brand identities, logos and working visual guidelines.",
+        "Produce social creative, paid advertising variants and campaign graphics.",
+        "Retouch product photography, remove backgrounds and prepare ecommerce images.",
+        "Prepare marketing collateral, packaging artwork and print-ready files.",
+        "Agree source-file formats for Photoshop, Illustrator, InDesign, Figma or Canva Pro.",
+        "Budget US$5–$8 per hour, US$320–$480 per month part-time or US$600–$900 per month full-time."
+      ],
+      "example": "Campaign brief",
+      "output": "Campaign asset set",
+      "review": "Brand files checked"
+    }
+  ],
+  "pricingIntro": "Rates below are in US dollars. Choose the hours or deliverable first. Your quote can then account for task complexity, software access, review time and the handover schedule.",
+  "prices": [
+    [
+      "Hourly",
+      "US$4–$7",
+      "per hour · data entry",
+      "Use hourly support for an intermittent queue or backlog. Web research is US$6–$9 per hour. Confirm the expected volume and minimum allocation in your quote."
+    ],
+    [
+      "Part-time",
+      "US$350–$400",
+      "per month · web research",
+      "Use a regular research block for prospect updates or price checks. The published part-time model is 20 hours a week. Agree working days and overlap."
+    ],
+    [
+      "Full-time",
+      "US$600–$700",
+      "per month · researcher or VA",
+      "Reserve a specialist for a daily workload. The published full-time model is 40 hours a week. Confirm coverage, handovers and the monthly term."
+    ],
+    [
+      "Fractional",
+      "US$1,200–$1,500",
+      "per month · data science",
+      "Bring in analytical expertise for a forecast, dashboard or model review. Agree the question, available data and review sessions."
+    ],
+    [
+      "Project or per record",
+      "Scoped quote",
+      "per deliverable",
+      "Define a fixed batch, a set of assets or an acceptance test. Per-record pricing suits data entry when the inputs and field rules are consistent."
+    ],
+    [
+      "Free pilot",
+      "Sample task",
+      "agreed before work starts",
+      "Choose a representative task and agree the output and review criteria. Confirm eligibility, sample size and access with Computyne."
+    ]
+  ],
+  "benefits": [
+    [
+      "Cost and capacity",
+      [
+        [
+          "Budget for the actual workload",
+          "Compare a monthly allocation with the cost of clearing the same queue by the hour."
+        ],
+        [
+          "Start with a bounded task",
+          "Review a pilot before assigning a larger budget or reserving more hours."
+        ],
+        [
+          "Adjust as demand changes",
+          "Add time for a catalogue launch or reduce the allocation once a backlog is clear."
+        ]
+      ]
+    ],
+    [
+      "Time and continuity",
+      [
+        [
+          "Shorten the path to a first delivery",
+          "A representative sample gives the matched specialist a concrete starting point for onboarding."
+        ],
+        [
+          "Keep experienced staff on decisions",
+          "Delegate routine updates while your team handles exceptions, priorities and sign-off."
+        ],
+        [
+          "Retain working knowledge",
+          "Documented field rules and handover notes keep the task consistent as volumes change."
+        ]
+      ]
+    ],
+    [
+      "Quality and oversight",
+      [
+        [
+          "Catch errors before handover",
+          "A reviewer can check a sample against source records and return unclear items for a decision."
+        ],
+        [
+          "Know who owns a problem",
+          "An account manager tracks open questions and helps reset priorities when requirements change."
+        ],
+        [
+          "Limit exposure to sensitive records",
+          "Grant access to the records and tools needed for the task, then review it as duties change."
+        ]
+      ]
+    ]
+  ],
+  "comparisonIntro": "Compare offshore staffing services, freelance contracts and in-house hiring by asking who briefs the specialist, who reviews the output and who approves exceptions.",
+  "comparison": [
+    [
+      "Managed specialist · Computyne",
+      "You set priorities. Computyne supervises the specialist and reviews delivery.",
+      "A recurring queue with agreed hours, a named contact and weekly reporting."
+    ],
+    [
+      "Freelance marketplace",
+      "You select the freelancer and agree the review process with them.",
+      "A discrete assignment when someone on your team can brief and check the work."
+    ],
+    [
+      "Staffing or assistant provider",
+      "Check who handles supervision, quality checks and cover under the particular plan.",
+      "A defined role where the provider’s management responsibilities fit your needs."
+    ],
+    [
+      "In-house hire",
+      "Your organisation recruits, trains and manages the employee.",
+      "A permanent function that needs internal decision authority or close on-site collaboration."
+    ]
+  ],
+  "process": [
+    [
+      "Share a real task",
+      "Send a task description, an anonymised example, the tools involved and your preferred working hours."
+    ],
+    [
+      "Match the specialist",
+      "Computyne matches the role to the judgement, system knowledge and availability the work requires."
+    ],
+    [
+      "Meet and agree the brief",
+      "Review the specialist’s fit, reporting line and sample output. Decide who can resolve queries."
+    ],
+    [
+      "Set up access and review",
+      "Provide approved accounts, agree working procedures and check a first sample against your criteria."
+    ],
+    [
+      "Start the regular handover",
+      "Release agreed work, review the weekly report and use the account manager to adjust priorities."
+    ]
+  ],
+  "delivery": [
+    [
+      "Your brief",
+      "Provide a sample, required fields or file formats, expected volume, deadline and the person who approves exceptions."
+    ],
+    [
+      "The working record",
+      "Agree where the specialist will log source references, changes and missing information. Use a secure workspace for sensitive inputs."
+    ],
+    [
+      "Your handover",
+      "Receive the agreed file or system update, a list of unresolved items and a progress report. For creative or analytical work, specify the editable source files."
+    ]
+  ],
+  "quality": [
+    [
+      "Define the acceptance criteria",
+      "Agree the required fields, output format, accuracy checks and approval rules before work begins."
+    ],
+    [
+      "Review work against the brief",
+      "Check a sample against source records or specifications, identify errors and correct issues before handover."
+    ],
+    [
+      "Resolve exceptions",
+      "Route missing information, unclear instructions and out-of-scope decisions to your named owner. Record the outcome."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and access",
+      "Agree confidentiality terms and restrict named-user permissions to the records and actions needed for the role."
+    ],
+    [
+      "Secure transfer and retention",
+      "Agree approved transfer channels, storage, retention and access removal. Use anonymised samples during scoping."
+    ],
+    [
+      "Approval and escalation",
+      "Keep payment authorisation, clinical decisions and regulated advice with your authorised team. Agree an incident contact."
+    ]
+  ],
+  "technology": [
+    [
+      "CRM and research",
+      "Salesforce, HubSpot and Zoho CRM support record updates. Agree licences, source permissions and export fields for research tools."
+    ],
+    [
+      "Finance and commerce",
+      "Map approved fields to QuickBooks, Xero, SAP, NetSuite or Shopify. Specify who can post transactions or publish catalogue changes."
+    ],
+    [
+      "Analytics and AI",
+      "Scope access to Python, SQL, Power BI, Tableau or the chosen language model. Define test data and review the output before production use."
+    ],
+    [
+      "Design and handover",
+      "Provide brand assets, dimensions and editable templates for Adobe applications, Figma or Canva. Specify the final export and source-file formats."
+    ]
+  ],
+  "why": [
+    [
+      "A role matched to the task",
+      "The brief distinguishes work that needs investigation, structured entry, coordination, analysis, testing or design. You can review the match before granting access."
+    ],
+    [
+      "A specialist in your workflow",
+      "Use your templates, approved systems and review rules. Document the hours during which the specialist works on your tasks."
+    ],
+    [
+      "An account manager for ongoing support",
+      "Bring priority changes, missed fields or workload peaks to one contact. Weekly reporting gives you a place to review outstanding items and agree the next batch."
+    ]
+  ],
+  "support": [
+    "Planning a team across roles?",
+    "Describe one handover between roles, such as a researcher passing verified companies to a CRM specialist. We can help define who owns each step.",
+    "Discuss Your Requirements"
+  ],
+  "industries": [
+    [
+      "Technology and SaaS",
+      "Researchers verify target accounts. Data scientists use product and subscription records to investigate churn.",
+      "/ites",
+      "science"
+    ],
+    [
+      "Finance and professional services",
+      "Data entry specialists capture invoice fields and prepare reconciliation records for finance approval.",
+      "/finance-and-accounting",
+      "entry"
+    ],
+    [
+      "Healthcare and life sciences",
+      "Assistants coordinate appointments and enter approved administrative records within the access granted by your team.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Ecommerce and retail",
+      "Designers prepare product images while assistants update listings, track orders and coordinate returns.",
+      "/ecommerce",
+      "design"
+    ],
+    [
+      "Logistics and supply chain",
+      "Specialists enter bills of lading, update shipment records and research carriers for an operations review.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Real estate and property",
+      "Researchers check listing details and assistants update property records, appointments and appraisal inputs.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Startups and scale-ups",
+      "A virtual assistant coordinates a founder’s calendar while a researcher builds the first target-account list.",
+      "/hire-virtual-assistants",
+      "assistant"
+    ],
+    [
+      "Consulting and advisory",
+      "Researchers build source-linked market datasets that analysts can use in client reports and presentations.",
+      "/web-research-services",
+      "research"
+    ],
+    [
+      "Enterprises",
+      "Teams can allocate specialists by workflow and consolidate handovers across reporting, data entry and exception reviews.",
+      "/data-management-services",
+      "team"
+    ]
+  ],
+  "cases": [
+    [
+      "Consulting · Research operations",
+      "A consistent view of business listings",
+      "A UK consulting firm needed comparable records from several directories. Computyne automated extraction and standardised the listings for market analysis.",
+      "50%",
+      "less manual research time",
+      "/case-studies/business-listing-data-extraction-services-for-consulting-firm",
+      "research"
+    ],
+    [
+      "Logistics · Accounts payable",
+      "Fewer errors in supplier invoice entry",
+      "A logistics company received invoices in several formats. Computyne used AI-assisted capture and validation to reduce manual entry and speed up accounts payable processing.",
+      "95%",
+      "fewer data entry errors",
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "entry"
+    ]
+  ],
+  "caseIntro": "These projects show what researchers and accounts payable specialists delivered for two clients.",
+  "related": [
+    [
+      "Data management",
+      "Maintain clean, consistent records across business systems.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Invoice processing",
+      "Capture invoice fields and route exceptions for AP review.",
+      "/invoice-processing-services",
+      "invoice"
+    ],
+    [
+      "Catalogue management",
+      "Plan a product catalogue update across channels.",
+      "/ecommerce-catalog-management-services",
+      "design"
+    ],
+    [
+      "Data enrichment",
+      "Fill gaps in existing records using agreed sources.",
+      "/data-enrichment-services",
+      "research"
+    ],
+    [
+      "AI workflow automation",
+      "Scope a repeatable process that combines AI steps and human review.",
+      "/ai-agents-workflow-automation",
+      "prompt"
+    ]
+  ],
+  "faqs": [
+    [
+      "Choosing a role",
+      "Which remote specialists can I hire through Computyne?",
+      "Computyne offers six dedicated roles across web research, data entry, virtual assistance, data science, prompt engineering and graphic design. Start with the output you need. A researcher can build a verified company list, for example, while a data entry specialist can maintain the corresponding CRM records."
+    ],
+    [
+      "Choosing a role",
+      "Can a dedicated specialist work in our existing review queue?",
+      "Yes, subject to agreed access. Share the task instructions, examples of acceptable work and the cases to escalate. A pilot can show how many records need a second review before you decide on staffing."
+    ],
+    [
+      "Choosing a role",
+      "Will the specialist work exclusively on my tasks?",
+      "Yes. A Computyne dedicated remote specialist works on your tasks during the hours agreed for your engagement. You set the priorities and identify who can approve decisions. Confirm your preferred working window, time-zone overlap and reporting routine when you review the proposed assignment with your account manager."
+    ],
+    [
+      "Choosing a role",
+      "How does managed remote staffing differ from hiring a freelancer?",
+      "Computyne provides a specialist, supervision, quality checks and an account manager under one agreed scope. On a freelance marketplace, you typically arrange the brief and reviews with the individual contractor. Compare who owns the work after selection, how exceptions are handled and what you will receive each week."
+    ],
+    [
+      "Choosing a role",
+      "Should I hire a dedicated specialist or outsource a project?",
+      "Hire a dedicated specialist when the queue keeps changing and you need someone to learn your tools and priorities. For a fixed batch with a defined output, ask Computyne for a project quote. For example, updating a CRM each week suits reserved hours, while clearing a one-off import can suit a project."
+    ],
+    [
+      "Pricing and terms",
+      "How much does it cost to hire a remote specialist?",
+      "Computyne’s data entry rate is US$4–$7 per hour and web research is US$6–$9 per hour. Full-time virtual assistance is US$600–$700 per month. For other dedicated roles, the quote depends on the hours, tools, complexity and review needed. Share a sample task to get a comparable price."
+    ],
+    [
+      "Pricing and terms",
+      "Can I increase hours or change the mix of specialists?",
+      "Yes. Computyne can review the allocation when workloads change. You might add a designer for a catalogue launch or reduce research hours after a database refresh. Discuss the revised hours, specialist availability, notice terms and handover date with your account manager before changing the schedule."
+    ],
+    [
+      "Pricing and terms",
+      "Is there a minimum commitment?",
+      "Computyne lists part-time remote staffing at 20 hours per week and full-time staffing at 40 hours per week, with a monthly commitment for these arrangements. Hourly and project terms depend on the role and scope. Your quote should confirm the minimum booking, notice period and any changes to reserved hours."
+    ],
+    [
+      "Getting started",
+      "How soon can a dedicated specialist start?",
+      "Computyne’s published onboarding guide indicates three to five business days for a typical engagement. Your start date depends on the specialist’s availability, approved access and a clear brief. A data entry assignment with an agreed template can be ready sooner than analytical work that needs data preparation."
+    ],
+    [
+      "Getting started",
+      "How does the free pilot work?",
+      "Computyne agrees a sample task, a deliverable and a review method before a free pilot begins. For a researcher, that might mean a short list with a source for each entry. Confirm eligibility, sample size and access first, then review the output before agreeing ongoing hours."
+    ],
+    [
+      "Delivery and security",
+      "How does Computyne manage access to sensitive data?",
+      "Computyne scopes confidentiality terms, user permissions and secure transfer arrangements for each dedicated staffing engagement. Identify restricted records, retention needs and the people authorised to approve access. For healthcare, payroll or finance tasks, agree the boundary between administrative processing and decisions that must stay with your authorised staff."
+    ],
+    [
+      "Delivery and security",
+      "Which industries can use dedicated remote staff?",
+      "Computyne’s dedicated remote staff can support work in technology, finance, healthcare administration, retail, logistics, property and consulting. The fit depends on the task, permissions and review process. A retailer may need catalogue updates, while a logistics team may need shipment records checked against the original documents."
+    ]
+  ],
+  "contact": [
+    "Share the task, the systems involved and the hours you need. Computyne will use your brief to recommend a specialist and scope a quote, consultation or free pilot.",
+    "Request a Quote",
+    "Start a Free Pilot"
+  ],
+  "seo": {
+    "primary": "hire remote staff in India",
+    "title": "Hire Remote Staff in India for Back-Office Work | Computyne",
+    "description": "Hire remote staff in India for research, data entry, admin, analytics, AI prompts and design. Compare six specialist roles and rates. Request a quote.",
+    "canonical": "https://www.computyne.com/hire-resources",
+    "alt": "An example research brief alongside the distributor shortlist and source checks a buyer receives."
+  },
+  "challenges": [
+    [
+      "Recurring work keeps slipping",
+      "Supplier records, catalogue changes and CRM updates wait while your team handles urgent requests. A dedicated specialist works through the agreed queue and returns a list of items that need a decision.",
+      "entry"
+    ],
+    [
+      "Research goes stale before sales can use it",
+      "Prospects change roles and company details go out of date. A web researcher checks the sources, records the date and flags conflicting details so sales can decide which accounts to pursue.",
+      "research"
+    ],
+    [
+      "Demand swings between quiet weeks and peaks",
+      "A launch can create a short burst of image edits, listings and reporting. Scope a project for that peak, or reserve part-time hours when the work returns every week.",
+      "clock"
+    ],
+    [
+      "Managers end up checking every item",
+      "When instructions live in inboxes, each handover raises the same questions. Agree a sample, review rules and an exception owner so the specialist can complete routine work and escalate the rest.",
+      "review"
+    ]
+  ],
+  "samples": [
+    [
+      "Web research",
+      "Find distributors in a target market.",
+      "Distributor shortlist",
+      "Company and website",
+      "Source and date checked",
+      "Reason for inclusion",
+      "research"
+    ],
+    [
+      "Data entry",
+      "Capture supplier invoices for review.",
+      "Invoice register",
+      "Supplier and invoice ID",
+      "Amount and PO reference",
+      "Missing details flagged",
+      "entry"
+    ],
+    [
+      "Virtual assistance",
+      "Coordinate customer appointments.",
+      "Updated team calendar",
+      "Confirmed appointments",
+      "Rescheduling requests",
+      "Conflicts for your review",
+      "assistant"
+    ],
+    [
+      "Data science",
+      "Estimate demand for a product line.",
+      "Demand forecast",
+      "Forecast by period",
+      "Assumptions documented",
+      "Test results for review",
+      "science"
+    ],
+    [
+      "Prompt engineering",
+      "Classify incoming support requests.",
+      "Tested prompt template",
+      "Instructions and examples",
+      "Cases tested",
+      "Exceptions for review",
+      "prompt"
+    ],
+    [
+      "Graphic design",
+      "Prepare images for a product launch.",
+      "Campaign asset pack",
+      "Channel sizes and formats",
+      "Approved brand assets",
+      "Editable source files",
+      "design"
+    ]
+  ],
+  "overviewArt": {
+    "title": "Who approves an invoice exception?",
+    "rows": [
+      [
+        "Your team",
+        "Sets the rule",
+        "Require a PO reference.",
+        "brief"
+      ],
+      [
+        "Data entry specialist",
+        "Checks the invoice",
+        "Flags a missing PO reference.",
+        "entry"
+      ],
+      [
+        "Finance approver",
+        "Makes the decision",
+        "Holds or releases the invoice.",
+        "review"
+      ]
+    ]
+  },
+  "budgetExample": "For 10 hours of work, the published hourly rates give a budget of US$40–$70 for data entry or US$60–$90 for web research. Confirm the booking minimum and review requirements in your quote."
+}

@@ -1,0 +1,6023 @@
+{
+  "revision": 3,
+  "date": "2026-12-10",
+  "route": "/invoice-processing-services",
+  "status": "PASS",
+  "baseline": "Computyne_Invoice_and_Hire_Data_Entry_Consistency_Revision_2.zip",
+  "build": {
+    "framework": "Next.js",
+    "version": "16.5.1",
+    "command": "next build --webpack",
+    "status": "passed",
+    "styleSha256": "e0dff90ef5729a99217f90ba3bbb346266c3d08816afb72ca4e9d451add3d9bc"
+  },
+  "changedSections": [
+    "food",
+    "platforms",
+    "freight",
+    "deliverables"
+  ],
+  "preservation": {
+    "status": "PASS",
+    "baselineZip": "Computyne_Invoice_and_Hire_Data_Entry_Consistency_Revision_2.zip",
+    "checks": {
+      "h1Exact": true,
+      "h2Exact": true,
+      "allHeadingWordingAndLevelsPreserved": true,
+      "allPrimaryBusinessTextPreserved": true,
+      "activeJsonByteIdentical": true,
+      "metadataExact": true,
+      "schemaExact": true,
+      "quoteConfigurationExact": true,
+      "ctaLabelsIntentsAndSequenceExact": true,
+      "linkDestinationsAndCountsExact": true,
+      "headerFooterImportsPropsAndCallsExact": true,
+      "headerFooterCompatibilityStylesExact": true,
+      "heroMarkupExact": true,
+      "noPageNavigationRetained": true,
+      "all15UnaffectedSectionMarkupsExact": true,
+      "exactlyFourRequestedSectionsChanged": true,
+      "completeR2CssPrefixByteIdentical": true,
+      "sharedR2CssBlockRetained": true,
+      "newCssRulesScopedOnlyToTargetSections": true,
+      "onlyPageAndStylesheetFilesChanged": true,
+      "allComponentCountsPreserved": true,
+      "noMissingCssReferences": true,
+      "noDuplicateIds": true,
+      "noBrokenAriaReferences": true,
+      "eightRecordCardsAndTwoFootPanels": true
+    },
+    "h1": "Invoice Processing Services for Scalable Finance Operations",
+    "baselineUniquePrimaryTextStrings": 554,
+    "removedPrimaryTextOccurrences": {},
+    "addedPrimaryTextOccurrences": {},
+    "removedHeadingOccurrences": [],
+    "addedHeadingOccurrences": [],
+    "sectionScope": {
+      "changedSections": [
+        "food",
+        "platforms",
+        "freight",
+        "deliverables"
+      ],
+      "unaffectedSectionsVerified": [
+        "engagement",
+        "evidence",
+        "faq",
+        "hero",
+        "impact",
+        "industries",
+        "measures",
+        "overview",
+        "process",
+        "quality",
+        "related",
+        "security",
+        "solutions",
+        "technology",
+        "why"
+      ],
+      "missingSections": [],
+      "extraSections": [],
+      "targetSectionCopy": {
+        "food": {
+          "primaryTextPreserved": true,
+          "wordingOrderChanged": false
+        },
+        "deliverables": {
+          "primaryTextPreserved": true,
+          "wordingOrderChanged": false
+        },
+        "freight": {
+          "primaryTextPreserved": true,
+          "wordingOrderChanged": false
+        },
+        "platforms": {
+          "primaryTextPreserved": true,
+          "wordingOrderChanged": true
+        }
+      },
+      "newCssClassesOutsideTargets": {}
+    },
+    "actualCounts": {
+      "h1": 1,
+      "h2": 18,
+      "localSections": 19,
+      "trustHighlights": 5,
+      "solutionPanels": 11,
+      "solutionBullets": 57,
+      "benefits": 12,
+      "industryCards": 12,
+      "linkedIndustries": 8,
+      "deliverableRecords": 8,
+      "processSteps": 5,
+      "qualityControls": 6,
+      "platformCategories": 8,
+      "engagementModels": 4,
+      "caseStudies": 2,
+      "relatedServices": 5,
+      "faqQuestions": 19,
+      "faqGroups": 4
+    },
+    "countDifferences": {},
+    "deliverablesLayout": {
+      "recordCards": 8,
+      "footPanels": 2,
+      "desktopGrouping": "4–4–2",
+      "groupingEvidence": "Existing eight records retain their original order; desktop CSS declares four columns, and the separate two-panel footer declares two columns. Responsive row geometry is checked by the browser QA task."
+    },
+    "ctaCount": 13,
+    "ctaIntents": {
+      "quote": 6,
+      "pilot": 3,
+      "consult": 4
+    },
+    "jsonLdScripts": 1,
+    "faqSchemaPairs": 19,
+    "css": {
+      "definedClasses": 168,
+      "renderedClasses": 153,
+      "newScopedSelectors": 155,
+      "missingStaticClasses": [],
+      "renderedClassesWithoutRules": []
+    },
+    "filesChanged": [
+      "invoice.module.css",
+      "page.js"
+    ],
+    "pageSha256": "f78fa80e01e4e8f1aa38eaecfa4cb68bd0c787cc43ddc576b4096a489ea1643b",
+    "activeJsonSha256": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314",
+    "limitations": [
+      "Shared application components were adapted for the local server render; actual header/footer appearance and live enquiry submission require the host application.",
+      "Section markup comparison normalises CSS class-token ordering and spacing only; other markup and content remain compared exactly.",
+      "Responsive visual QA is performed separately; this audit confirms content, integration, source scope and CSS references."
+    ]
+  },
+  "verificationStages": {
+    "initialChecks": 32,
+    "finalRefinementChecks": 11,
+    "method": "The final CSS build was verified after three visual refinements. Initial source/hydration and unaffected responsive evidence is explicitly carried forward; the final pass rechecks the affected desktop layouts and mobile finance icon."
+  },
+  "checks": [
+    {
+      "name": "flagshipContent.json remains byte-identical to delivered R2",
+      "passed": true,
+      "detail": {
+        "before": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314",
+        "after": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314"
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "seo.js remains byte-identical to delivered R2",
+      "passed": true,
+      "detail": {
+        "before": "52dbda4331ea9ff974c0ce79e1fa67c71f4ca148b9624ee78ad525d47c2c38f6",
+        "after": "52dbda4331ea9ff974c0ce79e1fa67c71f4ca148b9624ee78ad525d47c2c38f6"
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "InvoiceFaq.js remains byte-identical to delivered R2",
+      "passed": true,
+      "detail": {
+        "before": "f089fcc69eded3fda6e1cc3eec03ca57a14a54ba7da1c287999732b8b519b46b",
+        "after": "f089fcc69eded3fda6e1cc3eec03ca57a14a54ba7da1c287999732b8b519b46b"
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "InvoiceSolutions.js remains byte-identical to delivered R2",
+      "passed": true,
+      "detail": {
+        "before": "4fe3ce9aad5650981c3ae4fa41f5e24d1ce6eb2fe5e4840fc28c195f17350912",
+        "after": "4fe3ce9aad5650981c3ae4fa41f5e24d1ce6eb2fe5e4840fc28c195f17350912"
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Unchanged hero component preserves delivered R2 source",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Shared header/footer imports and calls preserved",
+      "passed": true,
+      "detail": {
+        "lines": [
+          "import Header from \"@/components/layout/header/Header\";",
+          "import Footer from \"@/components/layout/footer/Footer\";",
+          "        <Header headerType={5} />",
+          "        <Header headerType={5} isStickyHeader />",
+          "      <Footer currentPath={route} />"
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Production HTML loads in isolated harness",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Exactly one unchanged H1 remains",
+      "passed": true,
+      "detail": {
+        "h1": [
+          "Invoice Processing Services for Scalable Finance Operations"
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Hero retains its five integrated trust highlights",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "All supplied visible content remains in food",
+      "passed": true,
+      "detail": {
+        "values": 19,
+        "missing": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "All supplied visible content remains in platforms",
+      "passed": true,
+      "detail": {
+        "values": 25,
+        "missing": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "All supplied visible content remains in freight",
+      "passed": true,
+      "detail": {
+        "values": 17,
+        "missing": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "All supplied visible content remains in deliverables",
+      "passed": true,
+      "detail": {
+        "values": 33,
+        "missing": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "All 19 source FAQs remain in DOM and schema",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Existing service/FAQ keyboard tabs and native disclosure smoke pass",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "No hydrated route runtime errors",
+      "passed": true,
+      "detail": {
+        "errors": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "No document or changed-section horizontal overflow at 1440",
+      "passed": true,
+      "detail": {
+        "documentWidth": 1440,
+        "overflows": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Eight input records and two existing footer panels remain at 1440",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Inputs and deliverables form desktop rows 4–4–2 at 1440",
+      "passed": true,
+      "detail": {
+        "rows": [
+          {
+            "top": 9650.734375,
+            "elements": [
+              {
+                "title": "Supplier invoices",
+                "left": 108,
+                "right": 400.5,
+                "top": 9650.734375,
+                "bottom": 9954.484375,
+                "width": 292.5,
+                "height": 303.75
+              },
+              {
+                "title": "Purchase orders",
+                "left": 418.5,
+                "right": 711,
+                "top": 9650.734375,
+                "bottom": 9954.484375,
+                "width": 292.5,
+                "height": 303.75
+              },
+              {
+                "title": "Goods receipt and POD",
+                "left": 729,
+                "right": 1021.5,
+                "top": 9650.734375,
+                "bottom": 9954.484375,
+                "width": 292.5,
+                "height": 303.75
+              },
+              {
+                "title": "Expense receipts",
+                "left": 1039.5,
+                "right": 1332,
+                "top": 9650.734375,
+                "bottom": 9954.484375,
+                "width": 292.5,
+                "height": 303.75
+              }
+            ]
+          },
+          {
+            "top": 9972.484375,
+            "elements": [
+              {
+                "title": "Food supplier bills",
+                "left": 108,
+                "right": 400.5,
+                "top": 9972.484375,
+                "bottom": 10277.609375,
+                "width": 292.5,
+                "height": 305.125
+              },
+              {
+                "title": "Freight bills",
+                "left": 418.5,
+                "right": 711,
+                "top": 9972.484375,
+                "bottom": 10277.609375,
+                "width": 292.5,
+                "height": 305.125
+              },
+              {
+                "title": "AP and platform records",
+                "left": 729,
+                "right": 1021.5,
+                "top": 9972.484375,
+                "bottom": 10277.609375,
+                "width": 292.5,
+                "height": 305.125
+              },
+              {
+                "title": "Credit notes and statements",
+                "left": 1039.5,
+                "right": 1332,
+                "top": 9972.484375,
+                "bottom": 10277.609375,
+                "width": 292.5,
+                "height": 305.125
+              }
+            ]
+          },
+          {
+            "top": 10295.609375,
+            "elements": [
+              {
+                "title": "Example: a controlled three-way match",
+                "left": 108,
+                "right": 711,
+                "top": 10295.609375,
+                "bottom": 10506.46875,
+                "width": 603,
+                "height": 210.859375
+              },
+              {
+                "title": "File and output compatibility",
+                "left": 729,
+                "right": 1332,
+                "top": 10295.609375,
+                "bottom": 10506.46875,
+                "width": 603,
+                "height": 210.859375
+              }
+            ]
+          }
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Application text and visual columns start together at 1440",
+      "passed": true,
+      "detail": {
+        "spreads": [
+          {
+            "section": "food",
+            "pixels": 0
+          },
+          {
+            "section": "platforms",
+            "pixels": 0
+          },
+          {
+            "section": "freight",
+            "pixels": 0
+          }
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Application artwork has natural height and adjacent explanation at 1440",
+      "passed": true,
+      "detail": {
+        "measurements": [
+          {
+            "section": "food",
+            "wrapperExtraHeight": 32,
+            "artToTextGap": 0,
+            "columnBottomSpread": 0
+          },
+          {
+            "section": "platforms",
+            "wrapperExtraHeight": 32,
+            "artToTextGap": 0,
+            "columnBottomSpread": 0
+          },
+          {
+            "section": "freight",
+            "wrapperExtraHeight": 32,
+            "artToTextGap": 0,
+            "columnBottomSpread": 0
+          }
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "No document or changed-section horizontal overflow at 1920",
+      "passed": true,
+      "detail": {
+        "documentWidth": 1920,
+        "overflows": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Eight input records and two existing footer panels remain at 1920",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Inputs and deliverables form desktop rows 4–4–2 at 1920",
+      "passed": true,
+      "detail": {
+        "rows": [
+          {
+            "top": 9436.734375,
+            "elements": [
+              {
+                "title": "Supplier invoices",
+                "left": 240,
+                "right": 586.5,
+                "top": 9436.734375,
+                "bottom": 9717.734375,
+                "width": 346.5,
+                "height": 281
+              },
+              {
+                "title": "Purchase orders",
+                "left": 604.5,
+                "right": 951,
+                "top": 9436.734375,
+                "bottom": 9717.734375,
+                "width": 346.5,
+                "height": 281
+              },
+              {
+                "title": "Goods receipt and POD",
+                "left": 969,
+                "right": 1315.5,
+                "top": 9436.734375,
+                "bottom": 9717.734375,
+                "width": 346.5,
+                "height": 281
+              },
+              {
+                "title": "Expense receipts",
+                "left": 1333.5,
+                "right": 1680,
+                "top": 9436.734375,
+                "bottom": 9717.734375,
+                "width": 346.5,
+                "height": 281
+              }
+            ]
+          },
+          {
+            "top": 9735.734375,
+            "elements": [
+              {
+                "title": "Food supplier bills",
+                "left": 240,
+                "right": 586.5,
+                "top": 9735.734375,
+                "bottom": 10016.734375,
+                "width": 346.5,
+                "height": 281
+              },
+              {
+                "title": "Freight bills",
+                "left": 604.5,
+                "right": 951,
+                "top": 9735.734375,
+                "bottom": 10016.734375,
+                "width": 346.5,
+                "height": 281
+              },
+              {
+                "title": "AP and platform records",
+                "left": 969,
+                "right": 1315.5,
+                "top": 9735.734375,
+                "bottom": 10016.734375,
+                "width": 346.5,
+                "height": 281
+              },
+              {
+                "title": "Credit notes and statements",
+                "left": 1333.5,
+                "right": 1680,
+                "top": 9735.734375,
+                "bottom": 10016.734375,
+                "width": 346.5,
+                "height": 281
+              }
+            ]
+          },
+          {
+            "top": 10034.734375,
+            "elements": [
+              {
+                "title": "Example: a controlled three-way match",
+                "left": 240,
+                "right": 951,
+                "top": 10034.734375,
+                "bottom": 10245.59375,
+                "width": 711,
+                "height": 210.859375
+              },
+              {
+                "title": "File and output compatibility",
+                "left": 969,
+                "right": 1680,
+                "top": 10034.734375,
+                "bottom": 10245.59375,
+                "width": 711,
+                "height": 210.859375
+              }
+            ]
+          }
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Application text and visual columns start together at 1920",
+      "passed": true,
+      "detail": {
+        "spreads": [
+          {
+            "section": "food",
+            "pixels": 0
+          },
+          {
+            "section": "platforms",
+            "pixels": 0
+          },
+          {
+            "section": "freight",
+            "pixels": 0
+          }
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Application artwork has natural height and adjacent explanation at 1920",
+      "passed": true,
+      "detail": {
+        "measurements": [
+          {
+            "section": "food",
+            "wrapperExtraHeight": 32,
+            "artToTextGap": 0,
+            "columnBottomSpread": 0
+          },
+          {
+            "section": "platforms",
+            "wrapperExtraHeight": 32,
+            "artToTextGap": 0,
+            "columnBottomSpread": 0
+          },
+          {
+            "section": "freight",
+            "wrapperExtraHeight": 32,
+            "artToTextGap": 0,
+            "columnBottomSpread": 0
+          }
+        ]
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "No document or changed-section horizontal overflow at 390",
+      "passed": true,
+      "detail": {
+        "documentWidth": 390,
+        "overflows": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Eight input records and two existing footer panels remain at 390",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "No document or changed-section horizontal overflow at 768",
+      "passed": true,
+      "detail": {
+        "documentWidth": 768,
+        "overflows": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Eight input records and two existing footer panels remain at 768",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "No document or changed-section horizontal overflow at 320",
+      "passed": true,
+      "detail": {
+        "documentWidth": 320,
+        "overflows": []
+      },
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Eight input records and two existing footer panels remain at 320",
+      "passed": true,
+      "evidenceStage": "Initial R3; retained where source or relevant layout is unaffected"
+    },
+    {
+      "name": "Final changed sections have no horizontal overflow at 1440",
+      "passed": true,
+      "detail": {
+        "documentWidth": 1440,
+        "overflows": []
+      },
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Final application column tops remain aligned at 1440",
+      "passed": true,
+      "detail": [
+        {
+          "section": "food",
+          "topSpread": 0
+        },
+        {
+          "section": "platforms",
+          "topSpread": 0
+        },
+        {
+          "section": "freight",
+          "topSpread": 0
+        }
+      ],
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Natural workflow rows reduce measured lower whitespace at 1440",
+      "passed": true,
+      "detail": [
+        {
+          "section": "food",
+          "before": 119.375,
+          "after": 36.125,
+          "extraBeyondBottomPadding": 12.125,
+          "workflowDisplay": "block"
+        },
+        {
+          "section": "freight",
+          "before": 95.984375,
+          "after": 25,
+          "extraBeyondBottomPadding": 1,
+          "workflowDisplay": "block"
+        }
+      ],
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Both finance capability row headings align at 1440",
+      "passed": true,
+      "detail": {
+        "rowHeadingOffsets": [
+          0,
+          0
+        ],
+        "computedJustifyContent": [
+          "flow-start",
+          "flow-start",
+          "flow-start",
+          "flow-start"
+        ],
+        "headingInsetFromCardTop": [
+          25.0,
+          25.0,
+          25.0,
+          25.0
+        ]
+      },
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Final changed sections have no horizontal overflow at 1920",
+      "passed": true,
+      "detail": {
+        "documentWidth": 1920,
+        "overflows": []
+      },
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Final application column tops remain aligned at 1920",
+      "passed": true,
+      "detail": [
+        {
+          "section": "food",
+          "topSpread": 0
+        },
+        {
+          "section": "platforms",
+          "topSpread": 0
+        },
+        {
+          "section": "freight",
+          "topSpread": 0
+        }
+      ],
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Natural workflow rows reduce measured lower whitespace at 1920",
+      "passed": true,
+      "detail": [
+        {
+          "section": "food",
+          "before": 119.375,
+          "after": 36.125,
+          "extraBeyondBottomPadding": 12.125,
+          "workflowDisplay": "block"
+        },
+        {
+          "section": "freight",
+          "before": 119.375,
+          "after": 36.125,
+          "extraBeyondBottomPadding": 12.125,
+          "workflowDisplay": "block"
+        }
+      ],
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Both finance capability row headings align at 1920",
+      "passed": true,
+      "detail": {
+        "rowHeadingOffsets": [
+          0,
+          0
+        ],
+        "computedJustifyContent": [
+          "flow-start",
+          "flow-start",
+          "flow-start",
+          "flow-start"
+        ],
+        "headingInsetFromCardTop": [
+          25.0,
+          25.0,
+          25.0,
+          25.0
+        ]
+      },
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Final changed sections have no horizontal overflow at 390",
+      "passed": true,
+      "detail": {
+        "documentWidth": 390,
+        "overflows": []
+      },
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "Mobile finance control icon aligns with title top",
+      "passed": true,
+      "detail": {
+        "tile": {
+          "top": 8764.140625,
+          "bottom": 8800.140625,
+          "height": 36
+        },
+        "title": {
+          "top": 8764.140625,
+          "bottom": 8790.734375,
+          "height": 26.59375
+        },
+        "tileAlignSelf": "start"
+      },
+      "evidenceStage": "Final CSS build"
+    },
+    {
+      "name": "CSS stayed frozen throughout final build verification",
+      "passed": true,
+      "evidenceStage": "Final CSS build"
+    }
+  ],
+  "issues": [],
+  "viewportWidths": [
+    320,
+    390,
+    768,
+    1440,
+    1920
+  ],
+  "responsiveLayouts": [
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 3428.9375,
+            "bottom": 4422.296875,
+            "width": 1440,
+            "height": 993.359375
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 3495.171875,
+            "bottom": 3628.609375,
+            "width": 1224,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 108,
+            "right": 1332,
+            "top": 3656.609375,
+            "bottom": 4173.546875,
+            "width": 1224,
+            "height": 516.9375
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 108,
+              "right": 725.46875,
+              "top": 3656.609375,
+              "bottom": 4173.546875,
+              "width": 617.46875,
+              "height": 516.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 749.46875,
+              "right": 1332,
+              "top": 3656.609375,
+              "bottom": 4173.546875,
+              "width": 582.53125,
+              "height": 516.9375
+            }
+          ],
+          "art": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 3657.609375,
+            "bottom": 3971.859375,
+            "width": 580.53125,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 790.734375,
+            "right": 1290.734375,
+            "top": 3673.609375,
+            "bottom": 3955.859375,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 3971.859375,
+            "bottom": 4172.546875,
+            "width": 580.53125,
+            "height": 200.6875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 4422.296875,
+            "bottom": 5617.34375,
+            "width": 1440,
+            "height": 1195.046875
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 4488.53125,
+            "bottom": 4648.65625,
+            "width": 1224,
+            "height": 160.125
+          },
+          "body": {
+            "left": 108,
+            "right": 1332,
+            "top": 4676.65625,
+            "bottom": 5212.421875,
+            "width": 1224,
+            "height": 535.765625
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 588,
+              "right": 1332,
+              "top": 4676.65625,
+              "bottom": 5212.421875,
+              "width": 744,
+              "height": 535.765625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 108,
+              "right": 564,
+              "top": 4676.65625,
+              "bottom": 5212.421875,
+              "width": 456,
+              "height": 535.765625
+            }
+          ],
+          "art": {
+            "left": 109,
+            "right": 563,
+            "top": 4677.65625,
+            "bottom": 4947.875,
+            "width": 454,
+            "height": 270.21875
+          },
+          "svg": {
+            "left": 125,
+            "right": 547,
+            "top": 4693.65625,
+            "bottom": 4931.875,
+            "width": 422,
+            "height": 238.21875
+          },
+          "afterArt": {
+            "left": 109,
+            "right": 563,
+            "top": 4947.875,
+            "bottom": 5211.421875,
+            "width": 454,
+            "height": 263.546875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 0
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 5617.34375,
+            "bottom": 6586.515625,
+            "width": 1440,
+            "height": 969.171875
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 5683.578125,
+            "bottom": 5843.703125,
+            "width": 1224,
+            "height": 160.125
+          },
+          "body": {
+            "left": 108,
+            "right": 1332,
+            "top": 5871.703125,
+            "bottom": 6400.90625,
+            "width": 1224,
+            "height": 529.203125
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 108,
+              "right": 725.46875,
+              "top": 5871.703125,
+              "bottom": 6400.90625,
+              "width": 617.46875,
+              "height": 529.203125
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 749.46875,
+              "right": 1332,
+              "top": 5871.703125,
+              "bottom": 6400.90625,
+              "width": 582.53125,
+              "height": 529.203125
+            }
+          ],
+          "art": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 5872.703125,
+            "bottom": 6186.953125,
+            "width": 580.53125,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 790.734375,
+            "right": 1290.734375,
+            "top": 5888.703125,
+            "bottom": 6170.953125,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 6186.953125,
+            "bottom": 6399.90625,
+            "width": 580.53125,
+            "height": 212.953125
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 9323.359375,
+            "bottom": 10419.46875,
+            "width": 1440,
+            "height": 1096.109375
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 9389.59375,
+            "bottom": 9468.5,
+            "width": 1224,
+            "height": 78.90625
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 9496.5,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                }
+              ]
+            },
+            {
+              "top": 9818.25,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 10141.375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 108,
+                  "right": 711,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 729,
+                  "right": 1332,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 9496.5,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                }
+              ]
+            },
+            {
+              "top": 9818.25,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                }
+              ]
+            },
+            {
+              "top": 10141.375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 108,
+                  "right": 711,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 729,
+                  "right": 1332,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "documentWidth": 1920,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 3309.28125,
+            "bottom": 4322.171875,
+            "width": 1920,
+            "height": 1012.890625
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 3385.28125,
+            "bottom": 3518.71875,
+            "width": 1440,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 240,
+            "right": 1680,
+            "top": 3546.71875,
+            "bottom": 4063.65625,
+            "width": 1440,
+            "height": 516.9375
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 240,
+              "right": 968.609375,
+              "top": 3546.71875,
+              "bottom": 4063.65625,
+              "width": 728.609375,
+              "height": 516.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 992.609375,
+              "right": 1680,
+              "top": 3546.71875,
+              "bottom": 4063.65625,
+              "width": 687.390625,
+              "height": 516.9375
+            }
+          ],
+          "art": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 3547.71875,
+            "bottom": 3861.96875,
+            "width": 685.390625,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 1086.296875,
+            "right": 1586.296875,
+            "top": 3563.71875,
+            "bottom": 3845.96875,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 3861.96875,
+            "bottom": 4062.65625,
+            "width": 685.390625,
+            "height": 200.6875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 4322.171875,
+            "bottom": 5507.953125,
+            "width": 1920,
+            "height": 1185.78125
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 4398.171875,
+            "bottom": 4531.609375,
+            "width": 1440,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 240,
+            "right": 1680,
+            "top": 4559.609375,
+            "bottom": 5116.015625,
+            "width": 1440,
+            "height": 556.40625
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 802.078125,
+              "right": 1680,
+              "top": 4559.609375,
+              "bottom": 5116.015625,
+              "width": 877.921875,
+              "height": 556.40625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 240,
+              "right": 778.078125,
+              "top": 4559.609375,
+              "bottom": 5116.015625,
+              "width": 538.078125,
+              "height": 556.40625
+            }
+          ],
+          "art": {
+            "left": 241,
+            "right": 777.078125,
+            "top": 4560.609375,
+            "bottom": 4874.859375,
+            "width": 536.078125,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 259.03125,
+            "right": 759.03125,
+            "top": 4576.609375,
+            "bottom": 4858.859375,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 241,
+            "right": 777.078125,
+            "top": 4874.859375,
+            "bottom": 5115.015625,
+            "width": 536.078125,
+            "height": 240.15625
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 0
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 5507.953125,
+            "bottom": 6457.703125,
+            "width": 1920,
+            "height": 949.75
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 5583.953125,
+            "bottom": 5717.390625,
+            "width": 1440,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 240,
+            "right": 1680,
+            "top": 5745.390625,
+            "bottom": 6262.328125,
+            "width": 1440,
+            "height": 516.9375
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 240,
+              "right": 968.609375,
+              "top": 5745.390625,
+              "bottom": 6262.328125,
+              "width": 728.609375,
+              "height": 516.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 992.609375,
+              "right": 1680,
+              "top": 5745.390625,
+              "bottom": 6262.328125,
+              "width": 687.390625,
+              "height": 516.9375
+            }
+          ],
+          "art": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 5746.390625,
+            "bottom": 6060.640625,
+            "width": 685.390625,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 1086.296875,
+            "right": 1586.296875,
+            "top": 5762.390625,
+            "bottom": 6044.640625,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 6060.640625,
+            "bottom": 6261.328125,
+            "width": 685.390625,
+            "height": 200.6875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 9083.8125,
+            "bottom": 10156.09375,
+            "width": 1920,
+            "height": 1072.28125
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 9159.8125,
+            "bottom": 9242.234375,
+            "width": 1440,
+            "height": 82.421875
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 9270.234375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 9569.234375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 9868.234375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 240,
+                  "right": 951,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 969,
+                  "right": 1680,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 9270.234375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 9569.234375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 9868.234375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 240,
+                  "right": 951,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 969,
+                  "right": 1680,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "documentWidth": 390,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 5243.484375,
+            "bottom": 7233.046875,
+            "width": 390,
+            "height": 1989.5625
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 5289.484375,
+            "bottom": 5580.234375,
+            "width": 354,
+            "height": 290.75
+          },
+          "body": {
+            "left": 18,
+            "right": 372,
+            "top": 5608.234375,
+            "bottom": 6751.921875,
+            "width": 354,
+            "height": 1143.6875
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 18,
+              "right": 372,
+              "top": 5608.234375,
+              "bottom": 6257.921875,
+              "width": 354,
+              "height": 649.6875
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 18,
+              "right": 372,
+              "top": 6277.921875,
+              "bottom": 6751.921875,
+              "width": 354,
+              "height": 474
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 371,
+            "top": 6278.921875,
+            "bottom": 6484.59375,
+            "width": 352,
+            "height": 205.671875
+          },
+          "svg": {
+            "left": 27,
+            "right": 363,
+            "top": 6286.921875,
+            "bottom": 6476.59375,
+            "width": 336,
+            "height": 189.671875
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 371,
+            "top": 6484.59375,
+            "bottom": 6750.921875,
+            "width": 352,
+            "height": 266.328125
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 669.6875,
+          "columnBottomSpread": 494,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 494
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 7233.046875,
+            "bottom": 9947.265625,
+            "width": 390,
+            "height": 2714.21875
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 7279.046875,
+            "bottom": 7629.703125,
+            "width": 354,
+            "height": 350.65625
+          },
+          "body": {
+            "left": 18,
+            "right": 372,
+            "top": 7657.703125,
+            "bottom": 9025.078125,
+            "width": 354,
+            "height": 1367.375
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 18,
+              "right": 372,
+              "top": 7657.703125,
+              "bottom": 8514.46875,
+              "width": 354,
+              "height": 856.765625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 18,
+              "right": 372,
+              "top": 8534.46875,
+              "bottom": 9025.078125,
+              "width": 354,
+              "height": 490.609375
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 371,
+            "top": 8535.46875,
+            "bottom": 8741.140625,
+            "width": 352,
+            "height": 205.671875
+          },
+          "svg": {
+            "left": 27,
+            "right": 363,
+            "top": 8543.46875,
+            "bottom": 8733.140625,
+            "width": 336,
+            "height": 189.671875
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 371,
+            "top": 8741.140625,
+            "bottom": 9024.078125,
+            "width": 352,
+            "height": 282.9375
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 876.765625,
+          "columnBottomSpread": 510.609375,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 510.609375
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 9947.265625,
+            "bottom": 11707.046875,
+            "width": 390,
+            "height": 1759.78125
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 9993.265625,
+            "bottom": 10284.015625,
+            "width": 354,
+            "height": 290.75
+          },
+          "body": {
+            "left": 18,
+            "right": 372,
+            "top": 10312.015625,
+            "bottom": 11455.703125,
+            "width": 354,
+            "height": 1143.6875
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 18,
+              "right": 372,
+              "top": 10312.015625,
+              "bottom": 10961.703125,
+              "width": 354,
+              "height": 649.6875
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 18,
+              "right": 372,
+              "top": 10981.703125,
+              "bottom": 11455.703125,
+              "width": 354,
+              "height": 474
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 371,
+            "top": 10982.703125,
+            "bottom": 11188.375,
+            "width": 352,
+            "height": 205.671875
+          },
+          "svg": {
+            "left": 27,
+            "right": 363,
+            "top": 10990.703125,
+            "bottom": 11180.375,
+            "width": 336,
+            "height": 189.671875
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 371,
+            "top": 11188.375,
+            "bottom": 11454.703125,
+            "width": 352,
+            "height": 266.328125
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 669.6875,
+          "columnBottomSpread": 494,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 494
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 18373.203125,
+            "bottom": 21612.125,
+            "width": 390,
+            "height": 3238.921875
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 18419.203125,
+            "bottom": 18574.484375,
+            "width": 354,
+            "height": 155.28125
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 18602.484375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18602.484375,
+                  "bottom": 18870.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 18886.484375,
+              "elements": [
+                {
+                  "title": "Purchase orders",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18886.484375,
+                  "bottom": 19154.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19170.484375,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19170.484375,
+                  "bottom": 19438.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19454.484375,
+              "elements": [
+                {
+                  "title": "Expense receipts",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19454.484375,
+                  "bottom": 19722.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19738.484375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19738.484375,
+                  "bottom": 20006.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20022.484375,
+              "elements": [
+                {
+                  "title": "Freight bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20022.484375,
+                  "bottom": 20290.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20306.484375,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20306.484375,
+                  "bottom": 20574.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20590.484375,
+              "elements": [
+                {
+                  "title": "Credit notes and statements",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20590.484375,
+                  "bottom": 20877.671875,
+                  "width": 354,
+                  "height": 287.1875
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 20895.671875,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20895.671875,
+                  "bottom": 21230.40625,
+                  "width": 354,
+                  "height": 334.734375
+                }
+              ]
+            },
+            {
+              "top": 21248.40625,
+              "elements": [
+                {
+                  "title": "File and output compatibility",
+                  "left": 18,
+                  "right": 372,
+                  "top": 21248.40625,
+                  "bottom": 21565.125,
+                  "width": 354,
+                  "height": 316.71875
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 18602.484375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18602.484375,
+                  "bottom": 18870.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 18886.484375,
+              "elements": [
+                {
+                  "title": "Purchase orders",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18886.484375,
+                  "bottom": 19154.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19170.484375,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19170.484375,
+                  "bottom": 19438.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19454.484375,
+              "elements": [
+                {
+                  "title": "Expense receipts",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19454.484375,
+                  "bottom": 19722.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19738.484375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19738.484375,
+                  "bottom": 20006.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20022.484375,
+              "elements": [
+                {
+                  "title": "Freight bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20022.484375,
+                  "bottom": 20290.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20306.484375,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20306.484375,
+                  "bottom": 20574.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20590.484375,
+              "elements": [
+                {
+                  "title": "Credit notes and statements",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20590.484375,
+                  "bottom": 20877.671875,
+                  "width": 354,
+                  "height": 287.1875
+                }
+              ]
+            },
+            {
+              "top": 20895.671875,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20895.671875,
+                  "bottom": 21230.40625,
+                  "width": 354,
+                  "height": 334.734375
+                }
+              ]
+            },
+            {
+              "top": 21248.40625,
+              "elements": [
+                {
+                  "title": "File and output compatibility",
+                  "left": 18,
+                  "right": 372,
+                  "top": 21248.40625,
+                  "bottom": 21565.125,
+                  "width": 354,
+                  "height": 316.71875
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "documentWidth": 768,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 768,
+            "top": 4363.078125,
+            "bottom": 6022.515625,
+            "width": 768,
+            "height": 1659.4375
+          },
+          "heading": {
+            "left": 38.40625,
+            "right": 729.59375,
+            "top": 4415.078125,
+            "bottom": 4639.859375,
+            "width": 691.1875,
+            "height": 224.78125
+          },
+          "body": {
+            "left": 38.40625,
+            "right": 729.59375,
+            "top": 4667.859375,
+            "bottom": 5698.609375,
+            "width": 691.1875,
+            "height": 1030.75
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 38.40625,
+              "right": 729.59375,
+              "top": 4667.859375,
+              "bottom": 5180.796875,
+              "width": 691.1875,
+              "height": 512.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 38.40625,
+              "right": 729.59375,
+              "top": 5200.796875,
+              "bottom": 5698.609375,
+              "width": 691.1875,
+              "height": 497.8125
+            }
+          ],
+          "art": {
+            "left": 39.40625,
+            "right": 699.40625,
+            "top": 5201.796875,
+            "bottom": 5508.046875,
+            "width": 660,
+            "height": 306.25
+          },
+          "svg": {
+            "left": 119.40625,
+            "right": 619.40625,
+            "top": 5213.796875,
+            "bottom": 5496.046875,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 39.40625,
+            "right": 728.59375,
+            "top": 5508.046875,
+            "bottom": 5697.609375,
+            "width": 689.1875,
+            "height": 189.5625
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 24,
+          "columnTopSpread": 532.9375,
+          "columnBottomSpread": 517.8125,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 517.8125
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 768,
+            "top": 6022.515625,
+            "bottom": 8043.828125,
+            "width": 768,
+            "height": 2021.3125
+          },
+          "heading": {
+            "left": 38.40625,
+            "right": 729.59375,
+            "top": 6074.515625,
+            "bottom": 6264.578125,
+            "width": 691.1875,
+            "height": 190.0625
+          },
+          "body": {
+            "left": 38.40625,
+            "right": 729.59375,
+            "top": 6292.578125,
+            "bottom": 7319,
+            "width": 691.1875,
+            "height": 1026.421875
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 38.40625,
+              "right": 729.59375,
+              "top": 6292.578125,
+              "bottom": 6789.203125,
+              "width": 691.1875,
+              "height": 496.625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 38.40625,
+              "right": 729.59375,
+              "top": 6809.203125,
+              "bottom": 7319,
+              "width": 691.1875,
+              "height": 509.796875
+            }
+          ],
+          "art": {
+            "left": 39.40625,
+            "right": 699.40625,
+            "top": 6810.203125,
+            "bottom": 7116.453125,
+            "width": 660,
+            "height": 306.25
+          },
+          "svg": {
+            "left": 119.40625,
+            "right": 619.40625,
+            "top": 6822.203125,
+            "bottom": 7104.453125,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 39.40625,
+            "right": 728.59375,
+            "top": 7116.453125,
+            "bottom": 7318,
+            "width": 689.1875,
+            "height": 201.546875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 24,
+          "columnTopSpread": 516.625,
+          "columnBottomSpread": 529.796875,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 529.796875
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 768,
+            "top": 8043.828125,
+            "bottom": 9541.203125,
+            "width": 768,
+            "height": 1497.375
+          },
+          "heading": {
+            "left": 38.40625,
+            "right": 729.59375,
+            "top": 8095.828125,
+            "bottom": 8285.890625,
+            "width": 691.1875,
+            "height": 190.0625
+          },
+          "body": {
+            "left": 38.40625,
+            "right": 729.59375,
+            "top": 8313.890625,
+            "bottom": 9344.640625,
+            "width": 691.1875,
+            "height": 1030.75
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 38.40625,
+              "right": 729.59375,
+              "top": 8313.890625,
+              "bottom": 8826.828125,
+              "width": 691.1875,
+              "height": 512.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 38.40625,
+              "right": 729.59375,
+              "top": 8846.828125,
+              "bottom": 9344.640625,
+              "width": 691.1875,
+              "height": 497.8125
+            }
+          ],
+          "art": {
+            "left": 39.40625,
+            "right": 699.40625,
+            "top": 8847.828125,
+            "bottom": 9154.078125,
+            "width": 660,
+            "height": 306.25
+          },
+          "svg": {
+            "left": 119.40625,
+            "right": 619.40625,
+            "top": 8859.828125,
+            "bottom": 9142.078125,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 39.40625,
+            "right": 728.59375,
+            "top": 9154.078125,
+            "bottom": 9343.640625,
+            "width": 689.1875,
+            "height": 189.5625
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 24,
+          "columnTopSpread": 532.9375,
+          "columnBottomSpread": 517.8125,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 517.8125
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 768,
+            "top": 13667.078125,
+            "bottom": 15472.25,
+            "width": 768,
+            "height": 1805.171875
+          },
+          "heading": {
+            "left": 38.40625,
+            "right": 729.59375,
+            "top": 13719.078125,
+            "bottom": 13855.765625,
+            "width": 691.1875,
+            "height": 136.6875
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 13883.765625,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 13883.765625,
+                  "bottom": 14164.765625,
+                  "width": 337.59375,
+                  "height": 281
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 13883.765625,
+                  "bottom": 14164.765625,
+                  "width": 337.59375,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 14180.765625,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 14180.765625,
+                  "bottom": 14461.765625,
+                  "width": 337.59375,
+                  "height": 281
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 14180.765625,
+                  "bottom": 14461.765625,
+                  "width": 337.59375,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 14477.765625,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 14477.765625,
+                  "bottom": 14758.765625,
+                  "width": 337.59375,
+                  "height": 281
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 14477.765625,
+                  "bottom": 14758.765625,
+                  "width": 337.59375,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 14774.765625,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 14774.765625,
+                  "bottom": 15057.140625,
+                  "width": 337.59375,
+                  "height": 282.375
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 14774.765625,
+                  "bottom": 15057.140625,
+                  "width": 337.59375,
+                  "height": 282.375
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 15075.140625,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 38.40625,
+                  "right": 375,
+                  "top": 15075.140625,
+                  "bottom": 15419.25,
+                  "width": 336.59375,
+                  "height": 344.109375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 393,
+                  "right": 729.59375,
+                  "top": 15075.140625,
+                  "bottom": 15419.25,
+                  "width": 336.59375,
+                  "height": 344.109375
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 13883.765625,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 13883.765625,
+                  "bottom": 14164.765625,
+                  "width": 337.59375,
+                  "height": 281
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 13883.765625,
+                  "bottom": 14164.765625,
+                  "width": 337.59375,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 14180.765625,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 14180.765625,
+                  "bottom": 14461.765625,
+                  "width": 337.59375,
+                  "height": 281
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 14180.765625,
+                  "bottom": 14461.765625,
+                  "width": 337.59375,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 14477.765625,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 14477.765625,
+                  "bottom": 14758.765625,
+                  "width": 337.59375,
+                  "height": 281
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 14477.765625,
+                  "bottom": 14758.765625,
+                  "width": 337.59375,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 14774.765625,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 38.40625,
+                  "right": 376,
+                  "top": 14774.765625,
+                  "bottom": 15057.140625,
+                  "width": 337.59375,
+                  "height": 282.375
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 392,
+                  "right": 729.59375,
+                  "top": 14774.765625,
+                  "bottom": 15057.140625,
+                  "width": 337.59375,
+                  "height": 282.375
+                }
+              ]
+            },
+            {
+              "top": 15075.140625,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 38.40625,
+                  "right": 375,
+                  "top": 15075.140625,
+                  "bottom": 15419.25,
+                  "width": 336.59375,
+                  "height": 344.109375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 393,
+                  "right": 729.59375,
+                  "top": 15075.140625,
+                  "bottom": 15419.25,
+                  "width": 336.59375,
+                  "height": 344.109375
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "documentWidth": 320,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 320,
+            "top": 5944.59375,
+            "bottom": 8225.046875,
+            "width": 320,
+            "height": 2280.453125
+          },
+          "heading": {
+            "left": 18,
+            "right": 302,
+            "top": 5990.59375,
+            "bottom": 6366.4375,
+            "width": 284,
+            "height": 375.84375
+          },
+          "body": {
+            "left": 18,
+            "right": 302,
+            "top": 6394.4375,
+            "bottom": 7680.140625,
+            "width": 284,
+            "height": 1285.703125
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 18,
+              "right": 302,
+              "top": 6394.4375,
+              "bottom": 7178.875,
+              "width": 284,
+              "height": 784.4375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 18,
+              "right": 302,
+              "top": 7198.875,
+              "bottom": 7680.140625,
+              "width": 284,
+              "height": 481.265625
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 301,
+            "top": 7199.875,
+            "bottom": 7366.03125,
+            "width": 282,
+            "height": 166.15625
+          },
+          "svg": {
+            "left": 27,
+            "right": 293,
+            "top": 7207.875,
+            "bottom": 7358.03125,
+            "width": 266,
+            "height": 150.15625
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 301,
+            "top": 7366.03125,
+            "bottom": 7679.140625,
+            "width": 282,
+            "height": 313.109375
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 804.4375,
+          "columnBottomSpread": 501.265625,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 501.265625
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 320,
+            "top": 8225.046875,
+            "bottom": 11300.640625,
+            "width": 320,
+            "height": 3075.59375
+          },
+          "heading": {
+            "left": 18,
+            "right": 302,
+            "top": 8271.046875,
+            "bottom": 8697.265625,
+            "width": 284,
+            "height": 426.21875
+          },
+          "body": {
+            "left": 18,
+            "right": 302,
+            "top": 8725.265625,
+            "bottom": 10297.015625,
+            "width": 284,
+            "height": 1571.75
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 18,
+              "right": 302,
+              "top": 8725.265625,
+              "bottom": 9715.15625,
+              "width": 284,
+              "height": 989.890625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 18,
+              "right": 302,
+              "top": 9735.15625,
+              "bottom": 10297.015625,
+              "width": 284,
+              "height": 561.859375
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 301,
+            "top": 9736.15625,
+            "bottom": 9902.3125,
+            "width": 282,
+            "height": 166.15625
+          },
+          "svg": {
+            "left": 27,
+            "right": 293,
+            "top": 9744.15625,
+            "bottom": 9894.3125,
+            "width": 266,
+            "height": 150.15625
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 301,
+            "top": 9902.3125,
+            "bottom": 10296.015625,
+            "width": 282,
+            "height": 393.703125
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 1009.890625,
+          "columnBottomSpread": 581.859375,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 581.859375
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 320,
+            "top": 11300.640625,
+            "bottom": 13359.453125,
+            "width": 320,
+            "height": 2058.8125
+          },
+          "heading": {
+            "left": 18,
+            "right": 302,
+            "top": 11346.640625,
+            "bottom": 11722.484375,
+            "width": 284,
+            "height": 375.84375
+          },
+          "body": {
+            "left": 18,
+            "right": 302,
+            "top": 11750.484375,
+            "bottom": 13061.328125,
+            "width": 284,
+            "height": 1310.84375
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 18,
+              "right": 302,
+              "top": 11750.484375,
+              "bottom": 12536.671875,
+              "width": 284,
+              "height": 786.1875
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 18,
+              "right": 302,
+              "top": 12556.671875,
+              "bottom": 13061.328125,
+              "width": 284,
+              "height": 504.65625
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 301,
+            "top": 12557.671875,
+            "bottom": 12723.828125,
+            "width": 282,
+            "height": 166.15625
+          },
+          "svg": {
+            "left": 27,
+            "right": 293,
+            "top": 12565.671875,
+            "bottom": 12715.828125,
+            "width": 266,
+            "height": 150.15625
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 301,
+            "top": 12723.828125,
+            "bottom": 13060.328125,
+            "width": 282,
+            "height": 336.5
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 806.1875,
+          "columnBottomSpread": 524.65625,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 524.65625
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 320,
+            "top": 20902.3125,
+            "bottom": 24379.75,
+            "width": 320,
+            "height": 3477.4375
+          },
+          "heading": {
+            "left": 18,
+            "right": 302,
+            "top": 20948.3125,
+            "bottom": 21138.3125,
+            "width": 284,
+            "height": 190
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 21166.3125,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 18,
+                  "right": 302,
+                  "top": 21166.3125,
+                  "bottom": 21434.3125,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 21450.3125,
+              "elements": [
+                {
+                  "title": "Purchase orders",
+                  "left": 18,
+                  "right": 302,
+                  "top": 21450.3125,
+                  "bottom": 21718.3125,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 21734.3125,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 18,
+                  "right": 302,
+                  "top": 21734.3125,
+                  "bottom": 22044.25,
+                  "width": 284,
+                  "height": 309.9375
+                }
+              ]
+            },
+            {
+              "top": 22060.25,
+              "elements": [
+                {
+                  "title": "Expense receipts",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22060.25,
+                  "bottom": 22351,
+                  "width": 284,
+                  "height": 290.75
+                }
+              ]
+            },
+            {
+              "top": 22367,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22367,
+                  "bottom": 22635,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 22651,
+              "elements": [
+                {
+                  "title": "Freight bills",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22651,
+                  "bottom": 22919,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 22935,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22935,
+                  "bottom": 23244.9375,
+                  "width": 284,
+                  "height": 309.9375
+                }
+              ]
+            },
+            {
+              "top": 23260.9375,
+              "elements": [
+                {
+                  "title": "Credit notes and statements",
+                  "left": 18,
+                  "right": 302,
+                  "top": 23260.9375,
+                  "bottom": 23548.125,
+                  "width": 284,
+                  "height": 287.1875
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 23566.125,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 18,
+                  "right": 302,
+                  "top": 23566.125,
+                  "bottom": 23947.640625,
+                  "width": 284,
+                  "height": 381.515625
+                }
+              ]
+            },
+            {
+              "top": 23965.640625,
+              "elements": [
+                {
+                  "title": "File and output compatibility",
+                  "left": 18,
+                  "right": 302,
+                  "top": 23965.640625,
+                  "bottom": 24332.75,
+                  "width": 284,
+                  "height": 367.109375
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 21166.3125,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 18,
+                  "right": 302,
+                  "top": 21166.3125,
+                  "bottom": 21434.3125,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 21450.3125,
+              "elements": [
+                {
+                  "title": "Purchase orders",
+                  "left": 18,
+                  "right": 302,
+                  "top": 21450.3125,
+                  "bottom": 21718.3125,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 21734.3125,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 18,
+                  "right": 302,
+                  "top": 21734.3125,
+                  "bottom": 22044.25,
+                  "width": 284,
+                  "height": 309.9375
+                }
+              ]
+            },
+            {
+              "top": 22060.25,
+              "elements": [
+                {
+                  "title": "Expense receipts",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22060.25,
+                  "bottom": 22351,
+                  "width": 284,
+                  "height": 290.75
+                }
+              ]
+            },
+            {
+              "top": 22367,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22367,
+                  "bottom": 22635,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 22651,
+              "elements": [
+                {
+                  "title": "Freight bills",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22651,
+                  "bottom": 22919,
+                  "width": 284,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 22935,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 18,
+                  "right": 302,
+                  "top": 22935,
+                  "bottom": 23244.9375,
+                  "width": 284,
+                  "height": 309.9375
+                }
+              ]
+            },
+            {
+              "top": 23260.9375,
+              "elements": [
+                {
+                  "title": "Credit notes and statements",
+                  "left": 18,
+                  "right": 302,
+                  "top": 23260.9375,
+                  "bottom": 23548.125,
+                  "width": 284,
+                  "height": 287.1875
+                }
+              ]
+            },
+            {
+              "top": 23566.125,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 18,
+                  "right": 302,
+                  "top": 23566.125,
+                  "bottom": 23947.640625,
+                  "width": 284,
+                  "height": 381.515625
+                }
+              ]
+            },
+            {
+              "top": 23965.640625,
+              "elements": [
+                {
+                  "title": "File and output compatibility",
+                  "left": 18,
+                  "right": 302,
+                  "top": 23965.640625,
+                  "bottom": 24332.75,
+                  "width": 284,
+                  "height": 367.109375
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    }
+  ],
+  "finalLayoutMeasurements": [
+    {
+      "width": 1440,
+      "documentWidth": 1440,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 3428.9375,
+            "bottom": 4422.296875,
+            "width": 1440,
+            "height": 993.359375
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 3495.171875,
+            "bottom": 3628.609375,
+            "width": 1224,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 108,
+            "right": 1332,
+            "top": 3656.609375,
+            "bottom": 4173.546875,
+            "width": 1224,
+            "height": 516.9375
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 108,
+              "right": 725.46875,
+              "top": 3656.609375,
+              "bottom": 4173.546875,
+              "width": 617.46875,
+              "height": 516.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 749.46875,
+              "right": 1332,
+              "top": 3656.609375,
+              "bottom": 4173.546875,
+              "width": 582.53125,
+              "height": 516.9375
+            }
+          ],
+          "art": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 3657.609375,
+            "bottom": 3971.859375,
+            "width": 580.53125,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 790.734375,
+            "right": 1290.734375,
+            "top": 3673.609375,
+            "bottom": 3955.859375,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 3971.859375,
+            "bottom": 4172.546875,
+            "width": 580.53125,
+            "height": 200.6875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 4422.296875,
+            "bottom": 5617.34375,
+            "width": 1440,
+            "height": 1195.046875
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 4488.53125,
+            "bottom": 4648.65625,
+            "width": 1224,
+            "height": 160.125
+          },
+          "body": {
+            "left": 108,
+            "right": 1332,
+            "top": 4676.65625,
+            "bottom": 5212.421875,
+            "width": 1224,
+            "height": 535.765625
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 588,
+              "right": 1332,
+              "top": 4676.65625,
+              "bottom": 5212.421875,
+              "width": 744,
+              "height": 535.765625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 108,
+              "right": 564,
+              "top": 4676.65625,
+              "bottom": 5212.421875,
+              "width": 456,
+              "height": 535.765625
+            }
+          ],
+          "art": {
+            "left": 109,
+            "right": 563,
+            "top": 4677.65625,
+            "bottom": 4947.875,
+            "width": 454,
+            "height": 270.21875
+          },
+          "svg": {
+            "left": 125,
+            "right": 547,
+            "top": 4693.65625,
+            "bottom": 4931.875,
+            "width": 422,
+            "height": 238.21875
+          },
+          "afterArt": {
+            "left": 109,
+            "right": 563,
+            "top": 4947.875,
+            "bottom": 5211.421875,
+            "width": 454,
+            "height": 263.546875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 0
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 5617.34375,
+            "bottom": 6586.515625,
+            "width": 1440,
+            "height": 969.171875
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 5683.578125,
+            "bottom": 5843.703125,
+            "width": 1224,
+            "height": 160.125
+          },
+          "body": {
+            "left": 108,
+            "right": 1332,
+            "top": 5871.703125,
+            "bottom": 6400.90625,
+            "width": 1224,
+            "height": 529.203125
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 108,
+              "right": 725.46875,
+              "top": 5871.703125,
+              "bottom": 6400.90625,
+              "width": 617.46875,
+              "height": 529.203125
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 749.46875,
+              "right": 1332,
+              "top": 5871.703125,
+              "bottom": 6400.90625,
+              "width": 582.53125,
+              "height": 529.203125
+            }
+          ],
+          "art": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 5872.703125,
+            "bottom": 6186.953125,
+            "width": 580.53125,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 790.734375,
+            "right": 1290.734375,
+            "top": 5888.703125,
+            "bottom": 6170.953125,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 750.46875,
+            "right": 1331,
+            "top": 6186.953125,
+            "bottom": 6399.90625,
+            "width": 580.53125,
+            "height": 212.953125
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 1440,
+            "top": 9323.359375,
+            "bottom": 10419.46875,
+            "width": 1440,
+            "height": 1096.109375
+          },
+          "heading": {
+            "left": 108,
+            "right": 1332,
+            "top": 9389.59375,
+            "bottom": 9468.5,
+            "width": 1224,
+            "height": 78.90625
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 9496.5,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                }
+              ]
+            },
+            {
+              "top": 9818.25,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 10141.375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 108,
+                  "right": 711,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 729,
+                  "right": 1332,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 9496.5,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9496.5,
+                  "bottom": 9800.25,
+                  "width": 292.5,
+                  "height": 303.75
+                }
+              ]
+            },
+            {
+              "top": 9818.25,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 108,
+                  "right": 400.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 418.5,
+                  "right": 711,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 729,
+                  "right": 1021.5,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1039.5,
+                  "right": 1332,
+                  "top": 9818.25,
+                  "bottom": 10123.375,
+                  "width": 292.5,
+                  "height": 305.125
+                }
+              ]
+            },
+            {
+              "top": 10141.375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 108,
+                  "right": 711,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 729,
+                  "right": 1332,
+                  "top": 10141.375,
+                  "bottom": 10352.234375,
+                  "width": 603,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    },
+    {
+      "width": 1920,
+      "documentWidth": 1920,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 3309.28125,
+            "bottom": 4322.171875,
+            "width": 1920,
+            "height": 1012.890625
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 3385.28125,
+            "bottom": 3518.71875,
+            "width": 1440,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 240,
+            "right": 1680,
+            "top": 3546.71875,
+            "bottom": 4063.65625,
+            "width": 1440,
+            "height": 516.9375
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 240,
+              "right": 968.609375,
+              "top": 3546.71875,
+              "bottom": 4063.65625,
+              "width": 728.609375,
+              "height": 516.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 992.609375,
+              "right": 1680,
+              "top": 3546.71875,
+              "bottom": 4063.65625,
+              "width": 687.390625,
+              "height": 516.9375
+            }
+          ],
+          "art": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 3547.71875,
+            "bottom": 3861.96875,
+            "width": 685.390625,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 1086.296875,
+            "right": 1586.296875,
+            "top": 3563.71875,
+            "bottom": 3845.96875,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 3861.96875,
+            "bottom": 4062.65625,
+            "width": 685.390625,
+            "height": 200.6875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 4322.171875,
+            "bottom": 5507.953125,
+            "width": 1920,
+            "height": 1185.78125
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 4398.171875,
+            "bottom": 4531.609375,
+            "width": 1440,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 240,
+            "right": 1680,
+            "top": 4559.609375,
+            "bottom": 5116.015625,
+            "width": 1440,
+            "height": 556.40625
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 802.078125,
+              "right": 1680,
+              "top": 4559.609375,
+              "bottom": 5116.015625,
+              "width": 877.921875,
+              "height": 556.40625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 240,
+              "right": 778.078125,
+              "top": 4559.609375,
+              "bottom": 5116.015625,
+              "width": 538.078125,
+              "height": 556.40625
+            }
+          ],
+          "art": {
+            "left": 241,
+            "right": 777.078125,
+            "top": 4560.609375,
+            "bottom": 4874.859375,
+            "width": 536.078125,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 259.03125,
+            "right": 759.03125,
+            "top": 4576.609375,
+            "bottom": 4858.859375,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 241,
+            "right": 777.078125,
+            "top": 4874.859375,
+            "bottom": 5115.015625,
+            "width": 536.078125,
+            "height": 240.15625
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 0
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 5507.953125,
+            "bottom": 6457.703125,
+            "width": 1920,
+            "height": 949.75
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 5583.953125,
+            "bottom": 5717.390625,
+            "width": 1440,
+            "height": 133.4375
+          },
+          "body": {
+            "left": 240,
+            "right": 1680,
+            "top": 5745.390625,
+            "bottom": 6262.328125,
+            "width": 1440,
+            "height": 516.9375
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 240,
+              "right": 968.609375,
+              "top": 5745.390625,
+              "bottom": 6262.328125,
+              "width": 728.609375,
+              "height": 516.9375
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 992.609375,
+              "right": 1680,
+              "top": 5745.390625,
+              "bottom": 6262.328125,
+              "width": 687.390625,
+              "height": 516.9375
+            }
+          ],
+          "art": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 5746.390625,
+            "bottom": 6060.640625,
+            "width": 685.390625,
+            "height": 314.25
+          },
+          "svg": {
+            "left": 1086.296875,
+            "right": 1586.296875,
+            "top": 5762.390625,
+            "bottom": 6044.640625,
+            "width": 500,
+            "height": 282.25
+          },
+          "afterArt": {
+            "left": 993.609375,
+            "right": 1679,
+            "top": 6060.640625,
+            "bottom": 6261.328125,
+            "width": 685.390625,
+            "height": 200.6875
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 32,
+          "columnTopSpread": 0,
+          "columnBottomSpread": 0,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 0
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 1920,
+            "top": 9083.8125,
+            "bottom": 10156.09375,
+            "width": 1920,
+            "height": 1072.28125
+          },
+          "heading": {
+            "left": 240,
+            "right": 1680,
+            "top": 9159.8125,
+            "bottom": 9242.234375,
+            "width": 1440,
+            "height": 82.421875
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 9270.234375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 9569.234375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 9868.234375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 240,
+                  "right": 951,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 969,
+                  "right": 1680,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 9270.234375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Purchase orders",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Expense receipts",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9270.234375,
+                  "bottom": 9551.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 9569.234375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 240,
+                  "right": 586.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Freight bills",
+                  "left": 604.5,
+                  "right": 951,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "AP and platform records",
+                  "left": 969,
+                  "right": 1315.5,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                },
+                {
+                  "title": "Credit notes and statements",
+                  "left": 1333.5,
+                  "right": 1680,
+                  "top": 9569.234375,
+                  "bottom": 9850.234375,
+                  "width": 346.5,
+                  "height": 281
+                }
+              ]
+            },
+            {
+              "top": 9868.234375,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 240,
+                  "right": 951,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                },
+                {
+                  "title": "File and output compatibility",
+                  "left": 969,
+                  "right": 1680,
+                  "top": 9868.234375,
+                  "bottom": 10079.09375,
+                  "width": 711,
+                  "height": 210.859375
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "documentWidth": 390,
+      "sections": [
+        {
+          "id": "food",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 5243.484375,
+            "bottom": 7233.046875,
+            "width": 390,
+            "height": 1989.5625
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 5289.484375,
+            "bottom": 5580.234375,
+            "width": 354,
+            "height": 290.75
+          },
+          "body": {
+            "left": 18,
+            "right": 372,
+            "top": 5608.234375,
+            "bottom": 6751.921875,
+            "width": 354,
+            "height": 1143.6875
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 18,
+              "right": 372,
+              "top": 5608.234375,
+              "bottom": 6257.921875,
+              "width": 354,
+              "height": 649.6875
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 18,
+              "right": 372,
+              "top": 6277.921875,
+              "bottom": 6751.921875,
+              "width": 354,
+              "height": 474
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 371,
+            "top": 6278.921875,
+            "bottom": 6484.59375,
+            "width": 352,
+            "height": 205.671875
+          },
+          "svg": {
+            "left": 27,
+            "right": 363,
+            "top": 6286.921875,
+            "bottom": 6476.59375,
+            "width": 336,
+            "height": 189.671875
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 371,
+            "top": 6484.59375,
+            "bottom": 6750.921875,
+            "width": 352,
+            "height": 266.328125
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 669.6875,
+          "columnBottomSpread": 494,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 494
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "platforms",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 7233.046875,
+            "bottom": 9947.265625,
+            "width": 390,
+            "height": 2714.21875
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 7279.046875,
+            "bottom": 7629.703125,
+            "width": 354,
+            "height": 350.65625
+          },
+          "body": {
+            "left": 18,
+            "right": 372,
+            "top": 7657.703125,
+            "bottom": 9025.078125,
+            "width": 354,
+            "height": 1367.375
+          },
+          "columns": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "left": 18,
+              "right": 372,
+              "top": 7657.703125,
+              "bottom": 8514.46875,
+              "width": 354,
+              "height": 856.765625
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "left": 18,
+              "right": 372,
+              "top": 8534.46875,
+              "bottom": 9025.078125,
+              "width": 354,
+              "height": 490.609375
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 371,
+            "top": 8535.46875,
+            "bottom": 8741.140625,
+            "width": 352,
+            "height": 205.671875
+          },
+          "svg": {
+            "left": 27,
+            "right": 363,
+            "top": 8543.46875,
+            "bottom": 8733.140625,
+            "width": 336,
+            "height": 189.671875
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 371,
+            "top": 8741.140625,
+            "bottom": 9024.078125,
+            "width": 352,
+            "height": 282.9375
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 876.765625,
+          "columnBottomSpread": 510.609375,
+          "columnWhitespace": [
+            {
+              "className": "invoice_platformCapabilities__mJ3Wc",
+              "below": 510.609375
+            },
+            {
+              "className": "invoice_platformEvidence__9Ue1w",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "freight",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 9947.265625,
+            "bottom": 11707.046875,
+            "width": 390,
+            "height": 1759.78125
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 9993.265625,
+            "bottom": 10284.015625,
+            "width": 354,
+            "height": 290.75
+          },
+          "body": {
+            "left": 18,
+            "right": 372,
+            "top": 10312.015625,
+            "bottom": 11455.703125,
+            "width": 354,
+            "height": 1143.6875
+          },
+          "columns": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "left": 18,
+              "right": 372,
+              "top": 10312.015625,
+              "bottom": 10961.703125,
+              "width": 354,
+              "height": 649.6875
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "left": 18,
+              "right": 372,
+              "top": 10981.703125,
+              "bottom": 11455.703125,
+              "width": 354,
+              "height": 474
+            }
+          ],
+          "art": {
+            "left": 19,
+            "right": 371,
+            "top": 10982.703125,
+            "bottom": 11188.375,
+            "width": 352,
+            "height": 205.671875
+          },
+          "svg": {
+            "left": 27,
+            "right": 363,
+            "top": 10990.703125,
+            "bottom": 11180.375,
+            "width": 336,
+            "height": 189.671875
+          },
+          "afterArt": {
+            "left": 19,
+            "right": 371,
+            "top": 11188.375,
+            "bottom": 11454.703125,
+            "width": 352,
+            "height": 266.328125
+          },
+          "artToTextGap": 0,
+          "graphicWrapperExtraHeight": 16,
+          "columnTopSpread": 669.6875,
+          "columnBottomSpread": 494,
+          "columnWhitespace": [
+            {
+              "className": "invoice_applicationWorkflow__LwZKZ",
+              "below": 494
+            },
+            {
+              "className": "invoice_applicationEvidence__Odbto",
+              "below": 0
+            }
+          ],
+          "records": [],
+          "footerPanels": [],
+          "combinedRows": [],
+          "recordCount": 0,
+          "footerPanelCount": 0,
+          "overflows": []
+        },
+        {
+          "id": "deliverables",
+          "section": {
+            "left": 0,
+            "right": 390,
+            "top": 18373.203125,
+            "bottom": 21612.125,
+            "width": 390,
+            "height": 3238.921875
+          },
+          "heading": {
+            "left": 18,
+            "right": 372,
+            "top": 18419.203125,
+            "bottom": 18574.484375,
+            "width": 354,
+            "height": 155.28125
+          },
+          "body": null,
+          "columns": [],
+          "art": null,
+          "svg": null,
+          "afterArt": null,
+          "artToTextGap": null,
+          "graphicWrapperExtraHeight": null,
+          "columnTopSpread": null,
+          "columnBottomSpread": null,
+          "columnWhitespace": [],
+          "records": [
+            {
+              "top": 18602.484375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18602.484375,
+                  "bottom": 18870.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 18886.484375,
+              "elements": [
+                {
+                  "title": "Purchase orders",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18886.484375,
+                  "bottom": 19154.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19170.484375,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19170.484375,
+                  "bottom": 19438.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19454.484375,
+              "elements": [
+                {
+                  "title": "Expense receipts",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19454.484375,
+                  "bottom": 19722.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19738.484375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19738.484375,
+                  "bottom": 20006.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20022.484375,
+              "elements": [
+                {
+                  "title": "Freight bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20022.484375,
+                  "bottom": 20290.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20306.484375,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20306.484375,
+                  "bottom": 20574.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20590.484375,
+              "elements": [
+                {
+                  "title": "Credit notes and statements",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20590.484375,
+                  "bottom": 20877.671875,
+                  "width": 354,
+                  "height": 287.1875
+                }
+              ]
+            }
+          ],
+          "footerPanels": [
+            {
+              "top": 20895.671875,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20895.671875,
+                  "bottom": 21230.40625,
+                  "width": 354,
+                  "height": 334.734375
+                }
+              ]
+            },
+            {
+              "top": 21248.40625,
+              "elements": [
+                {
+                  "title": "File and output compatibility",
+                  "left": 18,
+                  "right": 372,
+                  "top": 21248.40625,
+                  "bottom": 21565.125,
+                  "width": 354,
+                  "height": 316.71875
+                }
+              ]
+            }
+          ],
+          "combinedRows": [
+            {
+              "top": 18602.484375,
+              "elements": [
+                {
+                  "title": "Supplier invoices",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18602.484375,
+                  "bottom": 18870.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 18886.484375,
+              "elements": [
+                {
+                  "title": "Purchase orders",
+                  "left": 18,
+                  "right": 372,
+                  "top": 18886.484375,
+                  "bottom": 19154.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19170.484375,
+              "elements": [
+                {
+                  "title": "Goods receipt and POD",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19170.484375,
+                  "bottom": 19438.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19454.484375,
+              "elements": [
+                {
+                  "title": "Expense receipts",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19454.484375,
+                  "bottom": 19722.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 19738.484375,
+              "elements": [
+                {
+                  "title": "Food supplier bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 19738.484375,
+                  "bottom": 20006.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20022.484375,
+              "elements": [
+                {
+                  "title": "Freight bills",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20022.484375,
+                  "bottom": 20290.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20306.484375,
+              "elements": [
+                {
+                  "title": "AP and platform records",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20306.484375,
+                  "bottom": 20574.484375,
+                  "width": 354,
+                  "height": 268
+                }
+              ]
+            },
+            {
+              "top": 20590.484375,
+              "elements": [
+                {
+                  "title": "Credit notes and statements",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20590.484375,
+                  "bottom": 20877.671875,
+                  "width": 354,
+                  "height": 287.1875
+                }
+              ]
+            },
+            {
+              "top": 20895.671875,
+              "elements": [
+                {
+                  "title": "Example: a controlled three-way match",
+                  "left": 18,
+                  "right": 372,
+                  "top": 20895.671875,
+                  "bottom": 21230.40625,
+                  "width": 354,
+                  "height": 334.734375
+                }
+              ]
+            },
+            {
+              "top": 21248.40625,
+              "elements": [
+                {
+                  "title": "File and output compatibility",
+                  "left": 18,
+                  "right": 372,
+                  "top": 21248.40625,
+                  "bottom": 21565.125,
+                  "width": 354,
+                  "height": 316.71875
+                }
+              ]
+            }
+          ],
+          "recordCount": 8,
+          "footerPanelCount": 2,
+          "overflows": []
+        }
+      ]
+    }
+  ],
+  "refinementBefore": [
+    {
+      "width": 1440,
+      "applications": [
+        {
+          "section": "food",
+          "evidence": {
+            "top": 3656.609375,
+            "bottom": 4256.796875,
+            "height": 600.1875
+          },
+          "example": {
+            "top": 3971.859375,
+            "bottom": 4255.796875,
+            "height": 283.9375
+          },
+          "paragraph": {
+            "top": 4043.859375,
+            "bottom": 4137.421875,
+            "height": 93.5625
+          },
+          "paragraphToEvidenceBottom": 119.375,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 95.375,
+          "workflowDisplay": "grid",
+          "workflowRows": [
+            99.5,
+            99.5,
+            99.5,
+            99.5,
+            99.5
+          ]
+        },
+        {
+          "section": "freight",
+          "evidence": {
+            "top": 5954.953125,
+            "bottom": 6555.140625,
+            "height": 600.1875
+          },
+          "example": {
+            "top": 6270.203125,
+            "bottom": 6554.140625,
+            "height": 283.9375
+          },
+          "paragraph": {
+            "top": 6342.203125,
+            "bottom": 6459.15625,
+            "height": 116.953125
+          },
+          "paragraphToEvidenceBottom": 95.984375,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 71.984375,
+          "workflowDisplay": "grid",
+          "workflowRows": [
+            99.5,
+            99.5,
+            99.5,
+            99.5,
+            99.5
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "card": {
+            "top": 4759.90625,
+            "bottom": 5018.78125,
+            "height": 258.875
+          },
+          "heading": {
+            "top": 4805.375,
+            "bottom": 4858.5625,
+            "height": 53.1875
+          },
+          "justifyContent": "center"
+        },
+        {
+          "card": {
+            "top": 4759.90625,
+            "bottom": 5018.78125,
+            "height": 258.875
+          },
+          "heading": {
+            "top": 4805.375,
+            "bottom": 4858.5625,
+            "height": 53.1875
+          },
+          "justifyContent": "center"
+        },
+        {
+          "card": {
+            "top": 5036.78125,
+            "bottom": 5295.671875,
+            "height": 258.890625
+          },
+          "heading": {
+            "top": 5069.65625,
+            "bottom": 5122.84375,
+            "height": 53.1875
+          },
+          "justifyContent": "center"
+        },
+        {
+          "card": {
+            "top": 5036.78125,
+            "bottom": 5295.671875,
+            "height": 258.890625
+          },
+          "heading": {
+            "top": 5090.84375,
+            "bottom": 5117.4375,
+            "height": 26.59375
+          },
+          "justifyContent": "center"
+        }
+      ],
+      "financeControl": {
+        "tile": {
+          "top": 5056.125,
+          "bottom": 5092.125,
+          "height": 36
+        },
+        "title": {
+          "top": 5056.125,
+          "bottom": 5082.71875,
+          "height": 26.59375
+        },
+        "tileAlignSelf": "auto"
+      }
+    },
+    {
+      "width": 1920,
+      "applications": [
+        {
+          "section": "food",
+          "evidence": {
+            "top": 3546.71875,
+            "bottom": 4146.90625,
+            "height": 600.1875
+          },
+          "example": {
+            "top": 3861.96875,
+            "bottom": 4145.90625,
+            "height": 283.9375
+          },
+          "paragraph": {
+            "top": 3933.96875,
+            "bottom": 4027.53125,
+            "height": 93.5625
+          },
+          "paragraphToEvidenceBottom": 119.375,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 95.375,
+          "workflowDisplay": "grid",
+          "workflowRows": [
+            99.5,
+            99.5,
+            99.5,
+            99.5,
+            99.5
+          ]
+        },
+        {
+          "section": "freight",
+          "evidence": {
+            "top": 5828.640625,
+            "bottom": 6428.828125,
+            "height": 600.1875
+          },
+          "example": {
+            "top": 6143.890625,
+            "bottom": 6427.828125,
+            "height": 283.9375
+          },
+          "paragraph": {
+            "top": 6215.890625,
+            "bottom": 6309.453125,
+            "height": 93.5625
+          },
+          "paragraphToEvidenceBottom": 119.375,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 95.375,
+          "workflowDisplay": "grid",
+          "workflowRows": [
+            99.5,
+            99.5,
+            99.5,
+            99.5,
+            99.5
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "card": {
+            "top": 4642.859375,
+            "bottom": 4912.0625,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 4693.484375,
+            "bottom": 4746.671875,
+            "height": 53.1875
+          },
+          "justifyContent": "center"
+        },
+        {
+          "card": {
+            "top": 4642.859375,
+            "bottom": 4912.0625,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 4693.484375,
+            "bottom": 4746.671875,
+            "height": 53.1875
+          },
+          "justifyContent": "center"
+        },
+        {
+          "card": {
+            "top": 4930.0625,
+            "bottom": 5199.265625,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 4989.28125,
+            "bottom": 5015.875,
+            "height": 26.59375
+          },
+          "justifyContent": "center"
+        },
+        {
+          "card": {
+            "top": 4930.0625,
+            "bottom": 5199.265625,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 5001.875,
+            "bottom": 5028.46875,
+            "height": 26.59375
+          },
+          "justifyContent": "center"
+        }
+      ],
+      "financeControl": {
+        "tile": {
+          "top": 4983.109375,
+          "bottom": 5019.109375,
+          "height": 36
+        },
+        "title": {
+          "top": 4983.109375,
+          "bottom": 5009.703125,
+          "height": 26.59375
+        },
+        "tileAlignSelf": "auto"
+      }
+    }
+  ],
+  "refinementAfter": [
+    {
+      "width": 1440,
+      "applications": [
+        {
+          "section": "food",
+          "evidence": {
+            "top": 3656.609375,
+            "bottom": 4173.546875,
+            "height": 516.9375
+          },
+          "example": {
+            "top": 3971.859375,
+            "bottom": 4172.546875,
+            "height": 200.6875
+          },
+          "paragraph": {
+            "top": 4043.859375,
+            "bottom": 4137.421875,
+            "height": 93.5625
+          },
+          "paragraphToEvidenceBottom": 36.125,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 12.125,
+          "workflowDisplay": "block",
+          "workflowRows": [
+            76.75,
+            76.75,
+            76.75,
+            99.5,
+            84.5
+          ]
+        },
+        {
+          "section": "freight",
+          "evidence": {
+            "top": 5871.703125,
+            "bottom": 6400.90625,
+            "height": 529.203125
+          },
+          "example": {
+            "top": 6186.953125,
+            "bottom": 6399.90625,
+            "height": 212.953125
+          },
+          "paragraph": {
+            "top": 6258.953125,
+            "bottom": 6375.90625,
+            "height": 116.953125
+          },
+          "paragraphToEvidenceBottom": 25,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 1,
+          "workflowDisplay": "block",
+          "workflowRows": [
+            76.75,
+            76.75,
+            76.75,
+            99.5,
+            84.5
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "card": {
+            "top": 4676.65625,
+            "bottom": 4935.53125,
+            "height": 258.875
+          },
+          "heading": {
+            "top": 4701.65625,
+            "bottom": 4754.84375,
+            "height": 53.1875
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 4676.65625,
+            "bottom": 4935.53125,
+            "height": 258.875
+          },
+          "heading": {
+            "top": 4701.65625,
+            "bottom": 4754.84375,
+            "height": 53.1875
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 4953.53125,
+            "bottom": 5212.421875,
+            "height": 258.890625
+          },
+          "heading": {
+            "top": 4978.53125,
+            "bottom": 5031.71875,
+            "height": 53.1875
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 4953.53125,
+            "bottom": 5212.421875,
+            "height": 258.890625
+          },
+          "heading": {
+            "top": 4978.53125,
+            "bottom": 5005.125,
+            "height": 26.59375
+          },
+          "justifyContent": "flow-start"
+        }
+      ],
+      "financeControl": {
+        "tile": {
+          "top": 4972.875,
+          "bottom": 5008.875,
+          "height": 36
+        },
+        "title": {
+          "top": 4972.875,
+          "bottom": 4999.46875,
+          "height": 26.59375
+        },
+        "tileAlignSelf": "start"
+      }
+    },
+    {
+      "width": 1920,
+      "applications": [
+        {
+          "section": "food",
+          "evidence": {
+            "top": 3546.71875,
+            "bottom": 4063.65625,
+            "height": 516.9375
+          },
+          "example": {
+            "top": 3861.96875,
+            "bottom": 4062.65625,
+            "height": 200.6875
+          },
+          "paragraph": {
+            "top": 3933.96875,
+            "bottom": 4027.53125,
+            "height": 93.5625
+          },
+          "paragraphToEvidenceBottom": 36.125,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 12.125,
+          "workflowDisplay": "block",
+          "workflowRows": [
+            76.75,
+            76.75,
+            76.75,
+            99.5,
+            84.5
+          ]
+        },
+        {
+          "section": "freight",
+          "evidence": {
+            "top": 5745.390625,
+            "bottom": 6262.328125,
+            "height": 516.9375
+          },
+          "example": {
+            "top": 6060.640625,
+            "bottom": 6261.328125,
+            "height": 200.6875
+          },
+          "paragraph": {
+            "top": 6132.640625,
+            "bottom": 6226.203125,
+            "height": 93.5625
+          },
+          "paragraphToEvidenceBottom": 36.125,
+          "examplePaddingBottom": 24,
+          "extraBeyondBottomPadding": 12.125,
+          "workflowDisplay": "block",
+          "workflowRows": [
+            76.75,
+            76.75,
+            76.75,
+            99.5,
+            84.5
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "card": {
+            "top": 4559.609375,
+            "bottom": 4828.8125,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 4584.609375,
+            "bottom": 4637.796875,
+            "height": 53.1875
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 4559.609375,
+            "bottom": 4828.8125,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 4584.609375,
+            "bottom": 4637.796875,
+            "height": 53.1875
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 4846.8125,
+            "bottom": 5116.015625,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 4871.8125,
+            "bottom": 4898.40625,
+            "height": 26.59375
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 4846.8125,
+            "bottom": 5116.015625,
+            "height": 269.203125
+          },
+          "heading": {
+            "top": 4871.8125,
+            "bottom": 4898.40625,
+            "height": 26.59375
+          },
+          "justifyContent": "flow-start"
+        }
+      ],
+      "financeControl": {
+        "tile": {
+          "top": 4899.859375,
+          "bottom": 4935.859375,
+          "height": 36
+        },
+        "title": {
+          "top": 4899.859375,
+          "bottom": 4926.453125,
+          "height": 26.59375
+        },
+        "tileAlignSelf": "start"
+      }
+    },
+    {
+      "width": 390,
+      "applications": [
+        {
+          "section": "food",
+          "evidence": {
+            "top": 6277.921875,
+            "bottom": 6751.921875,
+            "height": 474
+          },
+          "example": {
+            "top": 6484.59375,
+            "bottom": 6750.921875,
+            "height": 266.328125
+          },
+          "paragraph": {
+            "top": 6567.1875,
+            "bottom": 6730.921875,
+            "height": 163.734375
+          },
+          "paragraphToEvidenceBottom": 21,
+          "examplePaddingBottom": 20,
+          "extraBeyondBottomPadding": 1,
+          "workflowDisplay": "block",
+          "workflowRows": [
+            99.5,
+            99.5,
+            99.5,
+            122.25,
+            107.25
+          ]
+        },
+        {
+          "section": "freight",
+          "evidence": {
+            "top": 10981.703125,
+            "bottom": 11455.703125,
+            "height": 474
+          },
+          "example": {
+            "top": 11188.375,
+            "bottom": 11454.703125,
+            "height": 266.328125
+          },
+          "paragraph": {
+            "top": 11270.96875,
+            "bottom": 11434.703125,
+            "height": 163.734375
+          },
+          "paragraphToEvidenceBottom": 21,
+          "examplePaddingBottom": 20,
+          "extraBeyondBottomPadding": 1,
+          "workflowDisplay": "block",
+          "workflowRows": [
+            99.5,
+            99.5,
+            99.5,
+            122.25,
+            107.25
+          ]
+        }
+      ],
+      "capabilities": [
+        {
+          "card": {
+            "top": 7657.703125,
+            "bottom": 7857.640625,
+            "height": 199.9375
+          },
+          "heading": {
+            "top": 7678.703125,
+            "bottom": 7729.078125,
+            "height": 50.375
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 7873.640625,
+            "bottom": 8073.578125,
+            "height": 199.9375
+          },
+          "heading": {
+            "top": 7894.640625,
+            "bottom": 7945.015625,
+            "height": 50.375
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 8089.578125,
+            "bottom": 8312.90625,
+            "height": 223.328125
+          },
+          "heading": {
+            "top": 8110.578125,
+            "bottom": 8160.953125,
+            "height": 50.375
+          },
+          "justifyContent": "flow-start"
+        },
+        {
+          "card": {
+            "top": 8328.90625,
+            "bottom": 8514.46875,
+            "height": 185.5625
+          },
+          "heading": {
+            "top": 8349.90625,
+            "bottom": 8375.09375,
+            "height": 25.1875
+          },
+          "justifyContent": "flow-start"
+        }
+      ],
+      "financeControl": {
+        "tile": {
+          "top": 8764.140625,
+          "bottom": 8800.140625,
+          "height": 36
+        },
+        "title": {
+          "top": 8764.140625,
+          "bottom": 8790.734375,
+          "height": 26.59375
+        },
+        "tileAlignSelf": "start"
+      }
+    }
+  ],
+  "runtimeErrors": [],
+  "outOfScopePrefetchRequests": [
+    {
+      "url": "http://qa.local/?_rsc=bz9vn",
+      "kind": "fetch"
+    },
+    {
+      "url": "http://qa.local/document-processing-services?_rsc=bz9vn",
+      "kind": "fetch"
+    }
+  ],
+  "visualReview": {
+    "status": "PASS",
+    "sections": [
+      "food",
+      "platforms",
+      "freight",
+      "deliverables"
+    ],
+    "widths": [
+      1440,
+      1920,
+      390
+    ],
+    "resolvedIssues": [
+      "Natural workflow row heights remove unused space below food/freight examples.",
+      "Finance capability headings align across each row.",
+      "Mobile finance lock icon aligns with its heading."
+    ],
+    "screenshots": "Reviewed internally; screenshots and diagnostic fixtures are excluded from this source package."
+  },
+  "sourceFileSHA256": {
+    "DesignArt.js": "cbeb52ca3f5cf504c40226c264b185077d9d6d00ce239d4f2a9cce12d078cca3",
+    "InvoiceFaq.js": "f089fcc69eded3fda6e1cc3eec03ca57a14a54ba7da1c287999732b8b519b46b",
+    "InvoiceIcon.js": "899c922445cdd8b225821d6950eb317d4d0aa988d9177e9a9926c368894a0f72",
+    "InvoiceSolutions.js": "4fe3ce9aad5650981c3ae4fa41f5e24d1ce6eb2fe5e4840fc28c195f17350912",
+    "flagshipContent.json": "3f5a883839862b209f32d3ae840b174248b5b6ee094afecf6914e9da1d138314",
+    "invoice.module.css": "e0dff90ef5729a99217f90ba3bbb346266c3d08816afb72ca4e9d451add3d9bc",
+    "page.js": "f78fa80e01e4e8f1aa38eaecfa4cb68bd0c787cc43ddc576b4096a489ea1643b",
+    "seo.js": "52dbda4331ea9ff974c0ce79e1fa67c71f4ca148b9624ee78ad525d47c2c38f6"
+  },
+  "limitations": [
+    "Production HTML and chunks load from disk in an isolated fixture. Intercepted HTTP 200 is synthetic; no live URL response is asserted.",
+    "Actual shared Header/Footer React implementations are unavailable. Captured markup and theme/font fixtures do not verify full-site behaviour.",
+    "Shared QuoteButton and ServiceQuoteForm are diagnostic fixtures. No submission is sent and the real backend is not tested.",
+    "Existing R2 source and functional evidence are reused for unchanged areas; this is a focused R3 check, not a repeated full-site audit.",
+    "Blank-space balance is recorded geometrically and reviewed visually; whitespace is not reduced to an arbitrary automated aesthetic score.",
+    "Two unrelated Next link-prefetch destinations are outside this single-route fixture. Their live availability is not tested."
+  ]
+}

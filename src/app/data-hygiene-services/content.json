@@ -1,0 +1,576 @@
+{
+  "hero": {
+    "title": "Managed Data Hygiene & Database Maintenance Services",
+    "tagline": "Maintain quality before problems accumulate.",
+    "description": "Keep business databases useful as records change. Computyne manages scheduled quality checks, duplicate monitoring, field normalization and approved refreshes, with issue tracking and reporting that help your teams avoid repeated cleanup projects and maintain reliable operational data.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Make data quality a maintained process, not a one-time fix"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Continuous data hygiene and database maintenance services"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data hygiene adds business value"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks with controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data hygiene engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Maintain data quality across its lifecycle"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data hygiene"
+    ]
+  },
+  "overview": [
+    "Data hygiene is the ongoing practice of maintaining accurate, current and consistent business records. Computyne helps organizations establish recurring maintenance for CRM, ERP and other enterprise datasets so that new records, system changes and outdated fields do not gradually undermine operational quality. Where cleansing repairs known issues in an existing dataset, hygiene aims to maintain quality through ongoing review. It is particularly useful for CRM, product, customer and supplier databases with frequent updates or multiple contributing systems.",
+    "Our approach combines agreed validation rules, duplicate monitoring, format consistency, approved refreshes and governance support. Each maintenance cycle identifies new or changed records, reviews quality issues and escalates exceptions that require business decisions. Your existing rules and source permissions guide what can be updated. A hygiene program may combine incoming-file checks, duplicate monitoring, field revalidation, format enforcement and review of stale records. For example, a CRM team can prioritize records changed during the last cycle rather than rechecking every account at the same frequency.",
+    "A managed hygiene program starts with a baseline and a defined review schedule. We agree the quality indicators, roles, reporting and escalation process so your team can see where issues occur and what has been resolved. Start with a baseline and decide what to measure, how often to check it and who resolves exceptions. Periodic reports can show defects introduced and resolved, changes in coverage and open items requiring business decisions."
+  ],
+  "challenges": [
+    [
+      "New imports undo previous cleanup work",
+      "Daily CRM imports, supplier feeds and system synchronizations can create duplicate entities or inconsistent fields after a successful cleanup. Without controls for incoming records, the same types of errors accumulate and require repeated large-scale repairs.",
+      "entry"
+    ],
+    [
+      "Data decay goes unnoticed",
+      "Companies relocate, contacts change roles and product or service details evolve. Fields that were accurate at the last audit may no longer be useful, particularly when verification dates and refresh priorities are not maintained.",
+      "review"
+    ],
+    [
+      "Data quality issues lack ownership",
+      "When several teams maintain the same datasets, no single team may be responsible for reviewing or resolving recurring exceptions. Untracked issues are often addressed inconsistently, and managers cannot see whether data health is improving.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Continuous Data Monitoring & Maintenance",
+      "short": "Continuous Data Monitoring & Maintenance",
+      "key": "clock",
+      "url": "",
+      "link": "Explore Continuous Data Monitoring & Maintenance",
+      "description": "Identify new quality issues as records enter or change in your systems.",
+      "example": "Change logs and live records",
+      "output": "Monitoring and correction queue",
+      "review": "Review changes and freshness",
+      "bullets": [
+        "Track agreed changes across business systems",
+        "Identify anomalies and inconsistencies using configured checks",
+        "Refresh records to limit avoidable data decay",
+        "Maintain defined quality measures across recurring cycles"
+      ],
+      "detail": "Establish recurring checks for newly created, changed and previously unresolved records. Use a maintenance schedule that reflects record turnover and the operational consequences of stale information."
+    },
+    {
+      "title": "Data Validation & Accuracy Management",
+      "short": "Data Validation & Accuracy Management",
+      "key": "review",
+      "url": "/data-validation-services",
+      "link": "Explore Data Validation & Accuracy Management",
+      "description": "Maintain validity and completeness against agreed standards.",
+      "example": "Current dataset and rule set",
+      "output": "Validation status report",
+      "review": "Inspect failed rules",
+      "bullets": [
+        "Apply documented rule-based checks",
+        "Identify missing, conflicting or invalid values",
+        "Review accuracy against agreed criteria",
+        "Prepare reliable records for reporting and analytics"
+      ],
+      "detail": "Apply documented validation rules and approved reference checks to changing fields. Retain observation dates and unresolved statuses to show which records have been reviewed during each cycle."
+    },
+    {
+      "title": "Duplicate Detection & Data Deduplication",
+      "short": "Duplicate Detection & Data Deduplication",
+      "key": "research",
+      "url": "/data-cleansing-services",
+      "link": "Explore Duplicate Detection & Data Deduplication",
+      "description": "Prevent repeated records from accumulating across systems.",
+      "example": "Recurring duplicate candidates",
+      "output": "Merge queue and reviewed records",
+      "review": "Confirm identity and preserved keys",
+      "bullets": [
+        "Detect potential duplicates across approved databases",
+        "Merge approved groups according to business rules",
+        "Reduce redundant records while preserving relevant relationships",
+        "Track duplicate trends and unresolved candidates"
+      ],
+      "detail": "Monitor duplicate candidates in incoming records and existing datasets using agreed identifiers and match rules. Route ambiguous candidates for review and preserve protected relationships when merges are authorized."
+    },
+    {
+      "title": "Data Standardization & Format Consistency",
+      "short": "Data Standardization & Format Consistency",
+      "key": "entry",
+      "url": "/data-standarization-services",
+      "link": "Explore Data Standardization & Format Consistency",
+      "description": "Maintain consistent field formats as systems and integrations change.",
+      "example": "New and updated records",
+      "output": "Standardized current data",
+      "review": "Review conversion rules",
+      "bullets": [
+        "Normalize agreed formats across datasets",
+        "Align values with business definitions",
+        "Maintain mappings for integrated applications",
+        "Prepare consistent records for analytics and reporting"
+      ],
+      "detail": "Check new and updated records against approved formats, reference codes and data types. Use a reusable field dictionary so the same rules apply to successive imports and updates."
+    },
+    {
+      "title": "Data Governance & Compliance Support",
+      "short": "Data Governance & Compliance Support",
+      "key": "lock",
+      "url": "",
+      "link": "Explore Data Governance & Compliance Support",
+      "description": "Apply agreed governance policies to ongoing data maintenance.",
+      "example": "Data policies and access requirements",
+      "output": "Governance review log",
+      "review": "Check approvals and policy exceptions",
+      "bullets": [
+        "Apply approved governance rules consistently",
+        "Maintain evidence for relevant audit and regulatory requirements",
+        "Identify records that do not meet documented policy requirements",
+        "Escalate data-related operational and privacy risks"
+      ],
+      "detail": "Support the operational side of data governance through documented responsibilities, approved update rules and review registers. Business owners retain authority over policies and regulatory interpretations."
+    },
+    {
+      "title": "Ongoing Data Quality Management",
+      "short": "Ongoing Data Quality Management",
+      "key": "science",
+      "url": "",
+      "link": "Explore Ongoing Data Quality Management",
+      "description": "Maintain visibility into recurring data quality work and unresolved issues.",
+      "example": "Quality baseline and incoming batches",
+      "output": "Periodic health report",
+      "review": "Check trends and issue closure",
+      "bullets": [
+        "Track data quality indicators over time",
+        "Run repeatable hygiene workflows against agreed capacity",
+        "Identify and resolve issues before they compound",
+        "Review ongoing quality targets and improvement priorities"
+      ],
+      "detail": "Track agreed data health measures over time and report the types and age of recurring defects. Use these findings to prioritize maintenance activities and identify potential upstream causes."
+    }
+  ],
+  "support": [
+    "Have a specific data hygiene requirement?",
+    "Share database sample, change feeds, quality baseline, governance policies and preferred review cadence. We can define a practical scope and delivery model.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Fewer recurring data problems",
+      [
+        [
+          "Less repeated cleanup",
+          "Address new defects before they accumulate into a large backlog."
+        ],
+        [
+          "Current records",
+          "Maintain key record attributes on an agreed refresh schedule."
+        ],
+        [
+          "Earlier issue visibility",
+          "Give data owners earlier visibility of deteriorating quality."
+        ]
+      ]
+    ],
+    [
+      "Lower maintenance overhead",
+      [
+        [
+          "Reduced manual maintenance",
+          "Reduce repeated manual maintenance work for sales and operations teams."
+        ],
+        [
+          "Flexible operational support",
+          "Plan recurring support around actual record turnover."
+        ],
+        [
+          "More time for core work",
+          "Keep business workflows supplied with more dependable records."
+        ]
+      ]
+    ],
+    [
+      "Better quality governance",
+      [
+        [
+          "Visible quality trends",
+          "Track changes using the same definitions and baseline."
+        ],
+        [
+          "Clearer accountability",
+          "Assign unresolved exceptions to appropriate data owners."
+        ],
+        [
+          "Easier operational reviews",
+          "Support governance reviews with documented maintenance activity."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Proactive monitoring and refresh",
+      "We define scheduled checks, process changed records and track unresolved issues. Agree a baseline and monitor high-change fields instead of waiting for a major cleanup. Review new imports and recurring exceptions close to the time they appear."
+    ],
+    [
+      "Managed hygiene cycles",
+      "We maintain agreed rules, perform routine review and report exceptions for approval. Assign recurring checks to a managed workflow with defined responsibility, cadence and update rules. Your team can review exceptions without coordinating every repetitive maintenance task."
+    ],
+    [
+      "Baseline and quality reporting",
+      "We measure agreed indicators and document changes, thresholds and ownership. Measure completeness, duplication and freshness consistently across cycles. Trend reporting can help data owners identify where repeated defects originate and decide which process changes deserve attention."
+    ]
+  ],
+  "industries": [
+    [
+      "Technology & ITES",
+      "Maintain CRM, subscription and account records as customer and product relationships evolve.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "E-commerce & Retail",
+      "Review new catalog feeds, customer updates and recurring listing inconsistencies.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance & Accounting",
+      "Maintain supplier and counterparty reference records with controlled correction cycles.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Real Estate",
+      "Refresh property and vendor records as listings, ownership references and locations change.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Monitor new carrier, shipment and location records for recurring defects.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Energy & Utilities",
+      "Maintain equipment and contractor references with agreed review and refresh rules.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Healthcare",
+      "Review authorized administrative or provider records for duplicate and stale values.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Telecommunications",
+      "Maintain subscriber account references and operational service data within approved access controls.",
+      "",
+      "telecom"
+    ]
+  ],
+  "process": [
+    [
+      "Establish baseline",
+      "Assess current quality and recurring sources of defects.Assess current quality and recurring sources of defects."
+    ],
+    [
+      "Define ongoing controls",
+      "Agree thresholds, refresh cadence and issue ownership.Agree thresholds, refresh cadence and issue ownership."
+    ],
+    [
+      "Test first cycle",
+      "Review changed records and representative exceptions.Review changed records and representative exceptions."
+    ],
+    [
+      "Maintain and monitor",
+      "Run scheduled checks, approved corrections and escalations.Run scheduled checks, approved corrections and escalations."
+    ],
+    [
+      "Report and refine",
+      "Compare trends and refine rules with your data owners.Compare trends and refine rules with your data owners."
+    ]
+  ],
+  "quality": [
+    [
+      "Agree health measures",
+      "Define completeness, validity, duplicate and freshness indicators. Measure incoming and outstanding issues against a consistent baseline, using the same population and status definitions each cycle."
+    ],
+    [
+      "Review recurring changes",
+      "Check representative updates and thresholds against approved rules. Review scheduled changes, new duplicate candidates and stale attributes against the agreed thresholds."
+    ],
+    [
+      "Track open issues",
+      "Record exceptions, approvals and closure history across cycles. Track unresolved defects by owner and age to identify recurring problems and prioritize the next cycle."
+    ]
+  ],
+  "security": [
+    [
+      "Authorized access",
+      "Agree permitted sources, role-based access and the minimum information required for the assignment. Review continuing system access and remove permissions when a specialist or engagement changes."
+    ],
+    [
+      "Controlled handling",
+      "Define approved storage, transfer, retention and deletion arrangements before sharing production records. Protect recurring exports and review registers; agree retention and deletion rules for historical maintenance data."
+    ],
+    [
+      "Client approval and escalation",
+      "Agree approval authority, handling of uncertain records and escalation of security or policy concerns. Client owners approve governance rules, protected-field changes and escalations affecting production systems."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model based on record volume, source systems, change rate, quality thresholds, refresh schedule and escalation requirements. Confirm commercial terms and acceptance criteria before work starts.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Establish a baseline or run a focused repair cycle for a known data-health problem.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain agreed fields and review new or changed records at scheduled intervals.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Provide ongoing specialist capacity for data health monitoring, exception handling and periodic reporting.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Test a maintenance cycle against representative imports, stale records and known duplicate candidates.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on record volume, source systems, change rate, quality thresholds, refresh schedule and escalation requirements. Provide a sample and the required output format to receive a tailored quotation.",
+  "comparisonIntro": "Compare who owns the data hygiene workflow, tools and review. The best model depends on your data and business requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, quality review and reporting; your team approves scope and acceptance.",
+      "Recurring data health checks, refreshes and coordinated maintenance across datasets."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent policy ownership and high-context internal system administration."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Repeatable health checks where staff can maintain rules and own remediation."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A focused initial audit or short-term cleanup under internal supervision."
+    ]
+  ],
+  "caseIntro": "See how a consulting firm improved its Salesforce records and a telecoms team reconciled customer data across systems.",
+  "cases": [
+    [
+      "TELECOMMUNICATIONS · DATA QUALITY",
+      "Telecom data cleansing and record reconciliation",
+      "A telecommunications enterprise consolidated fragmented information through an AI-assisted cleansing framework.",
+      [
+        [
+          "7.5M+",
+          "Customer and account records validated"
+        ],
+        [
+          "850k+",
+          "Duplicate or obsolete entries removed"
+        ]
+      ],
+      "/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise",
+      "review"
+    ],
+    [
+      "CONSULTING · CRM DATA",
+      "Salesforce data cleansing and enrichment",
+      "A consulting firm improved customer and prospect records for account-based marketing.",
+      [
+        [
+          "100k+",
+          "Records reviewed"
+        ],
+        [
+          "52%",
+          "Reported conversion increase"
+        ]
+      ],
+      "/case-studies/salesforce-data-cleansing-enrichment",
+      "team"
+    ]
+  ],
+  "related": [
+    [
+      "Data Management Services",
+      "Coordinate cleansing, enrichment, validation, standardization and ongoing database maintenance around shared business rules and data ownership.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Data Enrichment Services",
+      "Add relevant firmographic and account attributes to existing records for stronger segmentation, qualification and CRM reporting.",
+      "/data-enrichment-services",
+      "entry"
+    ],
+    [
+      "Data Appending Services",
+      "Complete specific email, phone, address and company fields using approved matching rules and field-level evidence.",
+      "/data-appending-services",
+      "entry"
+    ],
+    [
+      "Data Collection Services",
+      "Gather approved business and operational information from relevant sources and deliver organized datasets for your requirements.",
+      "/data-collection-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What are data hygiene services?",
+      "Data hygiene services maintain data quality over time through scheduled validation, duplicate checks, normalization, approved refreshes and issue reporting. They address recurring problems rather than only performing an initial cleanup. The aim is to prevent a return to the same defects after the initial cleanup, not simply to run another one-off repair."
+    ],
+    [
+      "Service scope",
+      "How does data hygiene differ from data cleansing?",
+      "Cleansing corrects existing defects. Hygiene maintains quality as new records enter and existing information changes, using recurring checks and documented maintenance cycles. Cleansing fixes current problems; hygiene establishes checks, refresh cycles and responsibilities that keep them from recurring."
+    ],
+    [
+      "Methods & systems",
+      "What should a data hygiene program measure?",
+      "Common measures include completeness, duplicate rates, validity, consistency and freshness. The definitions and sampling method should match your business requirements and be agreed before reporting begins. Useful measures include duplicate candidates, required-field completeness, evidence freshness and unresolved exception age."
+    ],
+    [
+      "Methods & systems",
+      "Can you maintain multiple systems?",
+      "We can scope approved CRM, ERP and database environments. Your team defines source ownership, update permissions and conflict resolution rules across systems. Define the authoritative system, field ownership and update direction before maintaining linked records."
+    ],
+    [
+      "Quality & controls",
+      "How often should maintenance cycles run?",
+      "Frequency depends on data change rates, risk and business needs. Daily, weekly, monthly or other schedules can be assessed, subject to source availability and the agreed workload. A high-turnover contact database may need different review intervals from a relatively stable equipment register."
+    ],
+    [
+      "Quality & controls",
+      "How do you stop duplicates from returning?",
+      "We can apply agreed matching checks to new and changed records and report candidates for review. Your system owner should also address upstream creation rules and integration issues. Check incoming data before import and review matching rules for recurring patterns; some ambiguity will still need human approval."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can your team support audit requirements?",
+      "We can document approved rules, source references, reviewed changes and exceptions. Specific regulatory requirements and audit evidence must be agreed with your data and compliance owners. Maintain change logs and exception statuses according to the agreed governance requirements."
+    ],
+    [
+      "Pricing & engagement",
+      "How is ongoing data hygiene priced?",
+      "Pricing depends on database size, change volumes, review frequency, source access and the quality reporting required. Recurring maintenance can be scoped after an initial baseline assessment. Record turnover, number of systems, field coverage, required review cadence and reporting effort affect monthly scope."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample before outsourcing data hygiene?",
+      "Yes. Share database sample, change feeds, quality baseline, governance policies and preferred review cadence. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Run a representative maintenance cycle to test the baseline, review workload and exception handoff."
+    ],
+    [
+      "Quality & controls",
+      "How is our information protected during data hygiene?",
+      "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Review access permissions periodically and agree which updates, exports and evidence may be retained."
+    ]
+  ],
+  "seo": {
+    "title": "Data Hygiene Services | Computyne",
+    "description": "Maintain CRM and enterprise data quality with Computyne data hygiene services. Scheduled monitoring, revalidation, deduplication and quality reporting.",
+    "canonical": "https://www.computyne.com/data-hygiene-services",
+    "alt": "Data Hygiene Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "A one-off cleanup loses effectiveness as new and changed records accumulate.",
+    "Internal teams spend ongoing time fixing field errors and duplicates.",
+    "Without consistent metrics, teams cannot tell whether database health is improving."
+  ]
+}

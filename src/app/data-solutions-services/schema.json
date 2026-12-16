@@ -1,0 +1,205 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-solutions-services#webpage",
+      "url": "https://www.computyne.com/data-solutions-services",
+      "name": "Data Solutions for Verification & AI Review | Computyne",
+      "description": "Verify business records, validate fields and review AI output with Computyne. Get corrected data and a clear record of unresolved discrepancies.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-solutions-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-solutions-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What do your data solutions cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We verify records against approved sources, validate fields against business rules and review AI and OCR output. Common projects include checking shipment references, mortgage files, property listings and product attributes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does human-in-the-loop review work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your system flags uncertain results for review. A specialist checks the source, records any correction and sends unclear cases to your team. We agree on the rules for accepting or escalating a result before we begin."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which platforms can Computyne work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our published offering includes CRM and ERP systems, commerce platforms, TMS applications and specialist real estate or mortgage software. We review your exact version, input templates and authorized access method before confirming compatibility. If direct system entry is unsuitable, we can agree structured file delivery."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you process both physical and digital sources?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can work from approved scans, photographs, PDFs, spreadsheets and structured exports. Physical documents normally need an agreed digitization arrangement before offshore processing. OCR-assisted capture can speed up legible documents, but unreadable or unsupported fields are routed for review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure data accuracy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree what counts as an error and whether accuracy is assessed per field or per record. Review methods may include validation rules, source comparison, sampling and double-key checks for critical fields. Results are reported with their measurement basis and unresolved exceptions, rather than a universal accuracy guarantee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can regulated or confidential records be outsourced?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sensitive workflows can be evaluated for suitability, subject to contractual, privacy, access and regulatory requirements. We agree the required safeguards before receiving production information. Computyne supports administrative processing; the authorized client retains regulated decisions such as underwriting, clinical assessment and payment approvals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the same engagement cover multiple data disciplines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where the required capabilities and security arrangements are confirmed. We can define separate work queues, operating instructions and quality measures under a coordinated engagement. Distinct workflows may require different resources, access permissions and service levels."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What outputs and reports do you provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on scope, delivery may include Excel or CSV files, structured JSON or XML, mapped imports or authorized direct system updates. Agreed reporting can include volume, accepted records, unresolved exceptions and quality metrics. Source identifiers are retained where needed for reconciliation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do outsourced data solutions cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cost depends on the number of fields, source readability, record volumes, review depth and system access. The hub publishes indicative hourly and dedicated monthly rates as well as per-record and managed-project options. Final terms and the accuracy measurement method should be confirmed in your quote."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we test a pilot before committing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne's data solutions page offers an eligible free pilot of up to 500 records. Share a representative sanitized sample with both typical and difficult cases. We agree the sample size, output fields and acceptance criteria before processing so your team can evaluate fit, quality and expected effort."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-solutions-services#service",
+      "name": "Data Solutions",
+      "url": "https://www.computyne.com/data-solutions-services",
+      "serviceType": "Data Solutions",
+      "description": "Computyne reviewers compare AI and OCR output with source documents, validate fields against your rules and correct errors. Your team receives verified records, supporting references and a list of issues that need a decision.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-solutions-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-solutions-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions",
+          "item": "https://www.computyne.com/data-solutions-services"
+        }
+      ]
+    }
+  ]
+}

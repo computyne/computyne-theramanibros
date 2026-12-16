@@ -1,0 +1,68 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/logistics-and-transportation#service",
+      "name": "Logistics BPO Services",
+      "serviceType": "Logistics back-office process outsourcing",
+      "url": "https://www.computyne.com/logistics-and-transportation",
+      "description": "Computyne provides logistics BPO services for freight forwarders, 3PL and 4PL providers, transportation companies and enterprise supply chain teams managing complex freight documentation, shipment data, billing and customs support. Our managed workflows combine automation and human validation to improve operational visibility, reduce administrative workloads and support consistent processing.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Integrated logistics BPO solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Freight Forwarding Support",
+              "description": "Coordinate information and administrative tasks behind freight movements, with defined handovers between carrier, operations and finance teams."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Export and Import Support",
+              "description": "Prepare and check trade documentation for review by authorised importers, exporters and customs professionals."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customs Clearance Support",
+              "description": "Reduce documentation rework by preparing clear, traceable records for authorised customs clearance and trade compliance processes."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Analytics and Reporting Assistance",
+              "description": "Create consistent operational and financial reporting datasets so logistics leaders can evaluate performance and prioritise exceptions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Logistics Document Processing",
+              "description": "Convert high-volume freight documentation into searchable, system-ready records with agreed checks and controlled handover."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

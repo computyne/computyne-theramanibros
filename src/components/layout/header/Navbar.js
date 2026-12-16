@@ -68,14 +68,9 @@ const Navbar = ({headerType, isStickyHeader}) => {
 
                                             <div className="mega-tech-grid">
                                                 {techServices.map((tech) => (
-                                                    <Link
-                                                        key={tech.id}
-                                                        href={tech.path}
-                                                        className="mega-tech-item"
-                                                        title={tech.name}
-                                                    >
+                                                    <div key={tech.id} className="mega-tech-item" title={tech.name}>
                                                         <img src={tech.icon} alt={tech.name}/>
-                                                    </Link>
+                                                    </div>
                                                 ))}
                                             </div>
 
@@ -163,7 +158,7 @@ const Navbar = ({headerType, isStickyHeader}) => {
                             hireResourcesNav?.isActive ? "current-menu-ancestor" : ""
                         }`}
                     >
-                        <Link href={hireResourcesNav?.path ? hireResourcesNav?.path : "#"}>
+                        <Link href={hireResourcesNav?.path ? hireResourcesNav?.path : "/"}>
                             {hireResourcesNav?.name}
                         </Link>
                         {/* <a className="custom-anchor" onClick={(e) => e.preventDefault()}>
@@ -216,7 +211,7 @@ const Navbar = ({headerType, isStickyHeader}) => {
 
 
                     <li className={aboutNav?.isActive ? "current-menu-ancestor" : ""}>
-                        <Link href={aboutNav?.path ? aboutNav?.path : "#"}>
+                        <Link href={aboutNav?.path ? aboutNav?.path : "/"}>
                             {aboutNav?.name ? aboutNav?.name : "About US"}
                         </Link>
                     </li>
@@ -226,7 +221,7 @@ const Navbar = ({headerType, isStickyHeader}) => {
                             insightNav?.isActive ? "current-menu-ancestor" : ""
                         }`}
                     >
-                        {/* <Link href={insightNav?.path ? insightNav?.path : "#"}>
+                        {/* <Link href={insightNav?.path ? insightNav?.path : "/"}>
 							{insightNav?.name}
 						</Link> */}
                         <a
@@ -254,7 +249,7 @@ const Navbar = ({headerType, isStickyHeader}) => {
                     </li>
 
                     <li className={contactNav?.isActive ? "current-menu-ancestor" : ""}>
-                        <Link href={contactNav?.path ? contactNav?.path : "#"}>
+                        <Link href={contactNav?.path ? contactNav?.path : "/"}>
                             {contactNav?.name ? contactNav?.name : "Contact"}
                         </Link>
                     </li>

@@ -1,0 +1,215 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/healthcare#webpage",
+      "url": "https://www.computyne.com/healthcare",
+      "name": "Healthcare BPO & Revenue Cycle Support | Computyne",
+      "description": "Outsource healthcare administration, billing support, medical records, payer operations and credentialing workflows with agreed privacy and review controls.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/healthcare#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/healthcare#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are healthcare BPO services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Healthcare BPO services cover agreed non-clinical and administrative operations such as billing support, records processing, claims preparation, provider enrollment support and quality reporting. Computyne supplies managed processing capacity for these tasks while qualified healthcare and payer professionals retain clinical, coverage and regulated decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Computyne support medical billing and revenue cycle management?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The published healthcare service includes revenue cycle support. A scoped engagement can cover charge and claim record preparation, denial follow-up documentation, payment posting support and reconciliation. The exact duties, coding review requirements, payer instructions and approval responsibilities must be agreed before work begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can your team work with our EHR or practice management platform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to confirmed platform access, resource suitability and training. We define permitted records, administrative fields, system roles and approved update procedures. Any workflow involving protected health information must meet the applicable privacy, security and contractual requirements before production."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you assist with provider credentialing and insurance eligibility?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can prepare provider data, supporting documents, enrollment records and authorized eligibility reference checks. The responsible credentialing or payer professionals confirm final credentials, coverage, preauthorization and adjudication. Unavailable or conflicting information remains documented for their review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle HIPAA and protected health information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For a US healthcare engagement involving protected health information, we review the parties' roles, permitted uses and applicable HIPAA requirements, including whether a business associate agreement is required. Production access begins only after appropriate contractual and technical controls are established. Other jurisdictions may require different safeguards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you prevent patient-record errors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree identifiers, required fields and source rules before processing, then review representative records and track exceptions. Ambiguous matches, missing documentation and uncertain values are escalated rather than guessed. Clinical interpretations and decisions are not part of routine administrative data entry."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support growing patient or claim volumes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A managed engagement can be planned around recurring claim, administrative or record queues. We assess the expected mix of work, privacy obligations, platform training and review effort before proposing capacity and delivery targets. Changes are agreed with the responsible operations team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What reporting will our healthcare team receive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reports can include processed work volumes, open administrative or claim-related exceptions, pending documents and agreed quality and turnaround measures. The reports are configured for the specific task and distinguish processing status from clinical or payer decisions requiring authorized review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does healthcare outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on task complexity, record volume, required system access, specialized resource needs, review depth, coverage hours and privacy or contractual requirements. We assess a representative anonymized sample before preparing a tailored commercial proposal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a limited non-clinical workflow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A scoped sample or administrative batch helps define acceptance criteria, security requirements and realistic effort before expanding. Use anonymized examples during initial evaluation and agree any required privacy contracts before sharing live patient or insurance information."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/healthcare#service",
+      "name": "Healthcare BPO & Revenue Cycle Back-Office Outsourcing Services",
+      "serviceType": "Healthcare BPO & Revenue Cycle Back-Office Outsourcing Services",
+      "url": "https://www.computyne.com/healthcare",
+      "description": "Outsource healthcare administration, billing support, medical records, payer operations and credentialing workflows with agreed privacy and review controls.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/healthcare#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Healthcare solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Medical Billing & Revenue Cycle Management Support",
+              "description": "Support the approved administrative steps that move encounter and billing records through a revenue cycle workflow. Organize charge and coding inputs, claim records, follow-up information and payment references; qualified personnel approve clinical coding and billing decisions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Healthcare Data Management & Medical Records Processing",
+              "description": "Maintain organized healthcare information within approved systems and document-handling rules. Capture specified fields, index files and flag inconsistencies without altering clinical conclusions or introducing unsupported patient information.",
+              "url": "https://www.computyne.com/document-digitization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Insurance Claims Processing & Payer Operations",
+              "description": "Assist authorized payer and provider teams with administrative claims intake, eligibility reference checks and supporting documentation. Maintain clear statuses for incomplete records or questions requiring adjudication, coverage or clinical review."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Provider Credentialing & Enrollment Services",
+              "description": "Organize provider information, application records and supporting documents for credentialing and enrollment teams. Track status and missing evidence under approved procedures; credential verification decisions and enrollment authorization remain with the responsible parties."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Healthcare Administrative & Back-Office Support",
+              "description": "Support agreed scheduling, referral administration and patient-record maintenance tasks using authorized procedures. Connect each task to the correct patient or referral and route clinical questions or urgent concerns to the appropriate healthcare team."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Healthcare Compliance & Quality Reporting Support",
+              "description": "Prepare supporting records, check required report fields and maintain documented evidence for healthcare quality and compliance teams. The responsible professionals determine applicable standards, approve conclusions and authorize submissions."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/healthcare#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.computyne.com/#industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Healthcare",
+          "item": "https://www.computyne.com/healthcare"
+        }
+      ]
+    }
+  ]
+}

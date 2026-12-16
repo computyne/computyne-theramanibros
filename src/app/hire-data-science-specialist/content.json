@@ -1,0 +1,616 @@
+{
+  "hero": {
+    "title": "Hire Dedicated Data Science Specialists from India",
+    "tagline": "Reliable data. Tested models. Better decisions.",
+    "description": "Extend your analytics team with dedicated data scientists from Computyne. Build predictive models, demand forecasts, BI dashboards and machine learning workflows using your existing data infrastructure. Get specialist capacity for defined projects or ongoing development, with documented experiments, technical review and agreed delivery milestones.",
+    "actions": [
+      "Hire a Data Science Specialist",
+      "Request a Discovery Call"
+    ]
+  },
+  "trust": [
+    [
+      "Python, R & SQL",
+      "Analytics and modelling"
+    ],
+    [
+      "ISO 27001 Certified",
+      "Information security certification"
+    ],
+    [
+      "Flexible engagement",
+      "Hourly, fractional or dedicated"
+    ],
+    [
+      "Technical review",
+      "Code, models and documentation"
+    ],
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Dedicated data scientists for your analytics roadmap"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Data science expertise across the analytics lifecycle"
+    ],
+    "impact": [
+      "Business benefits",
+      "Turn analytics investment into usable business insight"
+    ],
+    "industries": [
+      "Industries we support",
+      "Data science for real business decisions"
+    ],
+    "delivery": [
+      "Service deliverables",
+      "What your data science engagement produces"
+    ],
+    "process": [
+      "Our process",
+      "From a business question to validated analytics"
+    ],
+    "quality": [
+      "Quality assurance & data security",
+      "Validated models. Governed data. Accountable delivery."
+    ],
+    "why": [
+      "Why Computyne",
+      "Specialist analytics capacity backed by managed delivery"
+    ],
+    "technology": [
+      "Technology stack",
+      "Work with the tools your analytics team already uses"
+    ],
+    "pricing": [
+      "Flexible engagement models",
+      "Hire data scientists on terms that fit your roadmap"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Which data science hiring model fits your business?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Related data and automation project outcomes"
+    ],
+    "related": [
+      "Related services",
+      "Build the data foundations for your analytics projects"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about hiring data scientists"
+    ]
+  },
+  "overview": [
+    "Computyne provides dedicated data science specialists from India for organisations that need statistical analysis, machine learning and business intelligence expertise without recruiting an entire analytics team. Our data scientists translate business questions into measurable analytical tasks, assess the available data and develop models or reports that support defined decisions.",
+    "From customer churn and demand forecasting to natural language processing, computer vision and executive dashboards, specialists work with your approved datasets, cloud platforms and development tools. They prepare data, compare model alternatives, validate performance and document limitations. Data engineering support helps maintain the pipelines and metric definitions on which dependable analytics relies.",
+    "Drawing on Computyne’s data solutions and outsourcing experience since 2009, our managed engagement model combines technical capacity with agreed milestones, code review and reporting. Choose hourly or fractional support, a dedicated specialist, project-based delivery or team augmentation. Your organisation retains control of data access, business assumptions and production release decisions."
+  ],
+  "challenges": [
+    [
+      "Fragmented and unreliable data",
+      "Incomplete records, inconsistent identifiers and broken joins can undermine analytical results before modelling begins. Data preparation and quality checks need defined ownership.",
+      "entry"
+    ],
+    [
+      "Limited specialist capacity",
+      "Complex modelling and pipeline work can compete with reporting deadlines. A dedicated specialist can take ownership of a scoped backlog without diverting your existing team.",
+      "clock"
+    ],
+    [
+      "Models that do not generalise",
+      "Strong training results do not guarantee reliable predictions on future data. Representative validation and leakage checks help reveal limitations before deployment.",
+      "science"
+    ],
+    [
+      "Unclear production handover",
+      "A model or dashboard is difficult to maintain without documented assumptions, reproducible code, version history and agreed ownership of refresh and monitoring tasks.",
+      "review"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Predictive modelling and machine learning",
+      "short": "Machine learning",
+      "key": "science",
+      "url": "",
+      "description": "Develop models that estimate outcomes or rank records against measurable business objectives.",
+      "bullets": [
+        "Churn prediction, customer propensity and lead scoring",
+        "Fraud and anomaly detection for review workflows",
+        "Recommendation engines and customer segmentation",
+        "Feature engineering, baseline comparison and model validation"
+      ],
+      "example": "Historical outcomes and features",
+      "output": "Evaluated model and prediction outputs",
+      "review": "Held-out metrics and leakage checks",
+      "link": ""
+    },
+    {
+      "title": "Demand forecasting and time-series analytics",
+      "short": "Forecasting & planning",
+      "key": "clock",
+      "url": "",
+      "description": "Estimate future demand and operational volumes while making uncertainty visible to planners.",
+      "bullets": [
+        "Sales, inventory and shipment-volume forecasting",
+        "Seasonality, trend and event-impact analysis",
+        "Rolling backtests against simple forecasting baselines",
+        "Forecast intervals and scenario comparison"
+      ],
+      "example": "Historical sales and demand series",
+      "output": "Forecasts and backtest report",
+      "review": "Time-ordered validation and error metrics",
+      "link": ""
+    },
+    {
+      "title": "Business intelligence and data visualisation",
+      "short": "BI & dashboards",
+      "key": "entry",
+      "url": "",
+      "description": "Make operational performance understandable through consistent metrics and decision-ready reporting.",
+      "bullets": [
+        "Power BI, Tableau, Looker and Metabase dashboards",
+        "KPI definitions and metric reconciliation",
+        "Warehouse connections and scheduled report refreshes",
+        "Executive reporting and self-service analytics support"
+      ],
+      "example": "Source tables and KPI definitions",
+      "output": "Dashboard and metric documentation",
+      "review": "Totals, filters and refresh checks",
+      "link": ""
+    },
+    {
+      "title": "Natural language processing and language AI",
+      "short": "NLP & language AI",
+      "key": "message",
+      "url": "/text-annotation-services",
+      "description": "Analyse approved text sources and develop models or pipelines for extracting, classifying and summarising information.",
+      "bullets": [
+        "Sentiment analysis and topic classification",
+        "Named entity recognition and document extraction",
+        "Chatbot and conversational AI development support",
+        "LLM fine-tuning and prompt engineering support"
+      ],
+      "example": "Approved text and labelled examples",
+      "output": "Evaluated NLP pipeline",
+      "review": "Per-class metrics and error analysis",
+      "link": "Explore text annotation"
+    },
+    {
+      "title": "Computer vision and image analytics",
+      "short": "Computer vision",
+      "key": "design",
+      "url": "/image-annotation-services",
+      "description": "Build scoped visual analysis workflows for detecting objects, classifying imagery and supporting inspection.",
+      "bullets": [
+        "Object detection, segmentation and image classification",
+        "Manufacturing visual inspection and video analytics",
+        "Medical image research support subject to appropriate safeguards",
+        "Training data labelling and evaluation set preparation"
+      ],
+      "example": "Approved images and annotations",
+      "output": "Evaluated vision model",
+      "review": "Class balance and detection metrics",
+      "link": "Explore image annotation"
+    },
+    {
+      "title": "Data engineering and analytics infrastructure",
+      "short": "Data engineering",
+      "key": "handover",
+      "url": "/data-management-services",
+      "description": "Build and maintain the data foundations needed for dependable reporting and modelling.",
+      "bullets": [
+        "ETL and ELT pipelines, ingestion and transformation",
+        "Data warehouse and lake setup and integration",
+        "Data quality tests, monitoring and alerting",
+        "Schema documentation, access rules and handover"
+      ],
+      "example": "Source systems and data contracts",
+      "output": "Documented data pipelines",
+      "review": "Reconciliation and pipeline tests",
+      "link": "Explore data management"
+    }
+  ],
+  "support": [
+    "Need help scoping an analytics or machine learning project?",
+    "Share your business objective, available data, existing technology stack and expected deliverable. We will help identify the right specialist skills and engagement.",
+    "Discuss Your Analytics Requirements"
+  ],
+  "benefits": [
+    [
+      "Make better-informed decisions",
+      [
+        [
+          "Measure business performance",
+          "Define consistent metrics and expose trends in approved datasets."
+        ],
+        [
+          "Anticipate changing demand",
+          "Use evaluated forecasts to inform inventory and capacity decisions."
+        ],
+        [
+          "Prioritise exceptions",
+          "Use model scores to identify records that warrant further investigation."
+        ]
+      ]
+    ],
+    [
+      "Extend technical capacity",
+      [
+        [
+          "Address analytics backlogs",
+          "Assign a specialist to defined modelling or dashboard work."
+        ],
+        [
+          "Match skills to the use case",
+          "Combine analytical, engineering and visualisation expertise as needed."
+        ],
+        [
+          "Manage engagement costs",
+          "Match resource commitment to milestones and available data."
+        ]
+      ]
+    ],
+    [
+      "Maintain analytical assets",
+      [
+        [
+          "Preserve reproducibility",
+          "Document inputs, dependencies, code and experiment settings."
+        ],
+        [
+          "Make model limitations visible",
+          "Compare validation results and record unresolved issues."
+        ],
+        [
+          "Support future changes",
+          "Agree monitoring, retraining and ownership before handover."
+        ]
+      ]
+    ]
+  ],
+  "industries": [
+    [
+      "E-commerce and retail",
+      "Use demand forecasts, product recommendations and customer segmentation to inform merchandising and inventory planning.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Logistics and transportation",
+      "Analyse shipment volumes, delivery performance and operational exceptions to support capacity planning.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Finance and accounting",
+      "Develop analytical dashboards, anomaly flags and forecasts for authorised review, not automated financial decisions.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Healthcare and life sciences",
+      "Support approved operational analytics and research workflows; clinical use requires separate validation, permissions and professional oversight.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Real estate and property",
+      "Analyse market trends, property attributes and historical transaction data for research and portfolio reporting.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Technology and ITES",
+      "Develop product analytics, classification, recommendation and data pipelines within your technical roadmap.",
+      "/ites",
+      "science"
+    ]
+  ],
+  "delivery": [
+    [
+      "Model and analytical assets",
+      "Receive scoped model artefacts, reproducible notebooks or source code, feature definitions, dashboard files and agreed deployment materials."
+    ],
+    [
+      "Validation and evaluation evidence",
+      "Receive data-quality findings, baseline comparisons, held-out evaluation metrics, known limitations and an exception log."
+    ],
+    [
+      "Documentation and handover",
+      "Receive dependencies, operating instructions, version information and agreed maintenance or monitoring responsibilities."
+    ]
+  ],
+  "process": [
+    [
+      "Define the business question",
+      "Agree the intended decision, target outcome, usable data, acceptance metrics and baseline. Identify constraints and approval responsibilities."
+    ],
+    [
+      "Match specialist expertise",
+      "Select skills for modelling, engineering or BI according to your stack, domain, timeline and delivery expectations."
+    ],
+    [
+      "Prepare and explore data",
+      "Profile inputs, reconcile fields, document transformations and choose appropriate training, validation and test splits."
+    ],
+    [
+      "Build and validate",
+      "Compare candidate models or dashboards with the baseline, investigate failures and review code and business assumptions."
+    ],
+    [
+      "Handover and monitor",
+      "Deliver documented assets and validation evidence. Agree release approvals, refresh cycles, monitoring and ongoing support as required."
+    ]
+  ],
+  "quality": [
+    [
+      "Define the target and baseline",
+      "Agree the intended use, success metrics, dataset boundaries and baseline before development. Select metrics suited to the task rather than a generic accuracy score."
+    ],
+    [
+      "Validate data and models",
+      "Check missing values, duplicates and leakage. Use held-out or time-ordered validation as appropriate, review subgroup performance where relevant, and document the results."
+    ],
+    [
+      "Review, document and release",
+      "Record errors and limitations, review code and dependencies, agree monitoring thresholds and escalate unresolved findings before authorised production release."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and least-privilege access",
+      "Agree confidentiality terms, named users, approved environments and dataset permissions. Restrict access to information required for the work."
+    ],
+    [
+      "Data handling and retention",
+      "Agree storage, transfer, permitted cloud services and retention arrangements. Use anonymised or synthetic samples for initial scoping where possible."
+    ],
+    [
+      "Governance and escalation",
+      "Define ownership of model decisions, production access and incidents. Sensitive or regulated use cases require appropriate contractual controls and independent validation."
+    ]
+  ],
+  "why": [
+    [
+      "Data preparation through model delivery",
+      "Computyne’s background in data collection, management and annotation supports the preparation of dependable inputs, alongside specialist analytical development."
+    ],
+    [
+      "Managed technical execution",
+      "Agree a scoped backlog, review checkpoints, code review and progress reporting. Your team can focus on product priorities while retaining technical oversight."
+    ],
+    [
+      "Flexible capacity with clear handover",
+      "Start with a discovery session or scoped proof of concept, then expand to a dedicated role or team. Agree documentation and maintenance responsibilities upfront."
+    ]
+  ],
+  "technology": [
+    [
+      "Languages and statistical analysis",
+      "Python, R, SQL, Scala and Julia for analysis, feature development and reproducible analytical workflows."
+    ],
+    [
+      "Machine learning and language AI",
+      "Scikit-learn, TensorFlow, PyTorch, Keras, XGBoost, LightGBM, Hugging Face, spaCy and NLTK; match expertise to the project."
+    ],
+    [
+      "Data pipelines, databases and cloud",
+      "Spark, Airflow, dbt, Kafka, Luigi; PostgreSQL, MySQL, MongoDB, Snowflake, BigQuery and Redshift; AWS, Google Cloud and Azure."
+    ],
+    [
+      "BI, experiments and version control",
+      "Tableau, Power BI, Looker, Metabase, Grafana, Matplotlib, Plotly, Git, DVC, MLflow and Weights & Biases for scoped reporting and experiment tracking."
+    ]
+  ],
+  "pricingIntro": "Choose specialist capacity based on your analytics backlog, technical complexity and required working hours. Each engagement is scoped and quoted before work begins.",
+  "prices": [
+    [
+      "Hourly or fractional",
+      "Custom quote",
+      "hourly or part-time",
+      "For audits, exploratory analysis and ongoing part-time specialist input.",
+      [
+        "Agreed hours and availability",
+        "Defined analytical tasks",
+        "Code review and progress updates"
+      ],
+      "Get an Hourly or Part-Time Quote"
+    ],
+    [
+      "Full-time dedicated",
+      "Custom quote",
+      "monthly engagement",
+      "For established data pipelines, product analytics and ongoing model development.",
+      [
+        "Dedicated specialist capacity",
+        "40 hours per week, subject to terms",
+        "Agreed roadmap and review cadence"
+      ],
+      "Hire a Dedicated Data Scientist"
+    ],
+    [
+      "Project-based",
+      "Custom quote",
+      "per scoped project",
+      "For a defined model build, BI dashboard or proof of concept.",
+      [
+        "Milestones and deliverables",
+        "Agreed acceptance criteria",
+        "Documentation and handover"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Team augmentation",
+      "Custom quote",
+      "team or volume pricing",
+      "For scaling analytics teams and filling complementary technical skill gaps.",
+      [
+        "Specialists matched to workload",
+        "Agreed team allocation",
+        "Coordinated reviews and reporting"
+      ],
+      "Build Your Data Science Team"
+    ]
+  ],
+  "budgetExample": "Pricing depends on specialist experience, data readiness, model complexity, platform requirements and engagement duration. Compute, licences and third-party services are scoped separately. Request a tailored quotation before committing.",
+  "comparisonIntro": "Compare ownership of modelling, validation, deployment and ongoing maintenance before choosing a staffing or project delivery model.",
+  "comparison": [
+    [
+      "Computyne managed data scientists",
+      "Computyne coordinates specialist capacity, agreed technical reviews and documentation. Your team owns business decisions and release approvals.",
+      "Ongoing analytics and modelling requiring defined delivery oversight."
+    ],
+    [
+      "Independent freelancers",
+      "You and the contractor agree availability, review criteria, documentation and maintenance.",
+      "A discrete analytical assignment with internal technical supervision."
+    ],
+    [
+      "Data science consultancy",
+      "The contract defines scope, modelling, implementation and post-delivery support.",
+      "A defined transformation or multi-disciplinary project."
+    ],
+    [
+      "In-house data science team",
+      "Your organisation recruits, manages and develops the technical team, and owns validation and production support.",
+      "Core analytical products needing close internal ownership."
+    ]
+  ],
+  "cases": [
+    [
+      "Real estate | Related data foundations",
+      "Property data collection and market research for a US real estate firm",
+      "Computyne organised property information and reduced manual data preparation, giving the client improved visibility into its market.",
+      [
+        [
+          "80%",
+          "faster data aggregation"
+        ],
+        [
+          "60%",
+          "less manual effort"
+        ]
+      ],
+      "/case-studies/real-estate-property-data-collection-and-market-research",
+      "house"
+    ],
+    [
+      "Logistics | Related automation",
+      "Invoice processing automation for a global logistics company",
+      "Computyne automated invoice information capture and processing to reduce manual entry and support accounts payable workflows.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ]
+  ],
+  "caseIntro": "Explore the data preparation behind a real estate research project and an automated invoice process.",
+  "related": [
+    [
+      "Data Mining Services",
+      "Extract and organise web and document information for analysis and market intelligence.",
+      "/data-mining-services",
+      "research"
+    ],
+    [
+      "Data Annotation Services",
+      "Prepare labelled training and evaluation datasets for machine learning.",
+      "/data-annotation-services",
+      "list"
+    ],
+    [
+      "Data Validation Services",
+      "Check data against agreed source references, field rules and acceptance requirements.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "Hire Prompt Engineers",
+      "Add dedicated LLM prompt design and evaluation support to your AI initiatives.",
+      "/hire-prompt-engineers",
+      "prompt"
+    ]
+  ],
+  "faqs": [
+    [
+      "Hiring",
+      "What does a data science specialist do?",
+      "A data scientist uses statistics, programming and machine learning to answer business questions. Typical tasks include preparing datasets, exploring patterns, developing predictive models, evaluating results and communicating findings through reports or dashboards. The exact responsibilities depend on the intended business outcome and technology environment."
+    ],
+    [
+      "Hiring",
+      "Why hire dedicated data scientists from India?",
+      "Dedicated data scientists from India can extend your analytics capacity without recruiting a separate in-house team. Computyne coordinates specialist allocation and agreed technical reviews, while your team retains ownership of the business objective, data permissions and production decisions."
+    ],
+    [
+      "Hiring",
+      "What is the difference between data science and machine learning?",
+      "Data science includes data preparation, statistical analysis, visualisation and interpretation. Machine learning is one part of data science that uses data to train models for predictions, classification or other tasks. A dashboard or statistical analysis may be a better solution than a machine learning model for some business questions."
+    ],
+    [
+      "Pricing & terms",
+      "How much does it cost to hire a data scientist from India?",
+      "Pricing depends on specialist expertise, working hours, data complexity, infrastructure and project scope. Computyne offers hourly or fractional arrangements, full-time dedicated specialists, project-based delivery and team augmentation. Share your requirements for a tailored quotation, including any compute or licence costs."
+    ],
+    [
+      "Pricing & terms",
+      "What is a fractional data scientist?",
+      "A fractional data scientist works for an agreed part of a full-time schedule. This is useful for companies with recurring analytical needs that do not require a full-time role. Hours, responsibilities, availability and deliverables are agreed during scoping."
+    ],
+    [
+      "Pricing & terms",
+      "Can I start with a proof of concept before committing?",
+      "Yes. Computyne offers discovery sessions and scoped proof-of-concept engagements. Agree a representative dataset, a business question, success criteria and deliverables before the work begins. Results help you assess feasibility and plan a longer engagement; scope and fees are confirmed separately."
+    ],
+    [
+      "Quality & security",
+      "How do you validate machine learning models?",
+      "We agree task-specific evaluation criteria and compare candidate models with a baseline. Depending on the problem, validation may include held-out data, time-ordered backtests, precision and recall, error analysis or calibration checks. Results and limitations are documented for review before any production release."
+    ],
+    [
+      "Quality & security",
+      "How do you protect confidential data in analytics projects?",
+      "Computyne publishes ISO 27001 certification. During scoping, we agree confidentiality, authorised access, approved storage and transfer methods, retention and escalation procedures. Regulated workloads require additional assessment of applicable contracts, safeguards and permissions. Use anonymised samples when sharing initial requirements."
+    ],
+    [
+      "Systems & delivery",
+      "Can data scientists work with our existing cloud and BI tools?",
+      "Yes, subject to approved access and specialist suitability. Computyne lists Python, R, SQL, TensorFlow, PyTorch, major cloud and warehouse platforms, and BI tools such as Power BI and Tableau. Confirm the exact stack, versions and access requirements when defining the engagement."
+    ],
+    [
+      "Systems & delivery",
+      "How quickly can a data science specialist start?",
+      "The onboarding schedule depends on specialist availability, data readiness, required permissions, security review and technical scope. Once these requirements are understood, we propose a realistic start date and agree initial milestones."
+    ],
+    [
+      "Systems & delivery",
+      "Can you build a standalone machine learning model and hand it over?",
+      "Yes. A project-based engagement can cover a defined use case such as forecasting, churn prediction or document classification. Agree the training data, evaluation criteria, required artefacts, documentation and deployment responsibilities in advance. Ongoing monitoring or retraining can be scoped separately."
+    ]
+  ],
+  "seo": {
+    "primary": "hire data science specialists",
+    "title": "Hire Data Science Specialists from India | Computyne",
+    "description": "Hire dedicated data scientists from India for machine learning, predictive analytics, BI dashboards and data engineering. Flexible, managed specialist support.",
+    "canonical": "https://www.computyne.com/hire-data-science-specialist",
+    "alt": "Data science workspace showing prepared data, model development, forecast chart and validation review."
+  }
+}

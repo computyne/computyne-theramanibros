@@ -1,0 +1,126 @@
+{
+  "slug": "ecommerce-product-data-entry-services",
+  "label": "Product listing tasks",
+  "breadcrumb": "Product Data Entry",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Excel",
+      "CSV",
+      "Supplier PDFs"
+    ],
+    [
+      "AI exports",
+      "OCR files",
+      "Source documents"
+    ],
+    [
+      "Variant matrices",
+      "PIM",
+      "Store templates"
+    ],
+    [
+      "CMS",
+      "Brand glossary",
+      "Marketplace templates"
+    ],
+    [
+      "PIM",
+      "Google Merchant Center",
+      "Category templates"
+    ],
+    [
+      "Media library",
+      "CMS",
+      "Image URLs"
+    ],
+    [
+      "ERP",
+      "Inventory feeds",
+      "CSV"
+    ],
+    [
+      "Shopify",
+      "Seller Central",
+      "Magento",
+      "BigCommerce"
+    ]
+  ],
+  "outputs": [
+    "Source checklist",
+    "Column mapping",
+    "Sample file",
+    "Reviewed batch",
+    "Handover report"
+  ],
+  "outputDetails": [
+    "Files, markets, SKU count and destination.",
+    "Source field, target field and validation rule.",
+    "Example listings and flagged questions.",
+    "Product import file and separate issue list.",
+    "Delivered counts, import results and next actions."
+  ],
+  "processCta": [
+    "Know your SKU count and target platform?",
+    "",
+    "quote",
+    "Request a Quote"
+  ],
+  "qualityHeadings": [
+    "Product checks",
+    "Permissions and file handling"
+  ],
+  "qualityOutcomes": [
+    "You can trace held records back to the source.",
+    "You decide when a listing goes live."
+  ],
+  "ownership": [
+    "We enter, verify and report on the agreed fields.",
+    "You approve prices, claims and publication."
+  ],
+  "qualityIntro": "We check product records against your approved sources. Your team owns commercial decisions and chooses who can publish.",
+  "faqTitle": "Your first product file",
+  "faqLabels": [
+    [
+      "entry",
+      "SKU counts"
+    ],
+    [
+      "document",
+      "Supplier formats"
+    ],
+    [
+      "review",
+      "AI review"
+    ],
+    [
+      "cart",
+      "Sales channels"
+    ],
+    [
+      "clock",
+      "Delivery schedule"
+    ]
+  ],
+  "events": [
+    "ecommerce_product_data_entry_services_solution_view",
+    "ecommerce_product_data_entry_services_enquiry"
+  ],
+  "whyTitle": "What your merchandising team gets back",
+  "processTitle": "From supplier file to product upload",
+  "whyIntro": "Each handover separates the products you can upload from the questions only your team or supplier can answer.",
+  "benefitIcons": [
+    "entry",
+    "review",
+    "list"
+  ],
+  "inlineEnquiries": true,
+  "solutionIntent": "pilot",
+  "solutionAction": "Request a Sample File",
+  "industryIntro": "We agree on the fields that distinguish one item from the next before we start the batch."
+}

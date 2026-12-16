@@ -1,0 +1,883 @@
+{
+  "hero": {
+    "title": "Outsourced Freight Audit Services for Better Cost Control",
+    "tagline": "Check each charge before payment",
+    "description": "Computyne checks carrier invoices against contracts, shipment records and agreed rates. We flag discrepancies, prepare payment records and give shippers, logistics providers and finance teams a breakdown of spend by shipment.",
+    "actions": [
+      {
+        "label": "Request a Quote",
+        "intent": "quote"
+      },
+      {
+        "label": "Start a Free Pilot",
+        "intent": "pilot"
+      }
+    ],
+    "eyebrow": "Freight cost control",
+    "highlights": [
+      [
+        "Contract rates",
+        "Lane and date checks"
+      ],
+      [
+        "Multi-mode audit",
+        "Carrier invoice review"
+      ],
+      [
+        "Disputes",
+        "Evidence for each variance"
+      ],
+      [
+        "Payment support",
+        "Validated charges"
+      ],
+      [
+        "Spend reporting",
+        "Shipment-level detail"
+      ]
+    ]
+  },
+  "overview": {
+    "paragraphs": [
+      "A carrier can bill the right base rate and still overcharge for a shipment. Fuel adjustments, detention, demurrage and residential fees all depend on the contract, the lane and the date of service.",
+      "We match each invoice to shipment records, apply the rate card in force on that date and check extra charges against the supporting evidence. An auditor reviews uncertain items and records what the carrier billed, what the terms allow and why the figures differ.",
+      "Your finance team receives checked charges, cost allocations and a list of disputes. We can also review paid invoices for recovery opportunities. You retain authority over settlements and payment release."
+    ],
+    "challengeHeading": "The operational challenges we address",
+    "challenges": [
+      {
+        "title": "Complex carrier tariffs",
+        "paragraphs": [
+          "Different weight breaks, zones, currencies and effective dates complicate rating."
+        ]
+      },
+      {
+        "title": "Incomplete shipment evidence",
+        "paragraphs": [
+          "Missing proof of delivery, bills of lading or shipment identifiers prevent reliable matching."
+        ]
+      },
+      {
+        "title": "Billing errors and recovery gaps",
+        "paragraphs": [
+          "Duplicate charges, incorrect fuel fees and unapplied credits can remain unresolved."
+        ]
+      },
+      {
+        "title": "Fragmented approval workflows",
+        "paragraphs": [
+          "Disconnected systems and unclear exception ownership slow approvals, settlement and reporting."
+        ]
+      }
+    ]
+  },
+  "solutions": [
+    {
+      "title": "Freight Invoice Capture & Processing",
+      "description": "Turn fragmented carrier bills into consistent records for audit.",
+      "bullets": [
+        "Capture invoice headers, charge lines and shipment references",
+        "Normalise PDF, spreadsheet and electronic invoice data",
+        "Match records to bills of lading and proof of delivery",
+        "Flag incomplete documents and missing references"
+      ],
+      "flow": [
+        "Receive",
+        "Capture",
+        "Match",
+        "Prepare"
+      ]
+    },
+    {
+      "title": "Freight Invoice Auditing",
+      "description": "Examine billed charges against shipment evidence and approved billing rules.",
+      "bullets": [
+        "Identify duplicates and incorrect invoice line items",
+        "Check invoice totals and evidence of services delivered",
+        "Review charge-level accessorial and surcharge exceptions",
+        "Record contract and billing-rule compliance findings"
+      ],
+      "flow": [
+        "Review",
+        "Check",
+        "Investigate",
+        "Record"
+      ]
+    },
+    {
+      "title": "Freight Cost Validation & Rate Verification",
+      "description": "Reconcile billed amounts to the applicable commercial terms.",
+      "bullets": [
+        "Match carrier rates, tariffs and effective dates",
+        "Recalculate fuel surcharges and accessorial fees",
+        "Compare like-for-like rates across carriers where data permits",
+        "Flag unauthorised charges and rate variances"
+      ],
+      "flow": [
+        "Retrieve",
+        "Calculate",
+        "Compare",
+        "Flag"
+      ]
+    },
+    {
+      "title": "Carrier Payment Management",
+      "description": "Prepare approved invoices for controlled settlement.",
+      "bullets": [
+        "Prepare payment-ready records and approval queues",
+        "Track due dates and agreed payment terms",
+        "Coordinate queries to reduce settlement delays and disputes",
+        "Maintain payment status and reconciliation records"
+      ],
+      "flow": [
+        "Validate",
+        "Code",
+        "Queue",
+        "Reconcile"
+      ]
+    },
+    {
+      "title": "Audit Discrepancy Resolution",
+      "description": "Give every disputed charge a clear owner, evidence trail and status.",
+      "bullets": [
+        "Investigate exceptions against contracts and shipment data",
+        "Prepare evidence packs and authorised carrier queries",
+        "Track disputed amounts, responses and agreed corrections",
+        "Retain resolution history and supporting audit records"
+      ],
+      "flow": [
+        "Identify",
+        "Investigate",
+        "Escalate",
+        "Resolve"
+      ]
+    },
+    {
+      "title": "Freight Overcharge Recovery",
+      "description": "Follow confirmed billing errors through to correction or credit.",
+      "bullets": [
+        "Review eligible historical bills and unapplied credits",
+        "Prioritise recoverable duplicates and rate discrepancies",
+        "Track authorised credit requests and carrier responses",
+        "Reconcile confirmed credits to invoice or ledger records"
+      ],
+      "flow": [
+        "Review",
+        "Verify",
+        "Request credit",
+        "Reconcile"
+      ]
+    },
+    {
+      "title": "Freight Cost Allocation & Reporting",
+      "description": "Convert validated invoice data into usable financial and operational insight.",
+      "bullets": [
+        "Assign charges to cost centres, departments and shipments",
+        "Apply approved allocation and coding rules",
+        "Report freight spend by carrier, mode, lane and exception type",
+        "Provide trends and variance analysis for supply chain decisions"
+      ],
+      "flow": [
+        "Capture",
+        "Allocate",
+        "Analyse",
+        "Report"
+      ]
+    },
+    {
+      "title": "Dedicated Freight Audit Support",
+      "description": "Maintain a defined operating queue for recurring freight audit work.",
+      "bullets": [
+        "Assign trained resources to agreed invoice workflows",
+        "Maintain carrier-specific instructions and escalation routes",
+        "Review backlogs, turnaround and recurring error patterns",
+        "Coordinate changes and reporting with client process owners"
+      ],
+      "flow": [
+        "Assign",
+        "Process",
+        "Review",
+        "Report"
+      ]
+    }
+  ],
+  "industries": [
+    {
+      "title": "Logistics and transportation providers",
+      "text": "Validate multi-carrier charges against shipment records and agreed transport terms.",
+      "url": "/logistics-and-transportation"
+    },
+    {
+      "title": "Freight forwarders and 3PLs",
+      "text": "Reconcile carrier and subcontractor invoices with shipment-level costs and customer job references.",
+      "url": "/logistics-and-transportation"
+    },
+    {
+      "title": "Manufacturers",
+      "text": "Allocate inbound and outbound transport costs to plants, orders and cost centres."
+    },
+    {
+      "title": "Retailers and ecommerce businesses",
+      "text": "Review parcel surcharges, delivery adjustments and high-volume fulfilment invoices.",
+      "url": "/ecommerce"
+    },
+    {
+      "title": "Wholesale and distribution",
+      "text": "Match regional distribution charges to delivery evidence and contracted lanes."
+    },
+    {
+      "title": "Food and beverage",
+      "text": "Review temperature-controlled transport charges and related accessorials against service evidence."
+    },
+    {
+      "title": "Pharmaceuticals and healthcare",
+      "text": "Validate specialised transport fees and documentation while following agreed confidentiality controls.",
+      "url": "/healthcare"
+    },
+    {
+      "title": "Multi-site enterprises",
+      "text": "Consolidate billing records across business units, carriers and transport modes."
+    }
+  ],
+  "benefitGroups": [
+    {
+      "title": "Cost and operational efficiency",
+      "items": [
+        {
+          "title": "Reduce avoidable freight spend",
+          "text": "Identify incorrect charges before payment and follow eligible overcharges through to credit."
+        },
+        {
+          "title": "Lower manual processing effort",
+          "text": "Move repetitive capture, matching and reconciliation tasks into a managed audit queue."
+        },
+        {
+          "title": "Improve payment readiness",
+          "text": "Clear validated invoices for approval while keeping disputed items visible."
+        },
+        {
+          "title": "Better cost allocation",
+          "text": "Apply agreed coding rules to improve department, shipment and customer profitability reporting."
+        }
+      ]
+    },
+    {
+      "title": "Growth, capacity and scalability",
+      "items": [
+        {
+          "title": "Handle changing shipment volumes",
+          "text": "Plan resource capacity around seasonal peaks and carrier onboarding."
+        },
+        {
+          "title": "Improve carrier relationships",
+          "text": "Use evidence-based queries and clear resolution records rather than repeated informal follow-ups."
+        },
+        {
+          "title": "Strengthen spend visibility",
+          "text": "Track transport costs and recurring variance patterns to inform budgeting and procurement."
+        }
+      ]
+    },
+    {
+      "title": "Quality, governance and risk reduction",
+      "items": [
+        {
+          "title": "Improve invoice accuracy",
+          "text": "Combine rule checks with reviewer judgement where documentation is incomplete or inconsistent."
+        },
+        {
+          "title": "Reduce financial control risk",
+          "text": "Separate validation, exception approval and payment release responsibilities."
+        },
+        {
+          "title": "Improve audit readiness",
+          "text": "Retain source references, rate versions, approvals and credit outcomes for reconciliation."
+        }
+      ]
+    }
+  ],
+  "deliverables": {
+    "records": [
+      {
+        "title": "Intake",
+        "inputs": "PDF invoices, EDI exports, Excel/CSV, carrier statements",
+        "outputs": "Normalised invoice lines; missing-data queue"
+      },
+      {
+        "title": "Shipment match",
+        "inputs": "BOL, POD, consignment IDs, tracking, TMS exports",
+        "outputs": "Matched shipment references; unmatched items"
+      },
+      {
+        "title": "Rate check",
+        "inputs": "Rate cards, tariffs, contracts, amendments, fuel tables",
+        "outputs": "Expected vs billed charges; variance reasons"
+      },
+      {
+        "title": "Exception review",
+        "inputs": "Supporting evidence, dispute rules, carrier replies",
+        "outputs": "Dispute register; approval/escalation status"
+      },
+      {
+        "title": "Payment support",
+        "inputs": "Approved bills, terms, AP/ERP coding rules",
+        "outputs": "Payment-ready file; status and reconciliation report"
+      },
+      {
+        "title": "Recovery and reporting",
+        "inputs": "Historical invoices, credit notes, cost centres",
+        "outputs": "Credit tracker; spend and exception summaries"
+      }
+    ],
+    "otherHeadings": [
+      "Example: a fuel surcharge variance",
+      "File and output compatibility"
+    ],
+    "notes": [
+      {
+        "title": "Example: a fuel surcharge variance",
+        "text": "A carrier bills a base charge of £1,000 and a fuel charge of £180. If the applicable contract calls for 15% of the eligible £1,000 base, expected fuel is £150. The £30 difference enters the exception queue for review; it is not automatically treated as a confirmed saving."
+      },
+      {
+        "title": "File and output compatibility",
+        "text": "Outputs can be prepared as agreed spreadsheets, CSV extracts or structured files for TMS, ERP and AP workflows. Electronic exchange and write-back depend on access, field mapping, testing and approval.",
+        "formats": [
+          "CSV",
+          "Excel",
+          "Structured files",
+          "TMS",
+          "ERP / AP"
+        ]
+      }
+    ]
+  },
+  "process": [
+    {
+      "title": "Establish the audit baseline",
+      "paragraphs": [
+        "Review invoice volumes, freight modes, rate agreements, source availability and payment responsibilities. Confirm audit priorities with finance and logistics owners."
+      ]
+    },
+    {
+      "title": "Define rules and test a pilot",
+      "paragraphs": [
+        "Create carrier-specific rate and exception rules, effective-date checks, coding instructions and acceptance criteria. Validate a representative sample before release."
+      ]
+    },
+    {
+      "title": "Capture and validate carrier bills",
+      "paragraphs": [
+        "Normalise incoming invoices, check duplicates, match shipment references, calculate expected charges and route mismatches for investigation."
+      ]
+    },
+    {
+      "title": "Resolve exceptions and review",
+      "paragraphs": [
+        "Collect evidence, classify discrepancies, obtain authorised decisions and follow carrier corrections. Confirm payment-ready status through agreed review steps."
+      ]
+    },
+    {
+      "title": "Deliver, reconcile and improve",
+      "paragraphs": [
+        "Provide validated records, exception status and spend reports. Track outstanding credits and analyse recurring billing causes; agree updates with the client."
+      ]
+    }
+  ],
+  "quality": [
+    {
+      "title": "Source completeness",
+      "paragraphs": [
+        "Check required identifiers, contract versions and evidence before audit release."
+      ]
+    },
+    {
+      "title": "Duplicate detection",
+      "paragraphs": [
+        "Compare invoice and shipment identifiers, carrier accounts, dates and amounts; review legitimate rebills."
+      ]
+    },
+    {
+      "title": "Charge-level validation",
+      "paragraphs": [
+        "Recalculate eligible rate, fuel and accessorial amounts against the correct effective-date rules."
+      ]
+    },
+    {
+      "title": "Exception classification",
+      "paragraphs": [
+        "Separate missing data, commercial disputes, accepted tolerances and confirmed errors."
+      ]
+    },
+    {
+      "title": "Review and release",
+      "paragraphs": [
+        "Apply agreed independent checks and escalation rules before releasing validated records."
+      ]
+    },
+    {
+      "title": "Traceable changes",
+      "paragraphs": [
+        "Retain source references, rule versions, decisions and credit outcomes in the agreed audit trail."
+      ]
+    }
+  ],
+  "measures": [
+    {
+      "title": "First-pass match rate",
+      "paragraphs": [
+        "Percentage of reviewed invoices that match without an exception."
+      ]
+    },
+    {
+      "title": "Audit accuracy",
+      "paragraphs": [
+        "Percentage of audit decisions confirmed as correct in the agreed sample."
+      ]
+    },
+    {
+      "title": "Turnaround",
+      "paragraphs": [
+        "Time from complete intake to an audit decision. We track time spent waiting for client input separately."
+      ]
+    },
+    {
+      "title": "Exception ageing",
+      "paragraphs": [
+        "Open discrepancies grouped by age and the person responsible for the next step."
+      ]
+    },
+    {
+      "title": "Confirmed recovery",
+      "paragraphs": [
+        "Credits and refunds received and reconciled. Potential savings are tracked separately."
+      ]
+    },
+    {
+      "title": "On-time readiness",
+      "paragraphs": [
+        "Percentage of eligible approved invoices ready before their due date."
+      ]
+    }
+  ],
+  "security": [
+    {
+      "title": "Confidentiality and authorised access",
+      "paragraphs": [
+        "Freight invoices and rate cards contain commercially sensitive pricing, shipment details and sometimes personal information. Computyne defines processing responsibilities, authorised access and document handling requirements with each client before work begins."
+      ]
+    },
+    {
+      "title": "Secure data handling",
+      "paragraphs": [
+        "Agree role-based permissions, approved transfer channels, encryption requirements, retention and deletion rules, access logging and incident escalation procedures."
+      ]
+    },
+    {
+      "title": "Personal data protection",
+      "paragraphs": [
+        "Where personal data is involved, assess applicable data protection obligations, including GDPR where relevant."
+      ]
+    },
+    {
+      "title": "Financial and regulatory responsibilities",
+      "paragraphs": [
+        "The client retains responsibility for tax, contractual and regulatory decisions and authorises any payment or dispute action."
+      ]
+    },
+    {
+      "title": "Payment preparation and approval",
+      "paragraphs": [
+        "Payment preparation must remain separate from approval and release unless an explicit, approved arrangement establishes authority, funding and controls."
+      ]
+    },
+    {
+      "title": "Carrier bank-detail controls",
+      "paragraphs": [
+        "No change to carrier bank details should be accepted solely on the basis of an invoice or email."
+      ]
+    }
+  ],
+  "why": [
+    {
+      "title": "Freight audit expertise",
+      "paragraphs": [
+        "Specialist processing of carrier charge structures, rate cards and shipment records."
+      ]
+    },
+    {
+      "title": "Structured invoice validation",
+      "paragraphs": [
+        "Rules and documented review steps help reduce rework and incorrect approvals."
+      ]
+    },
+    {
+      "title": "Recovery-focused exception handling",
+      "paragraphs": [
+        "Connect each disputed charge with evidence, authorised follow-up and a reconciled outcome."
+      ]
+    },
+    {
+      "title": "Connected audit-to-payment workflow",
+      "paragraphs": [
+        "Link validation, cost coding, approvals and reporting without assuming authority to move funds."
+      ]
+    },
+    {
+      "title": "Technology with human review",
+      "paragraphs": [
+        "Use automation for repeatable checks and specialist judgement for ambiguous cases."
+      ]
+    },
+    {
+      "title": "Dedicated delivery and governance",
+      "paragraphs": [
+        "Agree workload ownership, reporting, secure handling and change control for the engagement."
+      ]
+    }
+  ],
+  "technology": [
+    {
+      "title": "TMS",
+      "examples": "Oracle Transportation Management; SAP Transportation Management",
+      "considerations": "Shipment IDs, rate data, carrier codes and access permissions"
+    },
+    {
+      "title": "ERP and AP",
+      "examples": "SAP S/4HANA; Oracle Fusion Cloud ERP; Microsoft Dynamics 365 Finance",
+      "considerations": "GL coding, approval status, payable file mapping"
+    },
+    {
+      "title": "Carrier channels",
+      "examples": "Carrier portals; EDI invoices; PDF and spreadsheets",
+      "considerations": "Authorised access, document version and transmission format"
+    },
+    {
+      "title": "Document processing",
+      "examples": "OCR, rule-based extraction and validation",
+      "considerations": "Test sample quality, confidence thresholds and exception routing"
+    },
+    {
+      "title": "Data exchange",
+      "examples": "CSV, XLSX, EDI, approved API or connector",
+      "considerations": "Field mapping, credentials, security review, UAT"
+    }
+  ],
+  "engagement": [
+    {
+      "title": "Fixed-scope audit project",
+      "paragraphs": [
+        "Review a defined invoice batch or historical billing period against agreed contracts and acceptance rules."
+      ],
+      "ctas": [
+        {
+          "label": "Request a Quote",
+          "intent": "quote"
+        }
+      ],
+      "kind": "Engagement model"
+    },
+    {
+      "title": "Recurring managed audit",
+      "paragraphs": [
+        "Process ongoing carrier invoice queues with agreed frequency, escalation, reporting and service measures."
+      ],
+      "ctas": [
+        {
+          "label": "Request a Quote",
+          "intent": "quote"
+        }
+      ],
+      "kind": "Engagement model"
+    },
+    {
+      "title": "Dedicated audit team",
+      "paragraphs": [
+        "Assign operational capacity for multi-carrier, high-volume and evolving audit requirements; define coverage and responsibilities."
+      ],
+      "ctas": [
+        {
+          "label": "Request a Quote",
+          "intent": "quote"
+        }
+      ],
+      "kind": "Engagement model"
+    },
+    {
+      "title": "Pilot and phased scale-up",
+      "paragraphs": [
+        "Test a representative mix of invoice types, charge errors and complex carrier rules before expanding."
+      ],
+      "ctas": [
+        {
+          "label": "Start a Free Pilot",
+          "intent": "pilot"
+        }
+      ],
+      "kind": "Engagement model"
+    },
+    {
+      "title": "What determines the price?",
+      "paragraphs": [
+        "Invoice and line-item volumes, freight modes, carrier count, rate complexity, source quality, exception frequency, historical lookback and integration scope determine effort. Agree charging basis, exclusions, recovery responsibilities and any optional work in the proposal."
+      ],
+      "kind": "Pricing guidance",
+      "note": "Pricing confirmed after scope review"
+    },
+    {
+      "title": "Start with a representative sample",
+      "paragraphs": [
+        "Share a small authorised invoice set, corresponding rate cards and shipment evidence. Agree accuracy, turnaround and exception acceptance criteria before deciding on a broader engagement. Free pilot availability is subject to agreed scope."
+      ],
+      "ctas": [
+        {
+          "label": "Start a Free Pilot",
+          "intent": "pilot"
+        }
+      ],
+      "kind": "Pilot and acceptance"
+    }
+  ],
+  "evidence": [
+    {
+      "href": "/case-studies/freight-audit-invoice-validation-global-logistics-company",
+      "title": "Freight audit and invoice validation | European logistics firm",
+      "paragraphs": [
+        "A logistics business managing international forwarding faced inconsistent carrier bills, delayed manual checks, duplicates and missing credits. Computyne normalised carrier formats, matched invoices with shipment and rate evidence, introduced exception flags and delivered reporting on billing patterns.",
+        "The team recovered overcharges and reduced the time spent on manual audits."
+      ],
+      "category": "FREIGHT AUDIT",
+      "resultLabel": "Project results",
+      "results": [
+        {
+          "value": "30%",
+          "label": "Reduction in billing errors"
+        },
+        {
+          "value": "Overcharges",
+          "label": "Recovery reported"
+        }
+      ],
+      "linkLabel": "Read the freight audit case study"
+    },
+    {
+      "href": "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "title": "Related project | AP automation for a European logistics enterprise",
+      "paragraphs": [
+        "An international logistics organisation needed to reduce invoice-entry errors and lengthy approval queues. Computyne implemented AI-assisted extraction, matching and ERP delivery, with review of exceptions and invoice status reporting.",
+        "The accounts payable team could track invoice status and focus on unresolved matches."
+      ],
+      "category": "ACCOUNTS PAYABLE",
+      "resultLabel": "Project results",
+      "results": [
+        {
+          "value": "60%",
+          "label": "Faster time to payment readiness"
+        },
+        {
+          "value": "95%",
+          "label": "Fewer data-entry errors"
+        }
+      ],
+      "linkLabel": "Read the logistics AP automation case study"
+    }
+  ],
+  "related": [
+    {
+      "href": "/invoice-processing-services",
+      "title": "Invoice Processing Services",
+      "paragraphs": [
+        "Handle vendor invoice capture, validation and AP-ready records."
+      ],
+      "linkLabel": "Explore Invoice Processing Services"
+    },
+    {
+      "href": "/logistics-data-entry-services",
+      "title": "Logistics Data Entry Services",
+      "paragraphs": [
+        "Maintain structured shipment and transport records for operational use."
+      ],
+      "linkLabel": "Explore Logistics Data Entry Services"
+    },
+    {
+      "href": "/bill-of-lading-data-entry-services",
+      "title": "Bill of Lading Data Entry Services",
+      "paragraphs": [
+        "Capture shipment references and cargo details from transport documents."
+      ],
+      "linkLabel": "Explore Bill of Lading Data Entry Services"
+    },
+    {
+      "href": "/document-processing-services",
+      "title": "Document Processing Services",
+      "paragraphs": [
+        "Convert varied source documents into structured, usable outputs."
+      ],
+      "linkLabel": "Explore Document Processing Services"
+    },
+    {
+      "href": "/data-validation-services",
+      "title": "Data Validation Services",
+      "paragraphs": [
+        "Improve the reliability of operational master and transaction records."
+      ],
+      "linkLabel": "Explore Data Validation Services"
+    }
+  ],
+  "quoteConfig": {
+    "service": "Freight Audit Services",
+    "sourcePage": "/freight-audit-services",
+    "eyebrow": "GET A QUOTE",
+    "title": "Bring freight billing back under control",
+    "intro": "Tell us about your carrier network, invoice volumes, rate agreements and current audit process. We will discuss a suitable audit scope, measurable acceptance criteria and a route to production delivery.",
+    "intents": [
+      {
+        "value": "quote",
+        "label": "Get a quote",
+        "description": "Scoped freight audit pricing"
+      },
+      {
+        "value": "pilot",
+        "label": "Start a free pilot",
+        "description": "Evaluate sample carrier bills"
+      },
+      {
+        "value": "consult",
+        "label": "Discuss requirements",
+        "description": "Plan your audit workflow"
+      }
+    ],
+    "defaultIntent": "quote",
+    "intentSubmitLabels": {
+      "quote": "Request my quote",
+      "pilot": "Request my free pilot",
+      "consult": "Request a consultation"
+    },
+    "conversionEvents": {
+      "quote": "freight_audit_quote_request",
+      "pilot": "freight_audit_pilot_request",
+      "consult": "freight_audit_consultation_request"
+    },
+    "nextSteps": [
+      {
+        "title": "Share your requirements",
+        "description": "Invoice formats, modes, volumes and carrier contracts."
+      },
+      {
+        "title": "Align on delivery",
+        "description": "Rate rules, shipment evidence and exception priorities."
+      },
+      {
+        "title": "Agree the next step",
+        "description": "Scoped quote, consultation or eligible pilot."
+      }
+    ],
+    "contactPhone": "+1 402-513-7304",
+    "contactTel": "tel:+14025137304",
+    "messagePlaceholder": "Tell us about your carrier network, invoice volumes, rate agreements and current audit process.",
+    "privacy": "Please do not send confidential financial documents through this public enquiry form. Arrange an approved transfer channel first."
+  },
+  "solutionsSupport": {
+    "title": "Talk to a Freight Audit Expert",
+    "paragraphs": [
+      "Discuss your invoice formats, transport modes, carrier contracts and exception priorities."
+    ],
+    "ctas": [
+      {
+        "label": "Talk to a Freight Audit Expert",
+        "intent": "consult"
+      }
+    ]
+  },
+  "headings": {
+    "overview": {
+      "label": "OVERVIEW",
+      "title": "Freight invoice auditing and carrier cost control",
+      "intro": []
+    },
+    "solutions": {
+      "label": "OUR SOLUTIONS",
+      "title": "Freight audit and payment support solutions",
+      "intro": [
+        "Managed freight audit and payment support, from invoice receipt to reconciled reporting."
+      ]
+    },
+    "impact": {
+      "label": "THE IMPACT",
+      "title": "Business benefits of outsourcing freight audit services",
+      "intro": []
+    },
+    "industries": {
+      "label": "INDUSTRY APPLICATIONS",
+      "title": "Industries and customer segments",
+      "intro": [
+        "Adapt audit rules to the transport modes, contract terms and cost allocation needs of your operation."
+      ]
+    },
+    "deliverables": {
+      "label": "INPUTS & OUTPUTS",
+      "title": "Freight audit inputs and expected deliverables",
+      "intro": []
+    },
+    "process": {
+      "label": "OUR PROCESS",
+      "title": "How our freight audit process works in five steps",
+      "intro": []
+    },
+    "quality": {
+      "label": "QUALITY & GOVERNANCE",
+      "title": "Quality assurance and delivery governance",
+      "intro": []
+    },
+    "measures": {
+      "label": "PERFORMANCE MEASUREMENT",
+      "title": "How we measure audit quality and timing",
+      "intro": []
+    },
+    "security": {
+      "label": "SECURITY & COMPLIANCE",
+      "title": "Protect freight invoice data and maintain payment controls",
+      "intro": []
+    },
+    "why": {
+      "label": "WHY COMPUTYNE",
+      "title": "Why choose Computyne for freight audit services?",
+      "intro": []
+    },
+    "technology": {
+      "label": "TECHNOLOGY",
+      "title": "Technology and platform compatibility for freight audit",
+      "intro": []
+    },
+    "engagement": {
+      "label": "COMMERCIAL & ONBOARDING",
+      "title": "Engagement models and pricing for freight audit services",
+      "intro": [
+        "Scope freight audit support around your carrier network, invoice volumes, rate complexity and acceptance requirements."
+      ]
+    },
+    "evidence": {
+      "label": "CASE STUDIES",
+      "title": "Freight audit and connected AP operations",
+      "intro": [
+        "Compare the billing errors found in a carrier audit with the changes in turnaround time on a separate accounts payable project."
+      ]
+    },
+    "related": {
+      "label": "RELATED SERVICES",
+      "title": "Extend your freight audit and logistics data workflow",
+      "intro": [
+        "Connect complementary data, document and billing support services to strengthen your freight audit operation."
+      ]
+    },
+    "faq": {
+      "label": "FREQUENTLY ASKED QUESTIONS",
+      "title": "Freight audit services FAQs",
+      "intro": []
+    }
+  },
+  "technologyNote": "Platform examples describe possible client environments, not certified integrations. We agree connectivity, access and output requirements during discovery.",
+  "processCta": {
+    "title": "Test your freight audit workflow",
+    "text": "Use representative carrier invoices, rate agreements and shipment evidence to agree validation rules and exception handling."
+  }
+}

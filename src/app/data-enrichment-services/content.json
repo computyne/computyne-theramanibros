@@ -1,0 +1,581 @@
+{
+  "hero": {
+    "title": "B2B & CRM Data Enrichment Services",
+    "tagline": "More context. Better segmentation. Useful records.",
+    "description": "Give your existing business and customer records the context they need. Computyne enriches approved CRM and B2B datasets with relevant company, contact and market attributes, checks the matches and returns structured updates for sales, marketing and analytics teams.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Make existing records more useful for business decisions"
+    ],
+    "solutions": [
+      "Our solutions",
+      "B2B, CRM and account data enrichment services"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where data enrichment adds business value"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks with controlled access"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right data enrichment engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed delivery with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Related services for richer business data"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about data enrichment"
+    ]
+  },
+  "overview": [
+    "Data enrichment adds relevant information to records that already exist, turning a basic contact or company list into a more informative dataset. Computyne supports B2B data enrichment and CRM data enrichment for teams that need clearer account profiles, better segmentation and more dependable business intelligence without rebuilding their databases. Unlike buying a new prospect list, enrichment improves records you already own. It makes existing accounts more useful for segmentation, qualification, research and operational reporting.",
+    "We work from existing record identifiers, a defined set of target fields and approved sources. Depending on the brief, enrichment can add firmographic attributes, professional contact details, company classifications and market context. We also identify conflicting or outdated values so the new information is not mistaken for verified facts when evidence is incomplete. For account-based marketing, for instance, a domain can be matched to an organization and supplemented with sector, size band or relevant role information; a supplier dataset may need ownership or location context instead. We retain source references and distinguish unavailable or conflicting attributes from supported values.",
+    "Our managed approach separates matching, attribute completion and quality review. Your team defines the purpose, permitted sources, non-overwrite rules and acceptance criteria. The result is a documented update file or approved system update that fits your workflows, whether for a one-time campaign or recurring account refresh. Define how the new fields will be used, how often they need review and whether existing CRM values may be updated. A sample can establish meaningful field-coverage and match-quality measures before processing a larger dataset."
+  ],
+  "challenges": [
+    [
+      "Account profiles lack commercial context",
+      "A company name and domain may identify an account, but they do not show its industry, size, geographic footprint or relevant decision-making roles. Sales teams must perform the same research repeatedly before they can qualify or route opportunities.",
+      "entry"
+    ],
+    [
+      "Business attributes change over time",
+      "Companies merge, reorganize, relocate and hire new people. Enriched attributes collected months ago may no longer reflect the current organization, especially where several data vendors or internal teams maintain different versions.",
+      "review"
+    ],
+    [
+      "Conflicting and uncertain source data",
+      "Sources can use different industry definitions, headcount estimates or parent-company relationships. Without agreed matching and source rules, adding information can make a profile appear complete while introducing incorrect or poorly supported values.",
+      "clock"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "B2B Data Enrichment",
+      "short": "B2B Data Enrichment",
+      "key": "team",
+      "url": "",
+      "link": "Explore B2B Data Enrichment",
+      "description": "Build more useful company and contact profiles around your target market.",
+      "example": "Account list",
+      "output": "Enriched account file",
+      "review": "Match companies and evidence",
+      "bullets": [
+        "Add verified business and professional contact attributes",
+        "Strengthen account segmentation with relevant company characteristics",
+        "Support account-based marketing, sales research and acquisition analysis",
+        "Identify changed information and fields requiring refresh"
+      ],
+      "detail": "Add firmographic and professional context to existing business accounts so teams can segment by target market or qualification criteria. Match against reliable company identifiers and record the evidence behind newly supplied fields."
+    },
+    {
+      "title": "CRM Data Enrichment",
+      "short": "CRM Data Enrichment",
+      "key": "entry",
+      "url": "",
+      "link": "Explore CRM Data Enrichment",
+      "description": "Add context without disrupting established CRM records.",
+      "example": "CRM export and field map",
+      "output": "Enriched CRM records",
+      "review": "Check IDs and update rules",
+      "bullets": [
+        "Complete approved CRM fields from suitable sources",
+        "Supply attributes for lead scoring and account prioritization",
+        "Identify incomplete, duplicated and outdated records",
+        "Provide context for relevant customer communications"
+      ],
+      "detail": "Improve the usability of CRM leads, contacts and accounts with attributes aligned to sales routing and reporting. Preserve record IDs and use a defined update policy to protect values already verified by your team."
+    },
+    {
+      "title": "Contact & Email Data Enrichment",
+      "short": "Contact & Email Data Enrichment",
+      "key": "mail",
+      "url": "",
+      "link": "Explore Contact & Email Data Enrichment",
+      "description": "Improve the completeness of authorised contact information.",
+      "example": "Permissioned contact records",
+      "output": "Contact file with validation status",
+      "review": "Check identity and channel permissions",
+      "bullets": [
+        "Append available verified business email and phone fields",
+        "Prepare relevant contact records for approved campaigns",
+        "Identify invalid addresses and unreachable numbers to reduce avoidable failures",
+        "Preserve consent and suppression requirements for outreach"
+      ],
+      "detail": "Complete and review relevant business contact attributes such as professional role, organization and available email evidence. Keep validation results separate from marketing permissions, and flag uncertain or unavailable values."
+    },
+    {
+      "title": "Firmographic & Demographic Enrichment",
+      "short": "Firmographic & Demographic Enrichment",
+      "key": "research",
+      "url": "",
+      "link": "Explore Firmographic & Demographic Enrichment",
+      "description": "Add contextual fields for legitimate audience and market analysis.",
+      "example": "Company or approved audience data",
+      "output": "Segmentable attribute dataset",
+      "review": "Check provenance and permitted use",
+      "bullets": [
+        "Append company industry, revenue band, size and location",
+        "Build consistent attributes for audience and market segmentation",
+        "Supply fields relevant to ideal customer profiles and qualification",
+        "Support research for expansion and commercial planning"
+      ],
+      "detail": "Combine company sector, employee-size bands, location and other approved attributes for meaningful classification. Where audience data is involved, use permitted categories and avoid inferring sensitive personal characteristics."
+    },
+    {
+      "title": "Data Cleansing",
+      "short": "Data Cleansing",
+      "key": "review",
+      "url": "/data-cleansing-services",
+      "link": "Explore Data Cleansing",
+      "description": "Resolve errors that would undermine enrichment and analysis.",
+      "example": "Existing records",
+      "output": "Clean enriched dataset",
+      "review": "Check duplicates and formats",
+      "bullets": [
+        "Identify and resolve obsolete or duplicate records",
+        "Normalize formats across business systems",
+        "Review discrepancies affecting reporting and accuracy",
+        "Prepare structured records for analytics and automation"
+      ],
+      "detail": "Correct duplicates, inconsistent values and stale attributes before enriching a dataset. This helps prevent an enrichment process from duplicating records or attaching new information to the wrong entity."
+    },
+    {
+      "title": "Sales & Marketing Data Enrichment",
+      "short": "Sales & Marketing Data Enrichment",
+      "key": "science",
+      "url": "",
+      "link": "Explore Sales & Marketing Data Enrichment",
+      "description": "Provide usable attributes for prioritizing accounts and campaigns.",
+      "example": "Target account and campaign brief",
+      "output": "Campaign-ready segment file",
+      "review": "Check attribution and eligibility",
+      "bullets": [
+        "Add account and lead intelligence aligned with the sales brief",
+        "Provide relevant attributes for tailored marketing messages",
+        "Improve visibility of pipeline segments through consistent fields",
+        "Support more precise targeting and measurement of campaign results"
+      ],
+      "detail": "Build practical sales and marketing datasets using agreed segment definitions and decision-maker roles. Return fields that can be used for account prioritization, campaign planning and relevant personalization."
+    }
+  ],
+  "support": [
+    "Have a specific data enrichment requirement?",
+    "Share existing record identifiers, target fields, permitted sources and CRM import rules. We can define a practical scope and delivery model.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Better account segmentation",
+      [
+        [
+          "More relevant account groups",
+          "Group accounts by meaningful sector, size and geography criteria."
+        ],
+        [
+          "Better qualification",
+          "Give sales teams context before they decide whether an account fits."
+        ],
+        [
+          "Less manual prospect research",
+          "Reduce repeated research into the same companies."
+        ]
+      ]
+    ],
+    [
+      "More useful CRM records",
+      [
+        [
+          "Clearer lead prioritization",
+          "Add relevant company attributes to existing CRM records."
+        ],
+        [
+          "Fewer field gaps",
+          "Protect current verified values through agreed update rules."
+        ],
+        [
+          "More reliable reporting",
+          "Improve the usefulness of account and contact reports."
+        ]
+      ]
+    ],
+    [
+      "Lower enrichment overhead",
+      [
+        [
+          "Less repetitive research",
+          "Assign repeated source research to a managed delivery team."
+        ],
+        [
+          "More current account profiles",
+          "Review priority accounts more frequently when their details change."
+        ],
+        [
+          "Flexible processing capacity",
+          "Focus internal staff on relationship development rather than routine lookup."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Field-led profile enrichment",
+      "We add approved company attributes and review entity matches against reference sources. Begin with the actual qualification or segmentation decision. Selecting relevant fields, rather than collecting every available detail, reduces unnecessary research and gives sales teams information they can use."
+    ],
+    [
+      "Controlled CRM updates",
+      "We map enriched attributes to agreed fields and preserve valid existing values. A controlled change file makes it easier to approve new fields without overwriting reliable account data or breaking CRM relationships."
+    ],
+    [
+      "Managed refresh and review",
+      "We combine source research, matching and repeatable updates with exception reporting. Define refresh priorities for fields that change most frequently and use exception reporting to avoid repeatedly searching for attributes that cannot be established."
+    ]
+  ],
+  "industries": [
+    [
+      "E-commerce & Retail",
+      "Enrich customer and supplier business profiles for category, segment and partner analysis.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Technology & ITES",
+      "Add organization context to SaaS accounts, leads and partner databases.",
+      "/ites",
+      "prompt"
+    ],
+    [
+      "Finance & Accounting",
+      "Complete relevant company attributes for counterparty and supplier reviews.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Real Estate",
+      "Enrich brokerage, developer and property-related business accounts for market segmentation.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Add carrier, shipper and logistics-company profiles for network and commercial analysis.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Energy & Utilities",
+      "Complete contractor and supplier organization profiles for procurement research.",
+      "/energy-and-utilities",
+      "energy"
+    ],
+    [
+      "Healthcare",
+      "Enrich permitted provider and healthcare organization records for administrative workflows.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Marketing & Advertising",
+      "Support account-based campaign planning using relevant and permitted business attributes.",
+      "",
+      "marketing"
+    ]
+  ],
+  "process": [
+    [
+      "Define attributes",
+      "Agree what information will be added and why.Agree what information will be added and why."
+    ],
+    [
+      "Identify matches",
+      "Use approved identifiers and sources to resolve the correct entity.Use approved identifiers and sources to resolve the correct entity."
+    ],
+    [
+      "Validate a sample",
+      "Review representative attribute values, confidence and conflicts.Review representative attribute values, confidence and conflicts."
+    ],
+    [
+      "Enrich and review",
+      "Add supported attributes and flag unavailable or conflicting evidence.Add supported attributes and flag unavailable or conflicting evidence."
+    ],
+    [
+      "Deliver updates",
+      "Provide mapped records and plan recurring refreshes if needed.Provide mapped records and plan recurring refreshes if needed."
+    ]
+  ],
+  "quality": [
+    [
+      "Confirm entity identity",
+      "Agree matching keys and minimum confidence for each type of entity. Confirm company identity with approved domains, legal names or identifiers before adding firmographic fields."
+    ],
+    [
+      "Review field evidence",
+      "Check representative attributes against permitted sources and document dates. Distinguish dated estimates and unavailable information from supported attributes in the delivered dataset."
+    ],
+    [
+      "Protect existing values",
+      "Flag conflicts and apply non-overwrite rules before any update. Review any proposed change that would replace a more recent or trusted CRM value."
+    ]
+  ],
+  "security": [
+    [
+      "Authorized access",
+      "Agree permitted sources, role-based access and the minimum information required for the assignment. Limit collection to approved attributes and licensed or permitted sources relevant to the stated business purpose."
+    ],
+    [
+      "Controlled handling",
+      "Define approved storage, transfer, retention and deletion arrangements before sharing production records. Restrict exports of account and contact profiles and keep source references only as permitted."
+    ],
+    [
+      "Client approval and escalation",
+      "Agree approval authority, handling of uncertain records and escalation of security or policy concerns. The client approves attribute use, contact eligibility and rules for overwriting existing CRM fields."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model based on record count, target attributes, source availability, match complexity, update frequency and target schema. Confirm commercial terms and acceptance criteria before work starts.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Enrich a specific account list or CRM export for a defined campaign, segment or reporting requirement.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Review changing account and contact attributes on an agreed refresh schedule.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Support ongoing enrichment for sales operations, CRM teams or multi-market account databases.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess sample match quality, supported field coverage and target CRM mapping.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on record count, target attributes, source availability, match complexity, update frequency and target schema. Provide a sample and the required output format to receive a tailored quotation.",
+  "comparisonIntro": "Compare who owns the data enrichment workflow, tools and review. The best model depends on your data and business requirements.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, quality review and reporting; your team approves scope and acceptance.",
+      "Recurring account enrichment, changing attributes and research-intensive CRM updates."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Account research requiring constant collaboration with sales and direct access to internal systems."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Straightforward attribute lookup with licensed data and staff to review matches."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A limited, defined account research assignment with internal quality review."
+    ]
+  ],
+  "caseIntro": "See how a consulting firm improved its Salesforce records and a telecoms team reconciled customer data across systems.",
+  "cases": [
+    [
+      "CONSULTING · CRM DATA",
+      "Salesforce data cleansing and enrichment",
+      "A consulting firm improved customer and prospect records for account-based marketing.",
+      [
+        [
+          "100k+",
+          "Records reviewed"
+        ],
+        [
+          "52%",
+          "Reported conversion increase"
+        ]
+      ],
+      "/case-studies/salesforce-data-cleansing-enrichment",
+      "team"
+    ],
+    [
+      "TELECOMMUNICATIONS · DATA QUALITY",
+      "Telecom data cleansing and record reconciliation",
+      "A telecommunications enterprise consolidated fragmented information through an AI-assisted cleansing framework.",
+      [
+        [
+          "7.5M+",
+          "Customer and account records validated"
+        ],
+        [
+          "850k+",
+          "Duplicate or obsolete entries removed"
+        ]
+      ],
+      "/case-studies/ai-ml-driven-data-cleansing-telecommunications-enterprise",
+      "review"
+    ]
+  ],
+  "related": [
+    [
+      "Data Management Services",
+      "Coordinate cleansing, enrichment, validation, standardization and ongoing database maintenance around shared business rules and data ownership.",
+      "/data-management-services",
+      "entry"
+    ],
+    [
+      "Data Appending Services",
+      "Complete specific email, phone, address and company fields using approved matching rules and field-level evidence.",
+      "/data-appending-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check required fields, source evidence and accepted formats; separate supported data from records that need correction or review.",
+      "/data-validation-services",
+      "review"
+    ],
+    [
+      "List Building Services",
+      "Build focused B2B prospect and company lists using agreed targeting criteria, verified attributes and CRM-ready delivery.",
+      "/list-building-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is B2B data enrichment?",
+      "B2B enrichment adds relevant company and professional attributes to existing records. These may include industry, location, company size, business domain and authorized contact fields, depending on the purpose and available evidence. Start with a clear list of target attributes and the business decision each field will support."
+    ],
+    [
+      "Service scope",
+      "Can you verify AI-generated company information before it enters our CRM?",
+      "Yes. Specify approved sources and which fields may be changed. Reviewers can compare suggested values with published evidence, retain the source and flag conflicts before an import. Leave unsupported fields blank or unchanged."
+    ],
+    [
+      "Service scope",
+      "What is the difference between enrichment and appending?",
+      "Appending fills specified missing fields. Enrichment is broader: it can add context, update existing attributes and identify quality problems to make a record more useful for a business decision. Appending usually fills specific gaps; enrichment can add new context, classification and updated information beyond the original schema."
+    ],
+    [
+      "Methods & systems",
+      "Can you enrich Salesforce and HubSpot records?",
+      "Yes, subject to approved access and field mapping. We can work from exports or an agreed system workflow, preserving record IDs and reviewing proposed changes before import. A mapped import file and representative test batch allow CRM owners to approve changes before updating production."
+    ],
+    [
+      "Methods & systems",
+      "Can you enrich data for account-based marketing?",
+      "We can add agreed firmographic and account attributes for audience segmentation and qualification. Campaign eligibility, lawful use and suppression requirements remain part of the approved brief. Agree target account criteria, priority segments and permitted contact fields first."
+    ],
+    [
+      "Quality & controls",
+      "How do you deal with unavailable company attributes?",
+      "We return an explicit unavailable or review status rather than inventing information. Where sources disagree, we document the conflict and follow the agreed resolution procedure. An unavailable value is reported as such; we do not treat an estimate as a verified fact."
+    ],
+    [
+      "Quality & controls",
+      "Will you overwrite existing CRM fields?",
+      "Only according to the agreed update policy. A non-overwrite rule can retain valid existing values and deliver proposed corrections separately for review. Set field-level overwrite rules and protect trusted values or recent internal updates."
+    ],
+    [
+      "Delivery & maintenance",
+      "How can enriched data improve lead scoring?",
+      "Additional company and account attributes allow your team to apply more relevant qualification criteria. The enrichment supplies the fields; your team determines the scoring logic and assesses its effectiveness. Your team defines scoring weights; additional attributes can make the inputs more complete, but cannot guarantee a sale."
+    ],
+    [
+      "Pricing & engagement",
+      "What determines the cost of data enrichment?",
+      "Pricing depends on the number of records, target attributes, match complexity, permitted source availability and refresh needs. A sample helps establish expected coverage and effort. Attribute complexity, market coverage, source licences, matching effort and review frequency affect the quotation."
+    ],
+    [
+      "Pricing & engagement",
+      "Can we start with a sample before outsourcing data enrichment?",
+      "Yes. Share existing record identifiers, target fields, permitted sources and CRM import rules. We can assess feasibility and agree a representative sample, acceptance checks and commercial terms before a wider engagement. Evaluate match and fill rates separately, with an example of unsupported or conflicting data."
+    ],
+    [
+      "Quality & controls",
+      "How is our information protected during data enrichment?",
+      "Agree the permitted purpose, source access, role permissions, transfer channel, retention and deletion arrangements before sharing production data. Use anonymized samples for initial scoping; any regulatory or contractual requirements are assessed for the specific engagement. Agree permitted sources and use before personal or commercially sensitive data is handled."
+    ]
+  ],
+  "seo": {
+    "title": "Data Enrichment Services | Computyne",
+    "description": "Enrich B2B and CRM data with verified company and contact attributes. Computyne provides source checks, field mapping and managed data enrichment services.",
+    "canonical": "https://www.computyne.com/data-enrichment-services",
+    "alt": "Data Enrichment Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Basic contact lists lack the company context needed to prioritize accounts.",
+    "Incomplete fields make scoring, routing and reporting unreliable.",
+    "Internal teams repeatedly research the same records as details change."
+  ]
+}

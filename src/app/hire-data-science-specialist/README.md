@@ -1,0 +1,14 @@
+# Computyne Hire Data Science Specialist — Master V12 Final
+
+## Installation
+Replace `src/app/hire-data-science-specialist/` with the included route folder. Copy `public/service-images/hire-data-science-specialist-social.webp` to your website's public assets. Existing shared Header, Footer, BackToTop, JsonLd and ServiceQuoteForm imports remain unchanged. No new production dependencies. The accompanying standalone HTML preview is separate: it uses simplified shared components, noindex/nofollow and a simulated enquiry form, and should not be deployed as the production route.
+
+## Design and content
+- Based on the approved Hire Web Researchers Revision 4 and the latest Data Entry Specialist V12 design. Header-aligned gutters, responsive section spacing, graphic-left/content-right overview, navy/teal hero, compact interactive graphics, 2–1 impact, 4–4 industry cards, illustrated platforms/comparison/case studies, consistent CTA buttons.
+- Original 5 services/25 bullets, 10 benefits, 5 delivery pairs, 5 process steps, 6 quality controls, 8 technology groups, 5 engagement models, 6 comparison factors, 2 case studies, 12 FAQs, meta and original structured data retained. Minor public-facing copy edits remove source/advertising notes and fix capitalisation. Illustrative analytics charts do not represent actual performance.
+- Uses the earlier supplied indicative fractional Data Science range of $1,200–$1,500 USD/month; other models are quoted, not invented. Weekly allocation, proof-of-concept scope/fees and commercial terms require confirmation. All five original engagement models retained as three main pricing cards plus two supporting cards.
+- Eight primary industry cards link to established Computyne routes. Three new use-case descriptions for Real Estate, ITES and Staffing & Recruitment are proposed. Manufacturing, Telecommunications, SaaS & Technology, and Marketing & Digital Advertising are retained in expandable additional use cases without unrelated links. Confirm local route availability before deployment.
+- Related Services avoids duplication of the Data Management and Image Annotation links present in Solutions; Data Validation and Data Extraction are added as complementary destinations. Original ongoing support text is included within Quality Assurance; closing conversion text is included in the enquiry introduction instead of another banner. Unused route-local HireSections and ExploreButton are omitted; verify no other route imports them.
+
+## Validation
+Source JSX transpilation and local render, CSS parsing, all content counts, FAQ/schema parity, and 13-width Chromium preview checks (320–2560px), all solution and FAQ tabs, simulated quote/pilot actions and expandable details passed. See QA-results.json. The full production Next.js build, actual theme fonts and header/footer components, live industry URLs and live form submission have not been tested. Verify these in your complete application.

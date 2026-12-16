@@ -1,0 +1,18 @@
+PASS: document content, 24 bullets, 10 benefits, eight segments, six security cards, 11 FAQs + schema, two cases, five illustrated links; no duplicate IDs or private research in public content
+320 PASS: commercial columns 1 related columns 1
+360 PASS: commercial columns 1 related columns 1
+390 PASS: commercial columns 1 related columns 1
+414 PASS: commercial columns 1 related columns 1
+480 PASS: commercial columns 1 related columns 1
+600 PASS: commercial columns 1 related columns 1
+768 PASS: commercial columns 2 related columns 3
+820 PASS: commercial columns 2 related columns 3
+1024 PASS: commercial columns 2 related columns 3
+1280 PASS: commercial columns 4 related columns 5
+1440 PASS: commercial columns 4 related columns 5
+1920 PASS: commercial columns 4 related columns 5
+2560 PASS: commercial columns 4 related columns 5
+PASS: all six solution tabs, desktop/mobile keyboard navigation, four FAQ categories, seven preview CTA actions; no page JavaScript errors
+PASS: 1200 x 630 WebP social image
+PASS: TypeScript JSX parser (page.js, ResumeSolutions.js, ResumeFaq.js, ResumeIcon.js); all server page CSS module keys present.
+Production build, global styling, live form, deployed routes, schema validator and performance testing pending.

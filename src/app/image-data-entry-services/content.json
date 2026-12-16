@@ -1,0 +1,536 @@
+{
+  "hero": {
+    "title": "Outsourced Image Data Entry & OCR Data Capture Services",
+    "tagline": "From visual information to usable digital records.",
+    "description": "Convert scans, photographs, forms and complex image-based documents into structured business data. Computyne combines OCR-assisted extraction with specialist source review, indexing and field mapping. Receive searchable records or system-ready files with uncertain characters and missing information clearly flagged, reducing the work required to make visual sources usable.",
+    "actions": [
+      "Get a Free Quote",
+      "Discuss a Sample"
+    ]
+  },
+  "trust": [
+    [
+      "Since 2009",
+      "Data and outsourcing experience"
+    ],
+    [
+      "ISO/IEC 27001",
+      "Information security certification"
+    ],
+    [
+      "Defined quality checks",
+      "Agreed acceptance criteria"
+    ],
+    [
+      "Controlled workflows",
+      "Documented review and escalation"
+    ],
+    [
+      "Flexible engagement",
+      "Project or ongoing delivery"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "Convert image-based information into reliable, searchable records"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Specialized image data entry capabilities"
+    ],
+    "industries": [
+      "Industries we support",
+      "Where image data entry supports business operations"
+    ],
+    "quality": [
+      "Quality, security & compliance",
+      "Quality checks and controlled information handling"
+    ],
+    "pricing": [
+      "Engagement models & pricing",
+      "Choose the right image data entry engagement"
+    ],
+    "comparison": [
+      "Comparison",
+      "Compare managed outsourcing with alternative approaches"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Published outcomes from related data projects"
+    ],
+    "related": [
+      "Related services",
+      "Complementary services for your image data entry workflow"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "Frequently asked questions about image data entry"
+    ]
+  },
+  "overview": [
+    "Image data entry services convert information contained in scans, photographs, image-based PDFs and visual documents into searchable text, structured fields and indexed records. Computyne supports businesses that need to use information locked inside image files without relying entirely on manual transcription. We scope the required fields, file formats and output structure first, then select the appropriate combination of OCR-assisted capture and human review.",
+    "Different image sources require different processing methods. Clean printed text may be recognized automatically, while handwriting, rotated pages, faint characters, charts and complex tables need closer review. Product photographs may also need approved metadata, labels and associations with a SKU or catalog record. We preserve the source file or page reference and map captured information into the agreed spreadsheet, database, ERP, CRM or content management format. An uncertain character is flagged for review rather than automatically accepted.",
+    "By outsourcing image data entry, organizations can process archived files, recurring forms and visual product assets through a managed delivery workflow. We review a representative sample to establish readability, required field accuracy and the amount of manual verification needed. Deliverables can include searchable text, structured data, image indexes and exception registers. Your team determines the acceptable transformations, security requirements and final approval rules for sensitive or ambiguous records."
+  ],
+  "challenges": [
+    [
+      "OCR output is not always trustworthy",
+      "Low resolution, distorted scans, handwriting and similar-looking characters can cause OCR to misread identifiers, amounts or names. A plausible-looking result may pass a simple format check even when the source says something different.",
+      "research"
+    ],
+    [
+      "Complex layouts lose their structure",
+      "Tables, multi-column pages, charts and forms can be interpreted in the wrong reading order. Values separated from their labels or units may be assigned to the wrong field during conversion.",
+      "document"
+    ],
+    [
+      "Unindexed images are difficult to retrieve",
+      "Large file archives often rely on inconsistent filenames, folders or disconnected references. Without a document or product identifier, the business cannot reliably locate the original image associated with a record.",
+      "list"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Image Data Extraction Services",
+      "short": "Image Data Extraction Services",
+      "key": "document",
+      "url": "",
+      "link": "Explore Image Data Extraction Services",
+      "description": "Make image-based documents available as usable text or structured data. Optical character recognition can accelerate machine-readable sources, while difficult handwriting, faint scans and table boundaries require explicit review rules and manual correction.",
+      "example": "Scanned forms, photos and table images",
+      "output": "Structured extracted text and field files",
+      "review": "Source comparison and ambiguous characters",
+      "bullets": [
+        "Extract approved fields with OCR-assisted image processing",
+        "Review recognized text and uncertain values against source images",
+        "Process photographs and scanned documents in agreed formats",
+        "Capture table cells and complex layouts with documented mapping"
+      ]
+    },
+    {
+      "title": "Image Data Validation & Cleansing",
+      "short": "Image Data Validation & Cleansing",
+      "key": "review",
+      "url": "/data-cleansing-services",
+      "link": "Explore Image Data Validation & Cleansing",
+      "description": "Recognition output may look plausible while still containing character substitutions, missing columns or incorrect totals. We compare critical values with the image, apply agreed rules and preserve unresolved content instead of filling gaps from assumptions.",
+      "example": "Extracted image-derived records",
+      "output": "Corrected or flagged records",
+      "review": "Field type, source text and record count",
+      "bullets": [
+        "Apply multi-stage source-to-output checks to recognized fields",
+        "Use validation rules to identify inconsistent or malformed values",
+        "Standardize approved formats for target systems",
+        "Record corrections and ambiguous fields to maintain confidence in the dataset"
+      ]
+    },
+    {
+      "title": "Image Data Categorization & Indexing",
+      "short": "Image Data Categorization & Indexing",
+      "key": "list",
+      "url": "",
+      "link": "Explore Image Data Categorization & Indexing",
+      "description": "Image archives become difficult to retrieve when filenames alone identify the content. We organize files using an agreed taxonomy, associate them with the right business record and maintain tags for reliable search and retrieval.",
+      "example": "Source images and classification rules",
+      "output": "Searchable image index and metadata",
+      "review": "File ID, category and page association",
+      "bullets": [
+        "Classify images using approved document or product taxonomies",
+        "Capture metadata for search and record retrieval",
+        "Index file, page and associated record references",
+        "Prepare consistent categories for reporting and analytics workflows"
+      ]
+    },
+    {
+      "title": "Image Data Integration Services",
+      "short": "Image Data Integration Services",
+      "key": "entry",
+      "url": "",
+      "link": "Explore Image Data Integration Services",
+      "description": "An OCR output is not necessarily ready for a business system. We align fields and types with the destination, prepare imports and review rejected records. Authorized integrations and access methods are confirmed during scoping.",
+      "example": "Reviewed extracted fields and target schema",
+      "output": "Mapped import files or approved system records",
+      "review": "Import totals and rejected records",
+      "bullets": [
+        "Map extracted image data to approved destination fields",
+        "Prepare records for ERP, CRM and content management environments",
+        "Transfer reviewed data through the agreed secure channel",
+        "Support repeatable high-volume batches with reconciliation reports"
+      ]
+    }
+  ],
+  "support": [
+    "Discuss your image data entry requirements",
+    "Share representative images, required fields, expected file format and examples of difficult or unreadable sources. We can help define a representative sample and delivery plan.",
+    "Discuss Your Requirements"
+  ],
+  "benefits": [
+    [
+      "Reduce manual transcription effort",
+      [
+        [
+          "Less repetitive typing",
+          "Automate suitable capture while retaining human review where it matters."
+        ],
+        [
+          "More predictable conversion effort",
+          "Estimate work using representative images and required fields."
+        ],
+        [
+          "Flexible archive capacity",
+          "Process defined backlogs without diverting core staff."
+        ]
+      ]
+    ],
+    [
+      "Improve reliability of extracted information",
+      [
+        [
+          "Fewer recognition errors",
+          "Focus review on critical characters, identifiers and numeric fields."
+        ],
+        [
+          "Less import rework",
+          "Map reviewed fields to the agreed destination structure."
+        ],
+        [
+          "Traceable corrections",
+          "Keep the source and review outcome available for follow-up."
+        ]
+      ]
+    ],
+    [
+      "Make visual archives easier to use",
+      [
+        [
+          "Faster retrieval",
+          "Use consistent identifiers, document types and metadata."
+        ],
+        [
+          "More useful analytics inputs",
+          "Organize captured fields into structured data rather than isolated images."
+        ],
+        [
+          "Easier ongoing processing",
+          "Apply repeatable mappings to future batches and archive additions."
+        ]
+      ]
+    ]
+  ],
+  "why": [
+    [
+      "Hybrid OCR and specialist review",
+      "Use OCR where source readability supports it, then route uncertain fields and complex layouts to human review. Agree the capture template and quality measurement before wider processing."
+    ],
+    [
+      "Source-to-field validation",
+      "We compare critical values with the original image, check field formats and preserve source references. Where the source is ambiguous, the output records a review status instead of an invented value."
+    ],
+    [
+      "Structured indexing and integration",
+      "Define metadata, taxonomies and record keys, then prepare searchable indexes and mapped delivery files. Link approved output to its image or page reference."
+    ]
+  ],
+  "industries": [
+    [
+      "Healthcare & Life Sciences",
+      "Capture authorized administrative forms and scanned document references with agreed privacy safeguards.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Finance & Accounting",
+      "Extract invoice, receipt and form fields for structured finance-system review.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "E-commerce & Retail",
+      "Associate product imagery, supported attributes and metadata with catalog records.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Real Estate",
+      "Index scanned property documentation, reports and approved image references.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "Logistics & Transportation",
+      "Capture fields from scanned delivery notes, freight documents and shipment forms.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Insurance",
+      "Convert approved claim and policy document images into indexed administrative data.",
+      "",
+      "review"
+    ],
+    [
+      "Education & Publishing",
+      "Digitize approved forms, archive pages and visual reference material for retrieval.",
+      "",
+      "education"
+    ],
+    [
+      "Technology & ITES",
+      "Prepare structured text and metadata from approved image collections for business systems.",
+      "/ites",
+      "prompt"
+    ]
+  ],
+  "process": [
+    [
+      "Inspect sample images and source quality",
+      "Review file types, resolution, layout variation, language and required fields. Agree how unreadable or ambiguous content is handled before establishing a target output."
+    ],
+    [
+      "Configure OCR and capture templates",
+      "Choose appropriate recognition and manual capture methods. Set up source identifiers, layout mappings, field rules and secure handling arrangements."
+    ],
+    [
+      "Test a representative batch",
+      "Process typical and difficult image samples. Compare critical fields to the source and review table structure, recognition errors and unresolved content with your team."
+    ],
+    [
+      "Extract, validate and index",
+      "Capture the agreed fields, check uncertain values and map reviewed records to the required format. Maintain file and page associations so the output can be traced."
+    ],
+    [
+      "Deliver and reconcile",
+      "Provide the agreed files or authorized system updates. Reconcile image counts, output records and exceptions, then review recurring recognition issues."
+    ]
+  ],
+  "quality": [
+    [
+      "Assess legibility and layout",
+      "Identify unreadable text, unusual layouts, missing pages and image-quality issues. Define which values require manual review and which can use OCR-assisted capture."
+    ],
+    [
+      "Verify critical fields against images",
+      "Compare names, identifiers, amounts and other agreed critical fields to the source. Check table row alignment, units and destination formats before release."
+    ],
+    [
+      "Flag rather than guess",
+      "Retain ambiguous characters and source references for review. Report unresolved fields and rejected images separately from completed records."
+    ]
+  ],
+  "security": [
+    [
+      "Limit source-image access",
+      "Agree the permitted processing purpose, named users and restrictions on image exports. Avoid sending confidential files to unapproved recognition services."
+    ],
+    [
+      "Control storage and retention",
+      "Confirm secure transfer, storage, OCR processing environment, retention and deletion. Use anonymized samples to assess feasibility before production."
+    ],
+    [
+      "Protect content rights and final decisions",
+      "The client confirms rights to process source images and approve corrections. Regulated interpretations and material record changes require the designated owner."
+    ]
+  ],
+  "pricingIntro": "Choose a delivery model according to image quality, number of pages, field counts, handwriting and table complexity, output schema and review depth. We agree the commercial terms, scope and acceptance criteria before production.",
+  "prices": [
+    [
+      "One-off project",
+      "Custom quote",
+      "Per scoped assignment",
+      "Complete a defined image data entry backlog or migration with a clear handover.",
+      [
+        "Agreed input and output",
+        "Defined acceptance criteria",
+        "Documented exceptions"
+      ],
+      "Request a Project Quote"
+    ],
+    [
+      "Recurring delivery",
+      "Custom quote",
+      "Per agreed schedule",
+      "Maintain ongoing image data entry work around agreed volumes, cutoffs and reporting.",
+      [
+        "Agreed coverage and cadence",
+        "Recurring quality checks",
+        "Change reporting"
+      ],
+      "Discuss Recurring Delivery"
+    ],
+    [
+      "Managed team",
+      "Custom quote",
+      "Ongoing agreement",
+      "Allocate dedicated capacity to recurring image data entry workflows, with coordinated review.",
+      [
+        "Defined responsibilities",
+        "Capacity matched to volume",
+        "Operational reporting"
+      ],
+      "Request a Team Quote"
+    ],
+    [
+      "Sample / pilot",
+      "Scoped sample",
+      "Terms agreed upfront",
+      "Assess representative image data entry inputs and output requirements before committing.",
+      [
+        "Representative records",
+        "Agreed evaluation criteria",
+        "Feasibility review"
+      ],
+      "Discuss a Sample"
+    ]
+  ],
+  "budgetExample": "Pricing depends on image quality, number of pages, field counts, handwriting and table complexity, output schema and review depth. A representative sample helps estimate review effort and throughput before a quotation is agreed.",
+  "comparisonIntro": "Compare who manages image data entry, reviews exceptions and owns the final business decisions.",
+  "comparison": [
+    [
+      "Computyne managed service",
+      "We coordinate agreed processing, review and reporting; your team retains approval.",
+      "Recurring or complex image data entry workloads needing managed capacity."
+    ],
+    [
+      "In-house team",
+      "Your team owns staffing, tools, process and review.",
+      "Permanent ownership of acceptance rules and regulated business decisions."
+    ],
+    [
+      "Self-service tools",
+      "Your team configures tools, interprets results and resolves exceptions.",
+      "Stable, repeatable tasks with internal resources to resolve exceptions."
+    ],
+    [
+      "Independent contractor",
+      "Management and review responsibilities depend on the arrangement.",
+      "A bounded batch of records with clear evidence and internal review requirements."
+    ]
+  ],
+  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
+  "cases": [
+    [
+      "Logistics | Related AI automation",
+      "AI-assisted invoice processing for a global logistics company",
+      "Computyne automated invoice capture and matching, with exception handling and ERP integration to improve accounts payable processing.",
+      [
+        [
+          "60%",
+          "faster AP turnaround"
+        ],
+        [
+          "95%",
+          "fewer data entry errors"
+        ]
+      ],
+      "/case-studies/invoice-processing-automation-for-global-logistics-company",
+      "invoice"
+    ],
+    [
+      "Recruitment | Related workflow automation",
+      "Automated resume data collection for a recruitment firm",
+      "Computyne automated candidate-data capture and structured profiles for the client’s applicant tracking workflow.",
+      [
+        [
+          "80%",
+          "less manual effort"
+        ],
+        [
+          "40%",
+          "faster hiring cycle"
+        ]
+      ],
+      "/case-studies/automating-resume-data-collection-from-handshake",
+      "document"
+    ]
+  ],
+  "related": [
+    [
+      "Data Extraction Services",
+      "Convert PDFs, scanned forms, websites and business databases into structured records.",
+      "/data-extraction-services",
+      "entry"
+    ],
+    [
+      "Document Digitization Services",
+      "Convert approved paper and scanned documents into indexed digital records.",
+      "/document-digitization-services",
+      "entry"
+    ],
+    [
+      "Data Entry Services",
+      "Keep your business records complete and available without expanding your internal processing team.",
+      "/data-entry-services",
+      "entry"
+    ],
+    [
+      "Data Validation Services",
+      "Check business, contact and operational records before they enter critical workflows.",
+      "/data-validation-services",
+      "entry"
+    ]
+  ],
+  "faqs": [
+    [
+      "Service scope",
+      "What is image data entry?",
+      "Image data entry converts information contained in scans, photos and image-based documents into structured fields, searchable text or metadata. Computyne combines capture, field mapping and review so businesses can use image-derived information in their operational systems rather than leaving it locked in files."
+    ],
+    [
+      "Service scope",
+      "How is image data entry different from image annotation?",
+      "Image data entry extracts or records information for a business record, index or application. Image annotation labels visual objects or regions for machine learning or other analytical purposes. Product metadata and document indexing may overlap, but the deliverables and acceptance criteria differ."
+    ],
+    [
+      "Methods & systems",
+      "Can you convert images into Excel or CSV?",
+      "Yes. We can map required fields, rows and columns from suitable image sources to agreed spreadsheet or CSV formats. Complex tables need a representative sample to clarify headings, merged cells, units and row boundaries before production."
+    ],
+    [
+      "Methods & systems",
+      "Can OCR handle handwriting and low-resolution scans?",
+      "OCR performance varies with language, legibility, resolution and layout. Handwritten or faint content may need specialist transcription and manual review. We assess sample images to determine suitable methods and flag unclear characters rather than promise perfect recognition."
+    ],
+    [
+      "Quality & controls",
+      "How do you check OCR data accuracy?",
+      "We compare agreed critical fields with the original image, use rule-based checks and review uncertain recognition results. Accuracy should be defined per field or record with a clear sampling method. Unreadable values are reported separately, not counted as confirmed information."
+    ],
+    [
+      "Quality & controls",
+      "What happens if an image is missing or illegible?",
+      "The file or page receives an exception status with the source identifier and reason. Your team can provide a clearer copy, authorize a partial record or decide whether to exclude the item. We do not infer unsupported content merely to complete a dataset."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can you index image archives and attach metadata?",
+      "Yes. We can classify approved files, record metadata and associate images with existing document or product IDs. Agree the taxonomy, naming rules and required attributes before processing. Source references help users retrieve the correct image later."
+    ],
+    [
+      "Delivery & maintenance",
+      "Can the extracted information be integrated into our business systems?",
+      "We can prepare mapped data for CRM, ERP, CMS and database workflows, subject to the target schema and authorized access. A sample import or record update helps confirm field types, required values and error handling before production delivery."
+    ],
+    [
+      "Pricing & engagement",
+      "How much does outsourced OCR and image data entry cost?",
+      "Cost depends on image counts, page structure, required fields, source readability, language and manual review effort. Send a representative batch that includes difficult examples and expected output. We can then propose a scoped project or recurring delivery arrangement."
+    ],
+    [
+      "Quality & controls",
+      "How are confidential images protected?",
+      "Agree processing purpose, permitted tools, role permissions, transfer, storage and retention before production. Sensitive files should not be uploaded to public or unapproved recognition tools. Any applicable healthcare, financial or contractual safeguards must be confirmed for the specific engagement."
+    ]
+  ],
+  "seo": {
+    "title": "Image Data Entry Services | Computyne",
+    "description": "Outsource image data entry and OCR-assisted extraction. Convert scans, photos, forms and tables into structured, searchable records with human review.",
+    "canonical": "https://www.computyne.com/image-data-entry-services",
+    "alt": "Image Data Entry Services - Computyne workflow"
+  },
+  "benefitChallenges": [
+    "Staff must repeatedly open image files, read values and re-enter them in a spreadsheet or application.",
+    "Character substitutions and lost table boundaries can turn readable-looking OCR output into incorrect records.",
+    "Unstructured file collections make documents and product images hard to locate, associate or analyze."
+  ]
+}

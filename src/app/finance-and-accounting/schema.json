@@ -1,0 +1,207 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/finance-and-accounting#webpage",
+      "url": "https://www.computyne.com/finance-and-accounting",
+      "name": "Finance & Accounting Outsourcing Services | Computyne",
+      "description": "Outsource accounts payable, invoice checks and reconciliations. Get validated records and a clear list of exceptions for your finance team.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/finance-and-accounting#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/finance-and-accounting#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is finance and accounting outsourcing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Finance and accounting outsourcing covers agreed transactional and administrative finance functions, including AP, AR, bookkeeping, reconciliation preparation, payroll support and reporting. Computyne supports defined processing and quality review, while authorized finance leaders and qualified professionals retain accounting policy, payment authority and statutory sign-off."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which accounting processes can Computyne support?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The published service scope includes accounts payable, accounts receivable, general ledger, payroll administration and finance reporting support. Individual engagements may focus on invoice matching, receipt allocation, reconciliation preparation or recurring transaction records. The exact duties and decision boundaries are agreed in advance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work in our accounting or ERP system?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We assess your existing application, transaction workflows, approved access roles and required training before proposing a delivery model. Work can use authorized system entry or structured file exchange. System compatibility and integration work are confirmed during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you support three-way invoice matching?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We capture invoice, purchase order and goods receipt references, then check agreed fields and tolerances. Missing receipts, unmatched amounts and duplicate candidates are recorded for review. Your designated finance users approve exceptions, payment scheduling and release according to company policy."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who approves payments and accounting adjustments?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your authorized finance personnel retain payment authority and approve accounting adjustments, bank-detail changes and other sensitive actions. Computyne can prepare transaction records, proposed changes and supporting evidence, but production approval follows the agreed segregation-of-duties model."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect payroll and financial information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We define named user access, permitted entities, confidentiality, secure channels and retention rules before live data is shared. Payroll and supplier bank information should be limited to the people and tasks that require it. Additional jurisdiction-specific obligations are reviewed with your organization."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can outsourcing help with month-end close?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, defined tasks can include ledger support, reconciliation preparation, outstanding-item tracking and supporting schedule preparation. We agree the close calendar and deliverable dates. The responsible accountant or finance leader reviews and approves the final financial results."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What reports will our finance team receive?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Reports can include transaction volumes, open AP or AR exceptions, reconciliation status, aging summaries and quality findings. We agree reporting fields and measurement definitions in advance, so the team can distinguish processing progress from balances or financial decisions requiring approval."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does finance and accounting outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on monthly volumes, entity count, transaction complexity, systems, review requirements and working-hour coverage. We can propose a defined project or ongoing managed support after reviewing representative transaction samples and your approval process."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with only accounts payable or a limited finance task?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A focused pilot or one-time batch can establish the processing effort, matching rules, exception rate and review process before extending scope. Agree commercial terms, access and acceptance criteria before sharing live financial records."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/finance-and-accounting#service",
+      "name": "Finance & Accounting Outsourcing Services",
+      "serviceType": "Finance & Accounting Outsourcing Services",
+      "url": "https://www.computyne.com/finance-and-accounting",
+      "description": "Outsource accounts payable, invoice checks and reconciliations. Get validated records and a clear list of exceptions for your finance team.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/finance-and-accounting#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Finance & Accounting solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Accounts Payable Outsourcing Services",
+              "description": "Prepare supplier invoices for the agreed AP workflow, linking them to purchase orders, receipts and vendor master records. Record exceptions clearly so authorized finance users can review payment readiness without relying on unsupported matches.",
+              "url": "https://www.computyne.com/invoice-processing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Accounts Receivable Outsourcing Services",
+              "description": "Maintain billing, customer and receipt information so finance teams can review outstanding balances and allocate payments accurately. Follow approved customer communication, collections and dispute-handling procedures."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "General Ledger Accounting Services",
+              "description": "Support ledger maintenance, reconciliation preparation and close-related records using the client's chart of accounts and posting rules. Document unresolved differences, proposed entries and review requirements for the responsible accountant."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Payroll Processing Outsourcing",
+              "description": "Support payroll administration with controlled employee and calculation inputs. Follow approved pay rules, deductions and cutoffs; retain sensitive decisions, payment authorization and statutory approvals with qualified client personnel."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Financial Reporting & Compliance Support",
+              "description": "Prepare operational finance reports and supporting evidence in the agreed reporting structure. Map relevant account and period definitions and record gaps for the responsible finance or compliance owner, rather than representing draft reports as approved submissions."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/finance-and-accounting#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.computyne.com/#industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Finance & Accounting",
+          "item": "https://www.computyne.com/finance-and-accounting"
+        }
+      ]
+    }
+  ]
+}

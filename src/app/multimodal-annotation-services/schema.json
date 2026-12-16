@@ -1,0 +1,223 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/multimodal-annotation-services#webpage",
+      "url": "https://www.computyne.com/multimodal-annotation-services",
+      "name": "Multimodal Annotation & Vision-Language Data | Computyne",
+      "description": "Multimodal annotation for vision-language and generative AI: image-text pairs, audio-text alignment, video events and sensor fusion. Managed review and delivery.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/multimodal-annotation-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/multimodal-annotation-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is multimodal annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Multimodal annotation connects labels across multiple input types, such as an image region and a text phrase or an audio segment and a transcript. It produces structured examples with explicit relationships that models can use for training or evaluation. The required alignment, identity and time conventions depend on the intended task."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you provide image-text instruction data and human feedback?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne advertises vision-language instruction-tuning and multimodal human-feedback capabilities. We can scope grounded instruction-response examples or preference comparisons using an approved rubric and suitable source material. Human feedback is training data, not a guarantee of model alignment; the engineering team is responsible for model optimization and deployment evaluation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are audio, video and sensor streams synchronized?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We first review the recording identifiers, timecodes, frame metadata and supplied calibration information. The client defines acceptable timing and spatial tolerances. Annotation associates observations using these conventions, while mismatches or missing metadata are recorded for review. We do not assume that different recordings are synchronized simply because they share a file name."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you annotate medical images linked to reports?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes support for DICOM and clinical-text combinations. Such projects require confirmed permissions, appropriate specialist review, secure access and a defined annotation scope. We can prepare image-report relationships for the agreed task; diagnosis, clinical judgment and regulatory validation remain with qualified client-appointed professionals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is visual grounding, and how is it different from captioning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Captioning describes an image or region in language. Visual grounding establishes a more explicit connection between a phrase and the corresponding visual object or location, such as a region identifier or box. The expected relationship and acceptable spatial tolerance are agreed so that a caption is not mistakenly accepted as an accurate region link."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure multimodal annotation quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Review the association itself, not just the individual label. A correct transcript linked to the wrong audio interval is a failed cross-modal example. Use the agreed temporal and spatial tolerance and document unmatched observations before release. We agree the reference examples, sampling plan, acceptable error types and reporting method during scoping. Review results refer to the accepted annotation specification, not a guaranteed model-performance score."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when annotators disagree?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We compare the disputed example against the approved instructions and route unresolved cases to an agreed reviewer. For missing source modalities, mismatched timestamps, unresolved entities and unsupported associations, the decision may require client clarification or specialist review. Document the outcome and applicable guideline version before reusing it on later batches."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect confidential training data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne publishes ISO/IEC 27001-aligned information security practices. For multimodal annotation, agree data access, confidentiality, storage, transfer and deletion requirements before production. Additional requirements such as privacy contracts, air-gapped environments or regulated-data handling must be confirmed for the specific engagement. Do not send sensitive samples before secure transfer is agreed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What will we receive after a multimodal annotation project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Deliverables can include aligned pairs, timestamped segments, relationship records and source references. We confirm the exact task structure, required export, guideline version, reporting and treatment of pending examples before production. A test export in paired JSONL records, timestamps, region IDs or task-specific sensor formats helps your team validate compatibility with its own ingestion and training workflows."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does multimodal annotation outsourcing cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on number of modalities, source synchronization, alignment tolerances, relationship complexity, domain expertise and review requirements. We first agree the annotation unit (linked pair, aligned segment, entity relationship or scoped sample) and assess representative examples to estimate production and review effort. Quotes can be structured per task, per batch or as ongoing managed capacity. The final fee and acceptance conditions are agreed before the larger workload begins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we start a pilot and scale multimodal annotation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share anonymized examples, the intended model task, estimated volumes, available tools and required outputs. A representative pilot helps validate source IDs, cross-modal relationships, time and spatial tolerances, grounding and uncertainty rules and establish realistic throughput. Once your team accepts the sample, we can agree the production schedule, allocation and review cadence. Pilot eligibility and commercial terms are confirmed during scoping."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/multimodal-annotation-services#service",
+      "name": "Multimodal Annotation Services",
+      "url": "https://www.computyne.com/multimodal-annotation-services",
+      "serviceType": "Multimodal Annotation Services",
+      "description": "Prepare training data that connects what AI models see, hear and read. Computyne's managed multimodal annotation services align image-text pairs, audio transcripts, video events and sensor observations around your task specification. Get a coordinated production and review workflow for vision-language, generative AI and spatial perception projects without managing separate labeling teams for every modality.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/multimodal-annotation-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "AI product, machine learning and enterprise data teams"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/multimodal-annotation-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Annotation Services",
+          "item": "https://www.computyne.com/data-annotation-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Multimodal Annotation Services",
+          "item": "https://www.computyne.com/multimodal-annotation-services"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+﻿record_id,source_document,page,field,ai_value,reviewed_value,decision,reason
+BX-704,PL-047 (fictional price list),3,Item code,BX-704,BX-704,Confirmed,The product code matches the source row.
+BX-704,PL-047 (fictional price list),3,Unit price,£48.00,£4.00,Corrected,The case price is GBP 48.00 for 12 units. The agreed rule permits division by case quantity.
+BX-704,PL-047 (fictional price list),3,Discount,0%,,Not listed,There is no published discount. A blank is different from a zero discount.
+BX-704,PL-047 (fictional price list),3,Valid from,1 June,,Flagged,The header says 1 June and the footnote says 1 July. The buyer must decide which applies.

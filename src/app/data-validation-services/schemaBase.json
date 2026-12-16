@@ -1,0 +1,22 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-validation-services#service",
+      "name": "Data Validation Services",
+      "serviceType": "Data validation and verification services",
+      "url": "https://www.computyne.com/data-validation-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides data validation services for organisations that need to verify contact, company and transactional records against agreed business rules and trusted sources before using them in operational systems. We combine rule-based checks and human review to flag discrepancies and deliver traceable, decision-ready datasets."
+    }
+  ]
+}

@@ -1,0 +1,268 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/property-data-collection-services#webpage",
+      "url": "https://www.computyne.com/property-data-collection-services",
+      "name": "Property Data Collection Services | Computyne",
+      "description": "Outsource property data collection for MLS listings, parcel records, sales, rents and GIS data. Human reviewers check uncertain matches before delivery.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/property-data-collection-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/property-data-collection-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is property data collection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Property data collection gathers real estate information from approved listings, registries and transaction records. The output can include parcel IDs, ownership references, comparable sales, rents and geospatial data, with a source and date for each observation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you collect MLS and IDX data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where suitable licences and access permissions are available. MLS fields, update cadence, display rules and redistribution restrictions vary by provider and region. We review these conditions before scoping a feed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which countries and property sources do you cover?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We support UK, US, Australian, Canadian and European property sources. Coverage is confirmed per market, source licence and data type. Public registries, licensed feeds and approved portal access can be considered."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you provide ownership and title information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can organise lawfully accessible registry and title references for the approved purpose. Availability varies by jurisdiction, and ownership records may have privacy or licence restrictions. The dataset is not a legal title opinion."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you collect rental and commercial property data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to authorised source availability. Agree the required asking rent, lease, occupancy, property type or commercial transaction fields and the relevant dates and definitions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is human-in-the-loop (HITL) review in property data collection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A specialist checks uncertain property matches suggested by software or AI. For example, if an MLS listing and a sale record share a street address but have different unit numbers, the reviewer keeps them separate and records the reason."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you review only the exceptions flagged by our AI model?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Share your matching rules and a sample of flagged records. We can check the address, parcel reference, listing status or price against approved evidence and return the original IDs, decision and reason. Your team decides how to handle unresolved cases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you validate property records?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We check required fields, dates and units against your rules, then compare listing and parcel identifiers across approved sources. We flag missing unit numbers, conflicting prices and possible duplicates for review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is property data collection legally permitted?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the jurisdiction, source permissions, data type and intended use. We review applicable licences and access constraints; public visibility alone does not establish permission for unrestricted collection or redistribution."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does property data collection cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recurring feeds start from $500 per month, subject to scope and commercial confirmation. Project and dedicated-team quotes depend on market coverage, source rights, record volume, field depth and refresh requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can property data be delivered as a recurring feed or GIS file?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when the source and intended integration support it. Agree the schedule, record change rules and target format, including CSV, JSON or scoped GIS formats such as GeoJSON or Shapefile."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I test a sample before commissioning the dataset?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The free pilot covers up to 500 records subject to eligibility and source feasibility. Share representative property types, markets, fields and the expected output so the sample can be evaluated."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you prepare comparable sales data for valuation models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, within the agreed source and analytical scope. We can organise recorded sales, property characteristics and dates according to your comparable selection criteria. Final appraisals or valuation model decisions remain with qualified client reviewers."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/property-data-collection-services#service",
+      "name": "Property Data Collection Services",
+      "url": "https://www.computyne.com/property-data-collection-services",
+      "serviceType": "Property Data Collection Services",
+      "description": "Outsource property data collection for MLS listings, parcel records, sales, rents and GIS data. Human reviewers check uncertain matches before delivery.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/property-data-collection-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Property Data Collection Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "MLS Data Collection Services",
+              "description": "We map licensed multiple listing service (MLS) feeds to one format. Each record keeps its listing ID, status, source and permitted uses."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Listing Data Collection and Extraction",
+              "description": "Extract price, availability and listing history from approved portals, developer websites and property feeds. Each observation keeps its source and date."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Ownership and Title Data Collection",
+              "description": "We organise ownership and title references from approved registries for due diligence and portfolio research. Your legal team interprets the title records.",
+              "url": "https://www.computyne.com/real-estate-property-listing-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Valuation and Comparable Sales Data",
+              "description": "We match comparable sales to the property type, area and date range you specify. Your appraisal team makes the final valuation.",
+              "url": "https://www.computyne.com/appraisal-data-entry-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Rental and Lease Market Data Collection",
+              "description": "Combine permitted asking-rent and lease observations into consistent records for rental market and portfolio analysis."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Real Estate Web Scraping Services",
+              "description": "Track listing changes on authorised real estate websites. We flag missing pages and unexpected changes in record counts for investigation.",
+              "url": "https://www.computyne.com/web-scraping-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Commercial Real Estate Data Collection",
+              "description": "Collect commercial asset and lease evidence for investment, portfolio and development teams."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Tax and Compliance Data Collection",
+              "description": "Organise government and registry records so teams can examine assessments, land use and constraints before making decisions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "GIS and Property Parcel Data Collection",
+              "description": "Link property coordinates to parcel boundaries and local amenities. We document the map source, coordinate system and observation date for each GIS layer."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/property-data-collection-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Collection Services",
+          "item": "https://www.computyne.com/data-collection-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Property Data Collection Services",
+          "item": "https://www.computyne.com/property-data-collection-services"
+        }
+      ]
+    }
+  ]
+}

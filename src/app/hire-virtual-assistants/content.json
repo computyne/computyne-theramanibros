@@ -1,0 +1,610 @@
+{
+  "hero": {
+    "title": "Hire Dedicated Virtual Assistants from India",
+    "tagline": "Your priorities. Our support. More time to lead.",
+    "description": "Delegate everyday business operations to a dedicated virtual assistant from Computyne. From executive administration and customer support to e-commerce, research and finance tasks, our India-based assistants work in your approved tools, follow your processes and keep agreed work moving while your team focuses on decisions and growth.",
+    "actions": [
+      "Hire a Virtual Assistant",
+      "Request a Free 5-Hour Pilot"
+    ]
+  },
+  "trust": [
+    [
+      "Dedicated support",
+      "Matched to your tasks"
+    ],
+    [
+      "ISO 27001 Certified",
+      "Information security"
+    ],
+    [
+      "Flexible engagement",
+      "Hourly to full-time"
+    ],
+    [
+      "Managed delivery",
+      "Supervision and reporting"
+    ],
+    [
+      "Since 2009",
+      "BPO and data expertise"
+    ]
+  ],
+  "headings": {
+    "overview": [
+      "Overview",
+      "A dedicated virtual assistant for the work that fills your day"
+    ],
+    "solutions": [
+      "Our solutions",
+      "Virtual assistant services for everyday business operations"
+    ],
+    "impact": [
+      "Business benefits",
+      "Give your team more time for high-value work"
+    ],
+    "industries": [
+      "Industries we support",
+      "Virtual assistance built around your industry"
+    ],
+    "delivery": [
+      "Service deliverables",
+      "What you can expect from your virtual assistant"
+    ],
+    "process": [
+      "Our process",
+      "From your first task to a dependable working routine"
+    ],
+    "quality": [
+      "Quality assurance & data security",
+      "Work you can review. Access you control."
+    ],
+    "why": [
+      "Why Computyne",
+      "More than an extra pair of hands"
+    ],
+    "technology": [
+      "Systems we work with",
+      "A virtual assistant who works in your existing tools"
+    ],
+    "pricing": [
+      "Flexible engagement models",
+      "Virtual assistant pricing that fits your workload"
+    ],
+    "comparison": [
+      "Compare your options",
+      "Which virtual assistant hiring model is right for you?"
+    ],
+    "cases": [
+      "Client outcomes",
+      "Operational expertise in action"
+    ],
+    "related": [
+      "Related services",
+      "Build the right support team for your business"
+    ],
+    "faq": [
+      "Frequently asked questions",
+      "What businesses ask about hiring virtual assistants"
+    ]
+  },
+  "overview": [
+    "A virtual assistant is a remote professional who handles delegated administrative and operational tasks on behalf of a business. Computyne provides dedicated virtual assistants from India for founders, executives and growing teams that need reliable support with daily work without taking on the recruitment and management commitments of another in-house employee.",
+    "Our assistants support inbox and calendar management, customer enquiries, e-commerce operations, research, lead generation, social media scheduling, bookkeeping administration and real estate coordination. They work in your existing applications, follow your standard operating procedures and maintain task records so deadlines, follow-ups and outstanding approvals remain visible.",
+    "Drawing on Computyne's data processing, BPO and KPO experience since 2009, we combine dedicated resources with managed delivery, quality reviews and agreed reporting. Hire on an hourly, part-time or full-time basis, or establish a team across functions. You retain control over priorities, customer commitments and system access while we coordinate the agreed day-to-day support."
+  ],
+  "challenges": [
+    [
+      "Administrative overload",
+      "Inbox triage, meeting preparation and routine coordination interrupt concentrated work when senior employees handle every small operational task.",
+      "assistant"
+    ],
+    [
+      "Missed follow-ups",
+      "Unanswered customer messages, overdue supplier replies and unassigned tasks can delay decisions and weaken the customer experience.",
+      "clock"
+    ],
+    [
+      "Unpredictable workload",
+      "Order peaks, campaigns and expanding client portfolios create support requirements that are difficult to cover with fixed headcount alone.",
+      "team"
+    ],
+    [
+      "Disconnected tools",
+      "When tasks live across inboxes, CRMs, shared calendars and spreadsheets, ownership and handovers become harder to track.",
+      "handover"
+    ]
+  ],
+  "roles": [
+    {
+      "title": "Administrative and executive virtual assistants",
+      "short": "Admin & executive",
+      "key": "assistant",
+      "url": "",
+      "description": "Protect leadership time by delegating routine correspondence, scheduling and coordination to an assistant who understands your priorities.",
+      "bullets": [
+        "Inbox triage and response drafting",
+        "Calendar, meeting and travel coordination",
+        "Document and presentation preparation",
+        "Vendor follow-ups and CRM updates"
+      ],
+      "example": "Inbox, calendar and task brief",
+      "output": "Prioritised agenda and action list",
+      "review": "Conflicts, deadlines and approvals"
+    },
+    {
+      "title": "E-commerce virtual assistants",
+      "short": "E-commerce",
+      "key": "cart",
+      "url": "/ecommerce-catalog-management-services",
+      "description": "Keep store operations organised, from preparing catalogue updates to coordinating order enquiries and returns within your rules.",
+      "bullets": [
+        "Product listing and attribute updates",
+        "Order tracking and returns coordination",
+        "Marketplace enquiry handling",
+        "Price and inventory monitoring"
+      ],
+      "example": "Store orders and supplier files",
+      "output": "Updated listings and order log",
+      "review": "SKU details and return rules"
+    },
+    {
+      "title": "Research, lead generation and social media VAs",
+      "short": "Research & marketing",
+      "key": "research",
+      "url": "/list-building-services",
+      "description": "Support sales and marketing teams with organised prospect information, research and approved publishing tasks.",
+      "bullets": [
+        "Prospect research and lead enrichment",
+        "Market and competitor monitoring",
+        "Social content scheduling and community monitoring",
+        "Campaign and engagement reporting"
+      ],
+      "example": "Target profiles and content calendar",
+      "output": "Research brief and scheduled tasks",
+      "review": "Source accuracy and brand approval"
+    },
+    {
+      "title": "Customer support virtual assistants",
+      "short": "Customer support",
+      "key": "message",
+      "url": "",
+      "description": "Keep customer enquiries moving through the right channels with documented responses and clear escalation paths.",
+      "bullets": [
+        "Email, chat and helpdesk ticket handling",
+        "Order status and returns enquiries",
+        "FAQ-based response drafting",
+        "Complaint escalation and interaction logs"
+      ],
+      "example": "Customer tickets and approved FAQs",
+      "output": "Updated tickets and handover log",
+      "review": "Response policy and unresolved issues"
+    },
+    {
+      "title": "Bookkeeping and finance virtual assistants",
+      "short": "Finance support",
+      "key": "invoice",
+      "url": "/invoice-processing-services",
+      "description": "Delegate routine finance administration while your authorised finance team retains control of accounting decisions and payments.",
+      "bullets": [
+        "Invoice preparation and follow-ups",
+        "Expense and receipt recording",
+        "Bank reconciliation assistance",
+        "Payroll data preparation support"
+      ],
+      "example": "Invoices, receipts and statements",
+      "output": "Prepared records and exceptions",
+      "review": "Amounts, references and approval status"
+    },
+    {
+      "title": "Real estate virtual assistants",
+      "short": "Real estate",
+      "key": "house",
+      "url": "/real-estate-property-listing-services",
+      "description": "Give agents, brokers and property teams administrative support for active listings, enquiries and appointment coordination.",
+      "bullets": [
+        "Property listing and MLS updates",
+        "Buyer and seller research",
+        "Comparative market analysis preparation support",
+        "Appointment scheduling and CRM follow-ups"
+      ],
+      "example": "Listing details and enquiry queue",
+      "output": "Updated listings and follow-up tracker",
+      "review": "Listing facts and client approvals"
+    }
+  ],
+  "support": [
+    "Not sure which virtual assistant you need?",
+    "Tell us which tasks consume your time, the tools you use and the hours of support you need. We will help match a resource to your workflow.",
+    "Discuss Your VA Requirements"
+  ],
+  "benefits": [
+    [
+      "Recover productive time",
+      [
+        [
+          "Protect leadership focus",
+          "Delegate scheduling, routine messages and meeting administration."
+        ],
+        [
+          "Reduce interruptions",
+          "Use an agreed task queue and clear escalation criteria."
+        ],
+        [
+          "Keep follow-ups moving",
+          "Assign ownership and due dates to recurring requests."
+        ]
+      ]
+    ],
+    [
+      "Maintain operational continuity",
+      [
+        [
+          "Build a repeatable routine",
+          "Document daily and weekly tasks in your existing tools."
+        ],
+        [
+          "Improve handovers",
+          "Keep task status, notes and outstanding approvals visible."
+        ],
+        [
+          "Handle growing workloads",
+          "Review resource hours and coverage as demand changes."
+        ]
+      ]
+    ],
+    [
+      "Control operating costs",
+      [
+        [
+          "Avoid unnecessary recruitment",
+          "Use managed offshore support rather than hiring for every routine task."
+        ],
+        [
+          "Align hours to demand",
+          "Choose an engagement based on the actual workload."
+        ],
+        [
+          "Retain decision authority",
+          "Delegate execution without delegating sensitive business decisions."
+        ]
+      ]
+    ]
+  ],
+  "industries": [
+    [
+      "Real estate and property",
+      "Update listings, coordinate viewings and maintain buyer or seller follow-up records.",
+      "/real-estate",
+      "house"
+    ],
+    [
+      "E-commerce and retail",
+      "Maintain catalogue updates, coordinate order enquiries and log return requests.",
+      "/ecommerce",
+      "cart"
+    ],
+    [
+      "Finance and accounting",
+      "Organise expense records, invoice follow-ups and reconciliation support.",
+      "/finance-and-accounting",
+      "invoice"
+    ],
+    [
+      "Logistics and supply chain",
+      "Maintain shipment trackers, coordinate routine updates and follow up with carriers.",
+      "/logistics-and-transportation",
+      "truck"
+    ],
+    [
+      "Healthcare",
+      "Support authorised appointment scheduling, documentation and administrative reporting within agreed safeguards.",
+      "/healthcare",
+      "health"
+    ],
+    [
+      "Marketing and professional services",
+      "Research prospects, prepare meeting materials, coordinate content and maintain project trackers.",
+      "",
+      "brief"
+    ]
+  ],
+  "delivery": [
+    [
+      "Organised daily tasks",
+      "An agreed task list with owners, due dates, completed work and items requiring your response."
+    ],
+    [
+      "Business-ready outputs",
+      "Prepared meeting notes, updated calendars, catalogue records, customer replies or reports according to the agreed brief."
+    ],
+    [
+      "Visible progress",
+      "Agreed weekly reporting, pending approvals and escalation notes so you can review workload and priorities."
+    ]
+  ],
+  "process": [
+    [
+      "Share your task list",
+      "Identify recurring responsibilities, priority tasks, tools, expected working hours and decisions that need your approval."
+    ],
+    [
+      "Match your assistant",
+      "Select a suitable resource based on required capabilities, communication needs and agreed working schedule."
+    ],
+    [
+      "Agree the working routine",
+      "Document workflows, permissions, templates and response expectations. Validate a sample task before expanding access."
+    ],
+    [
+      "Delegate and review",
+      "Your assistant completes the agreed tasks, records progress and escalates exceptions. Review output against the brief."
+    ],
+    [
+      "Refine ongoing support",
+      "Use agreed reports and feedback to adjust priorities, task ownership and capacity as the engagement develops."
+    ]
+  ],
+  "quality": [
+    [
+      "Agree what good work looks like",
+      "Define expected output, response times, templates and approval boundaries for each recurring task."
+    ],
+    [
+      "Review work and handovers",
+      "Check completed tasks against the brief. Review message drafts, calendar conflicts, record updates and overdue actions as appropriate."
+    ],
+    [
+      "Escalate before acting",
+      "Flag unusual refunds, unclear instructions, financial commitments or sensitive requests for the authorised decision-maker."
+    ]
+  ],
+  "security": [
+    [
+      "Confidentiality and authorised access",
+      "Agree confidentiality terms and provide role-based access only to the accounts, files and tools needed for the assignment."
+    ],
+    [
+      "Secure handling and retention",
+      "Set approved channels for sharing documents and credentials, storage rules and access revocation before production work."
+    ],
+    [
+      "Approval and escalation controls",
+      "Define who can approve customer commitments, payments, sensitive disclosures and account changes. Escalate suspected incidents promptly."
+    ]
+  ],
+  "why": [
+    [
+      "BPO expertise beyond administration",
+      "Since 2009, Computyne has supported data-intensive operations. Our assistants can help connect everyday administrative tasks with structured business records and workflows."
+    ],
+    [
+      "Managed support with clear ownership",
+      "Dedicated resources operate with agreed task priorities, supervision, review procedures and reporting, rather than leaving you to coordinate every routine step alone."
+    ],
+    [
+      "Specialists matched to your business",
+      "Choose assistance for executive administration, online stores, research, finance support or customer operations, with capacity based on the tasks you need completed."
+    ]
+  ],
+  "technology": [
+    [
+      "Task management and communication",
+      "Asana, Trello, Monday.com, Notion, ClickUp, Slack, Microsoft Teams and Zoom."
+    ],
+    [
+      "CRM and marketing",
+      "Salesforce, HubSpot, Zoho, Pipedrive, Buffer, Hootsuite and Canva."
+    ],
+    [
+      "E-commerce and customer support",
+      "Shopify, Amazon Seller Central, WooCommerce, eBay, Zendesk, Freshdesk and Gorgias."
+    ],
+    [
+      "Finance administration",
+      "QuickBooks, Xero, FreshBooks, Wave and spreadsheet-based trackers."
+    ]
+  ],
+  "pricingIntro": "Choose the hours and level of support your business needs. The indicative US dollar rates below are subject to task scope, resource availability and a confirmed quotation.",
+  "prices": [
+    [
+      "Hourly or flexible VA",
+      "$5–$8",
+      "per hour · USD",
+      "For occasional tasks and overflow support.",
+      [
+        "Minimum 10 hours per month",
+        "Agreed task allocation",
+        "Suitable for variable workloads"
+      ],
+      "Get an Hourly Quote"
+    ],
+    [
+      "Part-time virtual assistant",
+      "$320–$480",
+      "per month · USD",
+      "For ongoing support on a part-time schedule.",
+      [
+        "20 hours per week",
+        "Minimum one-month commitment",
+        "Agreed weekly task routine"
+      ],
+      "Hire a Part-Time VA"
+    ],
+    [
+      "Full-time virtual assistant",
+      "$600–$900",
+      "per month · USD",
+      "For dedicated daily operational support.",
+      [
+        "40 hours per week",
+        "Minimum one-month commitment",
+        "Dedicated assistant and reporting"
+      ],
+      "Hire a Full-Time VA"
+    ],
+    [
+      "Managed VA team",
+      "Custom quote",
+      "volume-based · USD",
+      "For multiple assistants across business functions.",
+      [
+        "Coordinated task ownership",
+        "Agreed service levels",
+        "Team-based reporting"
+      ],
+      "Build Your VA Team"
+    ]
+  ],
+  "budgetExample": "Pricing depends on role complexity, working hours, coverage, platform skills and the number of assistants. Confirm scope, billing terms and applicable taxes in your quotation.",
+  "comparisonIntro": "Compare the responsibility for recruitment, task management, continuity and work review before choosing how to delegate your operations.",
+  "comparison": [
+    [
+      "Computyne managed virtual assistants",
+      "Computyne coordinates your dedicated assistant and agreed reviews; you set the priorities and approval rules.",
+      "Recurring administrative or specialist tasks requiring managed support."
+    ],
+    [
+      "Independent freelancers",
+      "You and the freelancer agree deliverables, availability and review responsibilities.",
+      "Short assignments or specialised tasks with direct internal oversight."
+    ],
+    [
+      "Traditional staffing provider",
+      "The contract determines who supervises work, handles coverage and reviews outputs.",
+      "Businesses seeking a resource they can manage within their own team."
+    ],
+    [
+      "In-house assistant",
+      "Your organisation manages recruitment, training, performance and coverage.",
+      "Roles needing on-site support or direct day-to-day internal control."
+    ]
+  ],
+  "cases": [
+    [
+      "E-commerce · Catalogue operations",
+      "Multi-market product catalogue support for a GCC retailer",
+      "Computyne organised product attributes, regional pricing and listing assets into a reusable catalogue framework for six markets.",
+      [
+        [
+          "55%",
+          "less time to launch products"
+        ],
+        [
+          "40%",
+          "increase in search visibility"
+        ]
+      ],
+      "/case-studies/gcc-ecommerce-catalogue-management-seo-product-listing",
+      "cart"
+    ],
+    [
+      "Real estate · Research operations",
+      "Property data and market research for a US real estate firm",
+      "Computyne combined automated property research with specialist validation to produce current, structured information for the client’s systems.",
+      [
+        [
+          "80%",
+          "faster data aggregation"
+        ],
+        [
+          "60%",
+          "less manual effort"
+        ]
+      ],
+      "/case-studies/real-estate-property-data-collection-and-market-research",
+      "house"
+    ]
+  ],
+  "caseIntro": "Our teams maintained a retailer’s product catalogue and gathered property data for a US real estate firm.",
+  "related": [
+    [
+      "Hire Data Entry Specialists",
+      "Add dedicated capacity for structured data capture, record maintenance and verification.",
+      "/hire-data-entry-specialists",
+      "entry"
+    ],
+    [
+      "Hire Web Researchers",
+      "Engage research specialists to build dependable datasets for sales and strategy teams.",
+      "/hire-web-researchers",
+      "research"
+    ],
+    [
+      "Data Management Services",
+      "Improve the consistency and usability of your business records with defined data workflows.",
+      "/data-management-services",
+      "review"
+    ],
+    [
+      "Web Research Services",
+      "Outsource a defined research assignment with agreed sources, scope and deliverables.",
+      "/web-research-services",
+      "document"
+    ]
+  ],
+  "faqs": [
+    [
+      "Hiring",
+      "What does a virtual assistant do for a business?",
+      "A virtual assistant handles delegated administrative or operational tasks remotely. Typical work includes inbox and calendar management, document preparation, customer support, research and CRM updates. At Computyne, the agreed responsibilities depend on the assistant’s skill set and your business processes."
+    ],
+    [
+      "Hiring",
+      "Why hire a virtual assistant from India?",
+      "Hiring a virtual assistant from India gives businesses access to remote administrative and specialist capacity without setting up a separate local team. Computyne provides managed support with an agreed working schedule, task scope and review process."
+    ],
+    [
+      "Hiring",
+      "Can I hire a virtual assistant for a specialist business function?",
+      "Yes. Computyne offers administrative, e-commerce, research, lead generation, social media, customer support, finance administration and real estate assistance. We assess the tasks and systems you need covered to match the appropriate skill set."
+    ],
+    [
+      "Pricing & terms",
+      "How much does a virtual assistant cost?",
+      "Indicative rates are $5–$8 per hour, $320–$480 per month for part-time support and $600–$900 per month for full-time support, in US dollars. Team pricing is quoted individually. Your confirmed rate depends on the role, scope and coverage requirements."
+    ],
+    [
+      "Pricing & terms",
+      "Can I hire a part-time or full-time virtual assistant?",
+      "Yes. Published part-time and full-time models are based on 20 and 40 hours per week respectively, with a minimum one-month commitment. Hourly and team-based engagements are also available. Confirm the working schedule and terms during scoping."
+    ],
+    [
+      "Pricing & terms",
+      "Can I try a virtual assistant before committing?",
+      "Yes. We offer a free five-hour pilot. Agree on a representative task, permitted access, expected output and review criteria before starting. Pilot availability and scope are confirmed during your consultation."
+    ],
+    [
+      "Quality & security",
+      "How do you manage the quality of virtual assistant work?",
+      "We agree task instructions, acceptance criteria and approval boundaries during onboarding. Work can be reviewed against the brief, task records and relevant templates. Unclear requests or sensitive decisions are escalated rather than completed without authorisation."
+    ],
+    [
+      "Quality & security",
+      "Is my business information protected when working with a remote VA?",
+      "Computyne is ISO 27001 certified and uses confidentiality requirements and role-based access controls. Before sharing information, agree the required permissions, transfer channels, retention rules and escalation responsibilities. Specific regulatory and contractual requirements are assessed for your engagement."
+    ],
+    [
+      "Systems & onboarding",
+      "How quickly can my virtual assistant start?",
+      "Our indicative onboarding period is three to five business days. The actual start date depends on resource availability, workflow complexity, training and authorised system access. We confirm a schedule after reviewing your requirements."
+    ],
+    [
+      "Systems & onboarding",
+      "Can my virtual assistant work in my time zone and existing tools?",
+      "Yes, subject to resource availability and the agreed coverage schedule. Computyne can match assistants to relevant tools such as Microsoft Teams, Asana, HubSpot, Shopify and QuickBooks. We confirm application experience, working hours and access requirements during scoping."
+    ],
+    [
+      "Systems & onboarding",
+      "How is a managed virtual assistant different from a freelancer?",
+      "A managed virtual assistant comes with an agreed delivery framework and provider coordination. Freelance arrangements vary and may require more direct task supervision. Compare responsibility for training, quality reviews, coverage and escalations before choosing the right model."
+    ]
+  ],
+  "seo": {
+    "primary": "hire virtual assistants",
+    "title": "Hire Virtual Assistants from India | Computyne",
+    "description": "Hire dedicated virtual assistants from India for admin, e-commerce, research and customer support. Flexible hours, managed delivery and a free pilot.",
+    "canonical": "https://www.computyne.com/hire-virtual-assistants",
+    "alt": "Computyne virtual assistant workflow: task delegation, managed execution and reviewed handover."
+  }
+}

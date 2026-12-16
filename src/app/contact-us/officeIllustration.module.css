@@ -1,0 +1,67 @@
+.denver,.gandhinagar {
+  position:relative; isolation:isolate; overflow:hidden; width:100%; height:clamp(160px,13vw,210px);
+}
+.denver { background:linear-gradient(140deg,#163b51,#457f87 62%,#b6c5a5); }
+.gandhinagar { background:linear-gradient(115deg,#efd8ad,#f2cf94 45%,#d5a575); }
+.scene { position:absolute; inset:0; overflow:hidden; pointer-events:none; }
+.scene::before {
+  content:''; position:absolute; inset:0;
+  background:repeating-linear-gradient(0deg,transparent 0 4px,#ffffff10 4px 5px);
+}
+.country {
+  position:absolute; left:clamp(18px,2vw,30px); top:19px;
+  display:flex; align-items:center; gap:8px; font-size:12px; letter-spacing:.1em;
+  font-weight:750; text-transform:uppercase; color:#fff;
+}
+.country::before { content:''; width:18px; height:2px; background:currentColor; }
+.gandhinagar .country { color:#53391e; }
+.sun {
+  position:absolute; top:15%; left:34%; height:39%; aspect-ratio:1; border-radius:50%;
+  background:linear-gradient(#ffeecc,#e6b177); box-shadow:0 0 0 7px #f7e9c21a,0 0 0 8px #f7e9c22c;
+}
+.peaks,.snow,.foothills { position:absolute; inset:18% 0 0; }
+.peaks {
+  background:linear-gradient(110deg,#557e85,#a2bdb0);
+  clip-path:polygon(0 77%,12% 47%,17% 53%,27% 25%,31% 33%,40% 6%,51% 43%,58% 27%,71% 60%,80% 38%,100% 69%,100% 100%,0 100%);
+}
+.snow {
+  background:#c1d5c6;
+  clip-path:polygon(31% 33%,40% 6%,48% 33%,42% 25%,40% 29%,38% 18%,35% 28%);
+}
+.foothills {
+  background:linear-gradient(135deg,#557e77,#28555e 70%);
+  clip-path:polygon(0 55%,11% 68%,20% 54%,26% 58%,32% 48%,45% 68%,55% 52%,71% 77%,85% 56%,100% 65%,100% 100%,0 100%);
+}
+.skyline { position:absolute; left:43%; right:5%; bottom:11%; height:64%; display:flex; align-items:flex-end; gap:1.1%; }
+.skyline i {
+  flex:1; border-top:3px solid #79978f; border-right:4px solid #183e47;
+  background:repeating-linear-gradient(90deg,transparent 0 5px,#284d56 5px 7px),
+    repeating-linear-gradient(0deg,#426970 0 5px,#77908a 5px 7px);
+}
+.skyline i:nth-child(3) { border-radius:40% 40% 0 0 / 19% 19% 0 0; border-top:5px solid #bcc0a4; }
+.skyline i:nth-child(5) { clip-path:polygon(0 17%,22% 17%,22% 7%,37% 7%,37% 0,65% 0,65% 7%,81% 7%,81% 17%,100% 17%,100% 100%,0 100%); }
+.terrace {
+  position:absolute; inset:auto 0 0; height:13%; border-top:2px solid #698b84;
+  background:repeating-linear-gradient(0deg,#153b45 0 6px,#2c5259 6px 7px);
+}
+.gandhinagar .sun { left:74%; top:12%; background:#ffe8ad; box-shadow:0 0 0 8px #ffe9b52a; }
+.trees {
+  position:absolute; inset:52% -3% 8%;
+  background:
+    radial-gradient(ellipse at 50% 100%,#697c66 0 59%,transparent 60%) 10px bottom / 77px 84% repeat-x,
+    radial-gradient(ellipse at 50% 100%,#9c9e7c 0 64%,transparent 65%) 0 bottom / 103px 100% repeat-x;
+}
+.museum { position:absolute; left:33%; bottom:19%; width:48%; height:65%; }
+.museum::before,.museum i {
+  content:''; position:absolute; inset:0;
+  clip-path:polygon(0 100%,19% 74%,33% 48%,45% 16%,50% 0,55% 17%,67% 49%,82% 76%,100% 100%);
+}
+.museum::before { background:linear-gradient(105deg,#f4dfb3 22%,#f8edd0 47%,#ddbd8c 64%,#a97d53); }
+.museum i { background:repeating-linear-gradient(0deg,transparent 0 6px,#976e494f 6px 7px); }
+.colonnade {
+  position:absolute; bottom:11%; left:17%; width:72%; height:17%;
+  border-block:4px solid #b18a5e;
+  background:repeating-linear-gradient(90deg,#ebd0a1 0 4%,#947959 4% 5.5%,#656f5f 5.5% 10%);
+  box-shadow:0 -3px #f4dab0,0 4px #8c7657;
+}
+.gandhinagar .terrace { height:10%; border-color:#c2a17b; background:repeating-linear-gradient(0deg,#747f69 0 5px,#abb397 5px 7px); }

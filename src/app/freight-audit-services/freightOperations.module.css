@@ -1,0 +1,230 @@
+.section,.section *{box-sizing:border-box}
+.section.section{padding:84px 0;color:#0f2a4a;position:relative;font-family:inherit}
+.section.modes,.section.example,.section.integration{background:#fff}
+.section .wrap{width:calc(100% - 96px);max-width:1620px;margin:0 auto}
+.section h2,.section h3,.section h4,.section p,.section ul,.section ol,.section figure,.section dl{margin:0}
+.section h2,.section h3,.section h4{color:inherit;font-family:inherit;font-weight:650;letter-spacing:-.045em}
+.section h2{font-size:clamp(32px,3.1vw,48px);line-height:1.14;max-width:940px}
+.section h3{font-size:23px;line-height:1.25}
+.section h4{font-size:24px;line-height:1.25}
+.section p{font-size:16px;line-height:1.8;color:#506574}
+.section .eyebrow{display:flex;align-items:center;gap:11px;margin-bottom:21px;font-size:12px;line-height:1.5;letter-spacing:.13em;font-weight:750;color:#0a7d80}
+.section .eyebrow::before{content:'';width:25px;height:2px;background:#f36523;flex:none}
+.section :global(.bl-libraryIcon){display:inline-flex;flex:none;line-height:1}
+.section :global(.bl-libraryIcon)>svg{display:block;width:24px;height:24px}
+.section .sectionFooter{margin-top:45px}
+.section .modesHead{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);align-items:center;gap:70px;margin-bottom:38px}
+.section .modesHead h2{max-width:720px}
+.section .modesHead p{margin-top:22px;max-width:700px}
+.section .modeNetwork{background:#f2f7f8;border:1px solid #d8e4e9;border-radius:12px;padding:24px 28px;position:relative}
+.section .networkHeading{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.11em;font-weight:700;color:#526b7b;margin-bottom:25px}
+.section .networkHeading svg{color:#0a7d80;width:21px;height:21px}
+.section .networkModes{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.section .networkModes>div{display:flex;align-items:center;flex-direction:column;gap:10px;color:#315265}
+.section .networkModes svg{width:39px;height:39px;color:#0a7d80}
+.section .networkModes span{font-size:13px;font-weight:600}
+.section .networkRail{display:grid;grid-template-columns:repeat(5,1fr);height:30px;margin:9px 8% 19px;border-bottom:1px solid #9ebfc5;position:relative}
+.section .networkRail i{display:block;width:1px;height:30px;background:#9ebfc5;margin:auto}
+.section .networkRail i:first-child{margin-left:0}.section .networkRail i:last-child{margin-right:0}
+.section .networkRail::after{content:'';position:absolute;left:50%;bottom:-19px;height:19px;width:1px;background:#9ebfc5}
+.section .networkRecord{display:flex;align-items:center;gap:15px;background:white;border:1px solid #c9dde1;border-radius:8px;padding:17px 20px}
+.section .networkRecord>:first-child{color:#0a7d80}
+.section .networkRecord>:last-child{margin-left:auto;color:#0a7d80}
+.section .networkRecord strong{display:block;font-size:17px;font-weight:650;line-height:1.4}
+.section .networkRecord div>span{display:block;font-size:13px;color:#526b7b;line-height:1.5;margin-top:3px}
+.section .modeDirectory table{width:100%;border-collapse:collapse;margin:0;table-layout:fixed}
+.section .modeDirectory thead th{border-bottom:1px solid #a8bdc9;border-top:1px solid #a8bdc9;padding:16px 20px;text-align:left;font-size:12px;font-weight:750;line-height:1.4;letter-spacing:.1em;text-transform:uppercase;color:#526b7b}
+.section .modeDirectory thead th:first-child{width:38%;padding-left:0}
+.section .modeDirectory tbody th,.section .modeDirectory tbody td{border-bottom:1px solid #d9e4e9;padding:20px;text-align:left;vertical-align:middle}
+.section .modeDirectory tbody th{padding-left:0;font-weight:400}
+.section .modeDirectory tbody td{padding-right:0}
+.section .modeIcon{width:45px;display:inline-flex;vertical-align:middle;margin-right:21px;color:#0a7d80}
+.section .modeIcon svg{width:39px;height:39px}
+.section .modeDirectory h3{display:inline-block;vertical-align:middle;font-size:21px;max-width:calc(100% - 70px)}
+.section .auditTiming{margin-top:54px}
+.section .timingIntro{max-width:700px;margin-bottom:29px}
+.section .timingIntro h3{font-size:32px;line-height:1.2}
+.section .timingIntro .eyebrow{margin-bottom:14px}
+.section .timingPaths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));background:#f5f9fa;border:1px solid #d6e4e9;border-radius:10px}
+.section .timingPath{padding:30px 36px}
+.section .timingPath+.timingPath{border-left:1px solid #d6e4e9}
+.section .timingGraphic{display:flex;align-items:center;gap:18px;margin-bottom:25px;color:#0a7d80}
+.section .timingGraphic>span{display:flex;align-items:center;gap:10px;font-size:13px;line-height:1.5;font-weight:650;max-width:190px}
+.section .timingGraphic>i{height:1px;background:#9cbdc5;flex:1;max-width:75px;min-width:20px;position:relative}
+.section .timingGraphic>i::after{content:'';width:6px;height:6px;border:solid #6d9ba6;border-width:1px 1px 0 0;transform:rotate(45deg);position:absolute;right:0;top:-3px}
+.section .timingPath h4{margin-bottom:12px}
+.section .timingNote{margin-top:21px;padding-left:19px;border-left:2px solid #0ea5a4;max-width:1260px}
+.section.validation{background:#f3f7fa}
+.section .validationHead{max-width:1080px;margin-bottom:38px}
+.section .validationHead p{margin-top:23px}
+.section .validationGrid{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);align-items:start;gap:78px}
+.section .billStage{position:sticky;top:120px;padding:18px 24px 24px;max-width:540px;width:100%}
+.section .billStage::before{content:'';position:absolute;inset:45px 0 50px;background:linear-gradient(135deg,#e1edef,#ecf3f6);border:1px solid #cfdde4;border-radius:12px}
+.section .billPaper{position:relative;z-index:1;background:#fff;border:1px solid #c4d7dd;border-radius:6px;box-shadow:0 20px 40px #0f2a4a0c;padding:26px 29px;transform:rotate(-1.5deg)}
+.section .billMasthead{display:flex;gap:12px;align-items:center;padding-bottom:21px;border-bottom:2px solid #0f2a4a}
+.section .billMasthead>svg{width:47px;height:47px;color:#0a7d80}
+.section .billMasthead>span:nth-child(2){font-size:22px;line-height:1.05;font-weight:750;letter-spacing:-.03em}
+.section .billStamp{margin-left:auto;font-size:12px;line-height:1.5;letter-spacing:.05em;color:#526b7b;text-align:right}
+.section .billIdentifiers{display:grid;gap:15px;margin-top:23px}
+.section .billIdentifiers span{font-size:12px;font-weight:600;color:#526b7b}
+.section .billIdentifiers i{display:block;width:60%;height:5px;background:#dce6ec;margin-top:7px;border-radius:3px}
+.section .billIdentifiers>div:last-child i{width:41%}
+.section .shipmentRoute{display:flex;align-items:center;gap:15px;margin-top:24px}
+.section .shipmentRoute>span{font-size:13px;display:flex;align-items:center;gap:7px;color:#0f2a4a;font-weight:600}
+.section .shipmentRoute i{height:7px;width:7px;background:#0a7d80;border-radius:50%;display:inline-block}
+.section .shipmentRoute b{flex:1;border-top:1px dashed #91b1bd;min-width:15px}
+.section .billService{display:flex;justify-content:space-between;gap:15px;margin:12px 0 22px;font-size:12px;color:#526b7b}
+.section .chargeHeader{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-top:1px solid #bdcfd9;border-bottom:1px solid #bdcfd9;color:#526b7b;font-size:12px;letter-spacing:.04em;font-weight:650}
+.section .chargeLine{display:flex;justify-content:space-between;gap:15px;font-size:13px;line-height:1.5;padding:13px 0;border-bottom:1px solid #e0e8ed}
+.section .chargeLine strong{font-size:12px;font-weight:650;color:#0a7d80}
+.section .chargeHighlight{position:relative;background:#fff7ef;padding-left:10px;padding-right:10px;margin:0 -10px}
+.section .chargeHighlight strong{color:#a64316}
+.section .billFooter{display:flex;align-items:center;gap:11px;margin-top:20px;font-size:12px;line-height:1.6;color:#526b7b}
+.section .billFooter svg{width:19px;height:19px;color:#0a7d80}
+.section .sourceTag,.section .evidenceTag{position:relative;display:flex;align-items:center;gap:10px;color:#315265;background:#e2f0ef;padding:11px 15px;border:1px solid #bfdad7;font-size:12px;font-weight:650;line-height:1.5;width:max-content;max-width:100%;z-index:2;box-shadow:0 8px 20px #0f2a4a05}
+.section .sourceTag{margin:0 0 16px auto;border-radius:6px}
+.section .evidenceTag{margin:16px auto 0 0;border-radius:6px}
+.section .sourceTag svg,.section .evidenceTag svg{width:20px;height:20px;color:#0a7d80}
+.section .fieldRegister{border-top:1px solid #9db9c5}
+.section .fieldHead{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid #ccdce4;font-size:12px;font-weight:750;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;color:#526b7b}
+.section .fieldRow{display:flex;gap:19px;padding:22px 0;border-bottom:1px solid #d5e1e8}
+.section .fieldRow>span{color:#0a7d80;margin-top:3px}
+.section .fieldRow h3{font-size:21px;margin-bottom:7px}
+.section .fieldRow p{max-width:800px}
+.section .inputBrief{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:50px;border-top:1px solid #bdd1dd;margin-top:44px;padding-top:32px}
+.section .inputBrief>div:first-child{display:grid;grid-template-columns:28px 1fr;align-content:start;gap:0 15px}
+.section .inputBrief>div:first-child>span{color:#0a7d80;margin-top:3px}
+.section .inputBrief h3{font-size:24px;max-width:390px}
+.section .fileTokens{grid-column:2;display:flex;gap:8px;margin-top:19px}
+.section .fileTokens>span{font-size:12px;line-height:1.5;font-weight:700;color:#526b7b;background:white;border:1px solid #ccdae3;padding:5px 10px;border-radius:4px}
+.section .inputFormats{margin-top:17px;font-size:14px;color:#315265}
+.section .exampleGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:70px;align-items:center}
+.section .exampleCopy h2{max-width:630px}
+.section .exampleCopy>p{margin-top:22px}
+.section .exampleCopy .exampleNote{font-size:13px;color:#526b7b;padding-left:14px;border-left:2px solid #cbdce4;margin-top:25px}
+.section .exceptionLedger{background:#fff;border:1px solid #c7d8e1;border-radius:12px;overflow:hidden;box-shadow:0 18px 48px #0f2a4a09}
+.section .ledgerTop{display:flex;align-items:center;gap:12px;background:#0f2a4a;color:#d9e9ef;padding:21px 25px}
+.section .ledgerTop>span:nth-child(2){font-size:12px;line-height:1.5;font-weight:700;letter-spacing:.09em}
+.section .ledgerTop>span:last-child{margin-left:auto;color:#a7cad4;font-size:12px;line-height:1.5}
+.section .ledgerTop svg{color:#85cfc8;width:22px;height:22px}
+.section .exceptionLedger table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}
+.section .exceptionLedger thead th{padding:16px 19px;border-bottom:1px solid #d6e2e8;font-size:12px;letter-spacing:.05em;line-height:1.5;font-weight:700;color:#526b7b;text-align:left}
+.section .exceptionLedger thead th:first-child{width:33%;padding-left:25px}.section .exceptionLedger thead th:nth-child(2){width:21%;text-align:right}
+.section .exceptionLedger tbody th,.section .exceptionLedger tbody td{padding:25px 19px;border-bottom:1px solid #e0e8ed;text-align:left;vertical-align:middle}
+.section .exceptionLedger tbody th{padding-left:25px;font-size:16px;line-height:1.5;font-weight:650}
+.section .exceptionLedger tbody td:nth-child(2){font-size:23px;font-weight:650;letter-spacing:-.04em;font-variant-numeric:tabular-nums;text-align:right}
+.section .chargeStatus{display:flex;align-items:center;gap:8px;color:#0a7d80;font-size:12px;line-height:1.6;font-weight:600}
+.section .chargeStatus svg{width:19px;height:19px}
+.section .flaggedRow{background:#fff6ed}
+.section .flaggedRow th{box-shadow:inset 3px 0 #f36523}
+.section .flaggedRow .chargeStatus{color:#9e461d}
+.section .flaggedTotal{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:24px 25px;background:#f3f7fa}
+.section .flaggedTotal>div{display:flex;align-items:center;gap:20px}
+.section .flaggedTotal span{font-size:12px;letter-spacing:.03em;font-weight:700;line-height:1.6;max-width:125px;color:#526b7b}
+.section .flaggedTotal strong{font-size:35px;letter-spacing:-.04em;font-weight:650;color:#a4451a}
+.section .flaggedTotal p{font-size:12px;line-height:1.6;text-align:right;max-width:140px}
+.section.process{background:#071d2b;color:#fff}
+.section .processHead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:15px 40px;margin-bottom:42px}
+.section .processHead .eyebrow{color:#9ddcd6;width:100%;margin-bottom:0}
+.section .processHead h2{max-width:790px}
+.section .processLegend{display:flex;align-items:center;gap:12px;font-size:12px;color:#a1bdca;line-height:1.5;padding-bottom:3px}
+.section .processLegend i{width:35px;height:1px;background:#61949e}
+.section .timeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));list-style:none;padding:0;margin:0;gap:0}
+.section .timeline li{position:relative;padding-right:30px}
+.section .timeline li:last-child{padding-right:0}
+.section .timelinePoint{display:flex;align-items:center;gap:19px;position:relative;margin-bottom:25px}
+.section .timelinePoint>span:first-child{display:grid;place-items:center;background:#12394b;border:1px solid #328b93;border-radius:50%;width:44px;height:44px;font-size:14px;font-weight:700;color:#b7ebe6;position:relative;z-index:1;flex:none}
+.section .timelinePoint>span:last-child{position:relative;z-index:1;background:#071d2b;color:#84cac6;padding:6px;width:36px;height:36px}
+.section .timelinePoint svg{width:24px;height:24px}
+.section .timelinePoint::after{content:'';position:absolute;left:44px;right:-30px;top:22px;height:1px;background:#35586b}
+.section .timeline li:last-child .timelinePoint::after{right:0}
+.section .stepCopy h3{font-size:23px;margin-bottom:17px;max-width:260px}
+.section .stepCopy p{color:#b8cdd7;max-width:300px}
+.section .integrationGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.98fr);gap:75px;align-items:center}
+.section .integrationCopy p{margin-top:23px}
+.section .integrationCopy h2{max-width:700px}
+.section .integrationMap{border:1px solid #204a60;border-radius:14px;padding:25px 30px;background:#0b293b;box-shadow:0 20px 45px #0f2a4a0c;color:white;position:relative}
+.section .mapToolbar{display:flex;align-items:center;gap:12px;color:#a1d5d4;font-size:12px;line-height:1.5;letter-spacing:.1em;font-weight:700;padding-bottom:20px;border-bottom:1px solid #325364;margin-bottom:22px}
+.section .mapToolbar svg{width:21px;height:21px}
+.section .mapIntake{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.section .mapIntake>span{display:flex;align-items:center;justify-content:center;gap:10px;font-size:13px;line-height:1.5;padding:12px 10px;background:#153b4b;border:1px solid #345c6a;border-radius:6px}
+.section .mapIntake svg{width:22px;height:22px;color:#8bcec9}
+.section .mapJoin{display:flex;justify-content:space-between;border-bottom:1px solid #4b8491;margin:0 24% 18px;position:relative;height:23px}
+.section .mapJoin i{height:23px;width:1px;background:#4b8491}
+.section .mapJoin::after{content:'';position:absolute;bottom:-18px;left:50%;width:1px;height:18px;background:#4b8491}
+.section .mappingRecord{border:1px solid #5e8c99;background:#f5fafb;border-radius:7px;overflow:hidden;color:#0f2a4a}
+.section .mappingHeader{display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid #c7dce3;background:#dfefef;padding:13px 20px;font-size:12px;letter-spacing:.05em;font-weight:750;color:#19646a;line-height:1.5}
+.section .mappingHeader svg{width:20px;height:20px}
+.section .mappingRecord dl{padding:6px 20px 9px}
+.section .mappingRecord dl>div{display:flex;gap:15px;align-items:center;padding:11px 0;border-bottom:1px solid #d7e4e9;font-size:13px;line-height:1.5}
+.section .mappingRecord dl>div:last-child{border:0}
+.section .mappingRecord dt{font-weight:650;flex:1}
+.section .mappingRecord dd{margin:0;text-align:right;color:#526b7b;flex:1}
+.section .mappingRecord i{width:22px;height:1px;background:#a5c4ce;flex:none}
+.section .mapBranch{margin:18px 16% 0;border-top:1px solid #4b8491;display:flex;justify-content:space-between;height:23px;position:relative}
+.section .mapBranch i{height:23px;width:1px;background:#4b8491}
+.section .mapBranch::before{content:'';position:absolute;top:-18px;left:50%;height:18px;width:1px;background:#4b8491}
+.section .mapSystems{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.section .mapSystems>span{display:flex;align-items:center;justify-content:center;gap:9px;background:#153b4b;border:1px solid #345c6a;padding:11px 9px;font-size:13px;line-height:1.5;border-radius:5px}
+.section .mapSystems svg{width:20px;height:20px;color:#8bcec9}
+.section .mapMethods{display:flex;gap:20px;justify-content:center;margin-top:20px;font-size:12px;line-height:1.5;color:#a2c0cd}
+.section.quality{background:#edf6f6}
+.section .qualityHead{max-width:1090px;margin-bottom:35px}
+.section .qualityHead p{margin-top:22px}
+.section .controlLanes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #bdd3db;border-bottom:1px solid #bdd3db}
+.section .controlLanes>article{padding:29px 30px 31px 0}
+.section .controlLanes>article+article{padding-left:30px;border-left:1px solid #cbdfe4}
+.section .controlLanes>article:last-child{padding-right:0}
+.section .controlTitle{display:flex;gap:15px;align-items:center;margin-bottom:23px}
+.section .controlTitle>span{color:#0a7d80}
+.section .controlTitle h3{font-size:23px}
+.section .controlLanes ul{list-style:none;padding:0;display:grid;gap:19px}
+.section .controlLanes li{display:flex;gap:13px;align-items:flex-start}
+.section .controlLanes li>span{height:5px;width:5px;border-radius:50%;background:#0a7d80;flex:none;margin-top:12px}
+.section .paymentBoundary{margin-top:38px;background:#0f2a4a;color:#fff;border-radius:12px;padding:35px 39px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:60px;align-items:center}
+.section .paymentBoundary .eyebrow{color:#a1dbd7;margin-bottom:17px}
+.section .paymentBoundary p{color:#c4d7df}
+.section .approvalBoundary{max-width:460px;width:100%;margin:auto}
+.section .preparation,.section .financeDecision{display:grid;grid-template-columns:28px 1fr;gap:4px 13px;padding:18px 22px;border:1px solid #3d6376;border-radius:7px;background:#16384e}
+.section .preparation>span:first-child,.section .financeDecision>span:first-child{grid-row:1/3;align-self:center;color:#8ed2cd}
+.section .preparation>span:nth-child(2),.section .financeDecision>span:nth-child(2){font-size:12px;line-height:1.5;font-weight:650;letter-spacing:.055em;color:#b2cdd7}
+.section .preparation strong,.section .financeDecision strong{font-size:16px;font-weight:600;line-height:1.5}
+.section .financeDecision{border-color:#8f7155;background:#2b3b45}
+.section .financeDecision>span:first-child{color:#edbd8c}
+.section .financeDecision>span:nth-child(2){color:#e6c7a7}
+.section .boundaryLine{display:flex;align-items:center;gap:15px;justify-content:center;padding:14px 0}
+.section .boundaryLine i{height:1px;background:#4d6d7e;flex:1}
+.section .boundaryLine>span{color:#8ed2cd}
+.section .boundaryLine svg{width:22px;height:22px}
+.section.performance{background:#071d2b;color:white}
+.section .performanceHead{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:38px}
+.section .performanceHead h2{max-width:840px}
+.section .performanceHead .eyebrow{color:#9bd8d3}
+.section .measurementKey{display:grid;gap:8px;border-left:2px solid #0ea5a4;padding-left:18px;flex:none;margin-bottom:3px}
+.section .measurementKey>span{font-size:12px;line-height:1.5;color:#b1cbd6}
+.section .measurementLedger{border-top:1px solid #3b596a;border-bottom:1px solid #3b596a}
+.section .measurementLedger table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0}
+.section .measurementLedger thead th{text-align:left;font-size:12px;line-height:1.5;letter-spacing:.07em;text-transform:uppercase;font-weight:700;color:#98b9c8;padding:17px 24px;border-bottom:1px solid #3b596a}
+.section .measurementLedger thead th:first-child{width:29%;padding-left:0}
+.section .measurementLedger thead th:nth-child(2){width:31%}
+.section .measurementLedger tbody th,.section .measurementLedger tbody td{text-align:left;vertical-align:middle;padding:24px;border-bottom:1px solid #2a4556}
+.section .measurementLedger tbody th{padding-left:0;font-weight:400}
+.section .measurementLedger tbody td:last-child{padding-right:0}
+.section .measurementLedger tbody tr:last-child th,.section .measurementLedger tbody tr:last-child td{border-bottom:0}
+.section .measurementLedger tbody th>span{color:#8cd1ca;vertical-align:middle;margin-right:15px}
+.section .measurementLedger h3{font-size:21px;display:inline-block;vertical-align:middle;max-width:calc(100% - 45px)}
+.section .measurementLedger p{color:#c3d7e0}
+.section .fraction{display:grid;justify-items:center;text-align:center;font-size:13px;line-height:1.5;max-width:270px}
+.section .fraction>span{padding:7px 3px;width:100%;color:#bad9de}
+.section .fraction>span:first-child{border-bottom:1px solid #4c8793;color:#9bdfd9}
+.section .elapsedFormula{display:flex;align-items:center;gap:12px;max-width:285px;font-size:13px;line-height:1.5;color:#a8d8d8}
+.section .elapsedFormula>span{max-width:95px}
+.section .elapsedFormula i{height:1px;min-width:20px;flex:1;background:#4c8793;position:relative}
+.section .elapsedFormula i::after{content:'';width:6px;height:6px;border:solid #70b2b5;border-width:1px 1px 0 0;transform:rotate(45deg);position:absolute;right:0;top:-3px}
+.section .confirmedFormula{display:flex;align-items:center;gap:14px;font-size:13px;line-height:1.6;color:#a8d8d8}
+.section .confirmedFormula svg{width:25px;height:25px;color:#89d4cd}
+@media(min-width:1600px){.section.section{padding:96px 0}.section .modesHead{gap:90px}.section .validationGrid{gap:100px}.section .modeDirectory tbody th,.section .modeDirectory tbody td{padding-top:24px;padding-bottom:24px}.section .timeline li{padding-right:40px}.section .timelinePoint::after{right:-40px}.section .integrationGrid{gap:100px}}
+@media(max-width:1200px){.section .modesHead{gap:40px}.section .networkModes{gap:8px}.section .modeNetwork{padding:22px}.section .modeDirectory thead th:first-child{width:42%}.section .timingPath{padding:28px}.section .timingGraphic{gap:13px}.section .timingGraphic>span{font-size:12px;gap:8px}.section .timingGraphic svg{width:21px;height:21px}.section .validationGrid{gap:40px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.section .billStage{padding-left:17px;padding-right:17px}.section .billPaper{padding:23px}.section .billMasthead>span:nth-child(2){font-size:20px}.section .billMasthead>svg{width:39px;height:39px}.section .billStamp{font-size:12px}.section .exampleGrid{gap:40px}.section .exceptionLedger thead th,.section .exceptionLedger tbody th,.section .exceptionLedger tbody td{padding-left:14px;padding-right:14px}.section .exceptionLedger thead th:first-child,.section .exceptionLedger tbody th{padding-left:20px}.section .chargeStatus{font-size:12px;display:block}.section .chargeStatus>span{display:block;margin-bottom:5px}.section .flaggedTotal{padding:22px;gap:20px}.section .flaggedTotal>div{gap:15px}.section .integrationGrid{gap:40px}.section .integrationMap{padding:23px}.section .controlLanes>article{padding-right:24px}.section .controlLanes>article+article{padding-left:24px}.section .paymentBoundary{gap:35px;padding:30px}.section .measurementLedger tbody th,.section .measurementLedger tbody td{padding:22px 17px}.section .measurementLedger tbody th{padding-left:0}.section .measurementLedger h3{font-size:20px}.section .measurementLedger tbody th>span{margin-right:11px}.section .measurementLedger thead th{padding-left:17px;padding-right:17px}}
+@media(max-width:1080px){.section.section{padding:70px 0}.section .modesHead{gap:35px;grid-template-columns:1fr 1fr}.section .modesHead h2{font-size:36px}.section .networkRecord{padding:15px;gap:10px}.section .networkRecord strong{font-size:16px}.section .networkRecord div>span{font-size:12px}.section .modeIcon{margin-right:14px;width:39px}.section .modeDirectory h3{font-size:20px;max-width:calc(100% - 57px)}.section .timingGraphic>span{display:block;max-width:125px}.section .timingGraphic>span>span{display:block;margin-bottom:8px}.section .validationGrid{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:25px}.section .billStage{padding-left:12px;padding-right:12px}.section .billPaper{padding:20px}.section .billMasthead{gap:9px}.section .billMasthead>svg{width:32px;height:32px}.section .billMasthead>span:nth-child(2){font-size:18px}.section .billStamp{font-size:12px}.section .chargeHeader{font-size:12px}.section .chargeLine{font-size:12px;gap:9px}.section .chargeLine strong{font-size:12px}.section .billService{font-size:12px;gap:10px}.section .inputBrief{gap:35px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.section .exampleGrid{grid-template-columns:minmax(0,1fr);gap:30px}.section .exampleCopy{max-width:1050px}.section .exceptionLedger{max-width:900px;width:100%}.section .exceptionLedger .chargeStatus{display:flex}.section .chargeStatus>span{margin:0;display:inline-flex}.section .exceptionLedger thead th,.section .exceptionLedger tbody th,.section .exceptionLedger tbody td{padding:21px 25px}.section .flaggedTotal{padding:23px 25px}.section .timeline{grid-template-columns:minmax(0,1fr)}.section .timeline li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:18px;padding:0 0 27px}.section .timeline li:last-child{padding-bottom:0}.section .timelinePoint{height:100%;flex-direction:column;align-items:flex-start;gap:15px;margin:0}.section .timelinePoint>span:last-child{margin-left:4px}.section .timelinePoint::after{left:22px;right:auto;top:54px;bottom:-17px;width:1px;height:auto}.section .timeline li:last-child .timelinePoint::after{display:none}.section .stepCopy{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:30px;border-bottom:1px solid #294655;padding-bottom:26px}.section .stepCopy h3{margin:6px 0 0;max-width:280px}.section .stepCopy p{max-width:none}.section .timeline li:last-child .stepCopy{border:0;padding:0}.section .integrationGrid{grid-template-columns:minmax(0,1fr);gap:32px}.section .integrationCopy{max-width:1060px}.section .integrationMap{max-width:850px;width:100%;padding:30px 38px}.section .mapIntake>span{font-size:14px;padding:15px}.section .mappingRecord dl>div{font-size:14px;padding:13px 0}.section .mapSystems>span{font-size:14px;padding:14px}.section .paymentBoundary{grid-template-columns:minmax(0,1fr);gap:30px}.section .approvalBoundary{max-width:100%;display:grid;grid-template-columns:1fr 70px 1fr;align-items:center}.section .boundaryLine{flex-direction:column;padding:0 10px;gap:9px}.section .boundaryLine i{height:20px;flex:none;width:1px}.section .preparation,.section .financeDecision{min-height:98px}.section .performanceHead{gap:30px}.section .measurementLedger thead th:first-child{width:28%}.section .measurementLedger thead th:nth-child(2){width:33%}.section .elapsedFormula{gap:10px;font-size:12px}.section .fraction{font-size:12px}}
+@media(max-width:760px){.section.section{padding:55px 0}.section .wrap{width:calc(100% - 36px)}.section h2{font-size:clamp(30px,6vw,38px);line-height:1.17;letter-spacing:-.04em}.section h3,.section h4{font-size:21px}.section .eyebrow{font-size:12px;gap:10px;margin-bottom:16px}.section .sectionFooter{margin-top:30px}.section .modesHead{grid-template-columns:1fr;gap:28px;margin-bottom:27px}.section .modesHead h2{font-size:clamp(30px,6vw,38px)}.section .modesHead p{margin-top:18px}.section .modeNetwork{padding:22px;max-width:570px}.section .networkHeading{margin-bottom:21px;font-size:12px}.section .networkModes svg{width:33px;height:33px}.section .networkModes span{font-size:12px}.section .networkRecord div>span{font-size:12px}.section .networkRecord strong{font-size:16px}.section .modeDirectory thead{display:none}.section .modeDirectory table,.section .modeDirectory tbody,.section .modeDirectory tr,.section .modeDirectory th,.section .modeDirectory td{display:block;width:100%}.section .modeDirectory tbody tr{padding:20px 0;border-top:1px solid #d9e4e9}.section .modeDirectory tbody tr:last-child{border-bottom:1px solid #d9e4e9}.section .modeDirectory tbody th,.section .modeDirectory tbody td{padding:0;border:0}.section .modeDirectory tbody td{padding-left:55px;margin-top:10px}.section .modeDirectory h3{font-size:21px;max-width:calc(100% - 58px)}.section .modeIcon{width:35px;margin-right:20px}.section .modeIcon svg{width:35px;height:35px}.section .auditTiming{margin-top:37px}.section .timingIntro{margin-bottom:22px}.section .timingIntro h3{font-size:28px;line-height:1.2}.section .timingPaths{grid-template-columns:1fr}.section .timingPath{padding:26px 24px}.section .timingPath+.timingPath{border-left:0;border-top:1px solid #d6e4e9}.section .timingGraphic{gap:17px;margin-bottom:20px}.section .timingGraphic>span{display:flex;font-size:12px;max-width:160px;gap:9px}.section .timingGraphic>span>span{margin:0;display:inline-flex}.section .timingGraphic>i{max-width:50px;min-width:16px}.section .timingPath h4{font-size:23px;margin-bottom:10px}.section .timingNote{padding-left:15px;font-size:14px;margin-top:20px}.section .validationHead{margin-bottom:25px}.section .validationHead p{margin-top:19px}.section .validationGrid{grid-template-columns:1fr;gap:26px}.section .billStage{position:relative;top:auto;padding:4px 20px 12px;max-width:470px}.section .billStage::before{inset:35px 0 40px}.section .billPaper{padding:25px}.section .billMasthead>svg{width:40px;height:40px}.section .billMasthead>span:nth-child(2){font-size:23px}.section .billStamp{font-size:12px}.section .billIdentifiers span{font-size:12px}.section .billService{font-size:12px}.section .chargeHeader{font-size:12px}.section .chargeLine{font-size:13px}.section .sourceTag,.section .evidenceTag{font-size:12px;padding:10px 13px}.section .fieldRow{padding:20px 0;gap:16px}.section .fieldRow h3{font-size:21px}.section .fieldHead{font-size:12px}.section .inputBrief{grid-template-columns:1fr;gap:24px;margin-top:30px;padding-top:27px}.section .inputBrief>div:first-child{grid-template-columns:25px 1fr}.section .inputBrief h3{font-size:24px;max-width:330px}.section .fileTokens{margin-top:15px}.section .inputFormats{font-size:14px;margin-top:16px}.section .exampleGrid{gap:26px}.section .exampleCopy>p{margin-top:19px}.section .exampleCopy .exampleNote{font-size:13px;margin-top:20px}.section .ledgerTop{padding:18px;gap:10px}.section .ledgerTop>span:nth-child(2){font-size:12px;letter-spacing:.045em}.section .ledgerTop>span:last-child{font-size:12px}.section .exceptionLedger thead th{font-size:12px;letter-spacing:0}.section .exceptionLedger thead th,.section .exceptionLedger tbody th,.section .exceptionLedger tbody td{padding:17px 12px}.section .exceptionLedger thead th:first-child,.section .exceptionLedger tbody th{padding-left:18px;width:31%}.section .exceptionLedger thead th:nth-child(2){width:24%}.section .exceptionLedger tbody th{font-size:14px}.section .exceptionLedger tbody td:nth-child(2){font-size:20px}.section .exceptionLedger .chargeStatus{display:block;font-size:12px;line-height:1.5}.section .chargeStatus>span{display:flex;margin-bottom:5px}.section .flaggedTotal{padding:20px 18px;gap:20px}.section .flaggedTotal>div{gap:15px}.section .flaggedTotal span{font-size:12px;max-width:120px}.section .flaggedTotal strong{font-size:32px}.section .flaggedTotal p{font-size:12px;max-width:105px}.section .processHead{gap:17px;margin-bottom:29px}.section .processHead h2{font-size:clamp(30px,6vw,38px)}.section .processLegend{font-size:12px;margin-top:2px}.section .timeline li{grid-template-columns:44px minmax(0,1fr);gap:18px;padding-bottom:24px}.section .timelinePoint{gap:13px}.section .timelinePoint>span:first-child{width:38px;height:38px;font-size:13px}.section .timelinePoint>span:last-child{margin-left:1px}.section .timelinePoint::after{left:19px;top:48px;bottom:-18px}.section .stepCopy{display:block;padding-bottom:23px}.section .stepCopy h3{margin:5px 0 12px;max-width:none;font-size:21px}.section .integrationGrid{gap:28px}.section .integrationCopy p{margin-top:19px}.section .integrationMap{padding:22px 19px;border-radius:11px}.section .mapToolbar{font-size:12px;padding-bottom:17px;margin-bottom:18px}.section .mapIntake{gap:15px}.section .mapIntake>span{font-size:12px;padding:10px 9px;gap:7px}.section .mapIntake svg{width:20px;height:20px}.section .mappingHeader{font-size:12px;letter-spacing:.01em;padding:13px 15px}.section .mappingRecord dl{padding:5px 15px 8px}.section .mappingRecord dl>div{font-size:12px;gap:11px;padding:11px 0}.section .mappingRecord i{width:14px}.section .mapSystems{gap:8px}.section .mapSystems>span{font-size:12px;padding:10px 5px;gap:6px}.section .mapSystems svg{width:17px;height:17px}.section .mapMethods{gap:17px;font-size:12px;margin-top:18px}.section .qualityHead{margin-bottom:25px}.section .qualityHead p{margin-top:19px}.section .controlLanes{grid-template-columns:1fr}.section .controlLanes>article,.section .controlLanes>article+article,.section .controlLanes>article:last-child{padding:24px 0;border-left:0;border-bottom:1px solid #bdd3db}.section .controlLanes>article:last-child{border-bottom:0}.section .controlTitle{gap:13px;margin-bottom:16px}.section .controlTitle h3{font-size:23px}.section .controlLanes ul{gap:15px}.section .controlLanes li{gap:12px}.section .paymentBoundary{padding:25px 21px;gap:25px;margin-top:28px}.section .paymentBoundary .eyebrow{font-size:12px;margin-bottom:16px}.section .approvalBoundary{display:block;max-width:470px}.section .preparation,.section .financeDecision{padding:17px;min-height:0;gap:4px 11px}.section .preparation>span:nth-child(2),.section .financeDecision>span:nth-child(2){font-size:12px;letter-spacing:.025em}.section .preparation strong,.section .financeDecision strong{font-size:16px}.section .boundaryLine{flex-direction:row;padding:13px 0;gap:15px}.section .boundaryLine i{height:1px;width:auto;flex:1}.section .performanceHead{display:block;margin-bottom:26px}.section .measurementKey{display:flex;flex-wrap:wrap;gap:8px 17px;margin:21px 0 0;padding-left:13px}.section .measurementKey>span{font-size:12px}.section .measurementLedger thead{display:none}.section .measurementLedger table,.section .measurementLedger tbody,.section .measurementLedger tr,.section .measurementLedger th,.section .measurementLedger td{display:block;width:100%}.section .measurementLedger tbody tr{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:19px;padding:24px 0;border-bottom:1px solid #2a4556}.section .measurementLedger tbody tr:last-child{border-bottom:0}.section .measurementLedger tbody th,.section .measurementLedger tbody td,.section .measurementLedger tbody td:last-child{border:0;padding:0}.section .measurementLedger tbody td:last-child{grid-column:1/-1}.section .measurementLedger tbody th>span{display:flex;margin:0 0 11px}.section .measurementLedger h3{display:block;max-width:none;font-size:21px}.section .fraction{font-size:12px;margin-left:auto}.section .elapsedFormula{font-size:12px;gap:10px;margin-top:7px}.section .elapsedFormula>span{max-width:85px}.section .confirmedFormula{font-size:12px;gap:12px;margin-top:9px}.section .measurementLedger p{font-size:16px}}
+@media(max-width:420px){.section .modeNetwork{padding:19px}.section .networkModes{gap:5px}.section .networkModes svg{width:29px;height:29px}.section .networkModes>div{gap:8px}.section .networkRecord{padding:13px;gap:10px}.section .networkRecord div>span{font-size:12px}.section .networkRecord>:last-child{display:none}.section .timingPath{padding:24px 20px}.section .timingGraphic{gap:13px}.section .timingGraphic>span{display:block;max-width:135px}.section .timingGraphic>span>span{display:block;margin-bottom:8px}.section .billPaper{padding:22px}.section .billMasthead>span:nth-child(2){font-size:21px}.section .billMasthead>svg{width:34px;height:34px}.section .billService{font-size:12px;gap:8px}.section .billService>span{max-width:120px}.section .chargeHeader{font-size:12px}.section .shipmentRoute{gap:10px}.section .billFooter{gap:9px}.section .ledgerTop>span:nth-child(2){font-size:12px;max-width:210px}.section .exceptionLedger tbody th,.section .exceptionLedger thead th:first-child{padding-left:15px}.section .exceptionLedger thead th,.section .exceptionLedger tbody td{padding-left:10px;padding-right:10px}.section .flaggedTotal{gap:14px;padding:18px 15px}.section .flaggedTotal>div{gap:11px}.section .flaggedTotal span{font-size:12px;max-width:110px}.section .flaggedTotal strong{font-size:30px}.section .flaggedTotal p{font-size:12px;max-width:95px}.section .mapIntake>span{display:block;text-align:center;font-size:12px}.section .mapIntake>span>span{display:flex;justify-content:center;margin-bottom:7px}.section .mapSystems>span{display:block;text-align:center}.section .mapSystems>span>span{display:flex;justify-content:center;margin-bottom:6px}.section .mappingRecord dl>div{gap:8px}.section .mappingRecord i{width:10px}.section .mapMethods{gap:13px;font-size:12px}.section .measurementLedger tbody tr{grid-template-columns:minmax(0,1fr);gap:15px}.section .measurementLedger tbody td:last-child{grid-column:auto}.section .measurementLedger tbody th>span{display:inline-flex;margin:0 13px 0 0}.section .measurementLedger h3{display:inline;font-size:21px}.section .fraction{margin:0;max-width:250px;font-size:13px}.section .elapsedFormula,.section .confirmedFormula{margin:0;font-size:13px;max-width:275px}}

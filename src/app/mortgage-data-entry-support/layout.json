@@ -1,0 +1,186 @@
+{
+  "slug": "mortgage-data-entry-support",
+  "label": "Mortgage Data Entry Support capabilities",
+  "breadcrumb": "Mortgage Data Entry Support",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "Form 1003/URLA",
+      "ULAD",
+      "Encompass",
+      "Calyx Point"
+    ],
+    [
+      "LOS",
+      "document management",
+      "PDF",
+      "index templates"
+    ],
+    [
+      "LOS",
+      "income worksheets",
+      "credit document templates"
+    ],
+    [
+      "Approved county records",
+      "REO templates",
+      "servicing systems"
+    ],
+    [
+      "Mortgage servicing platforms",
+      "LOS",
+      "CSV"
+    ],
+    [
+      "Closing Disclosure",
+      "settlement templates",
+      "UCD",
+      "LOS"
+    ]
+  ],
+  "outputs": [
+    "Mortgage workflow specification",
+    "Secure processing SOP",
+    "Reviewed loan-file sample",
+    "Structured loan records",
+    "Loan processing report"
+  ],
+  "outputDetails": [
+    "Document inventory, required fields, source versions, approval owners and secure delivery requirements.",
+    "Field maps, authorized system roles, validation rules and document-handling instructions.",
+    "Mapped records, source references, exception examples and confirmed scope changes.",
+    "Reviewed field files or authorized updates, document indexes and an exception register.",
+    "Accepted and pending files, quality checks, source references and escalation status."
+  ],
+  "processCta": [
+    "Discuss your mortgage data entry requirements",
+    "Share redacted loan-document samples, LOS or servicing fields, approved calculation methods, access requirements and expected volumes. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed mortgage data entry execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for mortgage data entry before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Mortgage Data Entry Support questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "mortgage_data_entry_support_solution_view",
+    "mortgage_data_entry_support_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing mortgage data entry",
+  "processTitle": "How we deliver mortgage data entry",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "mortgage",
+    "title": "Loan document capture workspace",
+    "sources": [
+      [
+        "document",
+        "Application forms"
+      ],
+      [
+        "entry",
+        "Income evidence"
+      ],
+      [
+        "brief",
+        "Collateral files"
+      ]
+    ],
+    "stages": [
+      "Match loan ID",
+      "Capture fields",
+      "Route review"
+    ],
+    "output": "Indexed loan-file records",
+    "metrics": [
+      "Source version",
+      "Access controls",
+      "Lender approval"
+    ],
+    "overview": "Loan document review",
+    "columns": [
+      "Field",
+      "Source value",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Loan reference",
+        "LN-301",
+        "Checked"
+      ],
+      [
+        "Document index",
+        "Income evidence",
+        "Checked"
+      ],
+      [
+        "Income value",
+        "Conflict flagged",
+        "Review"
+      ]
+    ],
+    "note": "Qualified lender owners make all credit and approval decisions."
+  },
+  "whyIntro": "Outsourcing mortgage data entry helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Loan files contain information from multiple parties and document versions. Administrative accuracy matters because a missing identifier, incorrect income transcription or outdated disclosure can create extra review work at a critical stage.",
+  "challengeImpact": [
+    "Incomplete loan files, slower review and repeated administrative checks.",
+    "Additional verification effort and unreliable inputs to authorized underwriting review.",
+    "Delayed handover, reconciliation effort and less visibility into unresolved files."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource mortgage data entry",
+    "items": [
+      "Your authorized loan operations team has recurring application or document-indexing work.",
+      "Portfolio transfers or historical file conversion require consistent loan identifiers.",
+      "Closing or servicing queues contain repetitive data capture that can be separated from regulated decisions."
+    ],
+    "brief": "Share redacted loan-document samples, LOS or servicing fields, approved calculation methods, access requirements and expected volumes."
+  },
+  "challengeTitle": "Why mortgage document backlogs affect loan operations"
+}

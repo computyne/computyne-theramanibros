@@ -4,6 +4,8 @@
 START: Back to top CSS
 ----------------------------------------*/
 #tj-back-to-top {
+  border: 0;
+  padding: 0;
   height: 60px;
   width: 60px;
   background-color: var(--tj-color-common-white);
@@ -54,9 +56,26 @@ START: Back to top CSS
     font-weight: var(--tj-fw-sbold);
     box-shadow: rgba(0, 0, 0, 0.05) 0px 5px 15px 0px;
 
-    i {
-      font-size: var(--tj-fs-h5);
-    }
+    svg { display: none; }
+  }
+
+  &:is(:hover, :focus-visible, [data-near-end]) #tj-back-to-top-percentage {
+    span { display: none; }
+    svg { display: block; }
+  }
+
+  &:is(:hover, :focus-visible) #tj-back-to-top-percentage {
+    background-color: var(--tj-color-theme-dark);
+    color: var(--tj-color-common-white);
+  }
+
+  &:focus-visible {
+    outline: 3px solid #ff995c;
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &, &.active { animation: none; transition: none; }
   }
 
   @media #{$lg} {

@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/ecommerce#webpage",
+      "url": "https://www.computyne.com/ecommerce",
+      "name": "Ecommerce BPO & Marketplace Outsourcing | Computyne",
+      "description": "Outsource product listing, catalogue updates, order processing and marketplace support. Get product data checked against supplier files and channel rules.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/ecommerce#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/ecommerce#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are eCommerce BPO services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "eCommerce BPO services cover agreed back-office activities such as catalog management, order administration, stock and pricing updates, marketplace operations and customer support. A managed provider supplies execution capacity while the retailer retains commercial strategy, store ownership and approvals."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you manage product listings on Amazon and Shopify?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne can support product data preparation and authorized listing maintenance for relevant marketplace and storefront platforms. We confirm the channel, category rules, required fields and approved access before work. The seller remains responsible for listing claims, account policies and final publication decisions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you manage product variants and different channel rules?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree a master product identifier and the parent-child or variant relationships, then map required attributes to each channel. For example, size and color values can be standardized internally and converted to the marketplace-specific format. Unsupported values are flagged instead of invented."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you help with inventory and competitor price monitoring?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, scope can include approved inventory updates and matched competitor-price observations. We define how offers, variants and timestamps are compared. Your team controls pricing and inventory commitments, including whether to act on a reported difference."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle order returns and refunds?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our team can record return requests, maintain RMA references and prepare approved processing steps. Refund amounts, financial adjustments and exceptions follow the retailer’s policy and authorization rules. Cases outside the agreed scope are escalated rather than automatically approved."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect marketplace accounts and customer information?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree restricted account roles, approved systems, access removal and data-retention procedures. Customer information and proprietary assets should be accessed only for defined operational tasks. The project scope specifies escalation contacts and approval rules for sensitive actions."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you support large catalogs and seasonal demand?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, an engagement can be designed around bulk product onboarding, promotional periods or recurring catalog maintenance. We estimate effort from category complexity, attribute requirements, media volume and change frequency. Capacity and turnaround targets are agreed for each workload."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is eCommerce outsourcing performance measured?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Useful measures may include accepted listing records, rejected feed items, order exception turnaround, reviewed updates and service queues. We agree the measurement definitions and reporting cadence in advance, separating processing performance from sales outcomes that depend on broader commercial factors."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much do eCommerce outsourcing services cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cost depends on the number of SKUs, channels, order volumes, content requirements, system access and support hours. A quotation may cover a defined catalog project, recurring operations or a dedicated managed team. Provide example product files and expected workloads for an estimate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we start with a sample catalog or store?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A scoped batch or channel-specific pilot can evaluate field mapping, platform requirements, image standards and quality review before wider rollout. We agree the sample, deliverables, commercial terms and acceptance criteria upfront."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ecommerce#service",
+      "name": "eCommerce BPO & Marketplace Back-Office Outsourcing Services",
+      "serviceType": "eCommerce BPO & Marketplace Back-Office Outsourcing Services",
+      "url": "https://www.computyne.com/ecommerce",
+      "description": "Outsource product listing, catalogue updates, order processing and marketplace support. Get product data checked against supplier files and channel rules.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/ecommerce#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "eCommerce solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "eCommerce Catalog Management",
+              "description": "Build a maintainable product information workflow across approved stores and marketplaces. Define product identifiers, attributes, category mappings and source precedence before preparing platform-specific updates.",
+              "url": "https://www.computyne.com/ecommerce-catalog-management-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Order Processing & Fulfillment Support",
+              "description": "Keep order records and status information aligned across approved systems. Review missing fields, exceptions and return requests while fulfillment commitments and refunds remain with your authorized team."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Inventory & Pricing Management",
+              "description": "Coordinate approved inventory and price information, identify conflicts and prepare comparison reports. Define stock source, promotion dates and pricing authority before allowing updates.",
+              "url": "https://www.computyne.com/competitor-analysis-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customer Support & Experience Management",
+              "description": "Support customer enquiries and service records using approved scripts, escalation paths and channel permissions. Keep the conversation connected to the relevant order or return, with sensitive decisions routed to your team."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Marketplace Seller Operations Support",
+              "description": "Maintain the operational information behind marketplace accounts, including onboarding files, content readiness and account-health observations. The seller retains responsibility for account policies, legal obligations and remediation decisions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "eCommerce Design and Image Editing Support",
+              "description": "Support high-volume production of approved product images and campaign assets. Follow channel dimensions, naming conventions and brand guidelines; check source assets, image edits and delivery versions before release.",
+              "url": "https://www.computyne.com/hire-graphic-designers"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/ecommerce#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.computyne.com/#industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "eCommerce",
+          "item": "https://www.computyne.com/ecommerce"
+        }
+      ]
+    }
+  ]
+}

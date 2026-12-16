@@ -1,0 +1,126 @@
+{
+  "slug": "data-validation-services",
+  "label": "Validation services",
+  "breadcrumb": "Data Validation Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "AI and OCR exports",
+      "CSV",
+      "Excel"
+    ],
+    [
+      "Approved websites",
+      "Directory exports",
+      "Spreadsheets"
+    ],
+    [
+      "Listing portals",
+      "Property registers",
+      "Asset files"
+    ],
+    [
+      "Company registers",
+      "NAICS",
+      "CRM exports"
+    ],
+    [
+      "Domain checks",
+      "CRM",
+      "Phone format rules"
+    ],
+    [
+      "SQL",
+      "CRM",
+      "Postal references"
+    ],
+    [
+      "Public registers",
+      "Licensed databases",
+      "Web research"
+    ],
+    [
+      "Scheduled checks",
+      "Change reports",
+      "CRM"
+    ]
+  ],
+  "outputs": [
+    "Field checklist",
+    "Source priority rules",
+    "Reviewed sample",
+    "Validation file",
+    "Quality summary"
+  ],
+  "outputDetails": [
+    "Required values, formats and status definitions.",
+    "Approved references and contact restrictions.",
+    "Before and after values with reviewer notes.",
+    "Record IDs, decisions, references and dates.",
+    "Results by status and a list of open decisions."
+  ],
+  "processCta": [
+    "Have a volume and deadline in mind?",
+    "",
+    "quote",
+    "Request a Quote"
+  ],
+  "qualityHeadings": [
+    "Review quality",
+    "Data handling"
+  ],
+  "qualityOutcomes": [
+    "Trace a decision back to its source.",
+    "Control who can access your data."
+  ],
+  "ownership": [
+    "We check the records and document our findings.",
+    "You approve the rules, sources and final changes."
+  ],
+  "qualityIntro": "We agree on the evidence needed to accept a value and the access reviewers need before you share production records.",
+  "faqTitle": "Planning a review",
+  "faqLabels": [
+    [
+      "prompt",
+      "AI-generated data"
+    ],
+    [
+      "research",
+      "Website-only checks"
+    ],
+    [
+      "review",
+      "Conflicting evidence"
+    ],
+    [
+      "entry",
+      "Files and formats"
+    ],
+    [
+      "brief",
+      "Pricing and samples"
+    ]
+  ],
+  "events": [
+    "data_validation_services_solution_view",
+    "data_validation_services_enquiry"
+  ],
+  "whyTitle": "What changes for your team?",
+  "processTitle": "From a sample record to a reviewed dataset",
+  "whyIntro": "Reviewers document the reason for each exception so product, research and operations teams can act on it.",
+  "benefitIcons": [
+    "prompt",
+    "review",
+    "team"
+  ],
+  "challengeTitle": "When to outsource data validation",
+  "solutionIntent": "pilot",
+  "solutionAction": "Request a Sample Review",
+  "inlineEnquiries": true,
+  "industryIntro": "The right source depends on the field. Here are examples of the checks we can build into your workflow."
+}

@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-data-science-specialist#service",
+      "name": "Hire Data Science Specialists",
+      "serviceType": "Dedicated data science staffing and project support",
+      "url": "https://www.computyne.com/hire-data-science-specialist",
+      "description": "Computyne helps businesses hire dedicated data science specialists from India to develop machine learning models, predictive analytics, business intelligence dashboards, natural language processing solutions and data engineering workflows. Our managed specialists work within your agreed technology stack, helping accelerate analytical projects and extend your internal capabilities.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://www.computyne.com/hire-data-science-specialist#offer-catalog"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://www.computyne.com/hire-data-science-specialist#offer-catalog",
+      "name": "Data science capabilities",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Predictive Modelling and Machine Learning",
+            "description": "Build and evaluate models for specific business decisions, with deployment requirements and success measures agreed at the start."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Business Intelligence and Data Visualisation",
+            "description": "Turn operational data into decision-ready reporting, using agreed definitions and traceable connections to your underlying data."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Natural Language Processing (NLP)",
+            "description": "Develop language-processing solutions that help organise text, extract useful information and support new product capabilities."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Computer Vision",
+            "description": "Develop image and video analysis models for defined visual tasks, with representative training and evaluation data."
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Data Engineering and Analytics Infrastructure",
+            "description": "Prepare reliable data flows and documented analytical foundations that support modelling and reporting."
+          }
+        }
+      ]
+    }
+  ]
+}

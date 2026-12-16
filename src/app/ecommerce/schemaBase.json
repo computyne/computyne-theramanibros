@@ -1,0 +1,76 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ecommerce#service",
+      "name": "eCommerce BPO Services",
+      "serviceType": "Managed eCommerce business process outsourcing",
+      "url": "https://www.computyne.com/ecommerce",
+      "description": "Computyne provides eCommerce BPO services for online retailers, marketplace sellers and direct-to-consumer brands that need dependable catalogue management, order processing, inventory support, customer service and digital content operations. Our managed teams follow agreed workflows and quality checks to reduce back-office workloads, maintain consistent product information and support multichannel growth.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Integrated eCommerce BPO solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "eCommerce Catalogue Management Services",
+              "description": "Build consistent product records that are ready for approved channel publishing and ongoing catalogue governance."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Order Processing & Fulfilment Support",
+              "description": "Maintain accurate order administration and structured handovers between the store, customer service, finance and fulfilment partners."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Inventory & Pricing Management Services",
+              "description": "Keep inventory and pricing data aligned with your approved sources, refresh schedules and commercial rules."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Customer Support & Experience Management",
+              "description": "Provide structured support for customer enquiries and post-order administration within agreed policies and coverage windows."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Marketplace Seller Operations Support",
+              "description": "Support seller administration and listing readiness while preserving control over account access and marketplace decisions."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "eCommerce Design & Image Editing Support",
+              "description": "Prepare consistent visual assets for product pages, campaigns and approved marketplace specifications."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

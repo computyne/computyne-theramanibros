@@ -1,0 +1,760 @@
+{
+  "meta": {
+    "title": "Resume & CV Formatting Services | White-Label | Computyne",
+    "description": "Outsource resume and CV formatting to Computyne. Get branded, ATS-friendly candidate profiles, bulk processing and white-label recruitment support.",
+    "canonical": "https://www.computyne.com/resume-formatting-services",
+    "serviceName": "Outsourced Resume & CV Formatting Services",
+    "sourceDocument": "Computyne_Resume_Formatting_Services_SEO_Overhaul(1).docx",
+    "version": "Resume Formatting Services V7 Final"
+  },
+  "hero": {
+    "eyebrow": "RESUME & CV FORMATTING",
+    "title": "Outsourced Resume & CV Formatting Services",
+    "strapline": "Consistent Profiles. Faster Submissions.",
+    "description": "Prepare branded, ATS-friendly candidate profiles without taking recruiters away from hiring. Computyne provides white-label CV formatting, bulk resume processing and structured candidate data support for recruitment agencies, staffing firms and HR teams.",
+    "primary": {
+      "label": "Start Your 7-Day Free Trial",
+      "href": "/contact-us"
+    },
+    "secondary": {
+      "label": "Request a Custom Quote",
+      "href": "/contact-us"
+    },
+    "highlightsTitle": "5 Trust and Performance Highlights",
+    "highlights": [
+      {
+        "label": "99.5%",
+        "description": "Formatting accuracy · UK project"
+      },
+      {
+        "label": "60% faster",
+        "description": "Resume turnaround · UK project"
+      },
+      {
+        "label": "30 minutes",
+        "description": "Australian project turnaround"
+      },
+      {
+        "label": "White-label",
+        "description": "Agency-branded candidate profiles"
+      },
+      {
+        "label": "Word, PDF, Google Docs",
+        "description": "Flexible document delivery"
+      }
+    ]
+  },
+  "overview": {
+    "eyebrow": "OVERVIEW",
+    "title": "What Are Outsourced Resume Formatting Services?",
+    "paragraphs": [
+      "Outsourced resume formatting converts existing candidate documents into consistent, professional profiles using an approved template. Computyne handles layout, document conversion, candidate data capture and quality checks so recruitment teams can concentrate on sourcing, screening and client submissions.",
+      "Our India-based specialists support hiring workflows across the UK, USA, Australia, Singapore and UAE. We work to your branding, document requirements and agreed turnaround times."
+    ],
+    "why": {
+      "title": "Why Outsource CV Formatting?",
+      "bullets": [
+        "Protect recruiter time for candidate engagement and client relationships.",
+        "Apply a consistent agency identity across every candidate submission.",
+        "Prepare text-based documents with clear headings for ATS parsing.",
+        "Adjust processing capacity to recurring workloads and hiring peaks."
+      ]
+    },
+    "cta": {
+      "label": "Discuss Your Resume Formatting Requirements",
+      "href": "/contact-us"
+    }
+  },
+  "solutions": {
+    "eyebrow": "OUR SOLUTIONS",
+    "title": "Resume Formatting and Candidate Data Services",
+    "intro": "Choose the support you need, from branded document preparation to structured candidate records. Each service can be scoped to your submission workflow.",
+    "core": {
+      "headers": [
+        "Core solution",
+        "Business value"
+      ],
+      "items": [
+        {
+          "title": "Bulk CV formatting",
+          "description": "Process batches to a consistent standard and agreed deadline."
+        },
+        {
+          "title": "Custom layouts",
+          "description": "Apply client-specific branding and presentation rules."
+        },
+        {
+          "title": "Template creation",
+          "description": "Build reusable, readable templates for repeatable output."
+        },
+        {
+          "title": "Quality assurance",
+          "description": "Check formatting and source information before release."
+        }
+      ]
+    },
+    "items": [
+      {
+        "id": "ats-formatting",
+        "title": "ATS-Friendly Resume Formatting",
+        "description": "Prepare text-based resumes that support applicant tracking system (ATS) parsing and recruiter review.",
+        "bullets": [
+          "Standard section headings and logical reading order",
+          "Relevant role terminology from verified source content",
+          "Machine-readable text and straightforward layouts",
+          "Template checks against agreed ATS requirements"
+        ],
+        "href": null,
+        "icon": "validate"
+      },
+      {
+        "id": "professional-formatting",
+        "title": "Professional Resume Formatting",
+        "description": "Turn inconsistent documents into polished profiles that are easy for hiring managers to review.",
+        "bullets": [
+          "Consistent fonts and heading hierarchy",
+          "Uniform margins, spacing and alignment",
+          "Clear presentation of documented achievements",
+          "Client-ready layout and document styling"
+        ],
+        "href": null,
+        "icon": "documents"
+      },
+      {
+        "id": "data-capture",
+        "title": "Resume Data Capture",
+        "description": "Convert information from varied source files into a standard candidate profile.",
+        "bullets": [
+          "Capture contact, employment and qualification fields",
+          "Organize work history and education in agreed order",
+          "Map candidate information to approved templates",
+          "Check captured details against original documents"
+        ],
+        "href": null,
+        "icon": "entry"
+      },
+      {
+        "id": "industry-formatting",
+        "title": "Industry-Specific Resume Formatting",
+        "description": "Adapt the document structure and emphasis to the role, sector and client requirements.",
+        "bullets": [
+          "Sector-appropriate CV structure",
+          "Accurate role-specific terminology",
+          "Section order matched to client preferences",
+          "Clear presentation of relevant experience"
+        ],
+        "href": null,
+        "icon": "management"
+      },
+      {
+        "id": "bulk-formatting",
+        "title": "Bulk Resume Formatting for Enterprises",
+        "description": "Support recurring and high-volume staffing requirements without increasing internal editing workload.",
+        "bullets": [
+          "Batch processing of incoming candidate documents",
+          "Consistent formatting across candidate profiles",
+          "Scheduling aligned with submission deadlines",
+          "Capacity planning for seasonal hiring demand"
+        ],
+        "href": null,
+        "icon": "experts"
+      },
+      {
+        "id": "resume-parsing",
+        "title": "Resume Parsing Services",
+        "description": "Extract and structure candidate information for agreed recruitment-system workflows.",
+        "bullets": [
+          "Tool-assisted extraction of resume text",
+          "Capture skills, education and work experience",
+          "Structured outputs aligned with agreed ATS fields",
+          "Searchable candidate records for recruiter review"
+        ],
+        "href": null,
+        "icon": "analytics"
+      }
+    ]
+  },
+  "related": {
+    "eyebrow": "RELATED SERVICES",
+    "title": "Support every stage of your candidate data workflow",
+    "items": [
+      {
+        "title": "Document processing services",
+        "href": "/document-processing-services"
+      },
+      {
+        "title": "Data extraction services",
+        "href": "/data-extraction-services"
+      },
+      {
+        "title": "Document digitization services",
+        "href": "/document-digitization-services"
+      },
+      {
+        "title": "Data standardization services",
+        "href": "/data-standarization-services"
+      }
+    ]
+  },
+  "banners": [
+    {
+      "id": "white-label",
+      "eyebrow": "WHITE-LABEL RECRUITMENT SUPPORT",
+      "title": "Submit consistent candidate profiles under your own brand.",
+      "primary": {
+        "label": "Discuss Your Resume Templates",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    },
+    {
+      "id": "onboarding",
+      "eyebrow": "ATS AND TEMPLATE ONBOARDING",
+      "title": "Test your preferred layout before moving to bulk processing.",
+      "primary": {
+        "label": "Discuss Your ATS and Template Setup",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    },
+    {
+      "id": "trial",
+      "eyebrow": "VALIDATE BEFORE YOU COMMIT",
+      "title": "Evaluate your formatting quality, speed and brand consistency with a trial.",
+      "primary": {
+        "label": "Start Your 7-Day Free Trial",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    },
+    {
+      "id": "specialist",
+      "eyebrow": "SPECIALIST RESUME FORMATTING OUTSOURCING",
+      "title": "Give your recruiters more time for candidates and clients.",
+      "primary": {
+        "label": "Request a Custom Quote",
+        "href": "/contact-us"
+      },
+      "secondary": {
+        "label": "Call +1 402-513-7304",
+        "href": "tel:+14025137304"
+      }
+    }
+  ],
+  "whiteLabel": {
+    "eyebrow": "WHITE-LABEL RECRUITMENT SUPPORT",
+    "title": "White-Label CV Formatting for Recruitment Agencies",
+    "paragraphs": [
+      "Present candidates under your own agency identity. We apply your approved logos, colors, headers, footers and file naming rules, or create a reusable template based on your instructions. Where you serve multiple clients, define a separate template for each account.",
+      "White-label delivery excludes Computyne branding from the output. Your recruitment team retains control of the candidate relationship and final submission."
+    ]
+  },
+  "comparison": {
+    "eyebrow": "DELIVERABLES & COMPATIBILITY",
+    "title": "Resume Formatting, Writing and Parsing: What Is the Difference?",
+    "headers": [
+      "Service",
+      "Purpose",
+      "Typical output"
+    ],
+    "items": [
+      {
+        "title": "Formatting",
+        "purpose": "Reorganize and present existing career information.",
+        "output": "Branded, readable Word or PDF profile"
+      },
+      {
+        "title": "Resume writing",
+        "purpose": "Revise wording and content based on verified experience; optional editorial scope.",
+        "output": "Approved revised resume"
+      },
+      {
+        "title": "Parsing",
+        "purpose": "Extract fields into a structured record for search or import.",
+        "output": "Mapped candidate data"
+      }
+    ]
+  },
+  "ats": {
+    "eyebrow": "ATS COMPATIBILITY",
+    "title": "What Makes a Resume ATS-Friendly?",
+    "paragraphs": [
+      "An ATS-friendly resume uses readable text, clear section labels and a logical document structure. It is designed to help recruitment software extract candidate information accurately, but parsing behavior varies by platform, file type and configuration.",
+      "For machine parsing, use conventional headings, minimize decorative text boxes and keep essential details in the main document body. For client presentations, a branded layout can be prepared separately when design needs differ from ATS requirements. We recommend testing sample output in your actual system before scaling."
+    ]
+  },
+  "formats": {
+    "eyebrow": "FILE COMPATIBILITY",
+    "title": "Supported Input and Output Formats",
+    "headers": [
+      "Input or requirement",
+      "Delivery approach"
+    ],
+    "items": [
+      {
+        "title": "Word documents and plain text",
+        "description": "Reformat existing content into your approved template."
+      },
+      {
+        "title": "Text-based PDF",
+        "description": "Convert and verify the extracted content."
+      },
+      {
+        "title": "Scanned PDFs and JPG images",
+        "description": "Capture legible text and review against the source; flag unreadable information."
+      },
+      {
+        "title": "Editable or client-ready output",
+        "description": "Word, PDF or Google Docs, as agreed."
+      },
+      {
+        "title": "ATS or CRM data workflows",
+        "description": "Agree field mapping, import format and transfer method before delivery."
+      }
+    ],
+    "capture": {
+      "title": "What Candidate Information Can Be Captured?",
+      "text": "Typical fields include name and contact information, employment history, job titles, dates, education, certifications, technical skills and documented achievements. Capture only the fields required for your workflow and flag missing or contradictory information rather than guessing."
+    }
+  },
+  "process": {
+    "eyebrow": "HOW WE WORK",
+    "title": "Our Five-Step Resume Formatting Process",
+    "steps": [
+      {
+        "number": "1",
+        "title": "Define your template and service scope",
+        "description": "Share sample documents, branding guidelines, required fields, target system and expected volumes. Agree the file naming, delivery and escalation rules."
+      },
+      {
+        "number": "2",
+        "title": "Receive and classify candidate documents",
+        "description": "Accept files through the agreed channel, identify the source format and route routine or complex documents for appropriate processing."
+      },
+      {
+        "number": "3",
+        "title": "Format and capture information",
+        "description": "Apply the approved layout, convert source files and organize candidate information. Carry out optional editing only within the agreed scope."
+      },
+      {
+        "number": "4",
+        "title": "Review quality and resolve exceptions",
+        "description": "Compare the output against source documents, check typography and required fields, and flag unclear information for recruiter review."
+      },
+      {
+        "number": "5",
+        "title": "Deliver and track performance",
+        "description": "Return the approved files in the agreed format. Review delivery timelines, quality findings and recurring exceptions to refine the workflow."
+      }
+    ]
+  },
+  "quality": {
+    "eyebrow": "QUALITY AND CONFIDENTIALITY",
+    "title": "Quality Assurance and Candidate Data Confidentiality",
+    "intro": "Formatting is not a background check. Our review is designed to preserve the information supplied by the candidate or recruiter, maintain template consistency and identify discrepancies for your approval.",
+    "items": [
+      {
+        "title": "Source fidelity",
+        "description": "compare names, dates, employers, qualifications and other required fields with the supplied document."
+      },
+      {
+        "title": "Template compliance",
+        "description": "review layout, headings, branding, spacing and file naming."
+      },
+      {
+        "title": "Exception handling",
+        "description": "flag illegible scans, missing details or conflicting dates; do not fabricate or silently alter facts."
+      },
+      {
+        "title": "Data handling",
+        "description": "agree access permissions, secure transfer channels, confidentiality terms and retention/deletion instructions before processing."
+      },
+      {
+        "title": "Editorial boundaries",
+        "description": "use only documented candidate experience when highlighting skills or adapting summaries."
+      }
+    ]
+  },
+  "caseStudy": {
+    "eyebrow": "CLIENT OUTCOMES",
+    "title": "Proven Results for Staffing and Recruitment Teams",
+    "projectTitle": "Resume Formatting for a UK Staffing and Recruitment Company",
+    "context": "United Kingdom · Staffing & recruitment",
+    "description": "A UK staffing company needed consistent candidate profiles without adding to recruiters’ document workload. Computyne introduced branded templates, converted varied source formats, and combined formatting tools with specialist quality checks.",
+    "headers": [
+      "Reported project result",
+      "Recruitment impact"
+    ],
+    "results": [
+      {
+        "value": "60% faster",
+        "label": "Resume turnaround"
+      },
+      {
+        "value": "99.5%",
+        "label": "Formatting accuracy"
+      },
+      {
+        "value": "Recruiter time saved",
+        "label": "Less time spent on manual document preparation"
+      },
+      {
+        "value": "Consistent presentation",
+        "label": "Improved candidate profiles and hiring-manager feedback"
+      }
+    ],
+    "cta": {
+      "label": "Read the Full Case Study",
+      "href": "https://www.computyne.com/case-studies/resume-formatting-services-staffing-recruitment"
+    },
+    "publishedNote": "Published UK staffing project. Results are specific to this engagement.",
+    "href": "https://www.computyne.com/case-studies/resume-formatting-services-staffing-recruitment"
+  },
+  "testimonial": {
+    "title": "Client Feedback",
+    "intro": "Hear from recruitment teams that use Computyne for resume processing.",
+    "quote": "We are very satisfied with your resume processing services and you fitted all our deadlines and exceeded our expectations in quality and due that we consider Computyne a valuable component of our squad.",
+    "attribution": "Shira Papir",
+    "designation": "",
+    "href": "https://www.computyne.com/",
+    "source": "Existing Computyne homepage testimonial",
+    "isExcerpt": false
+  },
+  "benefits": {
+    "eyebrow": "WHY COMPUTYNE",
+    "title": "Benefits of Outsourcing Resume and CV Formatting",
+    "items": [
+      {
+        "title": "Faster candidate submissions",
+        "description": "Reduce time spent on document preparation before client submission."
+      },
+      {
+        "title": "Consistent agency branding",
+        "description": "Use approved templates across recruitment teams and client accounts."
+      },
+      {
+        "title": "Clearer candidate evaluation",
+        "description": "Make relevant experience, skills and qualifications easier to compare."
+      },
+      {
+        "title": "Flexible processing capacity",
+        "description": "Adjust document support for hiring peaks and recurring campaigns."
+      },
+      {
+        "title": "Cost-efficient operations",
+        "description": "Reduce the recruiter hours and internal resources devoted to formatting."
+      },
+      {
+        "title": "More time for recruitment",
+        "description": "Refocus recruiters on sourcing, interviewing and client relationships."
+      },
+      {
+        "title": "Quality-checked, ATS-friendly output",
+        "description": "Use readable structures and review the output against original documents."
+      },
+      {
+        "title": "Client-specific formatting",
+        "description": "Adapt approved layouts, section ordering and presentation to account needs."
+      },
+      {
+        "title": "Candidate confidentiality",
+        "description": "Set access, transfer and retention requirements around sensitive records."
+      },
+      {
+        "title": "Agreed turnaround times",
+        "description": "Match routine and express delivery schedules to your submission priorities."
+      }
+    ],
+    "audience": {
+      "title": "Who Is This Service For?",
+      "text": "Best suited to staffing agencies, recruitment process outsourcing (RPO) providers, HR operations teams and recruitment platforms with recurring candidate submissions. It is also available for project-based profile preparation and individual requests."
+    }
+  },
+  "pricing": {
+    "eyebrow": "COMMERCIAL & ONBOARDING",
+    "title": "Resume Formatting Pricing and Engagement Options",
+    "intro": "Pricing depends on resume volumes, source quality, template complexity, delivery speed and optional data capture or editorial work. Share your requirements for a tailored quote. The right engagement can be structured around single requests, batches or ongoing dedicated support.",
+    "headers": [
+      "Engagement",
+      "Best fit"
+    ],
+    "items": [
+      {
+        "title": "Per-resume / batch quote",
+        "description": "Ad hoc requests, pilot evaluation or defined hiring campaigns."
+      },
+      {
+        "title": "Recurring volume support",
+        "description": "Predictable weekly or monthly document intake."
+      },
+      {
+        "title": "Dedicated team",
+        "description": "Ongoing high-volume work or time-zone-aligned delivery."
+      }
+    ]
+  },
+  "trial": {
+    "title": "Start With a 7-Day Free Trial",
+    "text": "Use the trial to review source fidelity, branding, output usability and delivery performance. Confirm the preferred workflow and commercial terms before expanding to regular production."
+  },
+  "kpis": {
+    "eyebrow": "PERFORMANCE MEASUREMENT",
+    "title": "How to Measure Resume Formatting Performance",
+    "headers": [
+      "Metric",
+      "How to assess"
+    ],
+    "items": [
+      {
+        "title": "Turnaround time",
+        "measurement": "Time from accepted file receipt to completed delivery."
+      },
+      {
+        "title": "On-time delivery rate",
+        "measurement": "Jobs delivered within the agreed service window / eligible jobs."
+      },
+      {
+        "title": "First-pass acceptance",
+        "measurement": "Files approved without rework / reviewed files."
+      },
+      {
+        "title": "Formatting accuracy",
+        "measurement": "Correct checked fields or formatting items / total checked; define the unit."
+      },
+      {
+        "title": "Recruiter time saved",
+        "measurement": "Compare baseline editing time with the remaining review time."
+      }
+    ]
+  },
+  "industries": {
+    "eyebrow": "INDUSTRIES & BUYERS",
+    "title": "Resume Formatting Solutions Across Hiring Workflows",
+    "items": [
+      {
+        "title": "Recruitment Agencies & HR Firms",
+        "description": "Create consistent, branded candidate submissions for multiple client accounts."
+      },
+      {
+        "title": "Staffing & Outsourcing Companies",
+        "description": "Handle recurring contract, temporary and permanent staffing documents in batches."
+      },
+      {
+        "title": "Corporate HR Departments",
+        "description": "Standardize candidate profiles for consistent internal evaluation and interview preparation."
+      },
+      {
+        "title": "Job Portals & Career Services",
+        "description": "Convert varied applicant documents into readable and structured profiles."
+      },
+      {
+        "title": "Universities & Career Counseling Centers",
+        "description": "Present qualifications, internships and projects in clear student CV layouts."
+      },
+      {
+        "title": "Individual Job Seekers",
+        "description": "Improve the presentation of existing career information without inventing achievements."
+      },
+      {
+        "title": "B2B & Professional Services",
+        "description": "Prepare consultant profiles for proposals, client presentations and project staffing."
+      },
+      {
+        "title": "Education & EdTech",
+        "description": "Organize learner credentials, training and relevant experience in reusable templates."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "title": "Discuss Your Resume Formatting Requirements",
+    "intro": "Tell us your approximate resume volume, preferred template, input formats and turnaround needs. We will discuss the scope and recommend a suitable workflow.",
+    "fields": [
+      {
+        "name": "name",
+        "label": "Full name",
+        "required": true
+      },
+      {
+        "name": "email",
+        "label": "Work email",
+        "required": true
+      },
+      {
+        "name": "company",
+        "label": "Company",
+        "required": true
+      },
+      {
+        "name": "phone",
+        "label": "Phone",
+        "required": true
+      },
+      {
+        "name": "volume",
+        "label": "Monthly resume volume",
+        "required": false
+      },
+      {
+        "name": "turnaround",
+        "label": "Required turnaround",
+        "required": false
+      },
+      {
+        "name": "message",
+        "label": "Message",
+        "required": true
+      }
+    ],
+    "submit": "Request My Quote",
+    "privacy": "Please do not upload identifiable candidate resumes through the public inquiry form. Arrange an approved transfer channel first."
+  },
+  "faq": {
+    "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+    "title": "Resume Formatting Services FAQs",
+    "items": [
+      {
+        "question": "What are resume and CV formatting services?",
+        "answer": "They organize existing candidate documents into professional, consistent layouts. For recruitment teams, this includes applying approved templates, converting file formats, arranging career details and checking the output for submission."
+      },
+      {
+        "question": "Why should recruitment agencies outsource resume formatting?",
+        "answer": "Outsourcing frees recruiters from routine document editing, helps maintain consistent branding and supports variable workloads without requiring additional internal formatting capacity."
+      },
+      {
+        "question": "Are formatted resumes ATS-friendly?",
+        "answer": "We use clear headings, readable text and logical structure to support ATS parsing. Compatibility depends on the specific ATS and its settings, so we recommend validating sample files in your system."
+      },
+      {
+        "question": "What formats can resumes be delivered in?",
+        "answer": "Word, PDF and Google Docs are supported, subject to the agreed workflow. Legible scanned PDFs and image files can be converted into editable documents."
+      },
+      {
+        "question": "Do you support bulk resume formatting?",
+        "answer": "Yes. We support large batches, recurring recruitment workflows and hiring peaks. The team size, turnaround and volume commitments are agreed before production."
+      },
+      {
+        "question": "Can you use our own templates or create new ones?",
+        "answer": "Yes. We can apply an existing agency or client template, or create a reusable layout based on approved branding, content hierarchy and delivery requirements."
+      },
+      {
+        "question": "Do you rewrite summaries or highlight skills?",
+        "answer": "Optional editorial support can improve the presentation of existing skills, summaries and achievements. Candidate facts must be supported by the supplied information; unclear details are flagged for approval."
+      },
+      {
+        "question": "What is your resume formatting turnaround time?",
+        "answer": "The published service describes same-day to 24-hour routine delivery, depending on complexity and volume. Express delivery is subject to an agreed service level. A 30-minute turnaround was achieved in a specific Australian project.",
+        "sourceHref": "https://www.computyne.com/case-studies/transforming-raw-resume-into-structure-resume",
+        "sourceLabel": "Published Australian project"
+      },
+      {
+        "question": "How do you protect candidate information?",
+        "answer": "Agree confidential handling, access permissions, secure transfer and retention instructions during onboarding. NDAs and additional privacy requirements can be addressed in the engagement terms."
+      },
+      {
+        "question": "Is there a minimum order requirement?",
+        "answer": "The service supports individual requests as well as bulk and recurring batches. Confirm the current commercial terms when requesting your quote."
+      },
+      {
+        "question": "Do you provide white-label resume formatting?",
+        "answer": "Yes. Documents can be prepared under your agency brand with approved logos, styling and templates, without Computyne branding on the delivered profiles."
+      },
+      {
+        "question": "How can we submit candidate resumes?",
+        "answer": "Agree a suitable channel, such as an approved shared drive, secure portal, email workflow or configured CRM/ATS transfer. Integration availability and file security requirements are confirmed during onboarding."
+      },
+      {
+        "question": "How much does outsourced resume formatting cost?",
+        "answer": "Pricing depends on source file complexity, number of profiles, required turnaround, branding and any parsing or editorial work. Request a custom quote based on your actual workload."
+      },
+      {
+        "question": "What is the difference between resume formatting and resume writing?",
+        "answer": "Formatting changes the structure and presentation of existing information. Writing revises the wording or content using verified candidate facts. Writing support is optional and must be scoped separately."
+      },
+      {
+        "question": "Can you handle scanned or poorly formatted resumes?",
+        "answer": "Yes, subject to source legibility. Specialists can capture and reorganize readable content from scanned PDFs or images. Missing or unreadable details should be flagged rather than inferred."
+      },
+      {
+        "question": "Can you prepare different versions for our clients and ATS?",
+        "answer": "Yes, template requirements can be agreed per client or system. A branded presentation copy and a simpler text-based version may be appropriate where parsing and visual design needs differ."
+      },
+      {
+        "question": "How do we evaluate the free trial?",
+        "answer": "Agree representative samples, formatting rules, output formats and acceptance criteria. Review accuracy, first-pass acceptance and turnaround before deciding on ongoing support."
+      },
+      {
+        "question": "Can you verify candidate employment or qualifications?",
+        "answer": "Resume formatting and data capture are not independent background verification. We compare the formatted output against supplied documents; any independent credential checks require a separately approved service."
+      }
+    ],
+    "cta": {
+      "label": "Discuss Your Requirements",
+      "href": "/contact-us"
+    }
+  },
+  "audiences": [
+    "HR teams",
+    "Staffing companies",
+    "Recruitment agencies"
+  ],
+  "markets": [
+    "United Kingdom",
+    "Australia",
+    "Singapore",
+    "USA"
+  ],
+  "quoteForm": {
+    "service": "Resume & CV Formatting Services",
+    "eyebrow": "GET A QUOTE",
+    "title": "Let’s build your resume formatting workflow.",
+    "intro": "Tell us what your recruitment team needs. We’ll use your scope to discuss a suitable delivery model, quote or trial.",
+    "sourcePage": "/resume-formatting-services",
+    "messagePlaceholder": "Tell us about your templates, input formats, branding and expected delivery.",
+    "privacy": "Please do not upload identifiable candidate resumes through the public inquiry form. Arrange an approved transfer channel first.",
+    "nextSteps": [
+      {
+        "title": "Share your requirements",
+        "description": "Volumes, templates and input formats."
+      },
+      {
+        "title": "Align on delivery",
+        "description": "Branding, output and turnaround requirements."
+      },
+      {
+        "title": "Agree the next step",
+        "description": "A tailored quote, consultation or trial."
+      }
+    ],
+    "intents": [
+      {
+        "value": "quote",
+        "label": "Get a custom quote",
+        "description": "Pricing for your workflow"
+      },
+      {
+        "value": "trial",
+        "label": "7-day free trial",
+        "description": "Evaluate formatting output"
+      },
+      {
+        "value": "consult",
+        "label": "Discuss requirements",
+        "description": "Plan the right approach"
+      }
+    ],
+    "defaultIntent": "quote",
+    "submitLabel": "Request my quote",
+    "contactPhone": "+1 402-513-7304",
+    "contactTel": "tel:+14025137304"
+  }
+}

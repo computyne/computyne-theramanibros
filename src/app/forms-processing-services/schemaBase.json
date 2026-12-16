@@ -1,0 +1,32 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/forms-processing-services#webpage",
+      "url": "https://www.computyne.com/forms-processing-services",
+      "name": "Outsourced Forms Processing Services for Reliable Data Capture",
+      "description": "Computyne provides forms processing services for organisations that need to capture, extract and validate information from paper, scanned and digital forms across high-volume operational workflows. We combine suitable OCR and ICR technology with human review to deliver consistent, structured records and help your teams reduce administrative rework.",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/forms-processing-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/forms-processing-services#service",
+      "name": "Forms Processing Services",
+      "serviceType": "Forms Processing Services",
+      "url": "https://www.computyne.com/forms-processing-services",
+      "description": "Computyne provides forms processing services for organisations that need to capture, extract and validate information from paper, scanned and digital forms across high-volume operational workflows. We combine suitable OCR and ICR technology with human review to deliver consistent, structured records and help your teams reduce administrative rework.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    }
+  ]
+}

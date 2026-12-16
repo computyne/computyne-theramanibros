@@ -1,0 +1,86 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/data-collection-services#webpage",
+      "url": "https://www.computyne.com/data-collection-services",
+      "name": "Outsourced Data Collection Services for Business Intelligence",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "https://www.computyne.com/data-collection-services#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-collection-services#service",
+      "name": "Data Collection Services",
+      "serviceType": "Outsourced Data Collection Services",
+      "url": "https://www.computyne.com/data-collection-services",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "description": "Computyne provides outsourced data collection services for enterprises, data providers, research teams and AI developers, combining automated extraction, specialist web research and human-led data verification. Access structured datasets for analytics, market intelligence, sales operations and AI workflows without maintaining every collection process in-house.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Collection Solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Extraction Services",
+              "url": "https://www.computyne.com/data-extraction-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Mining Services",
+              "url": "https://www.computyne.com/data-mining-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Research Services",
+              "url": "https://www.computyne.com/web-research-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "List Building Services",
+              "url": "https://www.computyne.com/list-building-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Scraping Services",
+              "url": "https://www.computyne.com/web-scraping-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Data Collection Services",
+              "url": "https://www.computyne.com/property-data-collection-services"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

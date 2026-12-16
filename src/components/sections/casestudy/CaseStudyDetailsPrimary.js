@@ -271,7 +271,7 @@ const CaseStudyDetailsPrimary = ({option}) => {
                                     style={{visibility: isPrevItem ? "visible" : "hidden"}}
                                 >
                                     <div className="tj-nav-post__nav prev_post">
-                                        <Link href={isPrevItem ? `/blogs/${prevId}` : "#"}>
+                                        <Link href={isPrevItem ? `/blogs/${prevId}` : "/blogs"}>
 											<span>
 												<i className="tji-arrow-left"></i>
 											</span>
@@ -288,7 +288,7 @@ const CaseStudyDetailsPrimary = ({option}) => {
                                     style={{visibility: isNextItem ? "visible" : "hidden"}}
                                 >
                                     <div className="tj-nav-post__nav next_post">
-                                        <Link href={isNextItem ? `/blogs/${nextId}` : "#"}>
+                                        <Link href={isNextItem ? `/blogs/${nextId}` : "/blogs"}>
                                             Next
                                             <span>
 												<i className="tji-arrow-right"></i>

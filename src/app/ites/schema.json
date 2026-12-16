@@ -1,0 +1,210 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/ites#webpage",
+      "url": "https://www.computyne.com/ites",
+      "name": "ITES, Data Processing & KPO Services | Computyne",
+      "description": "Outsource data processing, research and back-office support for IT-enabled services. Set review rules for automated records and escalate unclear cases.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/ites#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/ites#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are BPO services for ITES companies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ITES BPO services cover managed back-office and information-processing work for IT-enabled service organizations. Examples include data processing, digitization, validation, reporting and approved AI workflow support. The scope is configured around the provider's client requirements, with agreed acceptance criteria and delivery responsibilities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How are ITES outsourcing and software development different?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ITES outsourcing focuses on executing defined, repeatable operational workflows behind technology-enabled services. Software development focuses on building or changing applications. Some engagements combine both, but processing teams should not modify production code or system permissions unless those tasks are separately scoped and authorized."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you follow different processing rules for each of our clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, we can define separate schemas, instruction sets and quality checks for each account. Client-specific rules are documented and reviewed using sample work. Changes require a named approval owner so a rule from one account is not accidentally applied to another."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work inside our applications or use file-based delivery?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depending on access and resource suitability, the team can work within approved business applications or receive and deliver structured files. We confirm the required permissions, supported formats, input and output interfaces and any integration work during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you measure ITES delivery quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We define measurable acceptance criteria with your team, including which fields or records are reviewed, how errors are counted and how incomplete inputs are treated. Reports can separate processed volume, accepted records, pending issues and corrections. Targets are agreed for the actual workload."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you protect information belonging to our clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Agree account separation, approved user access, secure file channels, retention and deletion rules before production. Any additional client contractual restrictions, including restrictions on third-party tools or data location, must be confirmed before sharing information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the team scale when we onboard new customers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can assess increased volumes and the requirements of a new account, then propose resources and a calibration plan. Scaling depends on workflow complexity, training and access. We agree revised capacity and quality expectations before changing production commitments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can Computyne assist with AI workflow projects?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, selected prompt design, evaluation, data preparation and workflow integration tasks can be scoped. We agree representative tests, permitted data, model access and human review responsibilities. AI outputs that require factual validation or business approval are not automatically accepted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is ITES BPO pricing calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pricing depends on work volumes, complexity, account variation, quality review requirements, systems and coverage hours. A scoped project or managed team may be appropriate. Provide representative tasks and your acceptance criteria so we can prepare a quotation based on actual effort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can we evaluate the service before committing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Start with a representative client queue or document batch. Compare outputs against approved rules and assess review effort, exceptions and turnaround. Agree sample terms and security requirements before sharing production data, then use the findings to decide whether to scale."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/ites#service",
+      "name": "ITES BPO Services for IT-Enabled Businesses",
+      "serviceType": "ITES BPO Services for IT-Enabled Businesses",
+      "url": "https://www.computyne.com/ites",
+      "description": "Outsource data processing, research and back-office support for IT-enabled services. Set review rules for automated records and escalate unclear cases.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/ites#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "ITES solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Processing & Management",
+              "description": "Support defined data operations for IT-enabled businesses through structured processing, documented mappings and agreed delivery schedules. Separate work queues and quality rules by account so client-specific requirements remain clear.",
+              "url": "https://www.computyne.com/data-solutions-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Document Management & Digitization",
+              "description": "Convert document-intensive workflows into searchable, organized information. Preserve source files and document identifiers while extracting approved fields and maintaining access and version controls.",
+              "url": "https://www.computyne.com/document-digitization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Validation & Quality Assurance",
+              "description": "Review incoming and processed records against the agreed client specification. Distinguish rule failures, evidence conflicts and missing information so quality results can be interpreted consistently.",
+              "url": "https://www.computyne.com/data-validation-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Reporting & Analytics Support",
+              "description": "Prepare operational information that managers can use to understand volumes, backlogs and recurring issues. Reconcile reporting periods, account IDs and measurement definitions before producing dashboards or reports."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Prompt Engineering and Workflow Automation",
+              "description": "Support AI-enabled workflows through documented prompts, representative evaluation examples and approved integrations. Distinguish repeatable rule-based tasks from AI-generated responses that need additional review.",
+              "url": "https://www.computyne.com/hire-prompt-engineers"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/ites#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Industries",
+          "item": "https://www.computyne.com/#industries"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ITES",
+          "item": "https://www.computyne.com/ites"
+        }
+      ]
+    }
+  ]
+}

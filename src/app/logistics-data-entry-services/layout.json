@@ -1,0 +1,176 @@
+{
+  "slug": "logistics-data-entry-services",
+  "label": "Logistics Data Entry Services capabilities",
+  "breadcrumb": "Logistics Data Entry Services",
+  "parent": false,
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "tools": [
+    [
+      "ERP",
+      "CRM",
+      "CSV",
+      "order portals"
+    ],
+    [
+      "WMS",
+      "ERP",
+      "SKU master",
+      "Excel"
+    ],
+    [
+      "TMS",
+      "carrier portals",
+      "EDI"
+    ],
+    [
+      "TMS",
+      "ERP",
+      "OCR",
+      "freight invoice rules"
+    ]
+  ],
+  "outputs": [
+    "Logistics workflow brief",
+    "Reference and mapping specification",
+    "Reviewed shipment sample",
+    "Updated logistics records",
+    "Operational processing report"
+  ],
+  "outputDetails": [
+    "An agreed mapping of order, inventory, shipment and freight document workflows and processing cutoffs.",
+    "Field mapping, identifier crosswalks, permitted status values and reconciliation rules.",
+    "Sample order and shipment records, documented exceptions and adjusted acceptance criteria.",
+    "Approved system-ready records, source references and an exception register for operational follow-up.",
+    "Batch totals, overdue review items, exception reasons and agreed next steps."
+  ],
+  "processCta": [
+    "Discuss your logistics data entry requirements",
+    "Share sample orders, shipment IDs, stock records, BOLs or PODs, destination fields and required processing windows. We can help define a representative sample and delivery plan.",
+    "quote",
+    "Get a Custom Quote"
+  ],
+  "qualityHeadings": [
+    "Quality and review",
+    "Information security"
+  ],
+  "qualityOutcomes": [
+    "Reviewed outputs and documented exceptions.",
+    "Approved access, handling and escalation."
+  ],
+  "ownership": [
+    "Agreed logistics data entry execution, review and reporting.",
+    "Business rules, access permissions and final approvals."
+  ],
+  "qualityIntro": "Agree the required checks and information-handling safeguards for logistics data entry before production. We document exceptions and preserve client approval boundaries.",
+  "faqTitle": "Logistics Data Entry Services questions",
+  "faqLabels": [
+    [
+      "brief",
+      "Service scope"
+    ],
+    [
+      "entry",
+      "Source and field mapping"
+    ],
+    [
+      "review",
+      "Quality checks"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "clock",
+      "Delivery and pricing"
+    ]
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "logistics_data_entry_services_solution_view",
+    "logistics_data_entry_services_enquiry"
+  ],
+  "whyTitle": "Benefits of outsourcing logistics data entry",
+  "processTitle": "How we deliver logistics data entry",
+  "heroSecondaryIntent": "pilot",
+  "art": {
+    "kind": "logistics",
+    "title": "Order-to-delivery workspace",
+    "sources": [
+      [
+        "document",
+        "Purchase orders"
+      ],
+      [
+        "entry",
+        "Stock records"
+      ],
+      [
+        "brief",
+        "Carrier events"
+      ]
+    ],
+    "stages": [
+      "Match order",
+      "Update status",
+      "Review exceptions"
+    ],
+    "output": "Reconciled shipment register",
+    "metrics": [
+      "TMS mapping",
+      "Event timestamps",
+      "Billing references"
+    ],
+    "overview": "Shipment milestone review",
+    "columns": [
+      "Reference",
+      "Event",
+      "Status"
+    ],
+    "rows": [
+      [
+        "ORD-1024",
+        "Order received",
+        "Checked"
+      ],
+      [
+        "SHP-440",
+        "In transit",
+        "Checked"
+      ],
+      [
+        "POD-440",
+        "Evidence pending",
+        "Review"
+      ]
+    ],
+    "note": "A missing delivery event does not confirm delivery."
+  },
+  "whyIntro": "Outsourcing logistics data entry helps your team address operational bottlenecks while retaining control over business decisions. Here is how Computyne addresses the underlying challenges and supports measurable business outcomes.",
+  "benefitIcons": [
+    "clock",
+    "review",
+    "science"
+  ],
+  "challengeIntro": "Order fulfillment, inventory planning and freight billing rely on records created by different parties. If identifiers or event dates do not match, a simple update can become a cross-department investigation.",
+  "challengeImpact": [
+    "Stock discrepancies, fulfillment exceptions and extra reconciliation work.",
+    "Incomplete shipment visibility and delayed escalation of genuine delivery issues.",
+    "Slower invoice review, disputes and unreliable operational cost reporting."
+  ],
+  "relatedIntro": "",
+  "fit": {
+    "title": "When to outsource logistics data entry",
+    "items": [
+      "Orders, warehouse records or shipment milestones are updated manually.",
+      "Your logistics team needs consistent TMS, WMS or ERP data across multiple locations.",
+      "Freight document backlogs delay reconciliation or exception review."
+    ],
+    "brief": "Share sample orders, shipment IDs, stock records, BOLs or PODs, destination fields and required processing windows."
+  },
+  "challengeTitle": "Where poor logistics data slows the supply chain"
+}

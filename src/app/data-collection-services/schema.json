@@ -1,0 +1,217 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-collection-services#webpage",
+      "url": "https://www.computyne.com/data-collection-services",
+      "name": "Data Collection Services | Computyne",
+      "description": "Outsource data collection to Computyne for verified web, document, business and property datasets. Custom formats, recurring feeds and quality checks.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-collection-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-collection-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are outsourced data collection services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A managed provider gathers information to a defined brief, checks and structures the records, and supplies the agreed dataset. Computyne supports web extraction, research, contact lists and property data, with the specific sources, fields and usage rights defined during scoping."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between data collection and data extraction?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Collection covers the broader task of identifying and gathering relevant information from sources. Extraction focuses on retrieving specific fields from a source. A collection programme may use extraction, human research, validation and ongoing updates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you collect training data for AI models?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, subject to source rights and the model requirements. We can organise approved text, image, document or tabular inputs and coordinate data annotation where required. The dataset specification should identify the intended use, coverage and quality checks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you check data quality?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree required fields, sample checks, formatting and acceptable exception levels. The review can include source comparisons, duplicate checks and coverage reconciliation. Unavailable or conflicting information is reported with the agreed status."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which sources can you collect from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Projects can use approved websites, APIs, public registries, authorised databases, documents and licensed data feeds. Access rights and practical feasibility are reviewed for each source before collection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I order a recurring data feed?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Set the desired cadence, sources and output schema during scoping. The agreement should specify how failed runs, changed layouts, missing records and update windows are handled."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does outsourced data collection cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Recurring feeds start at $500 per month, and an eligible free pilot covers up to 500 records, subject to scope and confirmation. One-off projects and dedicated teams are quoted against source complexity, volume, refresh and review requirements."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which delivery formats are available?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can supply structured files such as CSV, Excel, JSON and XML, or an agreed API integration. Confirm the field types, identifiers and mapping needed by your target application before approving the sample."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you scope a data collection pilot?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Share a small representative source set, field requirements and a quality benchmark. We assess feasibility and propose a sample and acceptance plan. The free pilot is subject to scope and eligibility."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you collect data across several countries?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, when suitable sources and rights are available. We agree the markets, languages, identifiers and local formatting conventions; each source has separate coverage and access constraints."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-collection-services#service",
+      "name": "Data Collection Services",
+      "url": "https://www.computyne.com/data-collection-services",
+      "serviceType": "Data Collection Services",
+      "description": "Outsource data collection to Computyne for verified web, document, business and property datasets. Custom formats, recurring feeds and quality checks.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-collection-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Collection Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Extraction Services",
+              "description": "Convert approved digital and document sources into consistently mapped records for your downstream systems.",
+              "url": "https://www.computyne.com/data-extraction-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Mining Services",
+              "description": "Analyse collected information to identify relationships, trends and opportunities relevant to business decisions.",
+              "url": "https://www.computyne.com/data-mining-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Research Services",
+              "description": "Combine analyst judgement and documented sources to answer a defined commercial research brief.",
+              "url": "https://www.computyne.com/web-research-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "List Building and B2B Contact Data Collection",
+              "description": "Build purpose-limited business prospect lists that reflect the companies and roles your team wants to reach.",
+              "url": "https://www.computyne.com/list-building-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Scraping Services",
+              "description": "Develop repeatable collection from permitted web sources where automation is the right way to obtain consistent coverage.",
+              "url": "https://www.computyne.com/web-scraping-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Property Data Collection",
+              "description": "Collect comparable real estate records from approved listings, registries and market data sources.",
+              "url": "https://www.computyne.com/property-data-collection-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-collection-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Collection Services",
+          "item": "https://www.computyne.com/data-collection-services"
+        }
+      ]
+    }
+  ]
+}

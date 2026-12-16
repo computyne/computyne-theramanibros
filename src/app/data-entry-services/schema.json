@@ -1,0 +1,211 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "WebPage",
+        "FAQPage"
+      ],
+      "@id": "https://www.computyne.com/data-entry-services#webpage",
+      "url": "https://www.computyne.com/data-entry-services",
+      "name": "Data Entry Services | Computyne",
+      "description": "Outsource online and offline data entry to Computyne. Bulk record capture, OCR-assisted transcription, CRM and database updates with managed quality checks.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/data-entry-services#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/data-entry-services#breadcrumb"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are data entry outsourcing services?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Outsourced data entry services transfer information from approved source files into structured digital records. Computyne manages the agreed capture, formatting, quality checks and delivery, allowing businesses to reduce repetitive internal work. Projects can cover one-off batches, recurring records or ongoing managed operations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between online and offline data entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Online data entry usually takes place directly within an authorized web application or database. Offline data entry typically creates or updates a local structured file for subsequent delivery and import. The right method depends on system access, security, connectivity and how your team reviews records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you enter data from handwritten documents and scanned PDFs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, where the source is suitable for processing. OCR-assisted capture can accelerate readable text, while trained reviewers check unclear characters, handwriting and complex tables. We define the approach to illegible fields and mark unresolved information rather than guessing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work directly in Salesforce, HubSpot or an ERP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne supports CRM and ERP data entry, subject to your approved access arrangements, platform version and workflow requirements. We first review field mappings and test a representative update. Where direct entry is not appropriate, we can provide mapped import files for your team's review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you maintain accuracy in bulk data entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We define mandatory fields and error criteria before production, then use rule checks, source-to-record comparison and appropriate sampling or double-key review. Batch reconciliation checks that all inputs are accounted for. We separately report exceptions and define accuracy by field or record with your team."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the source data is incomplete?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Missing, unclear and conflicting fields are flagged with the source reference and reason for review. We agree beforehand whether supported values can be corrected, whether records may be partially delivered and who can authorize a change to the original source information."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you handle large backlogs and ongoing data maintenance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We can scope a bulk processing project or recurring delivery arrangement based on source types, estimated volume and review complexity. A representative sample establishes expected capacity and turnaround before larger batches are scheduled. Regular reports help your team monitor the work queue."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which output file formats can you provide?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Common outputs include Excel, CSV and other structured formats such as JSON or XML where agreed. We can also enter records into approved systems when access and validation requirements are confirmed. The final deliverable should preserve original identifiers and meet your destination schema."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does outsourcing data entry cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data entry pricing depends on the number of records and fields, source quality, processing complexity, required review and delivery schedule. Choose a scoped project or managed recurring capacity. Share a representative sample so we can estimate the effort and provide a relevant quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is sensitive data handled during data entry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We agree permitted uses, access permissions, transfer, storage, retention and deletion requirements before processing. Use sanitized files for initial scoping. Additional privacy or sector-specific contractual requirements must be reviewed before confidential or regulated records are shared."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/data-entry-services#service",
+      "name": "Data Entry Services",
+      "url": "https://www.computyne.com/data-entry-services",
+      "serviceType": "Data Entry Services",
+      "description": "Keep your business records complete and available without expanding your internal processing team. Computyne provides outsourced online and offline data entry, document transcription, CRM and database updates, and specialist industry processing. We map your source information to the required format, check critical fields and manage exceptions before delivery.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.computyne.com/data-entry-services#webpage"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Data Validation Services capabilities",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contact Data Validation",
+              "description": "Check whether supplied contact attributes meet documented quality and permitted-use requirements."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Company & Firmographic Data Validation",
+              "description": "Confirm that company data corresponds to the correct business entity."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Deduplication & Standardization",
+              "description": "Ensure records use consistent formats and do not repeat the same entity.",
+              "url": "https://www.computyne.com/data-standarization-services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Multi-Source Data Verification",
+              "description": "Resolve uncertain records with evidence from suitable reference sources."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ongoing Data Quality Monitoring & Revalidation",
+              "description": "Monitor quality over time instead of relying on one verification date.",
+              "url": "https://www.computyne.com/data-hygiene-services"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/data-entry-services#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Data Solutions Services",
+          "item": "https://www.computyne.com/data-solutions-services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Data Entry Services",
+          "item": "https://www.computyne.com/data-entry-services"
+        }
+      ]
+    }
+  ]
+}

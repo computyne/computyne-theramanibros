@@ -1,0 +1,119 @@
+{
+  "whyMap": [
+    0,
+    1,
+    2
+  ],
+  "outputs": [
+    "Use case and acceptance criteria",
+    "Matched engineer and access plan",
+    "Versioned prompt baseline and test cases",
+    "Evaluation evidence and reviewed improvements",
+    "Documented prompt assets and handover"
+  ],
+  "tools": [
+    [
+      "OpenAI GPT",
+      "Anthropic Claude",
+      "Google Gemini",
+      "Meta Llama",
+      "Mistral",
+      "Cohere"
+    ],
+    [
+      "Approved prompt repositories",
+      "LangSmith",
+      "Python"
+    ],
+    [
+      "Promptfoo",
+      "LangSmith",
+      "Weights & Biases",
+      "Benchmark scripts"
+    ],
+    [
+      "Hugging Face Transformers",
+      "Supported fine-tuning APIs",
+      "Weights & Biases"
+    ],
+    [
+      "OpenAI API",
+      "Anthropic API",
+      "Google AI Studio",
+      "Azure OpenAI",
+      "AWS Bedrock",
+      "REST APIs",
+      "Python",
+      "Zapier",
+      "Make"
+    ],
+    [
+      "LangChain",
+      "LlamaIndex",
+      "AutoGen",
+      "CrewAI",
+      "Haystack"
+    ]
+  ],
+  "label": "Explore prompt engineering",
+  "slug": "hire-prompt-engineers",
+  "parent": false,
+  "breadcrumb": "Hire Prompt Engineers",
+  "heroSecondaryIntent": "consult",
+  "qualityHeadings": [
+    "How we evaluate prompt quality",
+    "How we govern AI data and access"
+  ],
+  "qualityOutcomes": [
+    "Tested outputs and documented limitations",
+    "Agreed access, handling and escalation rules"
+  ],
+  "ownership": [
+    "Manages specialist coordination, prompt iteration, evaluation and documentation.",
+    "Controls model access, business rules, tool permissions and production approvals."
+  ],
+  "faqTitle": "Your prompt engineering questions",
+  "faqLabels": [
+    [
+      "prompt",
+      "Dedicated engineers"
+    ],
+    [
+      "clock",
+      "Flexible engagement"
+    ],
+    [
+      "review",
+      "Prompt evaluation"
+    ],
+    [
+      "lock",
+      "Information security"
+    ],
+    [
+      "science",
+      "AI models & tools"
+    ]
+  ],
+  "qualityIntro": "Agree test criteria, model permissions and release responsibilities before prompt development begins.",
+  "processCta": [
+    "Start with a representative AI task",
+    "Request a free consultation to scope your prompt, model and evaluation requirements.",
+    "consult",
+    "Start a Free Consultation"
+  ],
+  "budgetTitle": "What determines your quotation?",
+  "events": [
+    "hire_prompt_engineer_workflow_view",
+    "hire_prompt_engineer_enquiry_intent"
+  ],
+  "whyTitle": "Specialist AI support backed by managed delivery",
+  "processTitle": "From a representative task to a tested prompt",
+  "outputDetails": [
+    "Business objective, target model, constraints and review criteria.",
+    "",
+    "",
+    "Test evidence, prompt comparisons, failure examples and documented limitations.",
+    "Versioned prompt templates, workflow documentation, agreed integration details and handover instructions."
+  ]
+}

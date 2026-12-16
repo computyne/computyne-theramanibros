@@ -1,0 +1,226 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.computyne.com/#organization",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.computyne.com/#website",
+      "name": "Computyne",
+      "url": "https://www.computyne.com/",
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.computyne.com/hire-resources#webpage",
+      "name": "Hire Remote Staff in India for Back-Office Work | Computyne",
+      "url": "https://www.computyne.com/hire-resources",
+      "description": "Hire remote staff in India for research, data entry, admin, analytics, AI prompts and design. Compare six specialist roles and rates. Request a quote.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://www.computyne.com/#website"
+      },
+      "publisher": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.computyne.com/hire-resources#service"
+      },
+      "breadcrumb": {
+        "@id": "https://www.computyne.com/hire-resources#breadcrumb"
+      },
+      "hasPart": {
+        "@id": "https://www.computyne.com/hire-resources#faq"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.computyne.com/hire-resources#service",
+      "name": "Dedicated remote staffing",
+      "serviceType": "Managed remote staffing services",
+      "url": "https://www.computyne.com/hire-resources",
+      "description": "Hire remote staff in India through Computyne when your team needs help researching target accounts, keeping records accurate, coordinating daily work or producing reports and creative assets. Compare six dedicated roles, choose hourly or monthly support and review a sample deliverable through a free pilot.",
+      "provider": {
+        "@id": "https://www.computyne.com/#organization"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Dedicated specialist roles",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "url": "https://www.computyne.com/hire-web-researchers",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hire web researchers",
+              "url": "https://www.computyne.com/hire-web-researchers"
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.computyne.com/hire-data-entry-specialists",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hire data entry specialists",
+              "url": "https://www.computyne.com/hire-data-entry-specialists"
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.computyne.com/hire-virtual-assistants",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hire virtual assistants",
+              "url": "https://www.computyne.com/hire-virtual-assistants"
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.computyne.com/hire-data-science-specialist",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hire data science specialists",
+              "url": "https://www.computyne.com/hire-data-science-specialist"
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.computyne.com/hire-prompt-engineers",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hire prompt engineers",
+              "url": "https://www.computyne.com/hire-prompt-engineers"
+            }
+          },
+          {
+            "@type": "Offer",
+            "url": "https://www.computyne.com/hire-graphic-designers",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Hire graphic designers",
+              "url": "https://www.computyne.com/hire-graphic-designers"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://www.computyne.com/hire-resources#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.computyne.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hire Resources",
+          "item": "https://www.computyne.com/hire-resources"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.computyne.com/hire-resources#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which remote specialists can I hire through Computyne?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne offers six dedicated roles across web research, data entry, virtual assistance, data science, prompt engineering and graphic design. Start with the output you need. A researcher can build a verified company list, for example, while a data entry specialist can maintain the corresponding CRM records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the specialist work exclusively on my tasks?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A Computyne dedicated remote specialist works on your tasks during the hours agreed for your engagement. You set the priorities and identify who can approve decisions. Confirm your preferred working window, time-zone overlap and reporting routine when you review the proposed assignment with your account manager."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does managed remote staffing differ from hiring a freelancer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne provides a specialist, supervision, quality checks and an account manager under one agreed scope. On a freelance marketplace, you typically arrange the brief and reviews with the individual contractor. Compare who owns the work after selection, how exceptions are handled and what you will receive each week."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should I hire a dedicated specialist or outsource a project?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hire a dedicated specialist when the queue keeps changing and you need someone to learn your tools and priorities. For a fixed batch with a defined output, ask Computyne for a project quote. For example, updating a CRM each week suits reserved hours, while clearing a one-off import can suit a project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to hire a remote specialist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne’s data entry rate is US$4–$7 per hour and web research is US$6–$9 per hour. Full-time virtual assistance is US$600–$700 per month. For other dedicated roles, the quote depends on the hours, tools, complexity and review needed. Share a sample task to get a comparable price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I increase hours or change the mix of specialists?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Computyne can review the allocation when workloads change. You might add a designer for a catalogue launch or reduce research hours after a database refresh. Discuss the revised hours, specialist availability, notice terms and handover date with your account manager before changing the schedule."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there a minimum commitment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne lists part-time remote staffing at 20 hours per week and full-time staffing at 40 hours per week, with a monthly commitment for these arrangements. Hourly and project terms depend on the role and scope. Your quote should confirm the minimum booking, notice period and any changes to reserved hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How soon can a dedicated specialist start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne’s published onboarding guide indicates three to five business days for a typical engagement. Your start date depends on the specialist’s availability, approved access and a clear brief. A data entry assignment with an agreed template can be ready sooner than analytical work that needs data preparation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the free pilot work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne agrees a sample task, a deliverable and a review method before a free pilot begins. For a researcher, that might mean a short list with a source for each entry. Confirm eligibility, sample size and access first, then review the output before agreeing ongoing hours."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Computyne manage access to sensitive data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne scopes confidentiality terms, user permissions and secure transfer arrangements for each dedicated staffing engagement. Identify restricted records, retention needs and the people authorised to approve access. For healthcare, payroll or finance tasks, agree the boundary between administrative processing and decisions that must stay with your authorised staff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which industries can use dedicated remote staff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Computyne’s dedicated remote staff can support work in technology, finance, healthcare administration, retail, logistics, property and consulting. The fit depends on the task, permissions and review process. A retailer may need catalogue updates, while a logistics team may need shipment records checked against the original documents."
+          }
+        }
+      ]
+    }
+  ]
+}

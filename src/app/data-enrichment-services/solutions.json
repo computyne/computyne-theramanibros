@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "B2B Data Enrichment Services",
+    "desc": "Enhance B2B databases with verified firmographic, demographic, and decision-maker intelligence to support scalable growth.",
+    "url": "",
+    "data": [
+      {
+        "value": "Appended verified company and contact attributes"
+      },
+      {
+        "value": "Improved account targeting and segmentation accuracy"
+      },
+      {
+        "value": "Support for ABM, sales, and M&A strategies"
+      },
+      {
+        "value": "Reduced data decay across enterprise databases"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "CRM Data Enrichment Services",
+    "desc": "Strengthen CRM records with accurate, real-time data to improve engagement and conversion outcomes.",
+    "url": "",
+    "data": [
+      {
+        "value": "Enriched CRM records with verified attributes"
+      },
+      {
+        "value": "Improved lead scoring and sales prioritization"
+      },
+      {
+        "value": "Elimination of duplicate, incomplete, and outdated entries"
+      },
+      {
+        "value": "Personalized, data-driven customer interactions"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Contact & Email Data Enrichment",
+    "desc": "Append validated contact details to improve outreach effectiveness, deliverability, and response rates.",
+    "url": "",
+    "data": [
+      {
+        "value": "Appended verified email and phone information"
+      },
+      {
+        "value": "Improved campaign reach and response performance"
+      },
+      {
+        "value": "Reduced bounce rates and communication failures"
+      },
+      {
+        "value": "Support for compliant, permission-based outreach"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Firmographic & Demographic Enrichment",
+    "desc": "Add contextual business and audience insights to enhance profiling accuracy and targeting precision.",
+    "url": "",
+    "data": [
+      {
+        "value": "Appended industry, revenue, size, and location data"
+      },
+      {
+        "value": "Enabled precise audience and market segmentation"
+      },
+      {
+        "value": "Improved ICP modeling and prospect qualification"
+      },
+      {
+        "value": "Support for strategic planning and market expansion"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Data Cleansing Services",
+    "desc": "Clean, standardize, and enrich datasets to ensure accuracy, consistency, and operational reliability.",
+    "url": "",
+    "data": [
+      {
+        "value": "Removal of duplicate and obsolete records"
+      },
+      {
+        "value": "Standardized formats across enterprise systems"
+      },
+      {
+        "value": "Improved data accuracy and reporting confidence"
+      },
+      {
+        "value": "Analytics- and automation-ready datasets"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Sales & Marketing Data Enrichment",
+    "desc": "Equip revenue teams with enriched datasets that support targeted, high-conversion campaigns.",
+    "url": "",
+    "data": [
+      {
+        "value": "Enhanced lead intelligence for sales teams"
+      },
+      {
+        "value": "Improved personalization across marketing initiatives"
+      },
+      {
+        "value": "Data-driven pipeline visibility and forecasting"
+      },
+      {
+        "value": "Increased ROI through precise audience targeting"
+      }
+    ]
+  }
+]
