@@ -1,6 +1,8 @@
 // Keep the browser and the quote endpoint in agreement on sample enquiries.
 export function requiresQuotePhone(sourcePage, intent) {
-  return sourcePage !== "/invoice-processing-services" || intent !== "sample";
+  const invoiceSample = sourcePage === "/invoice-processing-services" && intent === "sample";
+  const validationSample = sourcePage === "/data-validation-services" && (intent === "pilot" || intent === "sample");
+  return !(invoiceSample || validationSample);
 }
 
 export function validBusinessName(name) {

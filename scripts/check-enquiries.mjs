@@ -61,6 +61,18 @@ test("website enquiries", async t => {
     assert.equal(sent.length, 1);
     sent.pop();
   });
+  await t.test("validation samples allow a blank phone, quotes and consultations require one", async () => {
+    const sample = {...form, sourcePage:"/data-validation-services", phone:""};
+    for (const intent of ["pilot", "sample"]) {
+      assert.equal((await sendEnquiry({...sample, intent}, request)).status, 200);
+      assert.match(sent.pop().text, /Phone: Not provided/);
+    }
+    for (const intent of ["quote", "consult", "contact"]) {
+      assert.equal((await sendEnquiry({...sample, intent}, request)).status, 400);
+    }
+    assert.equal((await sendEnquiry({...sample, phone:"invalid"}, request)).status, 400);
+    assert.equal(sent.length, 0);
+  });
   await t.test("contact enquiry preserves source page and form URL with Resend", async () => {
     process.env.RESEND_API_KEY = "test";
     process.env.QUOTE_FROM_EMAIL = "sender@example.org";

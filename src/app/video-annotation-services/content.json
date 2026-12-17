@@ -55,10 +55,7 @@
       "Comparison",
       "Compare managed annotation with other delivery options"
     ],
-    "cases": [
-      "Client outcomes",
-      "Published outcomes from related data projects"
-    ],
+    "cases": ["Illustrative example", "Does the van keep the same track ID?"],
     "related": [
       "Related services",
       "Complementary expertise for your AI data workflow"
@@ -441,43 +438,11 @@
       "Bounded batches with clear guidelines and available internal reviewers."
     ]
   ],
-  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
-  "cases": [
-    [
-      "Recruitment · Related data preparation",
-      "Structured candidate data for a recruitment business",
-      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
-      [
-        [
-          "80%",
-          "less manual effort"
-        ],
-        [
-          "40%",
-          "faster hiring cycle"
-        ]
-      ],
-      "/case-studies/automating-resume-data-collection-from-handshake",
-      "document"
-    ],
-    [
-      "Logistics · Related document automation",
-      "Automated invoice processing for a global logistics business",
-      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
-      [
-        [
-          "60%",
-          "faster AP turnaround"
-        ],
-        [
-          "95%",
-          "fewer data entry errors"
-        ]
-      ],
-      "/case-studies/invoice-processing-automation-for-global-logistics-company",
-      "invoice"
-    ]
-  ],
+  "example": {
+    "source": "A van moves across frames 10, 17 and 24. The tracking rule keeps one ID while the vehicle remains visible.",
+    "review": "The draft assigns ID 08 at frame 17. Adjacent frames show the same van moving continuously, with no second van entering the scene.",
+    "decision": "Use track 07 for all three frames. Check the frames in between for missing boxes before exporting the sequence."
+  },
   "related": [
     [
       "Data Annotation Services",

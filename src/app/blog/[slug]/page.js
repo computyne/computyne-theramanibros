@@ -3,10 +3,10 @@ import Footer from "@/components/layout/footer/Footer";
 import BackToTop from "@/components/shared/others/BackToTop";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { notFound } from "next/navigation";
-import { getBlogs, getBlogBySlug, getBlogContent } from "@/libs/blogContent";
+import { getBlogs, getBlogBySlug, getBlogContent } from "@/libs/articleContent";
 import BlogArticle from "@/components/layout/main/BlogArticle";
 import BlogJsonLd from "@/components/shared/blogs/BlogJsonLd";
-import {articleMetadata,articleGraph} from "@/libs/blogSeo";
+import {articleMetadata,articleGraph} from "@/libs/articleSeo";
 import "../blog.css";
 import "../../case-studies/caseStudies.css";
 

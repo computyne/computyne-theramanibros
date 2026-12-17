@@ -64,6 +64,7 @@ export default function ServiceQuoteForm({config: serviceConfig = {}, id='get-a-
   const intent = context.intent || fallbackIntent;
   const selected = config.intents?.find(item => item.value === intent);
   const phoneRequired = requiresQuotePhone(config.sourcePage, intent);
+  const FormHeading = introHeadingId ? 'h2' : 'h3';
   const title = requestTitle(config, intent);
   const submitLabel = config.intentSubmitLabels?.[intent] || requests[intent].submit;
   const sectionRef = useRef(null);
@@ -125,7 +126,10 @@ export default function ServiceQuoteForm({config: serviceConfig = {}, id='get-a-
         // A failed analytics tag must never turn an accepted enquiry into an error.
         try {
           window.dataLayer ??= [];
-          window.dataLayer.push({event:'generate_lead', service:config.service, enquiry_intent:intent});
+          window.dataLayer.push({
+            event:'generate_lead', service:config.service, enquiry_intent:intent,
+            form_path:window.location.pathname, origin_path:context.originPage || window.location.pathname,
+          });
         } catch {
           // Tracking may be unavailable when the visitor blocks analytics.
         }
@@ -155,12 +159,12 @@ export default function ServiceQuoteForm({config: serviceConfig = {}, id='get-a-
     </div>}
     <div className={s.formPanel} data-quote-panel id={config.focusFormPanel ? id : panelId}>
       {status==='success' ? <div className={s.successPanel}>
-        <span className={s.successIcon} aria-hidden="true">✓</span><h3>Request received</h3><p ref={feedbackRef} tabIndex={-1} role="status">{feedback}</p><button className={s.primary} type="button" onClick={reset}>Send another enquiry <span aria-hidden="true">→</span></button>
+        <span className={s.successIcon} aria-hidden="true">✓</span><FormHeading>Request received</FormHeading><p ref={feedbackRef} tabIndex={-1} role="status">{feedback}</p><button className={s.primary} type="button" onClick={reset}>Send another enquiry <span aria-hidden="true">→</span></button>
       </div> : <>
       <div className={s.formHeader}>
         <div aria-live="polite">
           <span className={s.formEyebrow}>{context.selection || config.service}</span>
-          <h3 id={uid+'-request'}>{title}</h3>
+          <FormHeading id={uid+'-request'}>{title}</FormHeading>
         </div>
       </div>
       <form ref={formRef} method="post" aria-labelledby={uid+'-request'} onSubmit={submit} noValidate aria-busy={status==='sending'} aria-describedby={config.privacy?`${uid}-privacy`:undefined}>
@@ -183,7 +187,7 @@ export default function ServiceQuoteForm({config: serviceConfig = {}, id='get-a-
             </label>
           </div>
           <div className={s.honeypot} aria-hidden="true"><label>Website<input {...field('website')} tabIndex={-1} autoComplete="off"/></label></div>
-          <p className={s.consent}>We send your enquiry, IP address, page URL and country (when available) to <a href="mailto:info@computyne.com">info@computyne.com</a> so our team can respond.</p>
+          <p className={s.consent}>We send your enquiry, IP address, page URL and country (when available) to <a href="mailto:info@computyne.com">info@computyne.com</a> so our team can respond. <a href="/privacy-policy" target="_blank" rel="noopener noreferrer">Enquiry privacy notice (opens in a new tab)</a></p>
           <div className={s.actions}>
             <button className={s.primary} type="submit">
               {status === 'sending' ? 'Sending request…' : submitLabel}

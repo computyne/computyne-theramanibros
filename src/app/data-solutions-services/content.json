@@ -92,6 +92,22 @@
   ],
   "roles": [
     {
+      "title": "Data Entry",
+      "short": "Data Entry",
+      "key": "entry",
+      "url": "/data-entry-services",
+      "link": "Explore Data Entry",
+      "description": "For work that needs manual entry, our team transfers information from forms, PDFs and spreadsheets into your system. Agree the fields and formats before the first batch.",
+      "example": "Scanned forms and a blank template",
+      "output": "Completed records with source IDs",
+      "review": "Required fields, duplicates and unclear entries",
+      "bullets": [
+        "Map the source fields to your template",
+        "Enter each record using your date and number formats",
+        "Check required fields and flag unreadable values for review"
+      ]
+    },
+    {
       "title": "AI Data Validation",
       "short": "AI Data Validation",
       "key": "entry",

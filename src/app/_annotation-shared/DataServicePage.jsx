@@ -8,7 +8,8 @@ import HireFaq from "./HireFaq";
 import HireAnalytics from "./HireAnalytics";
 import Icon from "./HireIcon";
 import s from "./design.module.css";
-import { RecordArt, RelatedServiceArt } from "./DataArtwork";
+import { SampleVisual } from "./AnnotationVisual";
+import { RelatedServiceArt } from "./DataArtwork";
 import { DataHeroPicture, DataOverviewVisual } from "./DataVisuals";
 
 const tones = ["teal", "blue", "violet", "green", "orange", "gold"];
@@ -100,8 +101,21 @@ export default function DataServicePage({content:c,layout:l,structuredData,quote
   <Section id="quality" heading={["Quality, security & compliance",c.headings.quality[1]]} intro={l.qualityIntro} light><QualityAndSecurity c={c} l={l}/></Section>
   {/* 08 — Pricing and comparison */}
   <Section id="pricing" heading={["Engagement models & pricing",c.headings.pricing[1]]} intro={c.pricingIntro}><Pricing c={c} l={l}/></Section>
-  {/* 09 — Verified project outcomes (original cases and numbers) */}
-  <Section id="cases" heading={["Client outcomes",c.headings.cases[1]]} intro={c.caseIntro} light><div className={s.caseGrid}>{c.cases.map(record=>{const [cat,title,text]=record;const results=record.length===7?[[record[3],record[4]]]:record[3];const url=record[record.length-2],type=record[record.length-1];return <Link href={url} key={url} className={s.caseCard}><RecordArt type={type} large/><div className={s.caseBody}><div className={s.caseCategory}><span>{cat}</span><span>CASE STUDY</span></div><h3>{title}</h3><p>{text}</p><div className={`${s.caseResults} ${s.hireCaseResults}`}><span className={s.smallLabel}>REPORTED PROJECT RESULT</span><dl>{results.map(([value,unit])=><div key={unit}><dt>{value}</dt><dd>{unit}</dd></div>)}</dl></div><span className={s.textLink}>Read case study <Icon name="arrow" size={17}/></span></div></Link>})}</div></Section>
+  <Section id="cases" heading={c.headings.cases} light>
+    <div className={s.sampleReview}>
+      <div className={s.sampleSource}>
+        <SampleVisual kind={l.art.kind} className={s.annotationSampleSvg}/>
+        <h3>Source record</h3>
+        <p>{c.example.source}</p>
+      </div>
+      <div className={s.sampleDecision}>
+        <h3>What needs review?</h3>
+        <p>{c.example.review}</p>
+        <h3>Final decision</h3>
+        <p>{c.example.decision}</p>
+      </div>
+    </div>
+  </Section>
   {/* 10 — Related services, deduplicated by normalized destination */}
   {related.length>0&&<Section id="related" heading={c.headings.related}><div className={`${s.relatedGrid} ${related.length===4?s.masterRelatedFour:s.masterRelatedFive}`}>{related.map(([title,text,url,type])=><Link key={url} href={url} className={s.relatedCard}><RelatedServiceArt url={pathKey(url)}/><div className={s.relatedBody}><h3>{title}</h3><p>{text}</p><span className={s.textLink}>Explore service <Icon name="arrow" size={17}/></span></div></Link>)}</div></Section>}
   {/* 11 — Full-width FAQ heading with original topic-specific illustration */}

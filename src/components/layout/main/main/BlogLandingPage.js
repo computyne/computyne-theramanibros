@@ -58,9 +58,6 @@ export default function BlogLandingPage({ blogs = [] }) {
         </div>
       </div>
     </section>
-    <section className="bl-trustStrip" aria-label="Trust and accreditation"><div className="bl-container bl-trustItems">
-      {["BBB Accredited", "ISO 27001", "GDPR Compliant", "Clutch Top 100", "GoodFirms Verified", "TrustPilot 4.9★"].map(label => <span key={label}><i aria-hidden="true">✓</i>{label}</span>)}
-    </div></section>
     <section className="bl-library bl-libraryV31" id="insight-library"><div className="bl-container bl-libraryLayout">
       <div className="bl-libraryMain">
         <div className="bl-sectionHead bl-libraryHead"><div><span className="bl-kicker">EXPLORE THE LIBRARY</span><h2>Insights for better operations</h2><p>Search by business challenge, service or topic.</p></div></div>

@@ -20,8 +20,10 @@ export function ServiceDetails({ item, children }) {
               <Badge name={["invoice", "entry", "verify"][i]} />
               {["Example input", "Deliverable", "Review"][i]}
             </dt>
-            <dd>{value}</dd>
-            {i < 2 && <span className={m.next}><Icon name="arrow" size={15} /></span>}
+            <dd>
+              {value}
+              {i < 2 && <span className={m.next} aria-hidden="true"><Icon name="arrow" size={15} /></span>}
+            </dd>
           </div>
         ))}
       </dl>

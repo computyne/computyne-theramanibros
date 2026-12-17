@@ -17,6 +17,45 @@ async function get(route) {
   return response;
 }
 
+// The download includes audit evidence beyond the compact on-page preview.
+function checkSample(kind, csv, preview) {
+  const [header, ...lines] = csv.trim().split(/\r?\n/);
+  const keys = header.split(",");
+  const rows = lines.map(line => {
+    const values = line.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map(v => v.replace(/^"|"$/g, ""));
+    assert.equal(values.length, keys.length, line);
+    return Object.fromEntries(keys.map((key, i) => [key, values[i]]));
+  });
+  if (kind === "extraction") {
+    assert.equal(rows.length, 1);
+    const [row] = rows;
+    assert.equal(row.invoice_id, preview[0][2]);
+    assert.equal(row.invoice_date, preview[1][2]);
+    assert.equal(row.item_sum, preview[2][2]);
+    assert.equal(row.source_total, preview[3][1].slice(1));
+    assert.equal(row.difference, "5.00");
+    assert.equal(Number(row.source_total) - Number(row.item_sum), Number(row.difference));
+    assert.equal(row.status, "Hold");
+    assert.equal(row.approved_total, "");
+    return;
+  }
+  for (const row of rows) {
+    assert.ok(row.record_id && row.example_only);
+    assert.match(row.source_url || row.approved_source_url, /^https:\/\/[^/]+\.example\//);
+    assert.match(row.reviewed_on || row.captured_on, /^\d{4}-\d{2}-\d{2}$/);
+  }
+  if (kind === "collection") {
+    assert.deepEqual(rows.map(row => [row.field, row.raw_value, row.standardised_value]), preview);
+  } else {
+    for (const [field, submitted] of preview) {
+      assert.ok(rows.some(row => row.field === field && row.submitted_value === submitted));
+    }
+    const disputes = rows.filter(row => row.field === "Job title");
+    assert.equal(new Set(disputes.map(row => row.published_value)).size, 2);
+    assert.ok(disputes.every(row => row.decision === "Hold" && !row.proposed_value && row.reason));
+  }
+}
+
 async function checkPage(kind, sitemap) {
   const route = "/data-" + kind + "-services";
   const c = JSON.parse(read("src/app" + route + "/content.json"));
@@ -110,8 +149,7 @@ async function checkPage(kind, sitemap) {
     if (file === image) {
       assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20)], [1200, 630]);
     } else {
-      const expected = c.intro.table.map(row => row.map(v => v.includes(",") ? '"' + v + '"' : v).join(","));
-      assert.deepEqual(bytes.toString().trim().split(/\r?\n/), expected);
+      checkSample(kind, bytes.toString(), c.intro.table.slice(1));
     }
   }
   dom.window.close();

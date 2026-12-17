@@ -396,16 +396,6 @@ body:has(:global(.tj-error-section)) #masthead.header[data-computyne-header],
 #masthead .categoryRail button:focus-visible { outline: 2px solid #ffbd8b; outline-offset: 2px; }
 #masthead .categoryRail .railNote { color: #b9d5cf; border-color: #547070; }
 
-/* The footer composes chromeContainer from this module. Its brand row stacks on narrow screens. */
-.chromeContainer div:has(> a[aria-label="Computyne home"] + p) {
-  gap: 20px clamp(32px, 3vw, 48px);
-}
-@media (max-width: 600px) {
-  .chromeContainer a[aria-label="Computyne home"] + p {
-    padding-block-start: 14px;
-  }
-}
-
 /* Shared top bar, dropdowns and mobile navigation. */
 #masthead.header, .drawer {
   font: 400 16px/1.5 var(--site-body-font);
@@ -445,80 +435,6 @@ body:has(:global(.tj-error-section)) #masthead.header[data-computyne-header],
 }
 @media(prefers-reduced-motion:no-preference) {
   #masthead.header, #masthead.header .cta { transition: background-color .22s ease, border-color .22s ease; }
-}
-
-/* Keep the footer on the same responsive grid as the navigation. */
-@media screen {
-  .chromeContainer {
-    width: var(--site-container);
-    max-width: 100%;
-    margin-inline: auto;
-  }
-}
-
-/* Keep footer rows independent of the surrounding page's typography. */
-footer .chromeContainer {
-  font-size: 16px;
-  line-height: 1.7;
-}
-
-/* Let the contact details keep one line in the narrower desktop columns. */
-footer .chromeContainer div:has(> a[href^="mailto:"]) {
-  container: footer-contact / inline-size;
-}
-@container footer-contact (max-width: 230px) {
-  footer .chromeContainer a:is([href^="tel:"], [href^="mailto:"]) > span:last-child {
-    display: none;
-  }
-}
-@container footer-contact (max-width: 205px) {
-  footer .chromeContainer a:is([href^="tel:"], [href^="mailto:"]) strong {
-    font-size: 13px;
-  }
-  footer .chromeContainer a:is([href^="tel:"], [href^="mailto:"]) > span:first-child {
-    width: 28px;
-    height: 28px;
-  }
-}
-
-/* Legacy listing pages force every descendant visible, even hover-only icons. */
-:global(.cs-footerFix) .chromeContainer nav a:not(:hover, :focus-visible) > span {
-  opacity: 0 !important;
-  transform: translate(-3px, 3px) !important;
-}
-/* FooterLogoStrip supplies a text fallback while an external logo loads. */
-:global(.cs-footerFix) .chromeContainer [data-logo] img[style*="opacity"] {
-  opacity: 0 !important;
-}
-:global(.cs-footerFix) .chromeContainer a[target="_blank"][title]:hover {
-  transform: translateY(-2px) !important;
-}
-@media (min-width: 1251px) {
-  :global(.cs-footerFix) .chromeContainer h2 + span[aria-hidden="true"] {
-    opacity: .5 !important;
-  }
-}
-
-/* Reserve the bottom corner for the floating back-to-top button. */
-@media (min-width: 901px) {
-  footer .chromeContainer ul:has(> [data-logo]) {
-    width: min(100%, 50% + 50vw - 110px);
-  }
-}
-@media (max-width: 900px) {
-  footer .chromeContainer address:only-of-type {
-    grid-column: 1 / -1;
-    max-width: 42ch;
-  }
-  footer .chromeContainer section:has([data-logo]) + div {
-    min-height: 80px;
-    padding-inline-end: 72px;
-  }
-}
-@media (max-width: 480px) {
-  footer .chromeContainer ul:has(> [data-logo]) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 
 #masthead.header .cta b, #masthead.header .cta em { font: inherit; }

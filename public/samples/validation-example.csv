@@ -1,5 +1,6 @@
-﻿Field,CRM value,Review result
-Company,Birch Lane Ltd,Confirmed
-Website,birch.example,Matches source
-Country,United States,US
-Job title,Director,Sources differ
+﻿record_id,field,source_url,reviewed_on,submitted_value,published_value,proposed_value,decision,reason,example_only
+CRM-018,Company,https://birch.example/about,2026-12-01,Birch Lane Ltd,Birch Lane Ltd,Birch Lane Ltd,Confirmed,Company name matches,Fictional record
+CRM-018,Website,https://birch.example/contact,2026-12-01,birch.example,birch.example,birch.example,Confirmed,Domain matches,Fictional record
+CRM-018,Country,https://birch.example/contact,2026-12-01,United States,United States,US,Standardised,Use the two-letter country code,Fictional record
+CRM-018,Job title,https://birch.example/team,2026-12-01,Director,Director,,Hold,The staff directory conflicts with the leadership page,Fictional record
+CRM-018,Job title,https://birch.example/leadership,2026-12-01,Director,Vice President,,Hold,Ask the account owner to confirm before updating,Fictional record

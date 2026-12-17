@@ -1,7 +1,7 @@
 @import "../../public/assets/css/animate.min.css";
 @import "../../public/assets/css/bexon-icons.css";
 @import "../../public/assets/css/bootstrap.min.css";
-@import "../../public/assets/css/font-awesome-pro.min.css";
+@import "./site-icons.css";
 @import "../../public/assets/css/glightbox.min.css";
 @import "../../public/assets/css/meanmenu.css";
 @import "../../public/assets/css/nice-select2.css";
@@ -28,16 +28,6 @@
   src:
     url("../../public/assets/fonts/fa-thin-100.woff2") format("woff2"),
     url("../../public/assets/fonts/fa-thin-100.ttf") format("truetype");
-}
-
-@font-face {
-  font-family: "Font Awesome 5 Brands";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src:
-    url("../../public/assets/fonts/fa-brands-400.woff2") format("woff2"),
-    url("../../public/assets/fonts/fa-brands-400.ttf") format("truetype");
 }
 
 /* Tool Categories Widget Styles */

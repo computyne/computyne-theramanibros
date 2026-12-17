@@ -2655,3 +2655,24 @@
 
 /* Maintain a text-safe left half even on the longer V2 hero headings. */
 @media(min-width:1001px){.scope[data-visual-route] .newHeroScene::before{background:linear-gradient(90deg,var(--new-visual-deep) 0%,color-mix(in srgb,var(--new-visual-deep) 98%,transparent) 30%,color-mix(in srgb,var(--new-visual-deep) 94%,transparent) 43%,color-mix(in srgb,var(--new-visual-deep) 82%,transparent) 51%,color-mix(in srgb,var(--new-visual-deep) 32%,transparent) 65%,transparent 84%);}}
+
+.sampleReview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 64px);
+  align-items: center;
+}
+.sampleSource, .sampleDecision {
+  padding: clamp(18px, 2.4vw, 36px);
+  border-radius: 16px;
+}
+.sampleSource { background: #102e43; }
+.sampleSource svg { margin: 0 auto 24px; max-width: 520px; }
+.sampleReview h3 { margin: 0 0 8px; }
+.sampleReview p { margin: 0; }
+.sampleSource :is(p, h3) { color: #fff; }
+.sampleDecision { background: white; border: 1px solid #cddfe4; }
+.sampleDecision p + h3 { margin-top: 24px; color: #06615a; }
+@media (max-width: 850px) {
+  .sampleReview { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}

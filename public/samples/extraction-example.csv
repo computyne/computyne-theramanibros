@@ -1,5 +1,2 @@
-﻿Field,Invoice PDF,Import file
-Invoice,No. 00481,00481
-Date,4 Feb 2026,2026-02-04
-Item total,3 × $40,120.00
-Total due,$125.00,$5 difference
+﻿invoice_id,source_document,page,invoice_date,currency,quantity,unit_price,source_total,item_sum,difference,approved_total,status,reason
+00481,invoice-00481-fictional.pdf,1,2026-02-04,USD,3,40.00,125.00,120.00,5.00,,Hold,Check for a fee or missing line before release

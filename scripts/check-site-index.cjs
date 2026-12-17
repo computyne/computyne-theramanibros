@@ -52,6 +52,12 @@ async function main() {
   const all = [...routes, ...articles, ...cases];
   const robots = await get('/robots.txt', /text\/plain/);
   assert.ok(robots.includes('Sitemap: ' + origin + '/sitemap.xml'));
+  for (const path of ['/error', '/audio-annotation-services', '/missing-page-for-index-test']) {
+    assert.ok(!all.includes(origin + path), path);
+    const response = await fetch(local + path, { redirect: 'manual' });
+    assert.equal(response.status, 404, path);
+    await response.body?.cancel();
+  }
   await checkMap('/sitemap.xml', all);
   await checkMap('/blog/sitemap.xml', [origin + '/blog', ...articles]);
   await checkMap('/blog-sitemap.xml', [origin + '/blog', ...articles]);
@@ -68,6 +74,12 @@ async function main() {
       assert.ok(document.querySelector('link[rel="describedby"][href="/llms.txt"]'), url);
       for (const node of document.querySelectorAll('meta[name="robots"]')) {
         assert.doesNotMatch(node.content, /noindex/i, url);
+      }
+      const footer = html.match(/<footer\b[^>]*aria-label="Computyne site footer"[\s\S]*?<\/footer>/)?.[0];
+      assert.ok(footer && footer.includes('href="/privacy-policy"'), url);
+      assert.doesNotMatch(footer, /<img\b[^>]*src="(?!\/(?!\/))/, url);
+      for (const [form] of html.matchAll(/<form\b[^>]*aria-busy=[\s\S]*?<\/form>/g)) {
+        assert.ok(form.includes('href="/privacy-policy"'), url);
       }
       window.close();
     }

@@ -55,10 +55,7 @@
       "Comparison",
       "Compare managed annotation with other delivery options"
     ],
-    "cases": [
-      "Client outcomes",
-      "Published outcomes from related data projects"
-    ],
+    "cases": ["Illustrative example", "Matching a spoken reference to an image region"],
     "related": [
       "Related services",
       "Complementary expertise for your AI data workflow"
@@ -424,43 +421,11 @@
       "Bounded batches with clear guidelines and available internal reviewers."
     ]
   ],
-  "caseIntro": "See how our teams prepared candidate records for recruiters and checked invoice data for a logistics business. The figures cover those two projects.",
-  "cases": [
-    [
-      "Recruitment · Related data preparation",
-      "Structured candidate data for a recruitment business",
-      "Computyne automated the collection and organisation of candidate records for a recruitment firm’s applicant tracking system.",
-      [
-        [
-          "80%",
-          "less manual effort"
-        ],
-        [
-          "40%",
-          "faster hiring cycle"
-        ]
-      ],
-      "/case-studies/automating-resume-data-collection-from-handshake",
-      "document"
-    ],
-    [
-      "Logistics · Related document automation",
-      "Automated invoice processing for a global logistics business",
-      "The accounts payable team used automated extraction for routine invoices and sent exceptions to reviewers.",
-      [
-        [
-          "60%",
-          "faster AP turnaround"
-        ],
-        [
-          "95%",
-          "fewer data entry errors"
-        ]
-      ],
-      "/case-studies/invoice-processing-automation-for-global-logistics-company",
-      "invoice"
-    ]
-  ],
+  "example": {
+    "source": "During 00:12–00:15, the speaker describes an object in region R-04. Transcript span T-02 contains the matching phrase.",
+    "review": "The proposed link points to the previous audio segment. Its time range ends before the speaker names the object.",
+    "decision": "Link R-04 and T-02 to 00:12–00:15. Leave the earlier segment unlinked and record the timing correction."
+  },
   "related": [
     [
       "Data Annotation Services",

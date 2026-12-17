@@ -3,15 +3,10 @@ import {indiaOffice} from '@/data/offices';
 import Link from 'next/link';
 import NavigationLink from '../NavigationLink';
 import { footerConfig } from './footerConfig';
-import FooterLogoStrip from './FooterLogoStrip';
-import {FooterArtwork} from '../ChromeArtwork';
 import s from './siteFooter.module.css';
 
-function Arrow({diagonal = false}) {
-  return <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{diagonal ? <path d="M7 17 17 7M7 7h10v10"/> : <path d="M4 12h15m-6-6 6 6-6 6"/>}</svg>;
-}
-function ContactIcon({type}) {
-  return <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{type === 'phone' ? <path d="M6.6 3H3.8C2.8 3 2 3.8 2.1 4.8c.8 9.1 8 16.3 17.1 17.1 1 .1 1.8-.7 1.8-1.7v-2.8l-4.4-1.9-1.8 2a15.2 15.2 0 0 1-8.3-8.3l2-1.8L6.6 3Z"/> : <><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></>}</svg>;
+function Arrow() {
+  return <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg>;
 }
 function SocialIcon({name}) {
   const key = name.toLowerCase();
@@ -20,39 +15,112 @@ function SocialIcon({name}) {
   </svg>;
 }
 
-// Global footer: existing Footer imports and the legacy ServiceFooter alias all use this.
-// No client-side routing hook or root layout changes are required.
-export default function Footer({currentPath = '', logos, ...overrides} = {}) {
-  const cfg = {...footerConfig, ...overrides};
-  const groups = cfg.groups.filter(group => group.links?.some(item => item.path && item.path !== '#'));
-  const contacts = cfg.contactItems.filter(([, icon, , href]) => ['phone', 'envelop'].includes(icon) && href);
-  return <footer className={s.footer} aria-label={`${cfg.brand} site footer`}>
-    <div className={s.wrap}>
-      <div className={s.masthead}>
-        <FooterArtwork/>
-        <div className={s.identity}>
-          <Link href="/" className={s.logoLink} aria-label={`${cfg.brand} home`}><img src={cfg.logo} alt={cfg.brand} width="208" height="54" className={s.brandLogo}/></Link>
-          <p>{cfg.description}</p>
-        </div>
+function GroupIcon({title}) {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {title === 'Services' ? (
+        <path d="m12 2 10 5-10 5L2 7l10-5Zm-10 10 10 5 10-5M2 17l10 5 10-5"/>
+      ) : title === 'Industries' ? (
+        <>
+          <circle cx="12" cy="12" r="9.75"/>
+          <path d="M2.25 12h19.5M12 2.25c5.6 4.8 5.6 14.7 0 19.5-5.6-4.8-5.6-14.7 0-19.5Z"/>
+        </>
+      ) : (
+        <path d="M3 21h18M5 21V4a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v17m0-13h4a1 1 0 0 1 1 1v12M8.5 7h3m-3 4h3m-3 4h3M10 21v-2"/>
+      )}
+    </svg>
+  );
+}
 
-        {cfg.socialLinks.length > 0 && <div className={s.social}><span>Follow us</span>{cfg.socialLinks.filter(([, , url]) => url).map(([name, , url]) => <a key={name} href={url} target="_blank" rel="noopener noreferrer" aria-label={name} title={name}><SocialIcon name={name}/></a>)}</div>}
-      </div>
-      <div className={s.directory} style={{'--directory-columns':[...groups.map(()=>'minmax(0,1fr)'), ...(contacts.length ? ['minmax(215px,1.18fr)'] : []), 'minmax(178px,1.05fr)'].join(' ') || '1fr'}}>
-        {groups.map(({title,links}) => <FooterGroup key={title} title={title}>{links.filter(item => item.path && item.path !== '#').map(({name,path}) => <li key={path}><NavigationLink href={path} currentPath={currentPath}>{name}<span className={s.linkArrow}><Arrow diagonal/></span></NavigationLink></li>)}</FooterGroup>)}
-        {contacts.length > 0 && <div className={s.contactCard}><h2>Get in touch</h2>{contacts.map(([label, icon, value, href]) => <a key={href} className={s.contactLink} href={href}><span className={s.contactIcon}><ContactIcon type={icon}/></span><span className={s.contactText}><small>{label}</small><strong>{value}</strong></span><span className={s.contactArrow}><Arrow diagonal/></span></a>)}{cfg.cta?.href && <Link href={cfg.cta.href} className={s.cta} data-scroll-target="get-a-quote" data-quote-intent="quote">{cfg.cta.label}<Arrow/></Link>}</div>}
-        <div className={s.offices}>
-          <h2>Our location</h2>
-          <address>
-            <strong>{indiaOffice.country}</strong>
-            <span>{indiaOffice.address}</span>
-          </address>
+function FooterLogos() {
+  return (
+    <div className={s.logoBand}>
+      <ul className={s.marks} aria-label="Organization logos">
+        <li className={s.goodfirms}>
+          <img src="/images/footer/goodfirm.svg" alt="GoodFirms" width="188" height="28" loading="lazy"/>
+        </li>
+        <li className={s.clutch}>
+          <img src="/images/footer/clutch.svg" alt="Clutch" width="100" height="28" loading="lazy"/>
+        </li>
+        <li className={s.iso}>
+          <img src="/images/footer/iso.png" alt="ISO" width="142" height="130" loading="lazy"/>
+        </li>
+        <li className={s.bbb}>
+          <svg viewBox="0 0 32 50" width="32" height="50" fill="currentColor" aria-hidden="true">
+            <path d="M13.5.3 8.6 7.1c-3.1 4.3-2.1 9.7 2.2 12.7l9.2 6.5c1.9 1.3 2.1 3.3 1.1 5.2l.9.7 5.1-7.2c3.3-4.6 2-10.1-2.1-13L15.7 5.4c-1.8-1.3-2.2-3.2-1.4-4.6Z"/>
+            <path d="m7.5 20.1-3.4 4.8c-2.3 3.2-1.7 7 1.4 9.1l6.8 4.8c1.1.8 1.4 2.1.7 3.2l.8.6 3.8-5.2c2.1-3.1 1.5-6.9-1.5-9l-6.9-4.8c-1-.7-1.6-1.8-1-3Z"/>
+            <path d="M1.5 44.4h29l1.1 2.1H22L20.8 50h-9.6L10 46.5H.4Z"/>
+          </svg>
+          BBB
+        </li>
+        <li className={s.trustpilot}>
+          <svg viewBox="0 0 100 96" width="44" height="42" aria-hidden="true">
+            <path fill="#00b67a" d="M50 0 61.8 36.4H100L69.1 58.9l11.8 36.4L50 72.8 19.1 95.3l11.8-36.4L0 36.4h38.2Z"/>
+            <path fill="#005128" d="m50 72.8 19.1-13.9 2.7 8.2Z"/>
+          </svg>
+          Trustpilot
+        </li>
+        <li className={s.accelerator}>
+          <img src="/images/footer/outsource-accelerator.svg" width="50" height="50" loading="lazy" alt=""/>
+          <span>Outsource<br/>Accelerator</span>
+        </li>
+      </ul>
+    </div>
+  );
+}
+
+export default function Footer({currentPath = '', ...overrides} = {}) {
+  const cfg = {...footerConfig, ...overrides};
+  const groups = cfg.groups.filter(group => group.links?.length);
+
+  return (
+    <footer className={s.footer} aria-label={`${cfg.brand} site footer`}>
+      <FooterLogos/>
+      <div className={s.wrap}>
+        <div className={s.directory}>
+          <div className={s.identity}>
+            <Link href="/" aria-label={`${cfg.brand} home`} className={s.logoLink}>
+              <img src={cfg.logo} alt={cfg.brand} width="200" height="41" loading="lazy"/>
+            </Link>
+            <p>{cfg.description}</p>
+            <address>
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+                strokeWidth="1.7" aria-hidden="true">
+                <path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/>
+                <circle cx="12" cy="10" r="2.8"/>
+              </svg>
+              <div>
+                <strong>{indiaOffice.country} office</strong>
+                {indiaOffice.street}<br/>{indiaOffice.locality}
+              </div>
+            </address>
+            <div className={s.social}>
+              {cfg.socialLinks.map(([name, , url]) => (
+                <a key={name} href={url} target="_blank" rel="noopener noreferrer" aria-label={name} title={name}>
+                  <SocialIcon name={name}/>
+                </a>
+              ))}
+            </div>
+          </div>
+          {groups.map(({title, links}) => (
+            <FooterGroup key={title} title={title} icon={<GroupIcon title={title}/>}>
+              {links.map(({name, path}) => (
+                <li key={path}><NavigationLink href={path} currentPath={currentPath}>{name}</NavigationLink></li>
+              ))}
+            </FooterGroup>
+          ))}
+        </div>
+        <div className={s.bottom}>
+          <p>© {new Date().getUTCFullYear()} {cfg.brand}. All rights reserved.</p>
+          {cfg.legalLinks.map(({name, path}) => (
+            <NavigationLink key={path} href={path} currentPath={currentPath}>{name}</NavigationLink>
+          ))}
+          <a className={s.profile} href="https://clutch.co/profile/computyne" target="_blank" rel="noopener noreferrer">
+            Clutch profile <Arrow/>
+          </a>
         </div>
       </div>
-      <FooterLogoStrip logos={logos} title={cfg.logoTitle}/>
-      <div className={s.bottom}>
-        <p>© {new Date().getUTCFullYear()} {cfg.brand}. All rights reserved.</p>
-        {cfg.legalLinks.length > 0 && <nav className={s.legal} aria-label="Legal">{cfg.legalLinks.map(({name,path}) => <NavigationLink key={path} href={path} currentPath={currentPath}>{name}</NavigationLink>)}</nav>}
-      </div>
-    </div>
-  </footer>;
+    </footer>
+  );
 }

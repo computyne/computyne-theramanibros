@@ -46,7 +46,8 @@
     "paragraphs": [
       "Data validation checks whether a record follows your rules. Data verification checks it against a trusted source. An email address can pass a format check even after the employee has left the company.",
       "Our team combines format checks with source research. For CRM data validation, we compare company domains, roles and locations, then investigate discrepancies that could change account ownership or outreach decisions.",
-      "You receive confirmed values, proposed corrections and unresolved records in separate groups. Each proposed change can include its source and check date, giving your team a way to approve updates before import."
+      "You receive confirmed values, proposed corrections and unresolved records separately, with a source and check date for each proposed change.",
+      "Need a website-only check? Send an anonymised record ID, the field to verify and the approved URL. Specify no calls or emails and ask for the published value, evidence link and review decision."
     ],
     "example": "Contact record review",
     "table": [

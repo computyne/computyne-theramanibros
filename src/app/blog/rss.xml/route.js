@@ -1,6 +1,6 @@
-import { getBlogs } from "@/libs/blogContent";
+import { getBlogs } from "@/libs/articleContent";
 
-import { SITE, BLOG, isoDate } from "@/libs/blogSeo";
+import { SITE, BLOG, isoDate } from "@/libs/articleSeo";
 const canonicalFor = slug => `${BLOG}/${slug}`;
 export const dynamic = "force-static";
 const esc = (s = "") => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

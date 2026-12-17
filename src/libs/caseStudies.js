@@ -18,18 +18,18 @@ const INDUSTRIES = [
 
 // Each industry gets its own colours, so detail pages look distinct.
 const THEMES = {
-  Healthcare: { accent: "#0c86b8", soft: "#e8f6fc" },
-  Recruitment: { accent: "#7048d8", soft: "#f2eeff" },
-  "Real Estate": { accent: "#07916f", soft: "#e7f8f2" },
-  Ecommerce: { accent: "#d52b7c", soft: "#fdedf5" },
-  Manufacturing: { accent: "#56657d", soft: "#eef1f6" },
-  Automotive: { accent: "#c73535", soft: "#fdeeee" },
-  Logistics: { accent: "#c47200", soft: "#fff5e4" },
-  Telecom: { accent: "#2f5fd0", soft: "#ebf1ff" },
-  Technology: { accent: "#0e8c96", soft: "#e6f7f8" },
-  Consulting: { accent: "#8a5a2b", soft: "#f8f0e8" },
+  Healthcare: { accent: "#086187", soft: "#e8f6fc" },
+  Recruitment: { accent: "#5d39ba", soft: "#f2eeff" },
+  "Real Estate": { accent: "#06664f", soft: "#e7f8f2" },
+  Ecommerce: { accent: "#a51d5e", soft: "#fdedf5" },
+  Manufacturing: { accent: "#465774", soft: "#eef1f6" },
+  Automotive: { accent: "#aa2828", soft: "#fdeeee" },
+  Logistics: { accent: "#8e5100", soft: "#fff5e4" },
+  Telecom: { accent: "#244ea8", soft: "#ebf1ff" },
+  Technology: { accent: "#086069", soft: "#e6f7f8" },
+  Consulting: { accent: "#78491e", soft: "#f8f0e8" },
 };
-const DEFAULT_THEME = { accent: "#f36523", soft: "#fff1ea" };
+const DEFAULT_THEME = { accent: "#a03e0b", soft: "#fff1ea" };
 
 const decode = (s = "") =>
   s
@@ -154,7 +154,8 @@ function normalize(item) {
       id: `section-${i + 1}`,
       title: s.title,
       subLine: s.subLine || "",
-      ...(story ? {text: s.data} : {html: cleanHtml(s.data)}),
+      ...(story ? {text: s.data} : {html: cleanHtml(s.data).replace('<div class="cs-tableWrap">',
+        `<div class="cs-tableWrap" role="region" aria-labelledby="section-${i + 1}-title" tabindex="0">`)}),
     }));
 
   return {

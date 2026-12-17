@@ -25,7 +25,7 @@ const AutomationStackPage = () => {
                 <section className="workflow-orchestration section-gap-y">
                     <div className="container">
                         <h2 className="section-title">Workflow Orchestration Platforms</h2>
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="Workflow orchestration platforms">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -87,7 +87,7 @@ const AutomationStackPage = () => {
                 <section className="agentic-frameworks section-gap-y bg-light">
                     <div className="container">
                         <h2 className="section-title">Agentic AI Frameworks</h2>
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="Agentic AI frameworks">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -151,7 +151,7 @@ const AutomationStackPage = () => {
                         </p>
 
                         <h3 className="subsection-title">What Computyne Connects via MCP</h3>
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="Model Context Protocol integrations">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -238,7 +238,7 @@ const AutomationStackPage = () => {
                             Test candidate models on the same sample. Compare errors by field, response time, data handling requirements and cost per approved result. Confirm model availability with your provider before deployment.
                         </p>
 
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="Language models">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -310,7 +310,7 @@ const AutomationStackPage = () => {
                         </p>
 
                         <h3 className="subsection-title">Communication and Collaboration</h3>
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="Communication and collaboration">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -344,7 +344,7 @@ const AutomationStackPage = () => {
                         </div>
 
                         <h3 className="subsection-title">CRM, Sales and Marketing</h3>
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="CRM, sales and marketing">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -378,7 +378,7 @@ const AutomationStackPage = () => {
                         </div>
 
                         <h3 className="subsection-title">Project Management and Developer Tools</h3>
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="Project management and developer tools">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -412,7 +412,7 @@ const AutomationStackPage = () => {
                         </div>
 
                         <h3 className="subsection-title">Finance, HR and Operations</h3>
-                        <div className="table-responsive">
+                        <div className="table-responsive" role="region" tabIndex={0} aria-label="Finance, HR and operations">
                             <table className="automation-table">
                                 <thead>
                                     <tr>
@@ -556,6 +556,11 @@ const AutomationStackPage = () => {
 
                 .automation-table tr:hover {
                     background-color: #f7fafc;
+                }
+
+                .table-responsive:focus-visible {
+                    outline: 3px solid #065b86;
+                    outline-offset: 4px;
                 }
 
                 .table-responsive {

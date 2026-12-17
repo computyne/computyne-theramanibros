@@ -1,0 +1,11 @@
+.notice {
+  width: min(var(--site-container), 760px);
+  margin-inline: auto;
+  padding-block: clamp(44px, 5vw, 80px) clamp(48px, 6vw, 96px);
+  color: #253e54;
+}
+.notice :is(h1, h2) { color: #081e33; letter-spacing: -.035em; line-height: 1.2; }
+.notice h1 { font-size: clamp(36px, 4.5vw, 58px); margin: 0 0 24px; }
+.notice h2 { font-size: clamp(22px, 2vw, 28px); margin: 36px 0 12px; }
+.notice p { color: inherit; font-size: 17px; line-height: 1.7; margin-bottom: 14px; }
+.notice a { color: #075780; text-decoration: underline; text-underline-offset: 3px; }

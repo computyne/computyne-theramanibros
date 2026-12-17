@@ -1,0 +1,60 @@
+/*!
+ * Font Awesome Pro 6.4.2 by @fontawesome - https://fontawesome.com
+ * License - https://fontawesome.com/license (Commercial License)
+ * Copyright 2023 Fonticons, Inc.
+ */
+/* Only the solid, brand and close icons used by site navigation and the homepage. */
+@font-face {
+  font-family: "Font Awesome 6 Pro";
+  font-weight: 900;
+  font-display: swap;
+  src: url("../../public/assets/fonts/fa-solid-900.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Font Awesome 6 Brands";
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../public/assets/fonts/fa-brands-400.woff2") format("woff2");
+}
+.fa-solid, .fa-brands, .fa-thin {
+  font-family: "Font Awesome 6 Pro";
+  font-style: normal;
+  font-weight: 900;
+  line-height: 1;
+  display: inline-block;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+.fa-brands { font-family: "Font Awesome 6 Brands"; font-weight: 400; }
+.fa-thin { font-weight: 100; }
+.fa-book-open::before { content: "\f518"; }
+.fa-briefcase::before { content: "\f0b1"; }
+.fa-magnifying-glass::before { content: "\f002"; }
+.fa-keyboard::before { content: "\f11c"; }
+.fa-headset::before { content: "\f590"; }
+.fa-chart-line::before { content: "\f201"; }
+.fa-code::before { content: "\f121"; }
+.fa-pen-nib::before { content: "\f5ad"; }
+.fa-gears::before { content: "\f085"; }
+.fa-building::before { content: "\f1ad"; }
+.fa-truck::before { content: "\f0d1"; }
+.fa-cart-shopping::before { content: "\f07a"; }
+.fa-server::before { content: "\f233"; }
+.fa-chart-pie::before { content: "\f200"; }
+.fa-bolt::before { content: "\f0e7"; }
+.fa-heart-pulse::before { content: "\f21e"; }
+.fa-user-group::before { content: "\f500"; }
+.fa-database::before { content: "\f1c0"; }
+.fa-layer-group::before { content: "\f5fd"; }
+.fa-file-lines::before { content: "\f15c"; }
+.fa-tags::before { content: "\f02c"; }
+.fa-users::before { content: "\f0c0"; }
+.fa-bullseye::before { content: "\f140"; }
+.fa-globe::before { content: "\f0ac"; }
+.fa-shield-halved::before { content: "\f3ed"; }
+.fa-facebook-f::before { content: "\f39e"; }
+.fa-youtube::before { content: "\f167"; }
+.fa-x-twitter::before { content: "\e61b"; }
+.fa-linkedin-in::before { content: "\f0e1"; }
+.fa-instagram::before { content: "\f16d"; }
+.fa-times::before { content: "\f00d"; }

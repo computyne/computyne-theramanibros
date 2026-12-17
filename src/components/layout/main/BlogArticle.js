@@ -7,8 +7,8 @@ import {ArticleArtwork, ArticleWave} from "@/components/shared/blogs/ArticleArtw
 import ServiceQuoteForm from "@/components/shared/ServiceQuoteForm/ServiceQuoteForm";
 import PostShare from "@/components/shared/blogs/PostShare";
 import Icon from "@/app/_data-services-shared/HireIcon";
-import {BLOG, isoDate} from "@/libs/blogSeo";
-import {getBlogContent, getRelatedBlogs} from "@/libs/blogContent";
+import {BLOG, isoDate} from "@/libs/articleSeo";
+import {getBlogContent, getRelatedBlogs} from "@/libs/articleContent";
 import {articleDetails, articleOutline, prepareBody} from "@/libs/articleDetails";
 import GuideArtwork from "@/components/shared/blogs/GuideArtwork";
 

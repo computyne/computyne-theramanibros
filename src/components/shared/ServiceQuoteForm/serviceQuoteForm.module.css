@@ -13,7 +13,7 @@
 .section .intro{font-size:16px;line-height:1.75;color:#536c79;max-width:590px;margin:0}
 .serviceBadge{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid #d2e3e5;border-radius:12px;padding:17px;margin:27px 0 30px}
 .serviceIcon{width:42px;height:42px;background:#e3f2f1;color:#007479;display:grid;place-items:center;flex:none;border:1px solid #c6e2df;border-radius:9px;font-size:25px}
-.serviceBadge small,.journeyLabel{display:block;font-size:10px;font-weight:750;letter-spacing:.12em;color:#577782;margin-bottom:5px}
+.serviceBadge small,.journeyLabel{display:block;font-size:12px;font-weight:750;letter-spacing:.09em;color:#3d4a5c;margin-bottom:5px}
 .serviceBadge strong{display:block;font-size:16px;line-height:1.4;font-weight:650;color:var(--q-ink)}
 .journey{display:grid;gap:17px;margin:0 0 27px;position:relative}
 .journeyLabel{margin:0 0 1px}
@@ -32,7 +32,7 @@
 .formPanel{min-width:0;color:var(--q-ink);background:#fff;border:1px solid #d5e2e7;border-radius:18px;padding:clamp(23px,3vw,42px);box-shadow:0 18px 54px #102b4610,0 3px 10px #102b4609;position:relative}
 .formHeader{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}
 .formEyebrow{font-size:10px;font-weight:750;letter-spacing:.12em;color:#087378;display:block;margin-bottom:7px}
-.section .formHeader h3,.section .successPanel h3{font-size:clamp(25px,2.5vw,35px);line-height:1.15;color:var(--q-ink);font-weight:700;letter-spacing:-.04em;margin:0}
+.section :is(.formHeader,.successPanel) :is(h2,h3){font-size:clamp(25px,2.5vw,35px);line-height:1.15;color:var(--q-ink);font-weight:700;letter-spacing:-.04em;margin:0}
 .stage{border:0;padding:0;margin:0;min-width:0;display:block}
 .stage:disabled{opacity:.75}
 .section .requiredNote{font-size:12px;color:var(--q-muted);margin:0 0 19px;line-height:1.5}
@@ -99,11 +99,11 @@
 }
 
 .serviceIcon svg{width:23px;height:23px}
-.section .serviceBadge small,.section .journeyLabel{color:#577782}
+.section .serviceBadge small,.section .journeyLabel{color:#3d4a5c}
 .section .telephone span{min-width:0}
 .section .telephone strong{overflow-wrap:anywhere}
 .section .primary{min-height:52px}
-.section .formHeader h3,.section .successPanel h3{font-family:var(--tj-ff-heading,var(--tj-ff-body,Arial,sans-serif))}
+.section :is(.formHeader,.successPanel) :is(h2,h3){font-family:var(--tj-ff-heading,var(--tj-ff-body,Arial,sans-serif))}
 
 @media(prefers-reduced-motion:reduce){.section *{transition:none!important;scroll-behavior:auto!important;transform:none!important}
 }

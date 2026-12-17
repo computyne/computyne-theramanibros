@@ -4,9 +4,9 @@ import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer/Footer";
 import BackToTop from "@/components/shared/others/BackToTop";
 import BlogLandingPage from "@/components/layout/main/BlogLandingPage";
-import { getBlogs } from "@/libs/blogContent";
+import { getBlogs } from "@/libs/articleContent";
 import "./blog.css";
-import {listingGraph} from "@/libs/blogSeo";
+import {listingGraph} from "@/libs/articleSeo";
 import BlogJsonLd from "@/components/shared/blogs/BlogJsonLd";
 
 const SITE = "https://www.computyne.com";

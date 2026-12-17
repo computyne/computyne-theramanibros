@@ -170,6 +170,13 @@
 				"path": "/data-solutions-services",
 				"items": [
 					{
+						"id": 9,
+						"name": "Data Entry",
+						"desc": "Enter records from documents, forms and spreadsheets by hand.",
+						"path": "/data-entry-services",
+						"badge": null
+					},
+					{
 						"id": 1,
 						"name": "AI Data Validation",
 						"desc": "Human reviewers verify AI output against approved sources.",

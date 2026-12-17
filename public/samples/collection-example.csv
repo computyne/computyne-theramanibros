@@ -1,5 +1,5 @@
-﻿Field,Source listing,Supplier record
-Business,North Mill Ltd.,North Mill Ltd.
-Location,"Leeds, UK",Leeds • GB
-Employees,Over 200,201+
-Sales,Undisclosed,Not published
+﻿record_id,approved_source_url,captured_on,field,raw_value,standardised_value,status,example_only
+SUP-014,https://northmill.example/about,2026-12-01,Business,North Mill Ltd.,North Mill Ltd.,Captured,Fictional supplier
+SUP-014,https://northmill.example/contact,2026-12-01,Location,"Leeds, UK",Leeds • GB,Standardised,Fictional supplier
+SUP-014,https://northmill.example/about,2026-12-01,Employees,Over 200,201+,Standardised,Fictional supplier
+SUP-014,https://northmill.example/about,2026-12-01,Sales,Undisclosed,Not published,Not published,Fictional supplier

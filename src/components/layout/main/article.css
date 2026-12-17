@@ -479,6 +479,7 @@
 .post-body .calc .amt { font-weight:700; }
 .post-body :is(.intro,.modern-intro-box,.fa-intro-box) { color: var(--ink); margin: 0 0 18px; }
 .post-body .cptn-kicker { margin-bottom: 10px; }
+.post-body [role="region"][tabindex="0"]:focus-visible { outline: 3px solid #065b86; outline-offset: 3px; }
 .post-body :is(.bl-tableScroll,.cptn-workflow,.fig-scroll) { overflow-x: auto; max-width: 100%; margin: 22px 0; }
 .post-body .bl-tableScroll {
   border: 1px solid var(--line);

@@ -51,6 +51,15 @@ function render(n,key,path){
   const name=names[k] || (k.startsWith('aria-')||k.startsWith('data-')?k:k.replace(/-([a-z])/g,(_,c)=>c.toUpperCase()));
   props[name]=v;
  }
+ // Wide invoice diagrams can be scrolled independently on small screens.
+ if (props.className === 'cptn-workflow' || props.className === 'modern-blog-section') {
+   const diagram = n.children.find(child => child.tag === 'svg' && child.attrs.class?.includes('bl-diagram'));
+   if (diagram) {
+     props.role = 'region';
+     props.tabIndex = 0;
+     props['aria-label'] = diagram.attrs['aria-label'] || 'Invoice workflow';
+   }
+ }
  // Older articles carry only a contact link and a plain-text action.
  if(n.tag==='a' && props.href==='/contact-us'){
    const label=n.children.filter(child=>typeof child==='string').join(' ');

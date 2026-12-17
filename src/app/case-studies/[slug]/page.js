@@ -105,7 +105,7 @@ export default async function CaseStudyPage({ params }) {
             <CaseVisual item={item} />
             {item.sections.map((s) => (
               <section className="cs-block" id={s.id} key={s.id}>
-                <h2>{s.title}</h2>
+                <h2 id={s.id + "-title"}>{s.title}</h2>
                 {s.subLine && <p className="cs-subLine">{s.subLine}</p>}
                 {/* HTML comes from your own casestudies.json */}
                 <div className="cs-rich" dangerouslySetInnerHTML={{ __html: s.html }} />
