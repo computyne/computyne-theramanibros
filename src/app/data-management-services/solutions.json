@@ -95,7 +95,7 @@
     "id": 5,
     "title": "Data Standardisation Services",
     "desc": "Convert inconsistent source formats into a common structure for reliable integrations, reporting and deduplication.",
-    "url": "/data-standarization-services",
+    "url": "/data-standardization-services",
     "data": [
       {
         "value": "Naming convention standardisation across company names, job titles, and product categories"

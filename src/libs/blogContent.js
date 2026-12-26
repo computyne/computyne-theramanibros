@@ -58,11 +58,11 @@ export const getBlogBySlug = (slug) => blogs.find((blog) => blog.slug === slug) 
 export const getBlogContent = slug => CONTENT[slug] || {body:[], further:[]};
 const escapeHtml = value => String(value).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
 const serialize = nodes => nodes.map(n => typeof n === "string" ? escapeHtml(n) : `<${n.tag}${Object.entries(n.attrs).map(([k,v])=>` ${k}="${escapeHtml(v)}"`).join("")}>${serialize(n.children)}</${n.tag}>`).join("");
-export const getBlogHtml = slug => {const {body,further}=getBlogContent(slug);return serialize(body)+"<!--BLOG_FURTHER-->"+serialize(further);};
-export const getRelatedBlogs = (current, limit = 3) => {
+export const getBlogHtml = (slug, content = getBlogContent(slug)) => {const {body,further}=content;return serialize(body)+"<!--BLOG_FURTHER-->"+serialize(further);};
+export const getRelatedBlogs = (current, limit = 3, candidates = blogs) => {
   const tokens = (s = "") => new Set(s.toLowerCase().split(/[^a-z0-9]+/).filter((x) => x.length > 3));
   const currentTerms = tokens([current.category, current.title, ...(current.tags || [])].join(" "));
-  return blogs.filter((b) => b.slug !== current.slug).map((b) => {
+  return candidates.filter((b) => b.slug !== current.slug).map((b) => {
     const terms = tokens([b.category, b.title, ...(b.tags || [])].join(" "));
     const score = [...terms].filter((term) => currentTerms.has(term)).length + (b.category === current.category ? 4 : 0);
     return { blog: b, score };

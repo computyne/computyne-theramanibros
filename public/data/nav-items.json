@@ -95,7 +95,7 @@
 						"id": 5,
 						"name": "Data Standardization",
 						"desc": "Standardize data formats for consistency across all systems.",
-						"path": "/data-standarization-services",
+						"path": "/data-standardization-services",
 						"badge": null
 					},
 					{

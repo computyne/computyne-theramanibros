@@ -21,8 +21,8 @@
         "WebPage",
         "FAQPage"
       ],
-      "@id": "https://www.computyne.com/data-standarization-services#webpage",
-      "url": "https://www.computyne.com/data-standarization-services",
+      "@id": "https://www.computyne.com/data-standardization-services#webpage",
+      "url": "https://www.computyne.com/data-standardization-services",
       "name": "Data Standardization Services | Computyne",
       "description": "Standardize enterprise data with Computyne. Normalize formats, fields, units, taxonomies and master records for consistent CRM, ERP and analytics imports.",
       "inLanguage": "en",
@@ -33,10 +33,10 @@
         "@id": "https://www.computyne.com/#organization"
       },
       "about": {
-        "@id": "https://www.computyne.com/data-standarization-services#service"
+        "@id": "https://www.computyne.com/data-standardization-services#service"
       },
       "breadcrumb": {
-        "@id": "https://www.computyne.com/data-standarization-services#breadcrumb"
+        "@id": "https://www.computyne.com/data-standardization-services#breadcrumb"
       },
       "mainEntity": [
         {
@@ -123,16 +123,16 @@
     },
     {
       "@type": "Service",
-      "@id": "https://www.computyne.com/data-standarization-services#service",
+      "@id": "https://www.computyne.com/data-standardization-services#service",
       "name": "Data Standardization Services",
-      "url": "https://www.computyne.com/data-standarization-services",
+      "url": "https://www.computyne.com/data-standardization-services",
       "serviceType": "Data Standardization Services",
       "description": "Standardize enterprise data with Computyne. Normalize formats, fields, units, taxonomies and master records for consistent CRM, ERP and analytics imports.",
       "provider": {
         "@id": "https://www.computyne.com/#organization"
       },
       "mainEntityOfPage": {
-        "@id": "https://www.computyne.com/data-standarization-services#webpage"
+        "@id": "https://www.computyne.com/data-standardization-services#webpage"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -192,7 +192,7 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://www.computyne.com/data-standarization-services#breadcrumb",
+      "@id": "https://www.computyne.com/data-standardization-services#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -210,7 +210,7 @@
           "@type": "ListItem",
           "position": 3,
           "name": "Data Standardization Services",
-          "item": "https://www.computyne.com/data-standarization-services"
+          "item": "https://www.computyne.com/data-standardization-services"
         }
       ]
     }

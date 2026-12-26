@@ -1,5 +1,7 @@
 // Short labels identify the current article without repeating a long headline in the breadcrumb.
 const articles = {
+  "outsourcing-budget-checklist": ["2027 outsourcing budget", null, "science", "check"],
+  "freight-invoice-audit-before-carrier-contract-renewal": ["Carrier contract renewal", null, "truck", "invoice"],
   "back-office-outsourcing-sop-documentation-offshore-teams": ["Back office outsourcing", null, "document", "team"],
   "virtual-assistants-and-ai-tools-lean-leadership-teams": ["Virtual assistants and AI", null, "assistant", "check"],
   "time-recruiters-waste-on-cv-formatting": ["CV formatting time", "How Much Time Do Recruiters Spend Formatting CVs?", "team", "clock"],

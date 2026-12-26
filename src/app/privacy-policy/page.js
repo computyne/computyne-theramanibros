@@ -1,15 +1,44 @@
 import Header from "@/components/layout/header/Header";
 import Footer from "@/components/layout/footer/Footer";
+import JsonLd from "@/components/seo/JsonLd";
 import s from "./notice.module.css";
 
+const base = "https://www.computyne.com";
+const url = base + "/privacy-policy";
+const title = "Enquiry Privacy Policy | Computyne";
+const description = "See what Computyne receives when you submit an enquiry, how it reaches our team and who to contact about your information.";
+const image = "/images/contact-us/hero-v4.webp";
+
 export const metadata = {
-  title: "Enquiry Privacy Notice | Computyne",
-  description: "See what Computyne receives when you submit an enquiry, how it reaches our team and who to contact about your information.",
-  alternates: {canonical: "https://www.computyne.com/privacy-policy"},
+  metadataBase: new URL(base), title, description,
+  alternates: {canonical: url},
+  openGraph: {
+    type: "website", url, title, description, siteName: "Computyne",
+    images: [{url: image, width: 1875, height: 800, alt: "Illustration of global business connectivity"}],
+  },
+  twitter: {card: "summary_large_image", title, description, images: [image]},
+};
+
+const schema = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage", "@id": url + "#webpage", url, name: "Enquiry privacy notice", description,
+      inLanguage: "en", publisher: {"@id": base + "/#organization"}, breadcrumb: {"@id": url + "#breadcrumb"},
+    },
+    {"@type": "Organization", "@id": base + "/#organization", name: "Computyne", url: base + "/"},
+    {
+      "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: [
+        {"@type": "ListItem", position: 1, name: "Home", item: base + "/"},
+        {"@type": "ListItem", position: 2, name: "Enquiry privacy notice", item: url},
+      ],
+    },
+  ],
 };
 
 export default function EnquiryPrivacyNotice() {
   return <>
+    <JsonLd id="privacy-schema" schema={schema}/>
     <Header/>
     <main className={s.notice}>
       <h1>Enquiry privacy notice</h1>

@@ -7,6 +7,8 @@ import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import HeroInnerMod from "@/components/sections/hero/HeroInnerMod";
 
+export const metadata = { title: "Page Not Found | Computyne" };
+
 export default function NotFound() {
     return (
         <div>

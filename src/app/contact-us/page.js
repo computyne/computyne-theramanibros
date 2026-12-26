@@ -9,10 +9,44 @@ import s from './contact.module.css';
 
 const base='https://www.computyne.com', url=base+'/contact-us', hero='/images/contact-us/hero-v4.webp';
 const title='Contact Us for Data, BPO & AI Solutions | Computyne';
-const description='Contact Computyne to discuss data services, business process outsourcing, AI solutions and dedicated teams. Request a free project quote by sharing your requirements.';
+const description='Request a free quote from Computyne for data services, business process outsourcing, AI workflows or a dedicated team. Share project volumes and timelines.';
 export const metadata={metadataBase:new URL(base),title,description,alternates:{canonical:url},robots:{index:true,follow:true},openGraph:{type:'website',url,title,description,siteName:'Computyne',images:[{url:hero,width:1875,height:800,alt:'Conceptual 3D illustration of global business connectivity'}]},twitter:{card:'summary_large_image',title,description,images:[hero]}};
-const faq=[['How can I request a quote?','Complete the project enquiry form with your contact details, requirements, expected volumes and timeline.'],['What services can I discuss?','Contact our team about data collection, data management, document processing, AI workflows and dedicated outsourcing teams.'],['What happens after I submit my enquiry?','Our team reviews your requirements and discusses the scope, delivery model and next steps with you.']];
-const schema={'@context':'https://schema.org','@graph':[{'@type':'ContactPage','@id':url+'#webpage',url,name:title,description,mainEntity:{'@id':base+'/#organization'},inLanguage:'en'},{'@type':'Organization','@id':base+'/#organization',name:'Computyne',url:base,contactPoint:{'@type':'ContactPoint',contactType:'sales',email:'info@computyne.com',telephone:'+1-402-513-7304'}},{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:base},{'@type':'ListItem',position:2,name:'Contact Us',item:url}]}]};
+const faq = [
+  ['How can I request a quote?', 'Complete the project enquiry form with your contact details, requirements, expected volumes and timeline.'],
+  ['What services can I discuss?', 'Contact our team about data collection, data management, document processing, AI workflows and dedicated outsourcing teams.'],
+  ['What should I include in my project brief?', 'Tell us what you receive, what you need back and how often the work arrives. For invoice processing, for example, include your monthly invoice count, the fields to capture, the output format and how you want exceptions handled.'],
+  ['Can I start with a sample or pilot?', 'Ask for a sample or pilot in the message field. Describe a typical batch, the checks you want us to perform and how you will decide whether the results meet your requirements.'],
+  ['How can I describe a project that involves confidential records?', 'Use fictional values to illustrate the fields and formats you need. Leave out names, account numbers and other confidential details. You can describe any access restrictions or handling requirements in the message.'],
+  ['What happens after I submit my enquiry?', 'Our team reviews your requirements and discusses the scope, delivery model and next steps with you.'],
+];
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ContactPage', '@id': url + '#webpage', url, name: title, description, inLanguage: 'en',
+      mainEntity: {'@id': base + '/#organization'},
+      breadcrumb: {'@id': url + '#breadcrumb'},
+      hasPart: {'@id': url + '#faq'},
+    },
+    {
+      '@type': 'Organization', '@id': base + '/#organization', name: 'Computyne', url: base + '/',
+      contactPoint: {'@type': 'ContactPoint', contactType: 'sales', email: 'info@computyne.com', telephone: '+1-402-513-7304'},
+      address: {'@type': 'PostalAddress', streetAddress: indiaOffice.street, addressLocality: indiaOffice.city, postalCode: indiaOffice.postalCode, addressCountry: 'IN'},
+    },
+    {
+      '@type': 'BreadcrumbList', '@id': url + '#breadcrumb', itemListElement: [
+        {'@type': 'ListItem', position: 1, name: 'Home', item: base + '/'},
+        {'@type': 'ListItem', position: 2, name: 'Contact Us', item: url},
+      ],
+    },
+    {
+      '@type': 'FAQPage', '@id': url + '#faq', isPartOf: {'@id': url + '#webpage'},
+      mainEntity: faq.map(([name, text]) => ({
+        '@type': 'Question', name, acceptedAnswer: {'@type': 'Answer', text},
+      })),
+    },
+  ],
+};
 
 const enquiry = {
   service: 'Data, BPO & AI services',
@@ -90,10 +124,11 @@ export default function Contact() {
         </ServiceQuoteForm>
       </div>
 
-      <section className={s.questions} aria-labelledby="questions-heading">
+      <section id="faq" className={s.questions} aria-labelledby="questions-heading">
         <div className={s.faqLayout}>
           <div className={s.faqIntro}><div aria-hidden="true" className={s.conversation}><i/><b/></div><h2 id="questions-heading">Frequently asked questions</h2>
             <p>Explore our <Link href="/data-collection-services">data services</Link> and <Link href="/hire-resources">dedicated teams</Link>.</p>
+            <p>See how we handle your details in our <Link href="/privacy-policy">enquiry privacy notice</Link>.</p>
           </div>
           <div className={s.answers}>{faq.map(([question,answer]) =>
             <details key={question}><summary>{question}<span aria-hidden="true"/></summary><p>{answer}</p></details>

@@ -5,7 +5,7 @@ import ServiceIcon from './ServiceIcon';
 import { WorkflowGraphic } from './ServiceGraphics';
 import EnquiryButton from './EnquiryButton';
 
-const destinations={taxonomy:['/data-management-services','Explore Data Management'],enrich:['/data-enrichment-services','Explore Data Enrichment'],media:['/ecommerce-product-data-entry-services','Explore Product Data Entry'],maintain:['/data-validation-services','Explore Data Validation'],migrate:['/data-standarization-services','Explore Data Standardisation']};
+const destinations={taxonomy:['/data-management-services','Explore Data Management'],enrich:['/data-enrichment-services','Explore Data Enrichment'],media:['/ecommerce-product-data-entry-services','Explore Product Data Entry'],maintain:['/data-validation-services','Explore Data Validation'],migrate:['/data-standardization-services','Explore Data Standardisation']};
 const labels=['Structure & index','Enrich & normalise','Process media','Maintain & update','Map & reconcile','Coordinate support'];
 export default class ServiceSolutions extends React.Component {
   constructor(props){super(props);this.state={active:0};}

@@ -41,7 +41,7 @@ export default function PostNavigation({items, path}) {
     </div>
     <ol ref={list}>{items.map(({id, label, intent}, i) =>
       <li key={id}>
-        <a href={path} data-scroll-target={id} data-quote-intent={intent} aria-current={active === id ? "location" : undefined}>
+        <a href={`${path}#${id}`} data-scroll-target={id} data-quote-intent={intent} aria-current={active === id ? "location" : undefined}>
           <span aria-hidden="true">{String(i + 1).padStart(2,"0")}</span>{label}
         </a>
       </li>

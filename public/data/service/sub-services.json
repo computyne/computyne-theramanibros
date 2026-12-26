@@ -243,7 +243,7 @@
                 "id": 5,
                 "title": "Data Standardisation Services",
                 "desc": "When data comes from multiple sources, inconsistent formats break integrations, distort reporting, and make deduplication unreliable. Standardisation converts everything to a consistent, agreed structure your systems can work with.",
-                "url": "/data-standarization-services",
+                "url": "/data-standardization-services",
                 "data": [
                     {
                         "value": "Naming convention standardisation across company names, job titles, and product categories"
@@ -1980,7 +1980,7 @@
             }
         ]
     },
-    "data-standarization-services": {
+    "data-standardization-services": {
         "h2": "Scalable Data Standardization Solutions for Clean, Unified, and Reliable Business Data",
         "desc": "We deliver enterprise data standardization services that ensure consistent, accurate, and unified data across business systems.",
         "services": [

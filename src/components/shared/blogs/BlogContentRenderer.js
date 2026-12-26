@@ -2,6 +2,8 @@ import { createElement } from 'react';
 import BlogCalculator from './BlogCalculator';
 import GuideChecklist from './GuideChecklist';
 import GuidePanels from './GuidePanels';
+import GuideComparison from './GuideComparison';
+import ReviewCalculator from './ReviewCalculator';
 import TaskCostCalculator from './TaskCostCalculator';
 import Icon from '@/app/_data-services-shared/HireIcon';
 const names = {class:'className',tabindex:'tabIndex',viewbox:'viewBox',patternunits:'patternUnits'};
@@ -61,11 +63,25 @@ function render(n,key,path){
    }
  }
  // Older articles carry only a contact link and a plain-text action.
- if(n.tag==='a' && props.href==='/contact-us'){
+ if(n.tag==='a' && props.href==='/contact-us' && !props['data-contact-page']){
    const label=n.children.filter(child=>typeof child==='string').join(' ');
    props['data-scroll-target']='quote-request';
    props['data-quote-intent'] ??= /pilot/i.test(label) ? 'pilot' : /quote/i.test(label) ? 'quote' : 'consult';
  }
- return voidTags.has(n.tag)?createElement(n.tag,props):createElement(n.tag,props,n.children.map((c,i)=>render(c,i,path)));
+ if(voidTags.has(n.tag))return createElement(n.tag,props);
+ const element=createElement(n.tag,props,n.children.map((c,i)=>render(c,i,path)));
+ if(n.tag==='table' && props['data-comparison']){
+   return <div key={key} className="review-example">{element}<GuideComparison table={n}/></div>;
+ }
+ return element;
 }
-export default function BlogContentRenderer({nodes=[],path='/blog'}){return nodes.map((n,i)=>render(n,i,path));}
+export default function BlogContentRenderer({nodes=[],path='/blog',example}){
+  return nodes.map((n,i)=>{
+    const kind = n.attrs?.['data-review-calculator'];
+    if (!kind) return render(n,i,path);
+    const table = nodes.find(node => node.attrs?.['data-comparison'] === kind);
+    const rows = table.children[1].children.map(row => row.children.map(cell => cell.children.join('')));
+    return <ReviewCalculator key={kind} kind={kind} id={n.attrs.id} title={n.children.join('')}
+      rows={rows} example={example} transition={n.attrs['data-transition']}/>;
+  });
+}

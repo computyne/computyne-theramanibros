@@ -1,5 +1,7 @@
 .photo[data-guide-art="sop"] { object-position: 88% 50%; }
 .photo[data-guide-art="assistant"] { object-position: 81% 50%; }
+.photo[data-guide-art="budget"] { object-position: 43% 50%; }
+.photo[data-guide-art="freight"] { object-position: 75% 14%; }
 @media (max-width: 760px) {
   .photo[data-guide-art] { object-position: center; }
 }

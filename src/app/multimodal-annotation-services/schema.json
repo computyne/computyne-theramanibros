@@ -24,7 +24,7 @@
       "@id": "https://www.computyne.com/multimodal-annotation-services#webpage",
       "url": "https://www.computyne.com/multimodal-annotation-services",
       "name": "Multimodal Annotation & Vision-Language Data | Computyne",
-      "description": "Multimodal annotation for vision-language and generative AI: image-text pairs, audio-text alignment, video events and sensor fusion. Managed review and delivery.",
+      "description": "Multimodal annotation for vision-language and generative AI. Get reviewed image-text pairs, aligned audio transcripts, video events and sensor fusion data.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://www.computyne.com/#website"
@@ -168,7 +168,7 @@
               "@type": "Service",
               "name": "Data Deduplication & Standardization",
               "description": "Ensure records use consistent formats and do not repeat the same entity.",
-              "url": "https://www.computyne.com/data-standarization-services"
+              "url": "https://www.computyne.com/data-standardization-services"
             }
           },
           {

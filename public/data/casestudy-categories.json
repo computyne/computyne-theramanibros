@@ -12,7 +12,7 @@
   { "name": "Data Cleansing", "path": "/data-cleansing-services" },
   { "name": "Data Appending", "path": "/data-appending-services" },
   { "name": "Data Validation", "path": "/data-validation-services" },
-  { "name": "Data Standardization", "path": "/data-standarization-services" },
+  { "name": "Data Standardization", "path": "/data-standardization-services" },
   { "name": "Data Hygiene", "path": "/data-hygiene-services" },
   { "name": "Competitor Analysis", "path": "/competitor-analysis-services" },
 

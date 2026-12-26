@@ -10,12 +10,12 @@
         "description": "Meet Computyne, a BPO and data outsourcing company established in 2009. Explore our people, expertise, security approach and delivery framework."
       },
       "/privacy-policy": {
-        "title": "Enquiry privacy notice",
+        "title": "Enquiry Privacy Policy",
         "description": "What Computyne receives from an enquiry form, how the message reaches the team and where to send questions about your information."
       },
       "/contact-us": {
         "title": "Contact Us for Data, BPO & AI Solutions",
-        "description": "Contact Computyne to discuss data services, business process outsourcing, AI solutions and dedicated teams. Request a free project quote by sharing your requirements."
+        "description": "Request a free quote from Computyne for data services, business process outsourcing, AI workflows or a dedicated team. Share project volumes and timelines."
       }
     },
     "Human review and data management": {
@@ -43,7 +43,7 @@
         "title": "Data Hygiene Services",
         "description": "Maintain CRM and enterprise data quality with Computyne data hygiene services. Scheduled monitoring, revalidation, deduplication and quality reporting."
       },
-      "/data-standarization-services": {
+      "/data-standardization-services": {
         "title": "Data Standardization Services",
         "description": "Standardize enterprise data with Computyne. Normalize formats, fields, units, taxonomies and master records for consistent CRM, ERP and analytics imports."
       }
@@ -62,7 +62,7 @@
         "description": "Managed web scraping services for product prices, property listings and business data. Custom extraction, scheduled feeds, validation and delivery."
       },
       "/data-extraction-services": {
-        "title": "Data Extraction Services for PDFs, Invoices & Web",
+        "title": "PDF, Invoice & Web Data Extraction Services",
         "description": "Convert PDFs, invoices, emails and web pages into structured data. Computyne combines manual extraction, OCR and human review for CSV, JSON and ERP imports."
       },
       "/data-mining-services": {
@@ -181,7 +181,7 @@
       },
       "/multimodal-annotation-services": {
         "title": "Multimodal Annotation & Vision-Language Data",
-        "description": "Multimodal annotation for vision-language and generative AI: image-text pairs, audio-text alignment, video events and sensor fusion. Managed review and delivery."
+        "description": "Multimodal annotation for vision-language and generative AI. Get reviewed image-text pairs, aligned audio transcripts, video events and sensor fusion data."
       }
     },
     "Dedicated teams": {
@@ -254,7 +254,7 @@
         "description": "Explore Computyne case studies across data processing, document extraction, data quality, logistics, ecommerce and AI-enabled workflows."
       },
       "/blog": {
-        "title": "Data Operations, AI & Business Process Insights",
+        "title": "Data Operations, AI & Outsourcing Blog",
         "description": "Explore practical guidance on data processing, data quality, document automation, ecommerce catalog operations and business process outsourcing from Computyne."
       }
     }

@@ -13,14 +13,25 @@ function withCalendarDates(post) {
   return {...post, date: isoDate(post.date), dateModified: isoDate(post.dateModified)};
 }
 
+// GuideArtwork serves the same full-size WebP for the article and link previews.
+const guideImage = {width: 1500, height: 1000};
+
+function articleKeywords(post, label) {
+  return post.guide ? post.meta?.keywords || post.tags : [label, post.category];
+}
+
 export function articleMetadata(post) {
   const base = baseMetadata(withCalendarDates(post));
   const {title, description, label} = articleDetails(post);
-  const keywords = post.guide ? post.tags : [label, post.category];
+  const keywords = articleKeywords(post, label);
   return {
     ...base, title, description, keywords,
     alternates: {...base.alternates, types: {"application/rss+xml": BLOG + "/rss.xml"}},
-    openGraph: {...base.openGraph, title, description, tags: keywords, ...(post.authorProfile && {locale: "en_GB"})},
+    openGraph: {
+      ...base.openGraph, title, description, tags: post.guide ? post.tags : keywords,
+      ...(post.guide && {images: base.openGraph.images.map(image => ({...image, ...guideImage, type: "image/webp"}))}),
+      ...(post.authorProfile && {locale: "en_GB"}),
+    },
     twitter: {...base.twitter, title, description},
   };
 }
@@ -65,11 +76,27 @@ export function articleGraph(post, content) {
   });
   Object.assign(article, {
     description, abstract: summary, wordCount, timeRequired: "PT" + minutes + "M",
-    keywords: post.guide ? post.tags : [label, post.category], isAccessibleForFree: true,
+    keywords: articleKeywords(post, label), isAccessibleForFree: true,
     hasPart: sections.map(({id, label: name}) => ({
       "@type": "WebPageElement", "@id": page.url + "#" + id, name,
     })),
   });
+  if (post.guide && node("ImageObject")) {
+    Object.assign(node("ImageObject"), guideImage, {encodingFormat: "image/webp"});
+  }
+
+  // Use the visible checklist labels, in reading order, for the section's structured list.
+  const checklist = content.body.find(item => item.attrs?.class === "guide-checklist");
+  const section = article.hasPart.find(part => part["@id"] === page.url + "#checklist");
+  if (section && checklist) {
+    const items = checklist.children.flatMap(group => group.children[1].children);
+    section.mainEntity = {
+      "@type": "ItemList", name: section.name, numberOfItems: items.length,
+      itemListElement: items.map((item, i) => ({
+        "@type": "ListItem", position: i + 1, name: plain(item.children).trim(),
+      })),
+    };
+  }
   const citations = sources(content.body);
   if (citations.length) article.citation = citations;
   const faq = node("FAQPage");

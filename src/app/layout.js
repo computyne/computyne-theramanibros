@@ -18,11 +18,6 @@ const bodyFont = Mona_Sans({
     display: "swap",
 });
 
-export const metadata = {
-    title: "Computyne -Global outsourcing & Data Services Company",
-    description: "Computyne -Global outsourcing & Data Services Company",
-};
-
 export const viewport = {
     width: "device-width",
     initialScale: 1,

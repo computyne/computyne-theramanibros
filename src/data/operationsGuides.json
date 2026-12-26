@@ -1,5 +1,110 @@
 [
   {
+    "id": 28,
+    "slug": "outsourcing-budget-checklist",
+    "layout": "modern",
+    "guide": "budget",
+    "title": "The 2027 Outsourcing Budget Checklist: What CFOs Should Include Before Approving Spend",
+    "subtitle": "A vendor quote is not a budget. The real outsourcing costs sit in the lines nobody puts on the quotation.",
+    "example": {
+      "id": "cost-comparison",
+      "label": "Cost comparison"
+    },
+    "service": "Business process outsourcing",
+    "answerSummary": "Cost your current process properly first, including the costs that would stay after outsourcing. Budget ten cost lines, not one vendor fee. Pick the pricing model that matches how predictable your workload is. Approve spend on net savings and payback, not on the headline quote.",
+    "img": "/images/blog/hero/outsourcing-budget-review-1500.webp",
+    "imgAlt": "A finance executive checks a 2027 budget worksheet beside a calculator and laptop.",
+    "smallImg": "/images/blog/hero/outsourcing-budget-review-600.webp",
+    "smallImgAlt": "A finance executive checks a 2027 budget worksheet beside a calculator and laptop.",
+    "date": "26 Dec 2026",
+    "dateModified": "26 Dec 2026",
+    "date2": "Dec 26, 2026",
+    "day": 26,
+    "month": "Dec",
+    "category": "Back Office Outsourcing",
+    "readTime": "9 min read",
+    "tags": [
+      "Outsourcing costs",
+      "outsourcing budget",
+      "business process outsourcing costs",
+      "outsourcing pricing models",
+      "cost of outsourcing",
+      "back-office outsourcing costs"
+    ],
+    "author": "By: Computyne Editorial",
+    "meta": {
+      "metaTitle": "Outsourcing Costs in 2027: A CFO's Budget Checklist",
+      "metaDescription": "Calculate outsourcing costs for 2027 with a practical CFO checklist covering vendor fees, transition expenses, hidden costs, pricing models and ROI.",
+      "keywords": [
+        "Outsourcing costs",
+        "outsourcing budget",
+        "business process outsourcing costs",
+        "outsourcing pricing models",
+        "cost of outsourcing",
+        "back-office outsourcing costs",
+        "how to calculate outsourcing costs",
+        "how to create an outsourcing budget",
+        "hidden costs of outsourcing",
+        "in-house vs outsourcing cost comparison"
+      ],
+      "canonical": "https://www.computyne.com/blog/outsourcing-budget-checklist"
+    },
+    "primaryKeyword": "Outsourcing costs",
+    "topic": "Outsourcing Costs"
+  },
+  {
+    "id": 29,
+    "slug": "freight-invoice-audit-before-carrier-contract-renewal",
+    "layout": "modern",
+    "guide": "freight",
+    "title": "What to Check in Your Freight Invoices Before Renewing a Carrier Contract",
+    "subtitle": "Most carrier negotiations focus on next year's rates. The money is often hiding in last year's invoices.",
+    "example": {
+      "id": "annual-impact",
+      "label": "Audit example"
+    },
+    "service": "Freight audit services",
+    "answerSummary": "Contracted rates are a promise. Your invoices show what actually happened. Gather 6 to 12 months of invoices and the documents that prove each charge. Review seven areas, then sort findings into billing errors and expensive contract terms. Bring a short, data-backed report to the negotiation, not a list of complaints.",
+    "img": "/images/blog/hero/carrier-freight-invoice-1500.webp",
+    "imgAlt": "A freight invoice with highlighted surcharges on a clipboard overlooking a truck at a loading dock.",
+    "smallImg": "/images/blog/hero/carrier-freight-invoice-600.webp",
+    "smallImgAlt": "A freight invoice with highlighted surcharges on a clipboard overlooking a truck at a loading dock.",
+    "date": "26 Dec 2026",
+    "dateModified": "26 Dec 2026",
+    "date2": "Dec 26, 2026",
+    "day": 26,
+    "month": "Dec",
+    "category": "Finance & Invoice Processing",
+    "readTime": "10 min read",
+    "tags": [
+      "Freight invoice audit",
+      "freight billing audit",
+      "freight invoice reconciliation",
+      "carrier invoice audit",
+      "freight overcharges",
+      "freight audit services"
+    ],
+    "author": "By: Computyne Editorial",
+    "meta": {
+      "metaTitle": "Freight Invoice Audit Before Carrier Contract Renewal",
+      "metaDescription": "Learn how a freight invoice audit can uncover billing errors, identify unnecessary charges and strengthen your position before carrier contract renewal.",
+      "keywords": [
+        "Freight invoice audit",
+        "freight billing audit",
+        "freight invoice reconciliation",
+        "carrier invoice audit",
+        "freight overcharges",
+        "freight audit services",
+        "how to audit freight invoices before contract renewal",
+        "common freight billing errors",
+        "how to negotiate carrier contracts"
+      ],
+      "canonical": "https://www.computyne.com/blog/freight-invoice-audit-before-carrier-contract-renewal"
+    },
+    "primaryKeyword": "Freight invoice audit",
+    "topic": "Freight Invoice Audit"
+  },
+  {
     "id": 26,
     "slug": "back-office-outsourcing-sop-documentation-offshore-teams",
     "layout": "modern",
@@ -150,7 +255,7 @@
       }
     ],
     "meta": {
-      "metaTitle": "Virtual Assistants and AI Tools for Lean Teams in 2027 | Computyne",
+      "metaTitle": "Virtual Assistants & AI for Lean Teams in 2027 | Computyne",
       "metaDescription": "Explore five virtual assistant and AI workflows for lean teams in 2027. Compare review time, corrections and cost per reply in a worked example.",
       "keywords": [
         "virtual assistants and AI",

@@ -16,13 +16,6 @@ Disallow: /wp-cron.php
 # Allow AJAX
 Allow: /wp-admin/admin-ajax.php
 
-# Optional: block REST API only if not needed publicly
-# Disallow: /wp-json/
-
-# Duplicate/thin content
-Disallow: /tag/
-Disallow: /author/
-
 # Feeds & trackbacks
 Disallow: /feed/
 Disallow: /*/feed/
@@ -40,21 +33,7 @@ Disallow: /*?utm_
 Disallow: /*?fbclid=
 Disallow: /*?gclid=
 
-# Old removed sections
-Disallow: /blogs/
-Disallow: /company/
-Disallow: /industries/
-Disallow: /document-processing/
-Disallow: /engagement-models/
-Disallow: /virtual-assistant-services/
-
-# -----------------------------------------------
-# Googlebot-specific cleanup
-# -----------------------------------------------
-User-agent: Googlebot
-
-Disallow: /*//
-
+# Legacy tags, author pages and sections are crawlable for their redirects.
 
 # -----------------------------------------------
 # AI / aggressive crawlers

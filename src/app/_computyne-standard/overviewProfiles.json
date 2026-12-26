@@ -319,7 +319,7 @@
       "Review status"
     ]
   },
-  "data-standarization-services": {
+  "data-standardization-services": {
     "source": "Inconsistent field values",
     "sourceFields": [
       "Date format",

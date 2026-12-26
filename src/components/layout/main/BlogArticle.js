@@ -15,6 +15,7 @@ import GuideArtwork from "@/components/shared/blogs/GuideArtwork";
 import "./article.css";
 import "./operationsGuides.css";
 import "./assistantGuide.css";
+import "./reviewGuides.css";
 
 function AuthorNote({profile}) {
   const {bio, reviewer} = profile;
@@ -39,12 +40,13 @@ export default function BlogArticle({item}) {
   const guide = item.guide;
   const path = `/blog/${item.slug}`;
   const isSop = guide === "sop";
+  const isPilot = isSop || guide === "assistant";
   const sampleId = isSop ? "invoice-sop" : "case-snapshot";
   const artwork = <ArticleArtwork icon={icon} badge={badge}/>;
   const length = item.title.length;
   const titleSize = length > 80 ? "extended" : length > 71 ? "long" : length > 60 ? "regular" : "compact";
   return <>
-    <article className="insight-post" aria-labelledby="post-title" data-guide={guide}>
+    <article className="insight-post" aria-labelledby="post-title" data-guide={guide} data-review={item.example ? "" : undefined}>
       <section className="post-hero">
         <div className="post-photo">
           {guide ? <GuideArtwork item={item}/> :
@@ -75,7 +77,13 @@ export default function BlogArticle({item}) {
               {isoDate(item.dateModified) && item.dateModified !== item.date && <time dateTime={isoDate(item.dateModified)}>Updated {item.dateModified}</time>}
               <span><Icon name="clock" size={16}/>{outline.minutes} min read</span>
             </div>
-            {guide && <div className="guide-buttons">
+            {item.example && <div className="guide-buttons">
+              <a href="#checklist" className="review-jump"><Icon name="list" size={19}/>Use the checklist</a>
+              <a href="#calculator">
+                Open calculator <span aria-hidden="true">↓</span>
+              </a>
+            </div>}
+            {isPilot && <div className="guide-buttons">
               <a href={path} data-scroll-target="quote-request" data-quote-intent="pilot">
                 Start a free pilot <Icon name="arrow" size={18}/>
               </a>
@@ -94,7 +102,7 @@ export default function BlogArticle({item}) {
       <div className="bl-container post-layout">
         <PostNavigation items={toc} path={path}/>
         <div className="post-main">
-          <div className="post-body"><BlogContentRenderer nodes={guide ? body : prepareBody(body)} path={path}/></div>
+          <div className="post-body"><BlogContentRenderer nodes={guide ? body : prepareBody(body)} path={path} example={item.example}/></div>
           {item.authorProfile && <AuthorNote profile={item.authorProfile}/>}
           {item.tags?.length > 0 && <div className="post-tags"><strong>Topics:</strong>{item.tags.map(t => <span key={t}>{t}</span>)}</div>}
           {further.length > 0 && <section className="post-body post-further"><BlogContentRenderer nodes={further} path={path}/></section>}
@@ -114,10 +122,10 @@ export default function BlogArticle({item}) {
     <ServiceQuoteForm id="quote-request" config={{
       sourcePage: path,
       article: item.title,
-      service: "Data, BPO & AI services",
+      service: item.service || "Data, BPO & AI services",
       title: "Discuss your project.",
       intro: "Tell us which workflow you need help with and how much work it involves. We'll use those details to prepare a quote.",
-      ...(guide && {
+      ...(isPilot && {
         service: isSop ? "Managed offshore resources" : "Virtual assistant services",
         title: isSop ? "Which process would you like to pilot?" : "Which tasks would you like to delegate?",
         intro: isSop

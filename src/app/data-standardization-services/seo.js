@@ -8,7 +8,7 @@ export const metadata={metadataBase:new URL(site),title:{absolute:title},descrip
 export const structuredData={...schema,"@graph":schema["@graph"].map(node=>Array.isArray(node["@type"])&&node["@type"].includes("FAQPage")?{...node,mainEntity:c.faqs.map(([,name,text])=>({"@type":"Question",name,acceptedAnswer:{"@type":"Answer",text}}))}:node)};
 export const quoteConfig={
   "service": "Data Standardization Services",
-  "sourcePage": "/data-standarization-services",
+  "sourcePage": "/data-standardization-services",
   "eyebrow": "Get a free quote",
   "title": "Tell us about your data standardization requirements",
   "intro": "Share source files, target schema, data dictionary and required classification conventions. We will help define scope and delivery.",

@@ -9,10 +9,10 @@
     },
     {
       "@type": "Service",
-      "@id": "https://www.computyne.com/data-standarization-services#service",
+      "@id": "https://www.computyne.com/data-standardization-services#service",
       "name": "Data Standardisation Services",
       "serviceType": "Data Standardisation Services",
-      "url": "https://www.computyne.com/data-standarization-services",
+      "url": "https://www.computyne.com/data-standardization-services",
       "provider": {
         "@id": "https://www.computyne.com/#organization"
       },
